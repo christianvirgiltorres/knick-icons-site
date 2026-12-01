@@ -1,0 +1,40 @@
+name: Library sync
+# Weekly: regenerate data from the icon library and open a PR if anything changed.
+# It never merges or deploys; a human reviews and merges the PR.
+on:
+  schedule:
+    - cron: "0 1 * * 1" # Mondays 01:00 UTC (09:00 Manila)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run kn -- fetch
+      - name: Drift check (stats-only changes don't count)
+        id: drift
+        run: |
+          if npm run -s kn -- check; then echo "changed=false" >> "$GITHUB_OUTPUT"; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - if: steps.drift.outputs.changed == 'true'
+        run: npm run kn -- sync
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - if: steps.drift.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: chore/library-sync
+          commit-message: "chore(data): sync from knick-icons"
+          title: "chore(data): sync from knick-icons"
+          body: "Automated `npm run kn -- sync`. Review the icon and release changes, then merge to deploy."

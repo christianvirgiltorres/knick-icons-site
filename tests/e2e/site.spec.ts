@@ -1,0 +1,177 @@
+import { expect, test, type Page } from "@playwright/test";
+import { readdirSync, readFileSync } from "node:fs";
+import manifest from "../../src/generated/manifest.json";
+
+const svgFiles = readdirSync("public/icons").filter((f) => f.endsWith(".svg"));
+
+async function openPage(page: Page, path = "/") {
+  const errors: string[] = [];
+  page.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); });
+  page.on("pageerror", (e) => errors.push(e.message));
+  const res = await page.goto(path, { waitUntil: "networkidle" });
+  expect(res?.status(), "page responds 200").toBe(200);
+  return errors;
+}
+
+const scrollTo = (page: Page, id: string) => page.evaluate((i) => document.getElementById(i)!.scrollIntoView({ behavior: "instant" }), id);
+
+test("data: manifest icon count equals SVG files, and the UI shows it", async ({ page }) => {
+  expect(manifest.icons.length).toBe(svgFiles.length);
+  expect(manifest.stats.iconCount).toBe(svgFiles.length);
+  const errors = await openPage(page);
+  await expect(page.getByTestId("result-count")).toHaveText(`${svgFiles.length} icons`);
+  await expect(page.getByTestId("icon-grid").locator("li")).toHaveCount(svgFiles.length);
+  await expect(page.locator("#hero-title")).toContainText(`${svgFiles.length} static`);
+  await expect(page.getByTestId("current-release")).toContainText(`v${manifest.package.version}`);
+  const pkg = manifest.package.version;
+  expect(pkg).toMatch(/^\d+\.\d+\.\d+/);
+  expect(errors, "no console errors").toEqual([]);
+});
+
+test("icons: every grid image loads and renders", async ({ page }) => {
+  await openPage(page);
+  await scrollTo(page, "icons");
+  const imgs = page.getByTestId("icon-grid").locator("img");
+  const n = await imgs.count();
+  for (let i = 0; i < n; i += 12) await imgs.nth(i).scrollIntoViewIfNeeded();
+  await imgs.last().scrollIntoViewIfNeeded();
+  await page.waitForLoadState("networkidle");
+  const broken = await imgs.evaluateAll((els) =>
+    (els as HTMLImageElement[]).filter((e) => !e.complete || e.naturalWidth === 0).map((e) => e.getAttribute("src")),
+  );
+  expect(broken, "broken icon images").toEqual([]);
+});
+
+test("search: ranks by name and keywords, and shows an empty state", async ({ page }) => {
+  await openPage(page);
+  const box = page.getByTestId("icon-search");
+  await box.fill("spacecraft");
+  await expect(page.getByTestId("icon-grid").locator("li").first()).toContainText("rocket");
+  await box.fill("arrow");
+  const names = await page.getByTestId("icon-grid").locator("[data-icon]").evaluateAll((els) => els.map((e) => e.getAttribute("data-icon")));
+  expect(names.length).toBeGreaterThan(3);
+  expect(names.every((n) => n!.includes("arrow"))).toBe(true);
+  await box.fill("zzqxv");
+  await expect(page.getByText(/No icon matches/)).toBeVisible();
+  await page.getByRole("button", { name: "Clear search" }).click();
+  await expect(page.getByTestId("result-count")).toHaveText(`${svgFiles.length} icons`);
+});
+
+test("detail sheet: copy SVG, copy import, copy name, download", async ({ page }) => {
+  await openPage(page);
+  await page.getByTestId("icon-search").fill("rocket");
+  await page.locator('[data-icon="rocket"]').click();
+  const sheet = page.getByTestId("icon-detail");
+  await expect(sheet).toBeVisible();
+  await expect(sheet.getByRole("heading", { name: "Rocket" })).toBeVisible();
+  expect(page.url()).toContain("icon=rocket");
+
+  const read = () => page.evaluate(() => navigator.clipboard.readText());
+  await sheet.getByRole("button", { name: "Copy SVG" }).click();
+  await expect(sheet.getByRole("button", { name: "Copied" }).first()).toBeVisible();
+  await expect.poll(read).toBe(readFileSync("public/icons/rocket.svg", "utf8"));
+
+  await sheet.locator('[data-copy="Copy import"]').click();
+  await expect.poll(read).toBe('import { Rocket } from "knick-icons";');
+  await sheet.locator('[data-copy="Copy name"]').click();
+  await expect.poll(read).toBe("rocket");
+
+  const [download] = await Promise.all([page.waitForEvent("download"), sheet.getByTestId("download-svg").click()]);
+  expect(download.suggestedFilename()).toBe("rocket.svg");
+  const path = await download.path();
+  expect(readFileSync(path!, "utf8")).toBe(readFileSync("public/icons/rocket.svg", "utf8"));
+
+  await page.keyboard.press("Escape");
+  await expect(sheet).toBeHidden();
+  expect(page.url()).not.toContain("icon=");
+});
+
+test("detail sheet: deep link opens it and arrows step through icons", async ({ page }) => {
+  await openPage(page, "/?icon=rocket");
+  const sheet = page.getByTestId("icon-detail");
+  await expect(sheet.getByRole("heading", { name: "Rocket" })).toBeVisible();
+  await sheet.getByRole("button", { name: "Next icon" }).click();
+  await expect(sheet.getByRole("heading", { name: "Rocket" })).toBeHidden();
+  await sheet.getByRole("button", { name: "Close details" }).click();
+  await expect(sheet).toBeHidden();
+});
+
+test("layout: no horizontal scroll and the sticky nav stays aligned", async ({ page }) => {
+  await openPage(page);
+  for (const id of ["icons", "install", "milestones", "releases"]) {
+    await scrollTo(page, id);
+    const { sw, vw, navTop } = await page.evaluate(() => ({
+      sw: document.documentElement.scrollWidth,
+      vw: window.innerWidth,
+      navTop: document.querySelector("header")!.getBoundingClientRect().top,
+    }));
+    expect(sw, `no horizontal scroll at ${id}`).toBeLessThanOrEqual(vw);
+    expect(navTop, `nav is sticky at ${id}`).toBe(0);
+  }
+  const [navLeft, contentLeft] = await page.evaluate(() => [
+    document.querySelector("header nav")!.getBoundingClientRect().left,
+    document.querySelector("#icons .container")!.getBoundingClientRect().left,
+  ]);
+  expect(Math.abs(navLeft - contentLeft), "nav aligns with content").toBeLessThanOrEqual(1);
+});
+
+test("a11y basics: alt text, labels, names, contrast", async ({ page }) => {
+  await openPage(page);
+  const problems = await page.evaluate(() => {
+    const out: string[] = [];
+    document.querySelectorAll("img").forEach((i) => { if (!i.hasAttribute("alt")) out.push(`img without alt: ${i.src}`); });
+    document.querySelectorAll("button, a").forEach((el) => {
+      const name = (el.getAttribute("aria-label") || el.textContent || "").trim();
+      if (!name) out.push(`unnamed ${el.tagName}: ${el.outerHTML.slice(0, 80)}`);
+    });
+    document.querySelectorAll("input").forEach((i) => { if (!i.closest("label") && !i.getAttribute("aria-label")) out.push("unlabelled input"); });
+    if (document.querySelectorAll("h1").length !== 1) out.push("expected exactly one h1");
+    return out;
+  });
+  expect(problems).toEqual([]);
+
+  // Contrast spot checks (WCAG AA): body copy 4.5:1, large display text 3:1.
+  const ratios = await page.evaluate(() => {
+    const parse = (c: string) => (c.match(/[\d.]+/g) ?? []).map(Number);
+    const lum = ([r, g, b]: number[]) => {
+      const f = (v: number) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; };
+      return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b);
+    };
+    const bgOf = (el: Element): number[] => {
+      for (let e: Element | null = el; e; e = e.parentElement) {
+        const c = parse(getComputedStyle(e).backgroundColor);
+        if (c.length >= 3 && (c[3] ?? 1) > 0.9) return c.slice(0, 3);
+      }
+      return [255, 255, 255];
+    };
+    const ratio = (sel: string) => {
+      const el = document.querySelector(sel)!;
+      const c = parse(getComputedStyle(el).color);
+      const bg = bgOf(el);
+      const a = c[3] ?? 1;
+      const fg = c.slice(0, 3).map((v, i) => v * a + bg[i] * (1 - a));
+      const [l1, l2] = [lum(fg), lum(bg)].sort((x, y) => y - x);
+      return (l1 + 0.05) / (l2 + 0.05);
+    };
+    return {
+      heroTail: ratio("#hero-title span"),
+      eyebrowLight: ratio("#install .eyebrow"),
+      eyebrowStage: ratio("#icons .eyebrow"),
+      count: ratio('[data-testid="result-count"]'),
+      footer: ratio("footer p:last-child"),
+    };
+  });
+  expect(ratios.heroTail).toBeGreaterThanOrEqual(3);
+  for (const [k, v] of Object.entries(ratios)) if (k !== "heroTail") expect(v, k).toBeGreaterThanOrEqual(4.5);
+});
+
+test("keyboard: '/' focuses search, Enter on a cell opens it", async ({ page, isMobile }) => {
+  test.skip(!!isMobile, "keyboard shortcuts are a desktop affordance");
+  await openPage(page);
+  await page.keyboard.press("/");
+  await expect(page.getByTestId("icon-search")).toBeFocused();
+  await page.keyboard.type("trophy");
+  await page.locator('[data-icon="trophy"]').focus();
+  await page.keyboard.press("Enter");
+  await expect(page.getByTestId("icon-detail").getByRole("heading", { name: "Trophy" })).toBeVisible();
+});
