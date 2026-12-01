@@ -1,0 +1,5 @@
+.knick-source
+test-results
+playwright-report
+.next
+.env*

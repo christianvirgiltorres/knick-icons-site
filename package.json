@@ -36,6 +36,6 @@
   "description": "Showcase site for the Knick glass icon library",
   "license": "MIT",
   "engines": {
-    "node": ">=20"
+    "node": "24.x"
   }
 }
