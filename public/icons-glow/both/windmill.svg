@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-windmill-title">
+  <title id="kg-windmill-title">Windmill (glow both, dark surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-windmill-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-windmill-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-windmill-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-windmill-window" d="M9.35 10.02h5.3l2.62 11.09H6.73Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-windmill-inside">
+      <use href="#kg-windmill-window"/>
+    </clipPath>
+    <mask id="kg-windmill-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-windmill-window" fill="black"/>
+    </mask>
+    <filter id="kg-windmill-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-windmill-rear">
+      <g transform="rotate(0 12 10.1)">
+        <path d="M11.36 9.92 9.72 3.65l3.06-1.53.12 7.8Z" fill="url(#kg-windmill-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(90 12 10.1)">
+        <path d="M11.36 9.92 9.72 3.65l3.06-1.53.12 7.8Z" fill="url(#kg-windmill-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(180 12 10.1)">
+        <path d="M11.36 9.92 9.72 3.65l3.06-1.53.12 7.8Z" fill="url(#kg-windmill-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(270 12 10.1)">
+        <path d="M11.36 9.92 9.72 3.65l3.06-1.53.12 7.8Z" fill="url(#kg-windmill-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      </g>
+    </g>
+  
+    <g id="kg-windmill-art"><g mask="url(#kg-windmill-outside)">
+    <use href="#kg-windmill-rear"/>
+  </g>
+  <g clip-path="url(#kg-windmill-inside)">
+    <g filter="url(#kg-windmill-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-windmill-rear"/>
+    </g>
+    <use href="#kg-windmill-window" fill="url(#kg-windmill-frost)"/>
+    <use href="#kg-windmill-window" fill="none" stroke="url(#kg-windmill-edge)" stroke-width="0.95"/>
+  </g>
+  <circle cx="12" cy="10.1" r="1.65" fill="url(#kg-windmill-graphite)"/>
+  <path d="M11.81 17.18h0.38a1.05 1.05 0 0 1 1.05 1.05v1.72a1.05 1.05 0 0 1 -1.05 1.05h-0.38a1.05 1.05 0 0 1 -1.05 -1.05v-1.72a1.05 1.05 0 0 1 1.05 -1.05Z" fill="url(#kg-windmill-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/></g>
+    <filter id="kg-windmill-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-windmill-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-windmill-art" filter="url(#kg-windmill-halo)"/></mask><radialGradient id="kg-windmill-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-windmill-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-windmill-glass"><use href="#kg-windmill-window"/></clipPath><filter id="kg-windmill-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-windmill-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-windmill-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-windmill-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-windmill-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-windmill-art"/>
+  <g clip-path="url(#kg-windmill-glass)"><g class="kg-rim"><use href="#kg-windmill-window" filter="url(#kg-windmill-rim)"/></g><g class="kg-core"><use href="#kg-windmill-window" filter="url(#kg-windmill-core)"/></g></g>
+</svg>

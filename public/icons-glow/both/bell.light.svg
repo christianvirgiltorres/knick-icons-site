@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-bell-title">
+  <title id="kg-bell-title">Bell (glow both, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-bell-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-bell-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-bell-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-bell-window" d="M4.4 14.7c1.3-1.7 1.75-2.75 1.9-5 .19-3.5 2.15-5.9 5.65-5.9s5.6 2.4 5.86 5.85c.15 2.2.72 3.75 1.86 5.1 1.32 1.58.7 3.1-1.1 3.38-4.5.64-8.8.64-13.05-.02-2.04-.33-2.23-1.9-1.12-3.41Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-bell-inside">
+      <use href="#kg-bell-window"/>
+    </clipPath>
+    <mask id="kg-bell-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-bell-window" fill="black"/>
+    </mask>
+    <filter id="kg-bell-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-bell-rear">
+      <circle cx="12" cy="17.65" r="3.15" fill="url(#kg-bell-graphite)"/>
+      <path d="M12 2.35h0a1.4 1.4 0 0 1 1.4 1.4v2a1.4 1.4 0 0 1 -1.4 1.4h-0a1.4 1.4 0 0 1 -1.4 -1.4v-2a1.4 1.4 0 0 1 1.4 -1.4Z" fill="url(#kg-bell-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-bell-art"><g mask="url(#kg-bell-outside)">
+    <use href="#kg-bell-rear"/>
+  </g>
+  <g clip-path="url(#kg-bell-inside)">
+    <g filter="url(#kg-bell-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-bell-rear"/>
+    </g>
+    <use href="#kg-bell-window" fill="url(#kg-bell-frost)"/>
+    <use href="#kg-bell-window" fill="none" stroke="url(#kg-bell-edge)" stroke-width="0.95"/>
+    <path d="M7.38 11.8q.03-4.22 2-5.73" fill="none" stroke="url(#kg-bell-edge)" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
+    <filter id="kg-bell-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-bell-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-bell-art" filter="url(#kg-bell-halo)"/></mask><radialGradient id="kg-bell-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-bell-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-bell-glass"><use href="#kg-bell-window"/></clipPath><filter id="kg-bell-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-bell-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-bell-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-bell-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-bell-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-bell-art"/>
+  <g clip-path="url(#kg-bell-glass)"><g class="kg-rim"><use href="#kg-bell-window" filter="url(#kg-bell-rim)"/></g><g class="kg-core"><use href="#kg-bell-window" filter="url(#kg-bell-core)"/></g></g>
+</svg>

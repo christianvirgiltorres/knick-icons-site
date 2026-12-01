@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-drag-title">
+  <title id="kg-drag-title">Drag (glow inner, dark surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-drag-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-drag-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-drag-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-drag-window" d="M6.85 5.35a1.95 1.95 0 1 0 3.9 0a1.95 1.95 0 1 0 -3.9 0Z M6.85 12a1.95 1.95 0 1 0 3.9 0a1.95 1.95 0 1 0 -3.9 0Z M6.85 18.65a1.95 1.95 0 1 0 3.9 0a1.95 1.95 0 1 0 -3.9 0Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-drag-inside">
+      <use href="#kg-drag-window"/>
+    </clipPath>
+    <mask id="kg-drag-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-drag-window" fill="black"/>
+    </mask>
+    <filter id="kg-drag-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-drag-rear">
+      <circle cx="15.2" cy="5.35" r="1.93" fill="url(#kg-drag-graphite)"/>
+      <circle cx="15.2" cy="12" r="1.93" fill="url(#kg-drag-graphite)"/>
+      <circle cx="15.2" cy="18.65" r="1.93" fill="url(#kg-drag-graphite)"/>
+      <circle cx="8.8" cy="5.75" r="1.55" fill="url(#kg-drag-graphite)"/>
+      <circle cx="8.8" cy="12.4" r="1.55" fill="url(#kg-drag-graphite)"/>
+      <circle cx="8.8" cy="19.049999999999997" r="1.55" fill="url(#kg-drag-graphite)"/>
+    </g>
+  
+    <g id="kg-drag-art"><g mask="url(#kg-drag-outside)">
+    <use href="#kg-drag-rear"/>
+  </g>
+  <g clip-path="url(#kg-drag-inside)">
+    <g filter="url(#kg-drag-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-drag-rear"/>
+    </g>
+    <use href="#kg-drag-window" fill="url(#kg-drag-frost)"/>
+    <use href="#kg-drag-window" fill="none" stroke="url(#kg-drag-edge)" stroke-width="0.95"/>
+  </g></g>
+    <clipPath id="kg-drag-glass"><use href="#kg-drag-window"/></clipPath><filter id="kg-drag-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-drag-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-drag-art"/>
+  <g clip-path="url(#kg-drag-glass)"><g class="kg-rim"><use href="#kg-drag-window" filter="url(#kg-drag-rim)"/></g><g class="kg-core"><use href="#kg-drag-window" filter="url(#kg-drag-core)"/></g></g>
+</svg>

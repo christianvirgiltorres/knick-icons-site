@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-headphones-title">
+  <title id="kg-headphones-title">Headphones (glow outer, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="kg-headphones-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-headphones-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-headphones-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-headphones-window" d="M5.05 11.25h0.65a2.55 2.55 0 0 1 2.55 2.55v3.18a2.55 2.55 0 0 1 -2.55 2.55h-0.65a2.55 2.55 0 0 1 -2.55 -2.55v-3.18a2.55 2.55 0 0 1 2.55 -2.55ZM18.3 11.25h0.65a2.55 2.55 0 0 1 2.55 2.55v3.18a2.55 2.55 0 0 1 -2.55 2.55h-0.65a2.55 2.55 0 0 1 -2.55 -2.55v-3.18a2.55 2.55 0 0 1 2.55 -2.55Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-headphones-inside">
+      <use href="#kg-headphones-window"/>
+    </clipPath>
+    <mask id="kg-headphones-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-headphones-window" fill="black"/>
+    </mask>
+    <filter id="kg-headphones-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-headphones-rear">
+      <path d="M3.79 14.23V11.6a8.21 8.21 0 1 1 16.42 0v2.63" fill="none" stroke="#929297" stroke-width="2.36" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M3.79 14.23V11.6a8.21 8.21 0 1 1 16.42 0v2.63" fill="none" stroke="url(#kg-headphones-graphite)" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M4.65 12.3h0.5a1.55 1.55 0 0 1 1.55 1.55v3.7a1.55 1.55 0 0 1 -1.55 1.55h-0.5a1.55 1.55 0 0 1 -1.55 -1.55v-3.7a1.55 1.55 0 0 1 1.55 -1.55Z" fill="url(#kg-headphones-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      <path d="M18.9 12.3h0.5a1.55 1.55 0 0 1 1.55 1.55v3.7a1.55 1.55 0 0 1 -1.55 1.55h-0.5a1.55 1.55 0 0 1 -1.55 -1.55v-3.7a1.55 1.55 0 0 1 1.55 -1.55Z" fill="url(#kg-headphones-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-headphones-art"><g mask="url(#kg-headphones-outside)">
+    <use href="#kg-headphones-rear"/>
+  </g>
+  <g clip-path="url(#kg-headphones-inside)">
+    <g filter="url(#kg-headphones-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-headphones-rear"/>
+    </g>
+    <use href="#kg-headphones-window" fill="url(#kg-headphones-frost)"/>
+    <use href="#kg-headphones-window" fill="none" stroke="url(#kg-headphones-edge)" stroke-width="0.95"/>
+  </g></g>
+    <filter id="kg-headphones-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-headphones-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-headphones-art" filter="url(#kg-headphones-halo)"/></mask><radialGradient id="kg-headphones-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-headphones-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-headphones-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-headphones-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-headphones-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-headphones-art"/>
+</svg>

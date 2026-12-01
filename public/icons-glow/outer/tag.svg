@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-tag-title">
+  <title id="kg-tag-title">Tag (glow outer, dark surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
+  <defs>
+    <linearGradient id="kg-tag-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-tag-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-tag-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-tag-window" d="M2.56 6.2q0-3.3 3.23-3.3h4.83q1.62 0 2.86 1.24l7.16 7.15q1.96 1.94.05 3.93l-5.85 5.84q-1.69 1.72-3.53-.13L3.8 13.43q-1.24-1.24-1.24-2.92Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-tag-inside">
+      <use href="#kg-tag-window"/>
+    </clipPath>
+    <mask id="kg-tag-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-tag-window" fill="black"/>
+    </mask>
+    <filter id="kg-tag-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-tag-rear">
+      <path d="M4.8 4.25q.45-2.45 2.79-2.45h4.8q1.72 0 2.87 1.37l6.4 7.49q1.38 1.6-.06 3.29l-5.45 5.31-4.6-5.64Z" fill="url(#kg-tag-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-tag-art"><g mask="url(#kg-tag-outside)">
+    <use href="#kg-tag-rear"/>
+  </g>
+  <g clip-path="url(#kg-tag-inside)">
+    <g filter="url(#kg-tag-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-tag-rear"/>
+    </g>
+    <use href="#kg-tag-window" fill="url(#kg-tag-frost)"/>
+    <use href="#kg-tag-window" fill="none" stroke="url(#kg-tag-edge)" stroke-width="0.95"/>
+    <path d="M3.6 7.3V6.2q0-2.15 2.28-2.15h3.8" fill="none" stroke="url(#kg-tag-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle cx="7.05" cy="7.49" r="1.38" fill="url(#kg-tag-graphite)"/>
+  <path d="M10.66 17.6 7.7 14.64" fill="none" stroke="url(#kg-tag-edge)" stroke-width="0.44" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <filter id="kg-tag-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-tag-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-tag-art" filter="url(#kg-tag-halo)"/></mask><radialGradient id="kg-tag-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-tag-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-tag-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-tag-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-tag-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-tag-art"/>
+</svg>

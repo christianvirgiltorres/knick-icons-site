@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-heart-title">
+  <title id="kg-heart-title">Heart (glow inner, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-heart-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-heart-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-heart-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-heart-window" d="M12 20.8C9.2 18.8 2 14.14 2.1 8.67 2.17 4.01 7.68 1.36 11.95 6.4c3.65-4.91 9.45-2.81 9.88 1.77.49 5.12-5.47 10.04-9.83 12.63Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-heart-inside">
+      <use href="#kg-heart-window"/>
+    </clipPath>
+    <mask id="kg-heart-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-heart-window" fill="black"/>
+    </mask>
+    <filter id="kg-heart-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-heart-rear">
+      <path d="M11.93 6.35C6.62.43.65 5.21 3.18 10.98c1.03 2.3 3.65 5.21 6.36 7.19Q7.83 12.09 11.93 6.35Z" fill="url(#kg-heart-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-heart-art"><g mask="url(#kg-heart-outside)">
+    <use href="#kg-heart-rear"/>
+  </g>
+  <g clip-path="url(#kg-heart-inside)">
+    <g filter="url(#kg-heart-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-heart-rear"/>
+    </g>
+    <use href="#kg-heart-window" fill="url(#kg-heart-frost)"/>
+    <use href="#kg-heart-window" fill="none" stroke="url(#kg-heart-edge)" stroke-width="0.95"/>
+    <path d="M4.55 9.28q-.56-3.1 2.28-3.92" fill="none" stroke="url(#kg-heart-edge)" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
+    <clipPath id="kg-heart-glass"><use href="#kg-heart-window"/></clipPath><filter id="kg-heart-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-heart-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-heart-art"/>
+  <g clip-path="url(#kg-heart-glass)"><g class="kg-rim"><use href="#kg-heart-window" filter="url(#kg-heart-rim)"/></g><g class="kg-core"><use href="#kg-heart-window" filter="url(#kg-heart-core)"/></g></g>
+</svg>

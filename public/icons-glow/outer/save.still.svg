@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-save-title">
+  <title id="kg-save-title">Save (glow outer, dark surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="kg-save-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-save-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
+      <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
+      <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
+      <stop offset="1" stop-color="#434348" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-save-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-save-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-save-window" d="M7.85 12.3h8.3a1.75 1.75 0 0 1 1.75 1.75v5.35a1.75 1.75 0 0 1 -1.75 1.75h-8.3a1.75 1.75 0 0 1 -1.75 -1.75v-5.35a1.75 1.75 0 0 1 1.75 -1.75Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-save-inside">
+      <use href="#kg-save-window"/>
+    </clipPath>
+    <mask id="kg-save-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-save-window" fill="black"/>
+    </mask>
+    <filter id="kg-save-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-save-rear">
+      <path d="M4.5 2.95h12.2l4.15 4.13v12.2q0 1.95-2 1.95H4.75q-1.95 0-1.95-2V4.75q0-1.8 1.7-1.8Z" fill="url(#kg-save-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-save-art"><g mask="url(#kg-save-outside)">
+    <use href="#kg-save-rear"/>
+  </g>
+  <g clip-path="url(#kg-save-inside)">
+    <g filter="url(#kg-save-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-save-rear"/>
+    </g>
+    <use href="#kg-save-window" fill="url(#kg-save-frost)"/>
+    <use href="#kg-save-window" fill="none" stroke="url(#kg-save-edge)" stroke-width="0.95"/>
+  </g>
+  <path d="M7.83 3.1h6.19a0.83 0.83 0 0 1 0.83 0.83v3.82a0.83 0.83 0 0 1 -0.83 0.83h-6.19a0.83 0.83 0 0 1 -0.83 -0.83v-3.82a0.83 0.83 0 0 1 0.83 -0.83Z" fill="url(#kg-save-steel)"/>
+  <path d="M12.87 4.43v2.42" fill="none" stroke="#929297" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12.87 4.43v2.42" fill="none" stroke="url(#kg-save-graphite)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8.9 15.96h6.2" fill="none" stroke="#929297" stroke-width="1.3599999999999999" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8.9 15.96h6.2" fill="none" stroke="url(#kg-save-graphite)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <filter id="kg-save-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-save-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-save-art" filter="url(#kg-save-halo)"/></mask><radialGradient id="kg-save-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-save-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-save-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-save-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-save-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-save-art"/>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-more-circle-title">
+  <title id="kg-more-circle-title">More Circle (glow outer, dark surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
+  <defs>
+    <linearGradient id="kg-more-circle-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-more-circle-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
+      <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
+      <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
+      <stop offset="1" stop-color="#434348" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-more-circle-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-more-circle-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-more-circle-window" d="M2.55 11.7a9.45 9.45 0 1 0 18.9 0a9.45 9.45 0 1 0 -18.9 0Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-more-circle-inside">
+      <use href="#kg-more-circle-window"/>
+    </clipPath>
+    <mask id="kg-more-circle-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-more-circle-window" fill="black"/>
+    </mask>
+    <filter id="kg-more-circle-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-more-circle-rear">
+      <path d="M3.1 14.3q3 6.2 8.95 6.2t8.85-6.2q-.65 7.52-8.85 7.52T3.1 14.3Z" fill="url(#kg-more-circle-steel)"/>
+    </g>
+  
+    <g id="kg-more-circle-art"><g mask="url(#kg-more-circle-outside)">
+    <use href="#kg-more-circle-rear"/>
+  </g>
+  <g clip-path="url(#kg-more-circle-inside)">
+    <g filter="url(#kg-more-circle-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-more-circle-rear"/>
+    </g>
+    <use href="#kg-more-circle-window" fill="url(#kg-more-circle-frost)"/>
+    <use href="#kg-more-circle-window" fill="none" stroke="url(#kg-more-circle-edge)" stroke-width="0.95"/>
+  </g>
+  <circle cx="7.4" cy="12" r="1.42" fill="url(#kg-more-circle-graphite)"/>
+  <circle cx="12" cy="12" r="1.42" fill="url(#kg-more-circle-graphite)"/>
+  <circle cx="16.6" cy="12" r="1.42" fill="url(#kg-more-circle-graphite)"/></g>
+    <filter id="kg-more-circle-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-more-circle-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-more-circle-art" filter="url(#kg-more-circle-halo)"/></mask><radialGradient id="kg-more-circle-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-more-circle-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-more-circle-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-more-circle-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-more-circle-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-more-circle-art"/>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-chevron-left-title">
+  <title id="kg-chevron-left-title">Chevron Left (glow inner, dark surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-chevron-left-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-chevron-left-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-chevron-left-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-chevron-left-window" d="M 7.45 10.50 L 13.50 4.55 Q 15.30 2.90 16.75 4.45 Q 18.00 5.85 16.55 7.45 L 12.15 12.00 L 16.60 16.55 Q 18.15 18.20 16.75 19.55 Q 15.25 21.15 13.55 19.50 L 7.45 13.40 Q 6.10 12.00 7.45 10.50 Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-chevron-left-inside">
+      <use href="#kg-chevron-left-window"/>
+    </clipPath>
+    <mask id="kg-chevron-left-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-chevron-left-window" fill="black"/>
+    </mask>
+    <filter id="kg-chevron-left-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.72"/>
+    </filter>
+    <g id="kg-chevron-left-rear">
+      <path d="M 13.80 5.15 L 7.20 11.75 Q 6.80 12.00 7.20 12.40 L 13.60 18.85" fill="none" stroke="#929297" stroke-width="3.91" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 13.80 5.15 L 7.20 11.75 Q 6.80 12.00 7.20 12.40 L 13.60 18.85" fill="none" stroke="url(#kg-chevron-left-graphite)" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-chevron-left-art"><g mask="url(#kg-chevron-left-outside)">
+    <use href="#kg-chevron-left-rear"/>
+  </g>
+  <g clip-path="url(#kg-chevron-left-inside)">
+    <g filter="url(#kg-chevron-left-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-chevron-left-rear"/>
+    </g>
+    <use href="#kg-chevron-left-window" fill="url(#kg-chevron-left-frost)"/>
+    <use href="#kg-chevron-left-window" fill="none" stroke="url(#kg-chevron-left-edge)" stroke-width="0.95"/>
+  </g></g>
+    <clipPath id="kg-chevron-left-glass"><use href="#kg-chevron-left-window"/></clipPath><filter id="kg-chevron-left-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-chevron-left-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-chevron-left-art"/>
+  <g clip-path="url(#kg-chevron-left-glass)"><g class="kg-rim"><use href="#kg-chevron-left-window" filter="url(#kg-chevron-left-rim)"/></g><g class="kg-core"><use href="#kg-chevron-left-window" filter="url(#kg-chevron-left-core)"/></g></g>
+</svg>

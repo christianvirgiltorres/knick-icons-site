@@ -59,7 +59,7 @@ test("search: ranks by name and keywords, and shows an empty state", async ({ pa
   await expect(page.getByTestId("result-count")).toHaveText(`${svgFiles.length} icons`);
 });
 
-test("detail sheet: copy SVG, copy import, copy name, download", async ({ page }) => {
+test("detail sheet: copy SVG, copy React import, copy name, download", async ({ page }) => {
   await openPage(page);
   await page.getByTestId("icon-search").fill("rocket");
   await page.locator('[data-icon="rocket"]').click();
@@ -73,7 +73,7 @@ test("detail sheet: copy SVG, copy import, copy name, download", async ({ page }
   await expect(sheet.getByRole("button", { name: "Copied" }).first()).toBeVisible();
   await expect.poll(read).toBe(readFileSync("public/icons/rocket.svg", "utf8"));
 
-  await sheet.locator('[data-copy="Copy import"]').click();
+  await sheet.locator('[data-copy="Copy React"]').click();
   await expect.poll(read).toBe('import { Rocket } from "knick-icons";');
   await sheet.locator('[data-copy="Copy name"]').click();
   await expect.poll(read).toBe("rocket");
@@ -176,4 +176,68 @@ test("keyboard: '/' focuses search, Enter on a cell opens it", async ({ page, is
   await page.locator('[data-icon="trophy"]').focus();
   await page.keyboard.press("Enter");
   await expect(page.getByTestId("icon-detail").getByRole("heading", { name: "Trophy" })).toBeVisible();
+});
+
+test("variants: switcher swaps the preview, and copy/download follow the variant and surface", async ({ page }) => {
+  await openPage(page, "/?icon=heart");
+  const sheet = page.getByTestId("icon-detail");
+  await expect(sheet.getByRole("heading", { name: "Heart" })).toBeVisible();
+  const switcher = sheet.getByTestId("variant-switcher");
+  await expect(switcher.getByRole("button", { name: "Original" })).toHaveAttribute("aria-pressed", "true");
+  const read = () => page.evaluate(() => navigator.clipboard.readText());
+  const preview = sheet.locator('img[alt^="Heart icon preview"]');
+
+  for (const [variant, surface, file, dl] of [
+    ["Outer", "Dark", "public/icons-glow/outer/heart.svg", "heart-outer.svg"],
+    ["Outer", "Light", "public/icons-glow/outer/heart.light.svg", "heart-outer-light.svg"],
+    ["Both", "Dark", "public/icons-glow/both/heart.svg", "heart-both.svg"],
+  ] as const) {
+    await switcher.getByRole("button", { name: variant }).click();
+    await sheet.getByRole("button", { name: surface, exact: true }).click();
+    await expect(preview).toHaveAttribute("src", "/" + file.slice("public/".length));
+    await expect.poll(() => preview.evaluate((e: HTMLImageElement) => e.complete && e.naturalWidth > 0)).toBe(true);
+    const [download] = await Promise.all([page.waitForEvent("download"), sheet.getByTestId("download-svg").click()]);
+    expect(download.suggestedFilename()).toBe(dl);
+    expect(readFileSync((await download.path())!, "utf8"), "download is byte-identical to the generated file").toBe(readFileSync(file, "utf8"));
+    await sheet.getByRole("button", { name: "Copy SVG" }).click();
+    await expect.poll(read).toBe(readFileSync(file, "utf8"));
+  }
+  await sheet.locator('[data-copy="Copy React"]').click();
+  await expect.poll(read).toBe('<GlowIcon name="heart" variant="both" />');
+
+  await switcher.getByRole("button", { name: "Inner" }).click();
+  await sheet.getByRole("button", { name: "Light", exact: true }).click();
+  await expect(sheet.getByTestId("variant-note")).toContainText("smoke");
+});
+
+test("variants: the grid glows at most one icon, only the hovered or focused one", async ({ page }) => {
+  await openPage(page);
+  // Hover glow is gated on (hover: hover); touch devices get it on focus or when the panel is open.
+  const canHover = await page.evaluate(() => matchMedia("(hover: hover)").matches);
+  await scrollTo(page, "icons");
+  const grid = page.getByTestId("icon-grid");
+  await expect(grid.locator("img[data-glow]")).toHaveCount(0);
+  if (canHover) {
+    await grid.locator('[data-icon="heart"]').hover();
+    await expect(grid.locator('[data-icon="heart"] img[data-glow="outer/dark"]')).toHaveCount(1);
+    await grid.locator('[data-icon="home"]').hover();
+    await expect(grid.locator("img[data-glow]")).toHaveCount(1);
+    await expect(grid.locator('[data-icon="home"] img[data-glow]')).toHaveCount(1);
+    await page.mouse.move(0, 0);
+    await expect(grid.locator("img[data-glow]")).toHaveCount(0);
+  } else {
+    await grid.locator('[data-icon="heart"]').focus();
+    await expect(grid.locator("img[data-glow]")).toHaveCount(1);
+  }
+});
+
+test("variants: reduced motion shows the still frame in the detail panel", async ({ browser }) => {
+  const ctx = await browser.newContext({ reducedMotion: "reduce" });
+  const page = await ctx.newPage();
+  await page.goto("/?icon=heart", { waitUntil: "networkidle" });
+  const sheet = page.getByTestId("icon-detail");
+  await sheet.getByTestId("variant-switcher").getByRole("button", { name: "Outer" }).click();
+  const preview = sheet.locator('img[alt^="Heart icon preview"]');
+  await expect.poll(() => preview.evaluate((e: HTMLImageElement) => e.currentSrc)).toMatch(/\/icons-glow\/outer\/heart\.still\.svg$/);
+  await ctx.close();
 });

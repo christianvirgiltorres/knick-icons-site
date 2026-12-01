@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-radio-button-empty-title">
+  <title id="kg-radio-button-empty-title">Radio Button Empty (glow inner, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-radio-button-empty-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-radio-button-empty-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
+      <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
+      <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
+      <stop offset="1" stop-color="#434348" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-radio-button-empty-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-radio-button-empty-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-radio-button-empty-window" d="M2.47 11.86a9.53 9.53 0 1 0 19.06 0a9.53 9.53 0 1 0 -19.06 0Z M5.55 11.86a6.45 6.45 0 1 0 12.9 0a6.45 6.45 0 1 0 -12.9 0Z" fill-rule="evenodd" clip-rule="evenodd"/>
+    <clipPath id="kg-radio-button-empty-inside">
+      <use href="#kg-radio-button-empty-window"/>
+    </clipPath>
+    <mask id="kg-radio-button-empty-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-radio-button-empty-window" fill="black"/>
+    </mask>
+    <filter id="kg-radio-button-empty-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.65"/>
+    </filter>
+    <g id="kg-radio-button-empty-rear">
+      <path d="M2.61 12.28a9.39 9.39 0 1 0 18.78 0a9.39 9.39 0 1 0 -18.78 0Z M3.57 12.28a8.43 8.43 0 1 0 16.86 0a8.43 8.43 0 1 0 -16.86 0Z" fill="url(#kg-radio-button-empty-steel)" fill-rule="evenodd"/>
+    </g>
+  
+    <g id="kg-radio-button-empty-art"><g mask="url(#kg-radio-button-empty-outside)">
+    <use href="#kg-radio-button-empty-rear"/>
+  </g>
+  <g clip-path="url(#kg-radio-button-empty-inside)">
+    <g filter="url(#kg-radio-button-empty-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-radio-button-empty-rear"/>
+    </g>
+    <use href="#kg-radio-button-empty-window" fill="url(#kg-radio-button-empty-frost)"/>
+    <use href="#kg-radio-button-empty-window" fill="none" stroke="url(#kg-radio-button-empty-edge)" stroke-width="0.95"/>
+    <path d="M4.45 8.65a8.3 8.3 0 0 1 6.9-5.17" fill="none" stroke="url(#kg-radio-button-empty-edge)" stroke-width="0.49" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
+    <clipPath id="kg-radio-button-empty-glass"><use href="#kg-radio-button-empty-window"/></clipPath><filter id="kg-radio-button-empty-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-radio-button-empty-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-radio-button-empty-art"/>
+  <g clip-path="url(#kg-radio-button-empty-glass)"><g class="kg-rim"><use href="#kg-radio-button-empty-window" filter="url(#kg-radio-button-empty-rim)"/></g><g class="kg-core"><use href="#kg-radio-button-empty-window" filter="url(#kg-radio-button-empty-core)"/></g></g>
+</svg>

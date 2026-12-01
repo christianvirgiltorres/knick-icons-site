@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
 import { inspectSvg } from "./inspect-svg";
+import { glowFiles, GLOW_VARIANTS, GlowError, type GlowFile } from "../glow/generate";
 import { ICON_NAME, manifestSchema, type Commit, type Manifest, type Release } from "./schema";
 
 /** Everything the pipeline reads from the library, already loaded. No I/O here. */
@@ -39,7 +40,40 @@ const median = (xs: number[]) => {
   return s.length % 2 ? s[mid] : Math.round((s[mid - 1] + s[mid]) / 2);
 };
 
-export function buildManifest(snap: SourceSnapshot): Manifest {
+/** The manifest plus every generated public file, so sync can write them and check can diff them. */
+export interface SiteData {
+  manifest: Manifest;
+  /** path relative to public/ -> exact contents */
+  files: Map<string, string>;
+}
+
+export function buildSiteData(snap: SourceSnapshot): SiteData {
+  const files = new Map<string, string>();
+  const glow = new Map<string, GlowFile[]>();
+  const issues: Issue[] = [];
+  for (const { name, source } of snap.svgs) {
+    files.set(`icons/${name}.svg`, source);
+    try {
+      const g = glowFiles(name, source);
+      glow.set(name, g);
+      for (const f of g) files.set(f.path, f.content);
+    } catch (e) {
+      if (e instanceof GlowError) issues.push({ where: `icons/${name}.svg`, problem: e.message, fix: e.fix });
+      else throw e;
+    }
+  }
+  // Report glow problems together with any manifest problems, so one run lists every fix.
+  try {
+    const manifest = buildManifest(snap, glow);
+    if (issues.length) throw new ManifestError(issues);
+    return { manifest, files };
+  } catch (e) {
+    if (e instanceof ManifestError && issues.length) throw new ManifestError([...issues, ...e.issues.filter((i) => !i.where.includes("variants") && !i.where.includes("glow"))]);
+    throw e;
+  }
+}
+
+export function buildManifest(snap: SourceSnapshot, glow: Map<string, GlowFile[]> = new Map()): Manifest {
   const issues: Issue[] = [];
   const names = new Set(snap.svgs.map((s) => s.name));
 
@@ -69,6 +103,11 @@ export function buildManifest(snap: SourceSnapshot): Manifest {
         bytes: Buffer.byteLength(source, "utf8"),
         gradients: facts.gradients,
         sha256: createHash("sha256").update(source).digest("hex"),
+        variants: GLOW_VARIANTS.map((variant) => {
+          const files = (glow.get(name) ?? []).filter((f) => f.variant === variant);
+          const size = (tone: string, animate: boolean) => Buffer.byteLength(files.find((f) => f.tone === tone && f.animate === animate)?.content ?? "", "utf8");
+          return { variant, dark: size("dark", true), light: size("light", true), darkStill: size("dark", false), lightStill: size("light", false) };
+        }),
         _facts: facts,
       };
     });
@@ -131,6 +170,12 @@ export function buildManifest(snap: SourceSnapshot): Manifest {
       commitCount: history.length,
       contributors: new Set(history.map((c) => c.author)).size,
       firstCommit: history[history.length - 1].date,
+      glowVariants: GLOW_VARIANTS.length,
+      glowFiles: [...glow.values()].reduce((n, g) => n + g.length, 0),
+      glowTotalBytes: [...glow.values()].flat().reduce((n, f) => n + Buffer.byteLength(f.content, "utf8"), 0),
+      glowMedianBytes: Object.fromEntries(
+        GLOW_VARIANTS.map((v) => [v, median(icons.map((i) => i.variants.find((x) => x.variant === v)!.dark))]),
+      ) as Manifest["stats"]["glowMedianBytes"],
     },
     github: snap.github,
     generatedAt: snap.now,

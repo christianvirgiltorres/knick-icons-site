@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-lasso-title">
+  <title id="kg-lasso-title">Lasso (glow inner, dark surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-lasso-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-lasso-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-lasso-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-lasso-window" d="M2.3 9.42C2.3 5.18 7.02 2.8 12.51 3.4c5.31.55 9.37 3.39 8.93 7.52-.41 3.88-4.9 6.45-10.4 5.82-5.59-.64-8.74-3.29-8.74-7.32Zm2.44.13c0 2.4 2.81 4.2 6.72 4.66 4.39.51 7.18-1.25 7.43-3.48.26-2.23-2.49-4.37-6.59-4.86-4.32-.46-7.56.92-7.56 3.68Z" fill-rule="evenodd" clip-rule="evenodd"/>
+    <clipPath id="kg-lasso-inside">
+      <use href="#kg-lasso-window"/>
+    </clipPath>
+    <mask id="kg-lasso-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-lasso-window" fill="black"/>
+    </mask>
+    <filter id="kg-lasso-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-lasso-rear">
+      <path d="M9.75 14.74q-3.3 1.29-2.62 3.97.4 1.61 2.25 1.92 3.63.61 5.76-2.79" fill="none" stroke="#929297" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M9.75 14.74q-3.3 1.29-2.62 3.97.4 1.61 2.25 1.92 3.63.61 5.76-2.79" fill="none" stroke="url(#kg-lasso-graphite)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-lasso-art"><g mask="url(#kg-lasso-outside)">
+    <use href="#kg-lasso-rear"/>
+  </g>
+  <g clip-path="url(#kg-lasso-inside)">
+    <g filter="url(#kg-lasso-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-lasso-rear"/>
+    </g>
+    <use href="#kg-lasso-window" fill="url(#kg-lasso-frost)"/>
+    <use href="#kg-lasso-window" fill="none" stroke="url(#kg-lasso-edge)" stroke-width="0.95"/>
+  </g>
+  <circle cx="9.36" cy="15.12" r="1.45" fill="url(#kg-lasso-graphite)"/></g>
+    <clipPath id="kg-lasso-glass"><use href="#kg-lasso-window"/></clipPath><filter id="kg-lasso-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-lasso-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-lasso-art"/>
+  <g clip-path="url(#kg-lasso-glass)"><g class="kg-rim"><use href="#kg-lasso-window" filter="url(#kg-lasso-rim)"/></g><g class="kg-core"><use href="#kg-lasso-window" filter="url(#kg-lasso-core)"/></g></g>
+</svg>

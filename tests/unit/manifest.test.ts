@@ -1,7 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { buildManifest, diffManifests, ManifestError } from "@/lib/manifest/build";
+import { buildSiteData, diffManifests, ManifestError } from "@/lib/manifest/build";
+import { glowPath } from "@/lib/glow/generate";
 import { inspectSvg } from "@/lib/manifest/inspect-svg";
 import { snapshot, svg } from "./fixtures";
+import { manifestOf as buildManifest } from "./fixtures";
 
 describe("buildManifest", () => {
   it("builds a sorted, validated manifest with derived stats", () => {
@@ -67,5 +69,40 @@ describe("inspectSvg", () => {
     expect(inspectSvg('<svg viewBox="0 0 24 24"><image href="https://x.y/a.png"/></svg>').unsafe).toContain("references an external resource");
     expect(inspectSvg('<svg viewBox="0 0 24 24" onload="x()"></svg>').unsafe.length).toBeGreaterThan(0);
     expect(inspectSvg(svg("ok")).unsafe).toEqual([]);
+  });
+});
+
+describe("glow variants in the site data", () => {
+  it("lists outer, inner and both for every icon with byte sizes that match the generated files", () => {
+    const { manifest, files } = buildSiteData(snapshot());
+    expect(manifest.stats.glowVariants).toBe(3);
+    expect(manifest.stats.glowFiles).toBe(manifest.icons.length * 12);
+    let total = 0;
+    for (const icon of manifest.icons) {
+      expect(icon.variants.map((v) => v.variant)).toEqual(["outer", "inner", "both"]);
+      for (const v of icon.variants) {
+        const paths = { dark: glowPath(icon.name, v.variant, "dark"), light: glowPath(icon.name, v.variant, "light"), darkStill: glowPath(icon.name, v.variant, "dark", false), lightStill: glowPath(icon.name, v.variant, "light", false) };
+        for (const [k, p] of Object.entries(paths)) {
+          const content = files.get(p);
+          expect(content, p).toBeDefined();
+          expect(Buffer.byteLength(content!), p).toBe(v[k as keyof typeof paths]);
+          total += v[k as keyof typeof paths];
+        }
+      }
+    }
+    expect(manifest.stats.glowTotalBytes).toBe(total);
+    expect(files.size).toBe(manifest.icons.length * 13);
+  });
+
+  it("fails with a fix when an icon lacks the window/rear ids the glow is built from", () => {
+    const broken = snapshot({ svgs: [...snapshot().svgs.filter((s) => s.name !== "rocket"), { name: "rocket", source: svg("rocket").replace(/ id="knick-rocket-window"/, "") }] });
+    try {
+      buildSiteData(broken);
+      throw new Error("expected failure");
+    } catch (e) {
+      expect(e).toBeInstanceOf(ManifestError);
+      const issue = (e as ManifestError).issues.find((i) => i.where === "icons/rocket.svg");
+      expect(issue?.fix).toBeTruthy();
+    }
   });
 });

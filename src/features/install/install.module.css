@@ -10,3 +10,4 @@
 .cmd { position: relative; }
 .cmd pre { padding-right: 92px; white-space: pre-wrap; overflow-wrap: anywhere; }
 .copy { position: absolute; top: 8px; right: 8px; height: 36px; padding-inline: var(--s-4); font-size: 14px; background: var(--paper); }
+@media (min-width: 900px) { .wide { grid-column: 1 / -1; } }

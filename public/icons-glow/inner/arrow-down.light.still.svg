@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-arrow-down-title">
+  <title id="kg-arrow-down-title">Arrow Down (glow inner, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-arrow-down-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-arrow-down-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-arrow-down-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-arrow-down-window" d="M 9.15 16.60 L 9.15 6.20 C 9.15 4.10 10.09 2.45 12.00 2.45 C 13.91 2.45 14.85 4.10 14.85 6.20 L 14.85 16.60 Q 14.85 18.90 12.00 18.90 Q 9.15 18.90 9.15 16.60 Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-arrow-down-inside">
+      <use href="#kg-arrow-down-window"/>
+    </clipPath>
+    <mask id="kg-arrow-down-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-arrow-down-window" fill="black"/>
+    </mask>
+    <filter id="kg-arrow-down-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.78"/>
+    </filter>
+    <g id="kg-arrow-down-rear">
+      <path d="M 12.00 17.00 L 12.00 5.40" fill="none" stroke="#929297" stroke-width="2.59" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 12.00 17.00 L 12.00 5.40" fill="none" stroke="url(#kg-arrow-down-graphite)" stroke-width="2.38" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-arrow-down-art"><g mask="url(#kg-arrow-down-outside)">
+    <use href="#kg-arrow-down-rear"/>
+  </g>
+  <g clip-path="url(#kg-arrow-down-inside)">
+    <g filter="url(#kg-arrow-down-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-arrow-down-rear"/>
+    </g>
+    <use href="#kg-arrow-down-window" fill="url(#kg-arrow-down-frost)"/>
+    <use href="#kg-arrow-down-window" fill="none" stroke="url(#kg-arrow-down-edge)" stroke-width="0.95"/>
+  </g>
+  <path d="M 12.00 19.15 L 12.00 9.20" fill="none" stroke="#929297" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 12.00 19.15 L 12.00 9.20" fill="none" stroke="url(#kg-arrow-down-graphite)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 6.35 14.35 L 11.50 19.65 Q 12.00 20.19 12.50 19.65 L 17.65 14.35" fill="none" stroke="#929297" stroke-width="2.63" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 6.35 14.35 L 11.50 19.65 Q 12.00 20.19 12.50 19.65 L 17.65 14.35" fill="none" stroke="url(#kg-arrow-down-graphite)" stroke-width="2.42" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <clipPath id="kg-arrow-down-glass"><use href="#kg-arrow-down-window"/></clipPath><filter id="kg-arrow-down-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-arrow-down-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-arrow-down-art"/>
+  <g clip-path="url(#kg-arrow-down-glass)"><g class="kg-rim"><use href="#kg-arrow-down-window" filter="url(#kg-arrow-down-rim)"/></g><g class="kg-core"><use href="#kg-arrow-down-window" filter="url(#kg-arrow-down-core)"/></g></g>
+</svg>

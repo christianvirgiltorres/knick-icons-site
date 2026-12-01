@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-volume-on-title">
+  <title id="kg-volume-on-title">Volume On (glow outer, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
+  <defs>
+    <linearGradient id="kg-volume-on-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-volume-on-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-volume-on-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-volume-on-window" d="M7.53 8.62c1.97-.78 4.22-2.55 6.18-4.22 1.1-.93 2.44-.42 2.44 1.04v13.12c0 1.46-1.34 1.97-2.44 1.04-1.96-1.67-4.21-3.44-6.18-4.22q-1.18-.49-1.18-1.69v-3.38q0-1.2 1.18-1.69Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-volume-on-inside">
+      <use href="#kg-volume-on-window"/>
+    </clipPath>
+    <mask id="kg-volume-on-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-volume-on-window" fill="black"/>
+    </mask>
+    <filter id="kg-volume-on-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-volume-on-rear">
+      <path d="M4.39 8.45h3.57a2.74 2.74 0 0 1 2.74 2.74v1.62a2.74 2.74 0 0 1 -2.74 2.74h-3.57a2.74 2.74 0 0 1 -2.74 -2.74v-1.62a2.74 2.74 0 0 1 2.74 -2.74Z" fill="url(#kg-volume-on-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-volume-on-art"><g mask="url(#kg-volume-on-outside)">
+    <use href="#kg-volume-on-rear"/>
+  </g>
+  <g clip-path="url(#kg-volume-on-inside)">
+    <g filter="url(#kg-volume-on-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-volume-on-rear"/>
+    </g>
+    <use href="#kg-volume-on-window" fill="url(#kg-volume-on-frost)"/>
+    <use href="#kg-volume-on-window" fill="none" stroke="url(#kg-volume-on-edge)" stroke-width="0.95"/>
+    <path d="M14.74 5.29c-2.12 1.81-4.24 3.2-6.39 4.06" fill="none" stroke="url(#kg-volume-on-edge)" stroke-width="0.53" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M18.4 9.17q2.05 2.8 0 5.66m2.23-8.04q3.28 5.08 0 10.42" fill="none" stroke="#929297" stroke-width="1.64" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18.4 9.17q2.05 2.8 0 5.66m2.23-8.04q3.28 5.08 0 10.42" fill="none" stroke="url(#kg-volume-on-graphite)" stroke-width="1.43" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <filter id="kg-volume-on-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-volume-on-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-volume-on-art" filter="url(#kg-volume-on-halo)"/></mask><radialGradient id="kg-volume-on-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-volume-on-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-volume-on-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-volume-on-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-volume-on-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-volume-on-art"/>
+</svg>

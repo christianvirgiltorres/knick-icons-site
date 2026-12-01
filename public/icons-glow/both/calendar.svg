@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-calendar-title">
+  <title id="kg-calendar-title">Calendar (glow both, dark surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-calendar-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-calendar-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-calendar-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-calendar-window" d="M5.85 6.45h12.3a3.01 3.01 0 0 1 3.01 3.01v8.86a3.01 3.01 0 0 1 -3.01 3.01h-12.3a3.01 3.01 0 0 1 -3.01 -3.01v-8.86a3.01 3.01 0 0 1 3.01 -3.01Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-calendar-inside">
+      <use href="#kg-calendar-window"/>
+    </clipPath>
+    <mask id="kg-calendar-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-calendar-window" fill="black"/>
+    </mask>
+    <filter id="kg-calendar-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-calendar-rear">
+      <path d="M5.68 4.18h12.64a2.84 2.84 0 0 1 2.84 2.84v2.5a2.84 2.84 0 0 1 -2.84 2.84h-12.64a2.84 2.84 0 0 1 -2.84 -2.84v-2.5a2.84 2.84 0 0 1 2.84 -2.84Z" fill="url(#kg-calendar-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      <path d="M7.31 2.76v4.02m9.38-4.02v4.02" fill="none" stroke="#929297" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M7.31 2.76v4.02m9.38-4.02v4.02" fill="none" stroke="url(#kg-calendar-graphite)" stroke-width="1.94" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-calendar-art"><g mask="url(#kg-calendar-outside)">
+    <use href="#kg-calendar-rear"/>
+  </g>
+  <g clip-path="url(#kg-calendar-inside)">
+    <g filter="url(#kg-calendar-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-calendar-rear"/>
+    </g>
+    <use href="#kg-calendar-window" fill="url(#kg-calendar-frost)"/>
+    <use href="#kg-calendar-window" fill="none" stroke="url(#kg-calendar-edge)" stroke-width="0.95"/>
+  </g>
+  <circle cx="7.28" cy="12.82" r="1.02" fill="url(#kg-calendar-graphite)"/>
+  <circle cx="11.9" cy="12.82" r="1.02" fill="url(#kg-calendar-graphite)"/>
+  <circle cx="16.52" cy="12.82" r="1.02" fill="url(#kg-calendar-graphite)"/>
+  <circle cx="7.28" cy="16.74" r="1.02" fill="url(#kg-calendar-graphite)"/>
+  <circle cx="11.9" cy="16.74" r="1.02" fill="url(#kg-calendar-graphite)"/></g>
+    <filter id="kg-calendar-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-calendar-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-calendar-art" filter="url(#kg-calendar-halo)"/></mask><radialGradient id="kg-calendar-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-calendar-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-calendar-glass"><use href="#kg-calendar-window"/></clipPath><filter id="kg-calendar-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-calendar-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-calendar-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-calendar-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-calendar-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-calendar-art"/>
+  <g clip-path="url(#kg-calendar-glass)"><g class="kg-rim"><use href="#kg-calendar-window" filter="url(#kg-calendar-rim)"/></g><g class="kg-core"><use href="#kg-calendar-window" filter="url(#kg-calendar-core)"/></g></g>
+</svg>

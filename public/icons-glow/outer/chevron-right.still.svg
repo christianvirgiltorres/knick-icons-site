@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-chevron-right-title">
+  <title id="kg-chevron-right-title">Chevron Right (glow outer, dark surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="kg-chevron-right-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-chevron-right-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-chevron-right-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-chevron-right-window" d="M 16.55 13.50 L 10.50 19.45 Q 8.70 21.10 7.25 19.55 Q 6.00 18.15 7.45 16.55 L 11.85 12.00 L 7.40 7.45 Q 5.85 5.80 7.25 4.45 Q 8.75 2.85 10.45 4.50 L 16.55 10.60 Q 17.90 12.00 16.55 13.50 Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-chevron-right-inside">
+      <use href="#kg-chevron-right-window"/>
+    </clipPath>
+    <mask id="kg-chevron-right-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-chevron-right-window" fill="black"/>
+    </mask>
+    <filter id="kg-chevron-right-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.72"/>
+    </filter>
+    <g id="kg-chevron-right-rear">
+      <path d="M 10.20 18.85 L 16.80 12.25 Q 17.20 12.00 16.80 11.60 L 10.40 5.15" fill="none" stroke="#929297" stroke-width="3.91" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 10.20 18.85 L 16.80 12.25 Q 17.20 12.00 16.80 11.60 L 10.40 5.15" fill="none" stroke="url(#kg-chevron-right-graphite)" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-chevron-right-art"><g mask="url(#kg-chevron-right-outside)">
+    <use href="#kg-chevron-right-rear"/>
+  </g>
+  <g clip-path="url(#kg-chevron-right-inside)">
+    <g filter="url(#kg-chevron-right-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-chevron-right-rear"/>
+    </g>
+    <use href="#kg-chevron-right-window" fill="url(#kg-chevron-right-frost)"/>
+    <use href="#kg-chevron-right-window" fill="none" stroke="url(#kg-chevron-right-edge)" stroke-width="0.95"/>
+  </g></g>
+    <filter id="kg-chevron-right-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-chevron-right-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-chevron-right-art" filter="url(#kg-chevron-right-halo)"/></mask><radialGradient id="kg-chevron-right-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-chevron-right-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-chevron-right-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-chevron-right-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-chevron-right-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-chevron-right-art"/>
+</svg>

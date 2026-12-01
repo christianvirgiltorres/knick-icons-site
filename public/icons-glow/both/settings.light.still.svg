@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-settings-title">
+  <title id="kg-settings-title">Settings (glow both, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-settings-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-settings-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-settings-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-settings-window" d="M6.6 12a5.4 5.4 0 1 0 10.8 0a5.4 5.4 0 1 0 -10.8 0Z M9.5 12a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0Z" fill-rule="evenodd" clip-rule="evenodd"/>
+    <clipPath id="kg-settings-inside">
+      <use href="#kg-settings-window"/>
+    </clipPath>
+    <mask id="kg-settings-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-settings-window" fill="black"/>
+    </mask>
+    <filter id="kg-settings-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-settings-rear">
+      <path d="M19.16,9.17 19.74,10.40 21.46,10.35 21.46,13.65 19.74,13.60 19.07,15.06 18.60,16.34 19.85,17.52 17.52,19.85 16.34,18.60 14.83,19.16 13.60,19.74 13.65,21.46 10.35,21.46 10.40,19.74 8.94,19.07 7.66,18.60 6.48,19.85 4.15,17.52 5.40,16.34 4.84,14.83 4.26,13.60 2.54,13.65 2.54,10.35 4.26,10.40 4.93,8.94 5.40,7.66 4.15,6.48 6.48,4.15 7.66,5.40 9.17,4.84 10.40,4.26 10.35,2.54 13.65,2.54 13.60,4.26 15.06,4.93 16.34,5.40 17.52,4.15 19.85,6.48 18.60,7.66Z" fill="url(#kg-settings-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      <circle cx="12" cy="12" r="3.1" fill="url(#kg-settings-graphite)"/>
+    </g>
+  
+    <g id="kg-settings-art"><g mask="url(#kg-settings-outside)">
+    <use href="#kg-settings-rear"/>
+  </g>
+  <g clip-path="url(#kg-settings-inside)">
+    <g filter="url(#kg-settings-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-settings-rear"/>
+    </g>
+    <use href="#kg-settings-window" fill="url(#kg-settings-frost)"/>
+    <use href="#kg-settings-window" fill="none" stroke="url(#kg-settings-edge)" stroke-width="0.95"/>
+  </g>
+  <circle cx="12" cy="12" r="1.95" fill="#f1f1f3"/></g>
+    <filter id="kg-settings-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-settings-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-settings-art" filter="url(#kg-settings-halo)"/></mask><radialGradient id="kg-settings-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-settings-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-settings-glass"><use href="#kg-settings-window"/></clipPath><filter id="kg-settings-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-settings-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-settings-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-settings-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-settings-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-settings-art"/>
+  <g clip-path="url(#kg-settings-glass)"><g class="kg-rim"><use href="#kg-settings-window" filter="url(#kg-settings-rim)"/></g><g class="kg-core"><use href="#kg-settings-window" filter="url(#kg-settings-core)"/></g></g>
+</svg>

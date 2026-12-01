@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-sort-title">
+  <title id="kg-sort-title">Sort (glow inner, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-sort-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-sort-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-sort-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-sort-window" d="M2.96 14.74c.68-.61 1.56-.54 2.17.14l1.22 1.32v-4.04h2.9v4.04l1.22-1.32c.61-.68 1.48-.75 2.15-.14.66.59.67 1.53.09 2.19l-3.55 4.01q-1.34 1.51-2.69 0l-3.56-4.01c-.59-.66-.58-1.6.05-2.19Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-sort-inside">
+      <use href="#kg-sort-window"/>
+    </clipPath>
+    <mask id="kg-sort-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-sort-window" fill="black"/>
+    </mask>
+    <filter id="kg-sort-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.72"/>
+    </filter>
+    <g id="kg-sort-rear">
+      <path d="M7.8 3.9v14.9" fill="none" stroke="#929297" stroke-width="2.51" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M7.8 3.9v14.9" fill="none" stroke="url(#kg-sort-graphite)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M12.55 5.4h7.8m-7.8 4.45h5.5m-5.5 4.45h3.3" fill="none" stroke="#929297" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M12.55 5.4h7.8m-7.8 4.45h5.5m-5.5 4.45h3.3" fill="none" stroke="url(#kg-sort-graphite)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-sort-art"><g mask="url(#kg-sort-outside)">
+    <use href="#kg-sort-rear"/>
+  </g>
+  <g clip-path="url(#kg-sort-inside)">
+    <g filter="url(#kg-sort-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-sort-rear"/>
+    </g>
+    <use href="#kg-sort-window" fill="url(#kg-sort-frost)"/>
+    <use href="#kg-sort-window" fill="none" stroke="url(#kg-sort-edge)" stroke-width="0.95"/>
+  </g></g>
+    <clipPath id="kg-sort-glass"><use href="#kg-sort-window"/></clipPath><filter id="kg-sort-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-sort-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-sort-art"/>
+  <g clip-path="url(#kg-sort-glass)"><g class="kg-rim"><use href="#kg-sort-window" filter="url(#kg-sort-rim)"/></g><g class="kg-core"><use href="#kg-sort-window" filter="url(#kg-sort-core)"/></g></g>
+</svg>

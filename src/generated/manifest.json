@@ -33,7 +33,30 @@
       ],
       "bytes": 3942,
       "gradients": 3,
-      "sha256": "00a53867426e682ab5fad209d36c9ebaf2c1b45b81add05674f9e0b6e196e4d1"
+      "sha256": "00a53867426e682ab5fad209d36c9ebaf2c1b45b81add05674f9e0b6e196e4d1",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5468,
+          "light": 5469,
+          "darkStill": 5245,
+          "lightStill": 5246
+        },
+        {
+          "variant": "inner",
+          "dark": 5330,
+          "light": 5330,
+          "darkStill": 4954,
+          "lightStill": 4955
+        },
+        {
+          "variant": "both",
+          "dark": 6766,
+          "light": 6766,
+          "darkStill": 6233,
+          "lightStill": 6234
+        }
+      ]
     },
     {
       "name": "airplane",
@@ -46,7 +69,30 @@
       ],
       "bytes": 4172,
       "gradients": 3,
-      "sha256": "c83439da5cc8ed92c523c7a67219ec90392d8a926ce6d9508722156b488ef5bb"
+      "sha256": "c83439da5cc8ed92c523c7a67219ec90392d8a926ce6d9508722156b488ef5bb",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5753,
+          "light": 5754,
+          "darkStill": 5530,
+          "lightStill": 5531
+        },
+        {
+          "variant": "inner",
+          "dark": 5615,
+          "light": 5615,
+          "darkStill": 5239,
+          "lightStill": 5240
+        },
+        {
+          "variant": "both",
+          "dark": 7096,
+          "light": 7096,
+          "darkStill": 6563,
+          "lightStill": 6564
+        }
+      ]
     },
     {
       "name": "anchor",
@@ -59,7 +105,30 @@
       ],
       "bytes": 4151,
       "gradients": 3,
-      "sha256": "6535b1786201ae1a8efffcf15251b0e01650064cdfc42bef1cca01043bba1667"
+      "sha256": "6535b1786201ae1a8efffcf15251b0e01650064cdfc42bef1cca01043bba1667",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5710,
+          "light": 5711,
+          "darkStill": 5487,
+          "lightStill": 5488
+        },
+        {
+          "variant": "inner",
+          "dark": 5572,
+          "light": 5572,
+          "darkStill": 5196,
+          "lightStill": 5197
+        },
+        {
+          "variant": "both",
+          "dark": 7035,
+          "light": 7035,
+          "darkStill": 6502,
+          "lightStill": 6503
+        }
+      ]
     },
     {
       "name": "archive",
@@ -71,7 +140,30 @@
       ],
       "bytes": 4807,
       "gradients": 4,
-      "sha256": "736210fb0db1ec1ece16743374cb852503c91eefe8734433a6b3da3a4418570a"
+      "sha256": "736210fb0db1ec1ece16743374cb852503c91eefe8734433a6b3da3a4418570a",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6368,
+          "light": 6369,
+          "darkStill": 6145,
+          "lightStill": 6146
+        },
+        {
+          "variant": "inner",
+          "dark": 6230,
+          "light": 6230,
+          "darkStill": 5854,
+          "lightStill": 5855
+        },
+        {
+          "variant": "both",
+          "dark": 7702,
+          "light": 7702,
+          "darkStill": 7169,
+          "lightStill": 7170
+        }
+      ]
     },
     {
       "name": "arrow-clockwise",
@@ -84,7 +176,30 @@
       ],
       "bytes": 4378,
       "gradients": 3,
-      "sha256": "b2397717d41b51144ecdd33982d34ec55c3ef494ee1d6eb32f6f6bcf00a626e6"
+      "sha256": "b2397717d41b51144ecdd33982d34ec55c3ef494ee1d6eb32f6f6bcf00a626e6",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6036,
+          "light": 6037,
+          "darkStill": 5813,
+          "lightStill": 5814
+        },
+        {
+          "variant": "inner",
+          "dark": 5898,
+          "light": 5898,
+          "darkStill": 5522,
+          "lightStill": 5523
+        },
+        {
+          "variant": "both",
+          "dark": 7442,
+          "light": 7442,
+          "darkStill": 6909,
+          "lightStill": 6910
+        }
+      ]
     },
     {
       "name": "arrow-counterclockwise",
@@ -97,7 +212,30 @@
       ],
       "bytes": 4538,
       "gradients": 3,
-      "sha256": "bd1dffb21ed052e5c329bc5856752a0182e9e4f4476887967db2ecdd7ea8ac51"
+      "sha256": "bd1dffb21ed052e5c329bc5856752a0182e9e4f4476887967db2ecdd7ea8ac51",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6273,
+          "light": 6274,
+          "darkStill": 6050,
+          "lightStill": 6051
+        },
+        {
+          "variant": "inner",
+          "dark": 6135,
+          "light": 6135,
+          "darkStill": 5759,
+          "lightStill": 5760
+        },
+        {
+          "variant": "both",
+          "dark": 7742,
+          "light": 7742,
+          "darkStill": 7209,
+          "lightStill": 7210
+        }
+      ]
     },
     {
       "name": "arrow-down",
@@ -109,7 +247,30 @@
       ],
       "bytes": 4716,
       "gradients": 3,
-      "sha256": "b1fe5f1bcb0ed39dcb4de3c7ef93e06692c91b61e71e6ee29631de0f21b7aebf"
+      "sha256": "b1fe5f1bcb0ed39dcb4de3c7ef93e06692c91b61e71e6ee29631de0f21b7aebf",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6316,
+          "light": 6317,
+          "darkStill": 6093,
+          "lightStill": 6094
+        },
+        {
+          "variant": "inner",
+          "dark": 6178,
+          "light": 6178,
+          "darkStill": 5802,
+          "lightStill": 5803
+        },
+        {
+          "variant": "both",
+          "dark": 7677,
+          "light": 7677,
+          "darkStill": 7144,
+          "lightStill": 7145
+        }
+      ]
     },
     {
       "name": "arrow-left",
@@ -122,7 +283,30 @@
       ],
       "bytes": 4707,
       "gradients": 3,
-      "sha256": "e78bf83c5288459e692dfb0b2a54d5df8127ffb6939ff36e6c51e30f3a085843"
+      "sha256": "e78bf83c5288459e692dfb0b2a54d5df8127ffb6939ff36e6c51e30f3a085843",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6307,
+          "light": 6308,
+          "darkStill": 6084,
+          "lightStill": 6085
+        },
+        {
+          "variant": "inner",
+          "dark": 6169,
+          "light": 6169,
+          "darkStill": 5793,
+          "lightStill": 5794
+        },
+        {
+          "variant": "both",
+          "dark": 7668,
+          "light": 7668,
+          "darkStill": 7135,
+          "lightStill": 7136
+        }
+      ]
     },
     {
       "name": "arrow-redo",
@@ -135,7 +319,30 @@
       ],
       "bytes": 4379,
       "gradients": 3,
-      "sha256": "2590462efcc15ee4fb415cb96030945e49e6171e7b5b756d5b086bd06386aa8e"
+      "sha256": "2590462efcc15ee4fb415cb96030945e49e6171e7b5b756d5b086bd06386aa8e",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5982,
+          "light": 5983,
+          "darkStill": 5759,
+          "lightStill": 5760
+        },
+        {
+          "variant": "inner",
+          "dark": 5844,
+          "light": 5844,
+          "darkStill": 5468,
+          "lightStill": 5469
+        },
+        {
+          "variant": "both",
+          "dark": 7343,
+          "light": 7343,
+          "darkStill": 6810,
+          "lightStill": 6811
+        }
+      ]
     },
     {
       "name": "arrow-right",
@@ -147,7 +354,30 @@
       ],
       "bytes": 4785,
       "gradients": 3,
-      "sha256": "09bd7ecc03cd6faff5b0e9589b3fc0f9b67bf24859352225478ebc8b23975889"
+      "sha256": "09bd7ecc03cd6faff5b0e9589b3fc0f9b67bf24859352225478ebc8b23975889",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6396,
+          "light": 6397,
+          "darkStill": 6173,
+          "lightStill": 6174
+        },
+        {
+          "variant": "inner",
+          "dark": 6258,
+          "light": 6258,
+          "darkStill": 5882,
+          "lightStill": 5883
+        },
+        {
+          "variant": "both",
+          "dark": 7766,
+          "light": 7766,
+          "darkStill": 7233,
+          "lightStill": 7234
+        }
+      ]
     },
     {
       "name": "arrow-sync",
@@ -159,7 +389,30 @@
       ],
       "bytes": 4391,
       "gradients": 3,
-      "sha256": "2b91628c1d295f3058681d860c6c3acd2043b29369646dffc9c399bcfcd4400e"
+      "sha256": "2b91628c1d295f3058681d860c6c3acd2043b29369646dffc9c399bcfcd4400e",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5994,
+          "light": 5995,
+          "darkStill": 5771,
+          "lightStill": 5772
+        },
+        {
+          "variant": "inner",
+          "dark": 5856,
+          "light": 5856,
+          "darkStill": 5480,
+          "lightStill": 5481
+        },
+        {
+          "variant": "both",
+          "dark": 7355,
+          "light": 7355,
+          "darkStill": 6822,
+          "lightStill": 6823
+        }
+      ]
     },
     {
       "name": "arrow-undo",
@@ -172,7 +425,30 @@
       ],
       "bytes": 4326,
       "gradients": 3,
-      "sha256": "88c3ad1b04bcc973a49b529e578df462d4c89318609d3c72a800297dacec4cf2"
+      "sha256": "88c3ad1b04bcc973a49b529e578df462d4c89318609d3c72a800297dacec4cf2",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5929,
+          "light": 5930,
+          "darkStill": 5706,
+          "lightStill": 5707
+        },
+        {
+          "variant": "inner",
+          "dark": 5791,
+          "light": 5791,
+          "darkStill": 5415,
+          "lightStill": 5416
+        },
+        {
+          "variant": "both",
+          "dark": 7290,
+          "light": 7290,
+          "darkStill": 6757,
+          "lightStill": 6758
+        }
+      ]
     },
     {
       "name": "arrow-up",
@@ -184,7 +460,30 @@
       ],
       "bytes": 4658,
       "gradients": 3,
-      "sha256": "7320c568f9e67989d85a115b035a4c0b25fdf6ead9e6a1c8ceec0859b42706ff"
+      "sha256": "7320c568f9e67989d85a115b035a4c0b25fdf6ead9e6a1c8ceec0859b42706ff",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6236,
+          "light": 6237,
+          "darkStill": 6013,
+          "lightStill": 6014
+        },
+        {
+          "variant": "inner",
+          "dark": 6098,
+          "light": 6098,
+          "darkStill": 5722,
+          "lightStill": 5723
+        },
+        {
+          "variant": "both",
+          "dark": 7579,
+          "light": 7579,
+          "darkStill": 7046,
+          "lightStill": 7047
+        }
+      ]
     },
     {
       "name": "balloon",
@@ -197,7 +496,30 @@
       ],
       "bytes": 4359,
       "gradients": 3,
-      "sha256": "a36e46c8a3e4bd9bd561c9fde53d9b095db00272c3f9bd1b5326fbb4601abc55"
+      "sha256": "a36e46c8a3e4bd9bd561c9fde53d9b095db00272c3f9bd1b5326fbb4601abc55",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5923,
+          "light": 5924,
+          "darkStill": 5700,
+          "lightStill": 5701
+        },
+        {
+          "variant": "inner",
+          "dark": 5785,
+          "light": 5785,
+          "darkStill": 5409,
+          "lightStill": 5410
+        },
+        {
+          "variant": "both",
+          "dark": 7257,
+          "light": 7257,
+          "darkStill": 6724,
+          "lightStill": 6725
+        }
+      ]
     },
     {
       "name": "beach",
@@ -210,7 +532,30 @@
       ],
       "bytes": 4142,
       "gradients": 3,
-      "sha256": "bb4b507ab730b6cc9261558dc116f576b6cd9993597a21feea70278f6f5d1616"
+      "sha256": "bb4b507ab730b6cc9261558dc116f576b6cd9993597a21feea70278f6f5d1616",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5687,
+          "light": 5688,
+          "darkStill": 5464,
+          "lightStill": 5465
+        },
+        {
+          "variant": "inner",
+          "dark": 5549,
+          "light": 5549,
+          "darkStill": 5173,
+          "lightStill": 5174
+        },
+        {
+          "variant": "both",
+          "dark": 7003,
+          "light": 7003,
+          "darkStill": 6470,
+          "lightStill": 6471
+        }
+      ]
     },
     {
       "name": "bed",
@@ -223,7 +568,30 @@
       ],
       "bytes": 4189,
       "gradients": 3,
-      "sha256": "f735f7945e432dfcf8060e5e092442962b90aa090d46c8a0694639b6bdaf1138"
+      "sha256": "f735f7945e432dfcf8060e5e092442962b90aa090d46c8a0694639b6bdaf1138",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5712,
+          "light": 5713,
+          "darkStill": 5489,
+          "lightStill": 5490
+        },
+        {
+          "variant": "inner",
+          "dark": 5574,
+          "light": 5574,
+          "darkStill": 5198,
+          "lightStill": 5199
+        },
+        {
+          "variant": "both",
+          "dark": 7010,
+          "light": 7010,
+          "darkStill": 6477,
+          "lightStill": 6478
+        }
+      ]
     },
     {
       "name": "bell",
@@ -236,7 +604,30 @@
       ],
       "bytes": 4096,
       "gradients": 3,
-      "sha256": "d70359375f0e452c6cc9a318476abbcab4c4e4866c516c857716eff1ee74d630"
+      "sha256": "d70359375f0e452c6cc9a318476abbcab4c4e4866c516c857716eff1ee74d630",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5630,
+          "light": 5631,
+          "darkStill": 5407,
+          "lightStill": 5408
+        },
+        {
+          "variant": "inner",
+          "dark": 5492,
+          "light": 5492,
+          "darkStill": 5116,
+          "lightStill": 5117
+        },
+        {
+          "variant": "both",
+          "dark": 6937,
+          "light": 6937,
+          "darkStill": 6404,
+          "lightStill": 6405
+        }
+      ]
     },
     {
       "name": "bell-off",
@@ -249,7 +640,30 @@
       ],
       "bytes": 4461,
       "gradients": 3,
-      "sha256": "0301833a343e3f3d92c29d768b85ee29d8ed535cbf67612c2f85d00c580c5747"
+      "sha256": "0301833a343e3f3d92c29d768b85ee29d8ed535cbf67612c2f85d00c580c5747",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6039,
+          "light": 6040,
+          "darkStill": 5816,
+          "lightStill": 5817
+        },
+        {
+          "variant": "inner",
+          "dark": 5901,
+          "light": 5901,
+          "darkStill": 5525,
+          "lightStill": 5526
+        },
+        {
+          "variant": "both",
+          "dark": 7382,
+          "light": 7382,
+          "darkStill": 6849,
+          "lightStill": 6850
+        }
+      ]
     },
     {
       "name": "bone",
@@ -262,7 +676,30 @@
       ],
       "bytes": 4266,
       "gradients": 3,
-      "sha256": "9457ab20737663d0bdd5630b0238151aa3d8967f09b648e988cc84e418a228d4"
+      "sha256": "9457ab20737663d0bdd5630b0238151aa3d8967f09b648e988cc84e418a228d4",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5803,
+          "light": 5804,
+          "darkStill": 5580,
+          "lightStill": 5581
+        },
+        {
+          "variant": "inner",
+          "dark": 5665,
+          "light": 5665,
+          "darkStill": 5289,
+          "lightStill": 5290
+        },
+        {
+          "variant": "both",
+          "dark": 7110,
+          "light": 7110,
+          "darkStill": 6577,
+          "lightStill": 6578
+        }
+      ]
     },
     {
       "name": "book",
@@ -275,7 +712,30 @@
       ],
       "bytes": 4326,
       "gradients": 3,
-      "sha256": "599a3dd2ae56b704b5aee797ff52096c4fe6217d27d27436e4f09741b29c0307"
+      "sha256": "599a3dd2ae56b704b5aee797ff52096c4fe6217d27d27436e4f09741b29c0307",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5860,
+          "light": 5861,
+          "darkStill": 5637,
+          "lightStill": 5638
+        },
+        {
+          "variant": "inner",
+          "dark": 5722,
+          "light": 5722,
+          "darkStill": 5346,
+          "lightStill": 5347
+        },
+        {
+          "variant": "both",
+          "dark": 7167,
+          "light": 7167,
+          "darkStill": 6634,
+          "lightStill": 6635
+        }
+      ]
     },
     {
       "name": "bookmark",
@@ -289,7 +749,30 @@
       ],
       "bytes": 4005,
       "gradients": 3,
-      "sha256": "a983368456c51b02161cb001bc4c1f25447e953fe93d7182f94f2e902f4b2b1b"
+      "sha256": "a983368456c51b02161cb001bc4c1f25447e953fe93d7182f94f2e902f4b2b1b",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5586,
+          "light": 5587,
+          "darkStill": 5363,
+          "lightStill": 5364
+        },
+        {
+          "variant": "inner",
+          "dark": 5448,
+          "light": 5448,
+          "darkStill": 5072,
+          "lightStill": 5073
+        },
+        {
+          "variant": "both",
+          "dark": 6929,
+          "light": 6929,
+          "darkStill": 6396,
+          "lightStill": 6397
+        }
+      ]
     },
     {
       "name": "bot",
@@ -302,7 +785,30 @@
       ],
       "bytes": 4681,
       "gradients": 3,
-      "sha256": "c8ec0390610588526c5f664fc3886a5ca43fb8448d22dd096ac99e822c3d9c0f"
+      "sha256": "c8ec0390610588526c5f664fc3886a5ca43fb8448d22dd096ac99e822c3d9c0f",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6195,
+          "light": 6196,
+          "darkStill": 5972,
+          "lightStill": 5973
+        },
+        {
+          "variant": "inner",
+          "dark": 6057,
+          "light": 6057,
+          "darkStill": 5681,
+          "lightStill": 5682
+        },
+        {
+          "variant": "both",
+          "dark": 7493,
+          "light": 7493,
+          "darkStill": 6960,
+          "lightStill": 6961
+        }
+      ]
     },
     {
       "name": "briefcase",
@@ -315,7 +821,30 @@
       ],
       "bytes": 4621,
       "gradients": 3,
-      "sha256": "3855c4672866f776157a28d6548bc7f6bcc78762b401903d67241a1e0b9c83df"
+      "sha256": "3855c4672866f776157a28d6548bc7f6bcc78762b401903d67241a1e0b9c83df",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6210,
+          "light": 6211,
+          "darkStill": 5987,
+          "lightStill": 5988
+        },
+        {
+          "variant": "inner",
+          "dark": 6072,
+          "light": 6072,
+          "darkStill": 5696,
+          "lightStill": 5697
+        },
+        {
+          "variant": "both",
+          "dark": 7562,
+          "light": 7562,
+          "darkStill": 7029,
+          "lightStill": 7030
+        }
+      ]
     },
     {
       "name": "broom",
@@ -328,7 +857,30 @@
       ],
       "bytes": 4435,
       "gradients": 3,
-      "sha256": "11cafcf34d9ba79c0c6a67fe40ce270730b6dfcdedf207778e571f5db2844d7f"
+      "sha256": "11cafcf34d9ba79c0c6a67fe40ce270730b6dfcdedf207778e571f5db2844d7f",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5980,
+          "light": 5981,
+          "darkStill": 5757,
+          "lightStill": 5758
+        },
+        {
+          "variant": "inner",
+          "dark": 5842,
+          "light": 5842,
+          "darkStill": 5466,
+          "lightStill": 5467
+        },
+        {
+          "variant": "both",
+          "dark": 7296,
+          "light": 7296,
+          "darkStill": 6763,
+          "lightStill": 6764
+        }
+      ]
     },
     {
       "name": "bug",
@@ -341,7 +893,30 @@
       ],
       "bytes": 4397,
       "gradients": 3,
-      "sha256": "69af8c8661112e20b9e9907bea1bc68a52dd1c33cdd2992a97b9e0e55b60d188"
+      "sha256": "69af8c8661112e20b9e9907bea1bc68a52dd1c33cdd2992a97b9e0e55b60d188",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5920,
+          "light": 5921,
+          "darkStill": 5697,
+          "lightStill": 5698
+        },
+        {
+          "variant": "inner",
+          "dark": 5782,
+          "light": 5782,
+          "darkStill": 5406,
+          "lightStill": 5407
+        },
+        {
+          "variant": "both",
+          "dark": 7218,
+          "light": 7218,
+          "darkStill": 6685,
+          "lightStill": 6686
+        }
+      ]
     },
     {
       "name": "building",
@@ -354,7 +929,30 @@
       ],
       "bytes": 6052,
       "gradients": 4,
-      "sha256": "aec4a5f8a8148966ca91b29e076a71ca6cc2451c91ccd8e93f0299f9c2e693a8"
+      "sha256": "aec4a5f8a8148966ca91b29e076a71ca6cc2451c91ccd8e93f0299f9c2e693a8",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 7609,
+          "light": 7610,
+          "darkStill": 7386,
+          "lightStill": 7387
+        },
+        {
+          "variant": "inner",
+          "dark": 7471,
+          "light": 7471,
+          "darkStill": 7095,
+          "lightStill": 7096
+        },
+        {
+          "variant": "both",
+          "dark": 8952,
+          "light": 8952,
+          "darkStill": 8419,
+          "lightStill": 8420
+        }
+      ]
     },
     {
       "name": "calculator",
@@ -367,7 +965,30 @@
       ],
       "bytes": 4939,
       "gradients": 3,
-      "sha256": "bcf284859bc7dd9b077cf5b11ac51094b8e0b3993de838c01b1d1702d584226f"
+      "sha256": "bcf284859bc7dd9b077cf5b11ac51094b8e0b3993de838c01b1d1702d584226f",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6524,
+          "light": 6525,
+          "darkStill": 6301,
+          "lightStill": 6302
+        },
+        {
+          "variant": "inner",
+          "dark": 6386,
+          "light": 6386,
+          "darkStill": 6010,
+          "lightStill": 6011
+        },
+        {
+          "variant": "both",
+          "dark": 7885,
+          "light": 7885,
+          "darkStill": 7352,
+          "lightStill": 7353
+        }
+      ]
     },
     {
       "name": "calendar",
@@ -380,7 +1001,30 @@
       ],
       "bytes": 4658,
       "gradients": 3,
-      "sha256": "9d5eacbc745f656a58fd8e8583d2eb14ade82d308c5c76d179af1daebd2b6390"
+      "sha256": "9d5eacbc745f656a58fd8e8583d2eb14ade82d308c5c76d179af1daebd2b6390",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6224,
+          "light": 6225,
+          "darkStill": 6001,
+          "lightStill": 6002
+        },
+        {
+          "variant": "inner",
+          "dark": 6086,
+          "light": 6086,
+          "darkStill": 5710,
+          "lightStill": 5711
+        },
+        {
+          "variant": "both",
+          "dark": 7567,
+          "light": 7567,
+          "darkStill": 7034,
+          "lightStill": 7035
+        }
+      ]
     },
     {
       "name": "camera",
@@ -393,7 +1037,30 @@
       ],
       "bytes": 4030,
       "gradients": 3,
-      "sha256": "c244103c2e6897f82a9822a6006fe50695388d24921207c2208668bae40057ed"
+      "sha256": "c244103c2e6897f82a9822a6006fe50695388d24921207c2208668bae40057ed",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5589,
+          "light": 5590,
+          "darkStill": 5366,
+          "lightStill": 5367
+        },
+        {
+          "variant": "inner",
+          "dark": 5451,
+          "light": 5451,
+          "darkStill": 5075,
+          "lightStill": 5076
+        },
+        {
+          "variant": "both",
+          "dark": 6914,
+          "light": 6914,
+          "darkStill": 6381,
+          "lightStill": 6382
+        }
+      ]
     },
     {
       "name": "campfire",
@@ -406,7 +1073,30 @@
       ],
       "bytes": 4306,
       "gradients": 3,
-      "sha256": "b834b41db517fd4c9600d6afda197b04e9c54d8bab93d3eb737aad3519e74633"
+      "sha256": "b834b41db517fd4c9600d6afda197b04e9c54d8bab93d3eb737aad3519e74633",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5887,
+          "light": 5888,
+          "darkStill": 5664,
+          "lightStill": 5665
+        },
+        {
+          "variant": "inner",
+          "dark": 5749,
+          "light": 5749,
+          "darkStill": 5373,
+          "lightStill": 5374
+        },
+        {
+          "variant": "both",
+          "dark": 7230,
+          "light": 7230,
+          "darkStill": 6697,
+          "lightStill": 6698
+        }
+      ]
     },
     {
       "name": "cart",
@@ -419,7 +1109,30 @@
       ],
       "bytes": 4315,
       "gradients": 3,
-      "sha256": "6fe48f194e3bea0338d4b8831accac993fc89784a84885982802baef25f4f3ce"
+      "sha256": "6fe48f194e3bea0338d4b8831accac993fc89784a84885982802baef25f4f3ce",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5846,
+          "light": 5847,
+          "darkStill": 5623,
+          "lightStill": 5624
+        },
+        {
+          "variant": "inner",
+          "dark": 5708,
+          "light": 5708,
+          "darkStill": 5332,
+          "lightStill": 5333
+        },
+        {
+          "variant": "both",
+          "dark": 7153,
+          "light": 7153,
+          "darkStill": 6620,
+          "lightStill": 6621
+        }
+      ]
     },
     {
       "name": "checkbox",
@@ -433,7 +1146,30 @@
       ],
       "bytes": 4702,
       "gradients": 4,
-      "sha256": "4b421f968bbb6dcad434cd88401d7d246e35c390e44e855be68ba4c3372be8f9"
+      "sha256": "4b421f968bbb6dcad434cd88401d7d246e35c390e44e855be68ba4c3372be8f9",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6277,
+          "light": 6278,
+          "darkStill": 6054,
+          "lightStill": 6055
+        },
+        {
+          "variant": "inner",
+          "dark": 6139,
+          "light": 6139,
+          "darkStill": 5763,
+          "lightStill": 5764
+        },
+        {
+          "variant": "both",
+          "dark": 7620,
+          "light": 7620,
+          "darkStill": 7087,
+          "lightStill": 7088
+        }
+      ]
     },
     {
       "name": "checkbox-checked",
@@ -447,7 +1183,30 @@
       ],
       "bytes": 4734,
       "gradients": 3,
-      "sha256": "813913da2a0333f4bc6ecb521f81a7ec144511243c6af9e7293b072d716030c4"
+      "sha256": "813913da2a0333f4bc6ecb521f81a7ec144511243c6af9e7293b072d716030c4",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6400,
+          "light": 6401,
+          "darkStill": 6177,
+          "lightStill": 6178
+        },
+        {
+          "variant": "inner",
+          "dark": 6262,
+          "light": 6262,
+          "darkStill": 5886,
+          "lightStill": 5887
+        },
+        {
+          "variant": "both",
+          "dark": 7815,
+          "light": 7815,
+          "darkStill": 7282,
+          "lightStill": 7283
+        }
+      ]
     },
     {
       "name": "checkmark",
@@ -460,7 +1219,30 @@
       ],
       "bytes": 4004,
       "gradients": 3,
-      "sha256": "09cf30741b93770373db6a574aee5466445267a639c97309d96adb147c7fdfb5"
+      "sha256": "09cf30741b93770373db6a574aee5466445267a639c97309d96adb147c7fdfb5",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5599,
+          "light": 5600,
+          "darkStill": 5376,
+          "lightStill": 5377
+        },
+        {
+          "variant": "inner",
+          "dark": 5461,
+          "light": 5461,
+          "darkStill": 5085,
+          "lightStill": 5086
+        },
+        {
+          "variant": "both",
+          "dark": 6951,
+          "light": 6951,
+          "darkStill": 6418,
+          "lightStill": 6419
+        }
+      ]
     },
     {
       "name": "chevron-down",
@@ -473,7 +1255,30 @@
       ],
       "bytes": 4194,
       "gradients": 3,
-      "sha256": "f114b8093a9e901b02c70dbbb3eefaf7b4224b1bdec67fddb0f07f6f56b44030"
+      "sha256": "f114b8093a9e901b02c70dbbb3eefaf7b4224b1bdec67fddb0f07f6f56b44030",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5822,
+          "light": 5823,
+          "darkStill": 5599,
+          "lightStill": 5600
+        },
+        {
+          "variant": "inner",
+          "dark": 5684,
+          "light": 5684,
+          "darkStill": 5308,
+          "lightStill": 5309
+        },
+        {
+          "variant": "both",
+          "dark": 7201,
+          "light": 7201,
+          "darkStill": 6668,
+          "lightStill": 6669
+        }
+      ]
     },
     {
       "name": "chevron-left",
@@ -486,7 +1291,30 @@
       ],
       "bytes": 4192,
       "gradients": 3,
-      "sha256": "3ea719e55067a340d48d9f214580bc193b59d6edd9c0fe626a935f1ca0a19b84"
+      "sha256": "3ea719e55067a340d48d9f214580bc193b59d6edd9c0fe626a935f1ca0a19b84",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5820,
+          "light": 5821,
+          "darkStill": 5597,
+          "lightStill": 5598
+        },
+        {
+          "variant": "inner",
+          "dark": 5682,
+          "light": 5682,
+          "darkStill": 5306,
+          "lightStill": 5307
+        },
+        {
+          "variant": "both",
+          "dark": 7199,
+          "light": 7199,
+          "darkStill": 6666,
+          "lightStill": 6667
+        }
+      ]
     },
     {
       "name": "chevron-right",
@@ -500,7 +1328,30 @@
       ],
       "bytes": 4217,
       "gradients": 3,
-      "sha256": "6a93d9c203857a947d27106954994377779f07ff87f9911e0bbcdd72df8e1085"
+      "sha256": "6a93d9c203857a947d27106954994377779f07ff87f9911e0bbcdd72df8e1085",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5856,
+          "light": 5857,
+          "darkStill": 5633,
+          "lightStill": 5634
+        },
+        {
+          "variant": "inner",
+          "dark": 5718,
+          "light": 5718,
+          "darkStill": 5342,
+          "lightStill": 5343
+        },
+        {
+          "variant": "both",
+          "dark": 7244,
+          "light": 7244,
+          "darkStill": 6711,
+          "lightStill": 6712
+        }
+      ]
     },
     {
       "name": "chevron-up",
@@ -512,7 +1363,30 @@
       ],
       "bytes": 4146,
       "gradients": 3,
-      "sha256": "75b51a3b86e14bc68b5ef8b9dda92768d8dc9fedd2a8fa3d33082051c3459353"
+      "sha256": "75b51a3b86e14bc68b5ef8b9dda92768d8dc9fedd2a8fa3d33082051c3459353",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5752,
+          "light": 5753,
+          "darkStill": 5529,
+          "lightStill": 5530
+        },
+        {
+          "variant": "inner",
+          "dark": 5614,
+          "light": 5614,
+          "darkStill": 5238,
+          "lightStill": 5239
+        },
+        {
+          "variant": "both",
+          "dark": 7113,
+          "light": 7113,
+          "darkStill": 6580,
+          "lightStill": 6581
+        }
+      ]
     },
     {
       "name": "clipboard",
@@ -523,7 +1397,30 @@
       ],
       "bytes": 4931,
       "gradients": 3,
-      "sha256": "3073d9e825cf2fc067531255d0bf8804b69b03d59cff1341710cf26d8d64c9e5"
+      "sha256": "3073d9e825cf2fc067531255d0bf8804b69b03d59cff1341710cf26d8d64c9e5",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6517,
+          "light": 6518,
+          "darkStill": 6294,
+          "lightStill": 6295
+        },
+        {
+          "variant": "inner",
+          "dark": 6379,
+          "light": 6379,
+          "darkStill": 6003,
+          "lightStill": 6004
+        },
+        {
+          "variant": "both",
+          "dark": 7869,
+          "light": 7869,
+          "darkStill": 7336,
+          "lightStill": 7337
+        }
+      ]
     },
     {
       "name": "clock",
@@ -536,7 +1433,30 @@
       ],
       "bytes": 4323,
       "gradients": 4,
-      "sha256": "1e06e08d60347df489805e04c705e5fa01d422b7baa4a784b5526d51e431558c"
+      "sha256": "1e06e08d60347df489805e04c705e5fa01d422b7baa4a784b5526d51e431558c",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5865,
+          "light": 5866,
+          "darkStill": 5642,
+          "lightStill": 5643
+        },
+        {
+          "variant": "inner",
+          "dark": 5727,
+          "light": 5727,
+          "darkStill": 5351,
+          "lightStill": 5352
+        },
+        {
+          "variant": "both",
+          "dark": 7181,
+          "light": 7181,
+          "darkStill": 6648,
+          "lightStill": 6649
+        }
+      ]
     },
     {
       "name": "confetti",
@@ -549,7 +1469,30 @@
       ],
       "bytes": 4664,
       "gradients": 3,
-      "sha256": "482483170112e22801d6816b4b7eee31a1d0981e0ced79de4614207299fc47e0"
+      "sha256": "482483170112e22801d6816b4b7eee31a1d0981e0ced79de4614207299fc47e0",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6233,
+          "light": 6234,
+          "darkStill": 6010,
+          "lightStill": 6011
+        },
+        {
+          "variant": "inner",
+          "dark": 6095,
+          "light": 6095,
+          "darkStill": 5719,
+          "lightStill": 5720
+        },
+        {
+          "variant": "both",
+          "dark": 7576,
+          "light": 7576,
+          "darkStill": 7043,
+          "lightStill": 7044
+        }
+      ]
     },
     {
       "name": "copy",
@@ -561,7 +1504,30 @@
       ],
       "bytes": 3983,
       "gradients": 3,
-      "sha256": "1eb4194342e7ff65c0ac0adc194c771745630ff7942b8425a71df3b49bab5ab5"
+      "sha256": "1eb4194342e7ff65c0ac0adc194c771745630ff7942b8425a71df3b49bab5ab5",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5520,
+          "light": 5521,
+          "darkStill": 5297,
+          "lightStill": 5298
+        },
+        {
+          "variant": "inner",
+          "dark": 5382,
+          "light": 5382,
+          "darkStill": 5006,
+          "lightStill": 5007
+        },
+        {
+          "variant": "both",
+          "dark": 6827,
+          "light": 6827,
+          "darkStill": 6294,
+          "lightStill": 6295
+        }
+      ]
     },
     {
       "name": "credit-card",
@@ -574,7 +1540,30 @@
       ],
       "bytes": 5437,
       "gradients": 4,
-      "sha256": "61363d4e25786eb6b52629bc1b890aed2574d94c82998fdc38f52c66b96b4aa6"
+      "sha256": "61363d4e25786eb6b52629bc1b890aed2574d94c82998fdc38f52c66b96b4aa6",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 7036,
+          "light": 7037,
+          "darkStill": 6813,
+          "lightStill": 6814
+        },
+        {
+          "variant": "inner",
+          "dark": 6898,
+          "light": 6898,
+          "darkStill": 6522,
+          "lightStill": 6523
+        },
+        {
+          "variant": "both",
+          "dark": 8406,
+          "light": 8406,
+          "darkStill": 7873,
+          "lightStill": 7874
+        }
+      ]
     },
     {
       "name": "cube",
@@ -587,7 +1576,30 @@
       ],
       "bytes": 4213,
       "gradients": 4,
-      "sha256": "1dde26a45d409e06b24b444f63502e24da809ebb8be77d143a4fe8ea71040d16"
+      "sha256": "1dde26a45d409e06b24b444f63502e24da809ebb8be77d143a4fe8ea71040d16",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5744,
+          "light": 5745,
+          "darkStill": 5521,
+          "lightStill": 5522
+        },
+        {
+          "variant": "inner",
+          "dark": 5606,
+          "light": 5606,
+          "darkStill": 5230,
+          "lightStill": 5231
+        },
+        {
+          "variant": "both",
+          "dark": 7051,
+          "light": 7051,
+          "darkStill": 6518,
+          "lightStill": 6519
+        }
+      ]
     },
     {
       "name": "dashboard",
@@ -600,7 +1612,30 @@
       ],
       "bytes": 4462,
       "gradients": 3,
-      "sha256": "b837c3ec4f3508fa223167a5cd0722da88e260c2e1d6880b5ae9763f1a0c8778"
+      "sha256": "b837c3ec4f3508fa223167a5cd0722da88e260c2e1d6880b5ae9763f1a0c8778",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6051,
+          "light": 6052,
+          "darkStill": 5828,
+          "lightStill": 5829
+        },
+        {
+          "variant": "inner",
+          "dark": 5913,
+          "light": 5913,
+          "darkStill": 5537,
+          "lightStill": 5538
+        },
+        {
+          "variant": "both",
+          "dark": 7403,
+          "light": 7403,
+          "darkStill": 6870,
+          "lightStill": 6871
+        }
+      ]
     },
     {
       "name": "delete",
@@ -613,7 +1648,30 @@
       ],
       "bytes": 4496,
       "gradients": 3,
-      "sha256": "af0e6498eda4a082124ad967f5071cfdbac61bb3ec399a827e192d0520f92e53"
+      "sha256": "af0e6498eda4a082124ad967f5071cfdbac61bb3ec399a827e192d0520f92e53",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6052,
+          "light": 6053,
+          "darkStill": 5829,
+          "lightStill": 5830
+        },
+        {
+          "variant": "inner",
+          "dark": 5914,
+          "light": 5914,
+          "darkStill": 5538,
+          "lightStill": 5539
+        },
+        {
+          "variant": "both",
+          "dark": 7377,
+          "light": 7377,
+          "darkStill": 6844,
+          "lightStill": 6845
+        }
+      ]
     },
     {
       "name": "diamond",
@@ -626,7 +1684,30 @@
       ],
       "bytes": 4210,
       "gradients": 3,
-      "sha256": "bcfc4a5957e955504d6c724c771aa38d3d25f400c1a28b5cb2704b3328fb7ea0"
+      "sha256": "bcfc4a5957e955504d6c724c771aa38d3d25f400c1a28b5cb2704b3328fb7ea0",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5777,
+          "light": 5778,
+          "darkStill": 5554,
+          "lightStill": 5555
+        },
+        {
+          "variant": "inner",
+          "dark": 5639,
+          "light": 5639,
+          "darkStill": 5263,
+          "lightStill": 5264
+        },
+        {
+          "variant": "both",
+          "dark": 7111,
+          "light": 7111,
+          "darkStill": 6578,
+          "lightStill": 6579
+        }
+      ]
     },
     {
       "name": "dismiss",
@@ -640,7 +1721,30 @@
       ],
       "bytes": 3889,
       "gradients": 3,
-      "sha256": "3bf2982d9ea7b801cae8795ebcbedd4ddde15d60c62a578017c27211a2e7dbbf"
+      "sha256": "3bf2982d9ea7b801cae8795ebcbedd4ddde15d60c62a578017c27211a2e7dbbf",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5462,
+          "light": 5463,
+          "darkStill": 5239,
+          "lightStill": 5240
+        },
+        {
+          "variant": "inner",
+          "dark": 5324,
+          "light": 5324,
+          "darkStill": 4948,
+          "lightStill": 4949
+        },
+        {
+          "variant": "both",
+          "dark": 6796,
+          "light": 6796,
+          "darkStill": 6263,
+          "lightStill": 6264
+        }
+      ]
     },
     {
       "name": "door",
@@ -653,7 +1757,30 @@
       ],
       "bytes": 3862,
       "gradients": 3,
-      "sha256": "195e8baef6fede8a1b3c0adae52ae1134d91c402a9506faf80e32de36e437661"
+      "sha256": "195e8baef6fede8a1b3c0adae52ae1134d91c402a9506faf80e32de36e437661",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5399,
+          "light": 5400,
+          "darkStill": 5176,
+          "lightStill": 5177
+        },
+        {
+          "variant": "inner",
+          "dark": 5261,
+          "light": 5261,
+          "darkStill": 4885,
+          "lightStill": 4886
+        },
+        {
+          "variant": "both",
+          "dark": 6706,
+          "light": 6706,
+          "darkStill": 6173,
+          "lightStill": 6174
+        }
+      ]
     },
     {
       "name": "download",
@@ -666,7 +1793,30 @@
       ],
       "bytes": 4381,
       "gradients": 3,
-      "sha256": "9fdb4c4c6c7a5c4e1a43994697f43df29e63b330e2fa0d66c59f4b789e9611c4"
+      "sha256": "9fdb4c4c6c7a5c4e1a43994697f43df29e63b330e2fa0d66c59f4b789e9611c4",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5962,
+          "light": 5963,
+          "darkStill": 5739,
+          "lightStill": 5740
+        },
+        {
+          "variant": "inner",
+          "dark": 5824,
+          "light": 5824,
+          "darkStill": 5448,
+          "lightStill": 5449
+        },
+        {
+          "variant": "both",
+          "dark": 7305,
+          "light": 7305,
+          "darkStill": 6772,
+          "lightStill": 6773
+        }
+      ]
     },
     {
       "name": "drag",
@@ -680,7 +1830,30 @@
       ],
       "bytes": 4090,
       "gradients": 3,
-      "sha256": "d22d81c4a59f28fee53875fff4e57210778487ad3a9f3e624355a54c1fd737d4"
+      "sha256": "d22d81c4a59f28fee53875fff4e57210778487ad3a9f3e624355a54c1fd737d4",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5615,
+          "light": 5616,
+          "darkStill": 5392,
+          "lightStill": 5393
+        },
+        {
+          "variant": "inner",
+          "dark": 5477,
+          "light": 5477,
+          "darkStill": 5101,
+          "lightStill": 5102
+        },
+        {
+          "variant": "both",
+          "dark": 6922,
+          "light": 6922,
+          "darkStill": 6389,
+          "lightStill": 6390
+        }
+      ]
     },
     {
       "name": "drop",
@@ -693,7 +1866,30 @@
       ],
       "bytes": 3923,
       "gradients": 3,
-      "sha256": "2aff0a966313c09279c6be05e82188164b8f1079f706aa86bf700e5ba37518c0"
+      "sha256": "2aff0a966313c09279c6be05e82188164b8f1079f706aa86bf700e5ba37518c0",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5460,
+          "light": 5461,
+          "darkStill": 5237,
+          "lightStill": 5238
+        },
+        {
+          "variant": "inner",
+          "dark": 5322,
+          "light": 5322,
+          "darkStill": 4946,
+          "lightStill": 4947
+        },
+        {
+          "variant": "both",
+          "dark": 6767,
+          "light": 6767,
+          "darkStill": 6234,
+          "lightStill": 6235
+        }
+      ]
     },
     {
       "name": "dumbbell",
@@ -706,7 +1902,30 @@
       ],
       "bytes": 4643,
       "gradients": 3,
-      "sha256": "c1b7ea32d83181e359064ea02b1e274415374556d1612f08fc7b807551f2e003"
+      "sha256": "c1b7ea32d83181e359064ea02b1e274415374556d1612f08fc7b807551f2e003",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6221,
+          "light": 6222,
+          "darkStill": 5998,
+          "lightStill": 5999
+        },
+        {
+          "variant": "inner",
+          "dark": 6083,
+          "light": 6083,
+          "darkStill": 5707,
+          "lightStill": 5708
+        },
+        {
+          "variant": "both",
+          "dark": 7564,
+          "light": 7564,
+          "darkStill": 7031,
+          "lightStill": 7032
+        }
+      ]
     },
     {
       "name": "earth",
@@ -719,7 +1938,30 @@
       ],
       "bytes": 4261,
       "gradients": 3,
-      "sha256": "eef1eb12ee4c1212196916171234bdd989fd563e8fc671372252147b577f349b"
+      "sha256": "eef1eb12ee4c1212196916171234bdd989fd563e8fc671372252147b577f349b",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5806,
+          "light": 5807,
+          "darkStill": 5583,
+          "lightStill": 5584
+        },
+        {
+          "variant": "inner",
+          "dark": 5668,
+          "light": 5668,
+          "darkStill": 5292,
+          "lightStill": 5293
+        },
+        {
+          "variant": "both",
+          "dark": 7122,
+          "light": 7122,
+          "darkStill": 6589,
+          "lightStill": 6590
+        }
+      ]
     },
     {
       "name": "edit",
@@ -731,7 +1973,30 @@
       ],
       "bytes": 4011,
       "gradients": 3,
-      "sha256": "ab7cb6fb719f659fa288c2d224165a525639c42d99d82fe3daadaf665031649d"
+      "sha256": "ab7cb6fb719f659fa288c2d224165a525639c42d99d82fe3daadaf665031649d",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5545,
+          "light": 5546,
+          "darkStill": 5322,
+          "lightStill": 5323
+        },
+        {
+          "variant": "inner",
+          "dark": 5407,
+          "light": 5407,
+          "darkStill": 5031,
+          "lightStill": 5032
+        },
+        {
+          "variant": "both",
+          "dark": 6852,
+          "light": 6852,
+          "darkStill": 6319,
+          "lightStill": 6320
+        }
+      ]
     },
     {
       "name": "emoji",
@@ -744,7 +2009,30 @@
       ],
       "bytes": 4398,
       "gradients": 4,
-      "sha256": "3a1852be453a44387d28cac40fef263bac56d0963a427c1fe7d93ecc3d223ce6"
+      "sha256": "3a1852be453a44387d28cac40fef263bac56d0963a427c1fe7d93ecc3d223ce6",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5937,
+          "light": 5938,
+          "darkStill": 5714,
+          "lightStill": 5715
+        },
+        {
+          "variant": "inner",
+          "dark": 5799,
+          "light": 5799,
+          "darkStill": 5423,
+          "lightStill": 5424
+        },
+        {
+          "variant": "both",
+          "dark": 7253,
+          "light": 7253,
+          "darkStill": 6720,
+          "lightStill": 6721
+        }
+      ]
     },
     {
       "name": "emoji-laugh",
@@ -758,7 +2046,30 @@
       ],
       "bytes": 4743,
       "gradients": 4,
-      "sha256": "5f8a30f17de43e919c9bd68b168221fa69d66bdeb66309f68003a4041442d064"
+      "sha256": "5f8a30f17de43e919c9bd68b168221fa69d66bdeb66309f68003a4041442d064",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6348,
+          "light": 6349,
+          "darkStill": 6125,
+          "lightStill": 6126
+        },
+        {
+          "variant": "inner",
+          "dark": 6210,
+          "light": 6210,
+          "darkStill": 5834,
+          "lightStill": 5835
+        },
+        {
+          "variant": "both",
+          "dark": 7718,
+          "light": 7718,
+          "darkStill": 7185,
+          "lightStill": 7186
+        }
+      ]
     },
     {
       "name": "eraser",
@@ -771,7 +2082,30 @@
       ],
       "bytes": 4196,
       "gradients": 3,
-      "sha256": "f7f17515939e10510b19b5bdf2d7cb73f067c711977f09c3566fc776a72b1542"
+      "sha256": "f7f17515939e10510b19b5bdf2d7cb73f067c711977f09c3566fc776a72b1542",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5752,
+          "light": 5753,
+          "darkStill": 5529,
+          "lightStill": 5530
+        },
+        {
+          "variant": "inner",
+          "dark": 5614,
+          "light": 5614,
+          "darkStill": 5238,
+          "lightStill": 5239
+        },
+        {
+          "variant": "both",
+          "dark": 7077,
+          "light": 7077,
+          "darkStill": 6544,
+          "lightStill": 6545
+        }
+      ]
     },
     {
       "name": "error-circle",
@@ -785,7 +2119,30 @@
       ],
       "bytes": 4818,
       "gradients": 4,
-      "sha256": "1b60f02ae840a8efba9846ece59085a33d3076ac0b3b8508fbd59e2bdb13ea29"
+      "sha256": "1b60f02ae840a8efba9846ece59085a33d3076ac0b3b8508fbd59e2bdb13ea29",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6437,
+          "light": 6438,
+          "darkStill": 6214,
+          "lightStill": 6215
+        },
+        {
+          "variant": "inner",
+          "dark": 6299,
+          "light": 6299,
+          "darkStill": 5923,
+          "lightStill": 5924
+        },
+        {
+          "variant": "both",
+          "dark": 7816,
+          "light": 7816,
+          "darkStill": 7283,
+          "lightStill": 7284
+        }
+      ]
     },
     {
       "name": "export",
@@ -798,7 +2155,30 @@
       ],
       "bytes": 4391,
       "gradients": 3,
-      "sha256": "45ec00971ba1cb78ba862fda894c62a8ec6a4af54f4ff18fc2540bbd5de1eeb6"
+      "sha256": "45ec00971ba1cb78ba862fda894c62a8ec6a4af54f4ff18fc2540bbd5de1eeb6",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5950,
+          "light": 5951,
+          "darkStill": 5727,
+          "lightStill": 5728
+        },
+        {
+          "variant": "inner",
+          "dark": 5812,
+          "light": 5812,
+          "darkStill": 5436,
+          "lightStill": 5437
+        },
+        {
+          "variant": "both",
+          "dark": 7275,
+          "light": 7275,
+          "darkStill": 6742,
+          "lightStill": 6743
+        }
+      ]
     },
     {
       "name": "eye",
@@ -813,7 +2193,30 @@
       ],
       "bytes": 3758,
       "gradients": 3,
-      "sha256": "4622cd255f1c6f14b2cc6711b2e2dc449f27f6d88708dcb16c1507b18c29e2df"
+      "sha256": "4622cd255f1c6f14b2cc6711b2e2dc449f27f6d88708dcb16c1507b18c29e2df",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5284,
+          "light": 5285,
+          "darkStill": 5061,
+          "lightStill": 5062
+        },
+        {
+          "variant": "inner",
+          "dark": 5146,
+          "light": 5146,
+          "darkStill": 4770,
+          "lightStill": 4771
+        },
+        {
+          "variant": "both",
+          "dark": 6582,
+          "light": 6582,
+          "darkStill": 6049,
+          "lightStill": 6050
+        }
+      ]
     },
     {
       "name": "eye-off",
@@ -827,7 +2230,30 @@
       ],
       "bytes": 4280,
       "gradients": 3,
-      "sha256": "1f35c7d2e9389c991ca8c0da7d1805289a4726cb83a67141dff316ff2064a627"
+      "sha256": "1f35c7d2e9389c991ca8c0da7d1805289a4726cb83a67141dff316ff2064a627",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5847,
+          "light": 5848,
+          "darkStill": 5624,
+          "lightStill": 5625
+        },
+        {
+          "variant": "inner",
+          "dark": 5709,
+          "light": 5709,
+          "darkStill": 5333,
+          "lightStill": 5334
+        },
+        {
+          "variant": "both",
+          "dark": 7181,
+          "light": 7181,
+          "darkStill": 6648,
+          "lightStill": 6649
+        }
+      ]
     },
     {
       "name": "fan",
@@ -840,7 +2266,30 @@
       ],
       "bytes": 4361,
       "gradients": 3,
-      "sha256": "3ae2bd20136f1d00ec2803031b61eb82c4b3f39a2988b6cccec67e4ad3bdfbb4"
+      "sha256": "3ae2bd20136f1d00ec2803031b61eb82c4b3f39a2988b6cccec67e4ad3bdfbb4",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5881,
+          "light": 5882,
+          "darkStill": 5658,
+          "lightStill": 5659
+        },
+        {
+          "variant": "inner",
+          "dark": 5743,
+          "light": 5743,
+          "darkStill": 5367,
+          "lightStill": 5368
+        },
+        {
+          "variant": "both",
+          "dark": 7179,
+          "light": 7179,
+          "darkStill": 6646,
+          "lightStill": 6647
+        }
+      ]
     },
     {
       "name": "fast-forward",
@@ -854,7 +2303,30 @@
       ],
       "bytes": 3968,
       "gradients": 3,
-      "sha256": "c18460cc10694a83b0a77b695a66fc779d6afe734e148359ad79405f5721c625"
+      "sha256": "c18460cc10694a83b0a77b695a66fc779d6afe734e148359ad79405f5721c625",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5596,
+          "light": 5597,
+          "darkStill": 5373,
+          "lightStill": 5374
+        },
+        {
+          "variant": "inner",
+          "dark": 5458,
+          "light": 5458,
+          "darkStill": 5082,
+          "lightStill": 5083
+        },
+        {
+          "variant": "both",
+          "dark": 6975,
+          "light": 6975,
+          "darkStill": 6442,
+          "lightStill": 6443
+        }
+      ]
     },
     {
       "name": "feather",
@@ -867,7 +2339,30 @@
       ],
       "bytes": 4204,
       "gradients": 3,
-      "sha256": "091e84c67152054fac3c4a8b32739a4208a9788e655329d76e00bb4b1bb67f39"
+      "sha256": "091e84c67152054fac3c4a8b32739a4208a9788e655329d76e00bb4b1bb67f39",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5774,
+          "light": 5775,
+          "darkStill": 5551,
+          "lightStill": 5552
+        },
+        {
+          "variant": "inner",
+          "dark": 5636,
+          "light": 5636,
+          "darkStill": 5260,
+          "lightStill": 5261
+        },
+        {
+          "variant": "both",
+          "dark": 7108,
+          "light": 7108,
+          "darkStill": 6575,
+          "lightStill": 6576
+        }
+      ]
     },
     {
       "name": "file",
@@ -880,7 +2375,30 @@
       ],
       "bytes": 4390,
       "gradients": 3,
-      "sha256": "1c6faa0bd4eff8077a34c65b719526c43dae546707e301bb2a57f32740bfe6ba"
+      "sha256": "1c6faa0bd4eff8077a34c65b719526c43dae546707e301bb2a57f32740bfe6ba",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5921,
+          "light": 5922,
+          "darkStill": 5698,
+          "lightStill": 5699
+        },
+        {
+          "variant": "inner",
+          "dark": 5783,
+          "light": 5783,
+          "darkStill": 5407,
+          "lightStill": 5408
+        },
+        {
+          "variant": "both",
+          "dark": 7228,
+          "light": 7228,
+          "darkStill": 6695,
+          "lightStill": 6696
+        }
+      ]
     },
     {
       "name": "filter",
@@ -893,7 +2411,30 @@
       ],
       "bytes": 3889,
       "gradients": 3,
-      "sha256": "29e7269f422ba26c181b39096c656fc7d4b845b76dc37b6b28109c15f5e476db"
+      "sha256": "29e7269f422ba26c181b39096c656fc7d4b845b76dc37b6b28109c15f5e476db",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5448,
+          "light": 5449,
+          "darkStill": 5225,
+          "lightStill": 5226
+        },
+        {
+          "variant": "inner",
+          "dark": 5310,
+          "light": 5310,
+          "darkStill": 4934,
+          "lightStill": 4935
+        },
+        {
+          "variant": "both",
+          "dark": 6773,
+          "light": 6773,
+          "darkStill": 6240,
+          "lightStill": 6241
+        }
+      ]
     },
     {
       "name": "flash",
@@ -906,7 +2447,30 @@
       ],
       "bytes": 4032,
       "gradients": 3,
-      "sha256": "4c40b37c3e566c0430534c2eac2412e3a3d161e8df4d8090040fd85a8576aea6"
+      "sha256": "4c40b37c3e566c0430534c2eac2412e3a3d161e8df4d8090040fd85a8576aea6",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5577,
+          "light": 5578,
+          "darkStill": 5354,
+          "lightStill": 5355
+        },
+        {
+          "variant": "inner",
+          "dark": 5439,
+          "light": 5439,
+          "darkStill": 5063,
+          "lightStill": 5064
+        },
+        {
+          "variant": "both",
+          "dark": 6893,
+          "light": 6893,
+          "darkStill": 6360,
+          "lightStill": 6361
+        }
+      ]
     },
     {
       "name": "flashlight",
@@ -918,7 +2482,30 @@
       ],
       "bytes": 4648,
       "gradients": 4,
-      "sha256": "fc21d016f5e199455d6a45e2b29c9c4c5eebcc3fec062f80d78b03caf4091d7f"
+      "sha256": "fc21d016f5e199455d6a45e2b29c9c4c5eebcc3fec062f80d78b03caf4091d7f",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6245,
+          "light": 6246,
+          "darkStill": 6022,
+          "lightStill": 6023
+        },
+        {
+          "variant": "inner",
+          "dark": 6107,
+          "light": 6107,
+          "darkStill": 5731,
+          "lightStill": 5732
+        },
+        {
+          "variant": "both",
+          "dark": 7606,
+          "light": 7606,
+          "darkStill": 7073,
+          "lightStill": 7074
+        }
+      ]
     },
     {
       "name": "folder",
@@ -931,7 +2518,30 @@
       ],
       "bytes": 3957,
       "gradients": 3,
-      "sha256": "95e28421c11cd1284e6bd7ce5bc2b7db2e00a1d49868b95f502b0a259018bed8"
+      "sha256": "95e28421c11cd1284e6bd7ce5bc2b7db2e00a1d49868b95f502b0a259018bed8",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5516,
+          "light": 5517,
+          "darkStill": 5293,
+          "lightStill": 5294
+        },
+        {
+          "variant": "inner",
+          "dark": 5378,
+          "light": 5378,
+          "darkStill": 5002,
+          "lightStill": 5003
+        },
+        {
+          "variant": "both",
+          "dark": 6841,
+          "light": 6841,
+          "darkStill": 6308,
+          "lightStill": 6309
+        }
+      ]
     },
     {
       "name": "food",
@@ -945,7 +2555,30 @@
       ],
       "bytes": 3934,
       "gradients": 3,
-      "sha256": "c5ba74744c27bd40659083a6ee7213faf32b7d78f7fd2b48f290917f1e8c4e14"
+      "sha256": "c5ba74744c27bd40659083a6ee7213faf32b7d78f7fd2b48f290917f1e8c4e14",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5474,
+          "light": 5475,
+          "darkStill": 5251,
+          "lightStill": 5252
+        },
+        {
+          "variant": "inner",
+          "dark": 5336,
+          "light": 5336,
+          "darkStill": 4960,
+          "lightStill": 4961
+        },
+        {
+          "variant": "both",
+          "dark": 6781,
+          "light": 6781,
+          "darkStill": 6248,
+          "lightStill": 6249
+        }
+      ]
     },
     {
       "name": "full-screen-maximize",
@@ -958,7 +2591,30 @@
       ],
       "bytes": 4537,
       "gradients": 3,
-      "sha256": "6d431e3e178c7b8e91b6bffaaf2369b7eb7cc69409872b422b21f7dae93fab08"
+      "sha256": "6d431e3e178c7b8e91b6bffaaf2369b7eb7cc69409872b422b21f7dae93fab08",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6250,
+          "light": 6251,
+          "darkStill": 6027,
+          "lightStill": 6028
+        },
+        {
+          "variant": "inner",
+          "dark": 6112,
+          "light": 6112,
+          "darkStill": 5736,
+          "lightStill": 5737
+        },
+        {
+          "variant": "both",
+          "dark": 7701,
+          "light": 7701,
+          "darkStill": 7168,
+          "lightStill": 7169
+        }
+      ]
     },
     {
       "name": "full-screen-minimize",
@@ -971,7 +2627,30 @@
       ],
       "bytes": 4567,
       "gradients": 3,
-      "sha256": "b0cf835f792cd428ea694a8a8a698dc8778efb6b2e42195e97da549067f87dd2"
+      "sha256": "b0cf835f792cd428ea694a8a8a698dc8778efb6b2e42195e97da549067f87dd2",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6280,
+          "light": 6281,
+          "darkStill": 6057,
+          "lightStill": 6058
+        },
+        {
+          "variant": "inner",
+          "dark": 6142,
+          "light": 6142,
+          "darkStill": 5766,
+          "lightStill": 5767
+        },
+        {
+          "variant": "both",
+          "dark": 7731,
+          "light": 7731,
+          "darkStill": 7198,
+          "lightStill": 7199
+        }
+      ]
     },
     {
       "name": "gas",
@@ -985,7 +2664,30 @@
       ],
       "bytes": 4775,
       "gradients": 3,
-      "sha256": "ee6f6d911aa167a554a9aa9f218cf7f9da4a3a737031bd292f17a17b1a9a28a1"
+      "sha256": "ee6f6d911aa167a554a9aa9f218cf7f9da4a3a737031bd292f17a17b1a9a28a1",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6295,
+          "light": 6296,
+          "darkStill": 6072,
+          "lightStill": 6073
+        },
+        {
+          "variant": "inner",
+          "dark": 6157,
+          "light": 6157,
+          "darkStill": 5781,
+          "lightStill": 5782
+        },
+        {
+          "variant": "both",
+          "dark": 7593,
+          "light": 7593,
+          "darkStill": 7060,
+          "lightStill": 7061
+        }
+      ]
     },
     {
       "name": "ghost",
@@ -998,7 +2700,30 @@
       ],
       "bytes": 4307,
       "gradients": 3,
-      "sha256": "bd692ce78a63e8ed1a671b93f4c346bf3ac76badc7ff195a34f51654c0cdb0e9"
+      "sha256": "bd692ce78a63e8ed1a671b93f4c346bf3ac76badc7ff195a34f51654c0cdb0e9",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5849,
+          "light": 5850,
+          "darkStill": 5626,
+          "lightStill": 5627
+        },
+        {
+          "variant": "inner",
+          "dark": 5711,
+          "light": 5711,
+          "darkStill": 5335,
+          "lightStill": 5336
+        },
+        {
+          "variant": "both",
+          "dark": 7165,
+          "light": 7165,
+          "darkStill": 6632,
+          "lightStill": 6633
+        }
+      ]
     },
     {
       "name": "gift",
@@ -1011,7 +2736,30 @@
       ],
       "bytes": 4837,
       "gradients": 4,
-      "sha256": "ee2f9ab27d94cc94ac732a3800fcde0c91568705ac8fe72a882b6051b78f3b16"
+      "sha256": "ee2f9ab27d94cc94ac732a3800fcde0c91568705ac8fe72a882b6051b78f3b16",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6368,
+          "light": 6369,
+          "darkStill": 6145,
+          "lightStill": 6146
+        },
+        {
+          "variant": "inner",
+          "dark": 6230,
+          "light": 6230,
+          "darkStill": 5854,
+          "lightStill": 5855
+        },
+        {
+          "variant": "both",
+          "dark": 7675,
+          "light": 7675,
+          "darkStill": 7142,
+          "lightStill": 7143
+        }
+      ]
     },
     {
       "name": "glasses",
@@ -1024,7 +2772,30 @@
       ],
       "bytes": 4258,
       "gradients": 3,
-      "sha256": "add1f9ffd1f395ace2ef2e70b85ec9c79444353e3679611aaae078d16627256d"
+      "sha256": "add1f9ffd1f395ace2ef2e70b85ec9c79444353e3679611aaae078d16627256d",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5825,
+          "light": 5826,
+          "darkStill": 5602,
+          "lightStill": 5603
+        },
+        {
+          "variant": "inner",
+          "dark": 5687,
+          "light": 5687,
+          "darkStill": 5311,
+          "lightStill": 5312
+        },
+        {
+          "variant": "both",
+          "dark": 7159,
+          "light": 7159,
+          "darkStill": 6626,
+          "lightStill": 6627
+        }
+      ]
     },
     {
       "name": "globe",
@@ -1038,7 +2809,30 @@
       ],
       "bytes": 4179,
       "gradients": 3,
-      "sha256": "c31607e827daed9803e8c0fee187adb2df3726b5b89fe94e3eea66d8e24e9fee"
+      "sha256": "c31607e827daed9803e8c0fee187adb2df3726b5b89fe94e3eea66d8e24e9fee",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5727,
+          "light": 5728,
+          "darkStill": 5504,
+          "lightStill": 5505
+        },
+        {
+          "variant": "inner",
+          "dark": 5589,
+          "light": 5589,
+          "darkStill": 5213,
+          "lightStill": 5214
+        },
+        {
+          "variant": "both",
+          "dark": 7043,
+          "light": 7043,
+          "darkStill": 6510,
+          "lightStill": 6511
+        }
+      ]
     },
     {
       "name": "grid",
@@ -1052,7 +2846,30 @@
       ],
       "bytes": 4804,
       "gradients": 4,
-      "sha256": "4862eded69234f31afae5fd87adb1ddcc032338b2381fe2627b5f6d1135dd428"
+      "sha256": "4862eded69234f31afae5fd87adb1ddcc032338b2381fe2627b5f6d1135dd428",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6335,
+          "light": 6336,
+          "darkStill": 6112,
+          "lightStill": 6113
+        },
+        {
+          "variant": "inner",
+          "dark": 6197,
+          "light": 6197,
+          "darkStill": 5821,
+          "lightStill": 5822
+        },
+        {
+          "variant": "both",
+          "dark": 7642,
+          "light": 7642,
+          "darkStill": 7109,
+          "lightStill": 7110
+        }
+      ]
     },
     {
       "name": "hamburger",
@@ -1064,7 +2881,30 @@
       ],
       "bytes": 4282,
       "gradients": 3,
-      "sha256": "650324f92d40c70488ace6ca0c8b6916cba6088a2cd026d5f1e69e9685a7c535"
+      "sha256": "650324f92d40c70488ace6ca0c8b6916cba6088a2cd026d5f1e69e9685a7c535",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5874,
+          "light": 5875,
+          "darkStill": 5651,
+          "lightStill": 5652
+        },
+        {
+          "variant": "inner",
+          "dark": 5736,
+          "light": 5736,
+          "darkStill": 5360,
+          "lightStill": 5361
+        },
+        {
+          "variant": "both",
+          "dark": 7226,
+          "light": 7226,
+          "darkStill": 6693,
+          "lightStill": 6694
+        }
+      ]
     },
     {
       "name": "handshake",
@@ -1077,7 +2917,30 @@
       ],
       "bytes": 4602,
       "gradients": 3,
-      "sha256": "4be3f65266e0f71192e62ca05b2b5566539bdd806a82901ea84865b06ade2839"
+      "sha256": "4be3f65266e0f71192e62ca05b2b5566539bdd806a82901ea84865b06ade2839",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6188,
+          "light": 6189,
+          "darkStill": 5965,
+          "lightStill": 5966
+        },
+        {
+          "variant": "inner",
+          "dark": 6050,
+          "light": 6050,
+          "darkStill": 5674,
+          "lightStill": 5675
+        },
+        {
+          "variant": "both",
+          "dark": 7540,
+          "light": 7540,
+          "darkStill": 7007,
+          "lightStill": 7008
+        }
+      ]
     },
     {
       "name": "headphones",
@@ -1090,7 +2953,30 @@
       ],
       "bytes": 4755,
       "gradients": 3,
-      "sha256": "cd43cc06717b50bae72e82e25c86c550d21386f87cf1c8c937ef5a034dd22555"
+      "sha256": "cd43cc06717b50bae72e82e25c86c550d21386f87cf1c8c937ef5a034dd22555",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6355,
+          "light": 6356,
+          "darkStill": 6132,
+          "lightStill": 6133
+        },
+        {
+          "variant": "inner",
+          "dark": 6217,
+          "light": 6217,
+          "darkStill": 5841,
+          "lightStill": 5842
+        },
+        {
+          "variant": "both",
+          "dark": 7716,
+          "light": 7716,
+          "darkStill": 7183,
+          "lightStill": 7184
+        }
+      ]
     },
     {
       "name": "headset",
@@ -1103,7 +2989,30 @@
       ],
       "bytes": 4727,
       "gradients": 3,
-      "sha256": "f4199b775dd05081182f5dc2239a88745c7a12d7b130796992bf46c323b53b26"
+      "sha256": "f4199b775dd05081182f5dc2239a88745c7a12d7b130796992bf46c323b53b26",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6294,
+          "light": 6295,
+          "darkStill": 6071,
+          "lightStill": 6072
+        },
+        {
+          "variant": "inner",
+          "dark": 6156,
+          "light": 6156,
+          "darkStill": 5780,
+          "lightStill": 5781
+        },
+        {
+          "variant": "both",
+          "dark": 7628,
+          "light": 7628,
+          "darkStill": 7095,
+          "lightStill": 7096
+        }
+      ]
     },
     {
       "name": "heart",
@@ -1116,7 +3025,30 @@
       ],
       "bytes": 3970,
       "gradients": 3,
-      "sha256": "0e867c16861e63e092589b656abad81772ff74662b5c248dfd9e7d33aedc3ab6"
+      "sha256": "0e867c16861e63e092589b656abad81772ff74662b5c248dfd9e7d33aedc3ab6",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5518,
+          "light": 5519,
+          "darkStill": 5295,
+          "lightStill": 5296
+        },
+        {
+          "variant": "inner",
+          "dark": 5380,
+          "light": 5380,
+          "darkStill": 5004,
+          "lightStill": 5005
+        },
+        {
+          "variant": "both",
+          "dark": 6834,
+          "light": 6834,
+          "darkStill": 6301,
+          "lightStill": 6302
+        }
+      ]
     },
     {
       "name": "help-circle",
@@ -1129,7 +3061,30 @@
       ],
       "bytes": 4867,
       "gradients": 4,
-      "sha256": "20d4c81783c64e4516555da6f8f3402c67cf2a0718621eabd9b212f64f94571d"
+      "sha256": "20d4c81783c64e4516555da6f8f3402c67cf2a0718621eabd9b212f64f94571d",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6472,
+          "light": 6473,
+          "darkStill": 6249,
+          "lightStill": 6250
+        },
+        {
+          "variant": "inner",
+          "dark": 6334,
+          "light": 6334,
+          "darkStill": 5958,
+          "lightStill": 5959
+        },
+        {
+          "variant": "both",
+          "dark": 7842,
+          "light": 7842,
+          "darkStill": 7309,
+          "lightStill": 7310
+        }
+      ]
     },
     {
       "name": "home",
@@ -1142,7 +3097,30 @@
       ],
       "bytes": 4289,
       "gradients": 3,
-      "sha256": "e97174349795cba4885858dba782256e897e73c1643aaa2d5b150b0c491de4cf"
+      "sha256": "e97174349795cba4885858dba782256e897e73c1643aaa2d5b150b0c491de4cf",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5823,
+          "light": 5824,
+          "darkStill": 5600,
+          "lightStill": 5601
+        },
+        {
+          "variant": "inner",
+          "dark": 5685,
+          "light": 5685,
+          "darkStill": 5309,
+          "lightStill": 5310
+        },
+        {
+          "variant": "both",
+          "dark": 7130,
+          "light": 7130,
+          "darkStill": 6597,
+          "lightStill": 6598
+        }
+      ]
     },
     {
       "name": "ice-cream",
@@ -1155,7 +3133,30 @@
       ],
       "bytes": 4088,
       "gradients": 3,
-      "sha256": "6eb6168154a9124402d9aac610b3fc1a3dc47a0120b56ddb60325a511261dc24"
+      "sha256": "6eb6168154a9124402d9aac610b3fc1a3dc47a0120b56ddb60325a511261dc24",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5680,
+          "light": 5681,
+          "darkStill": 5457,
+          "lightStill": 5458
+        },
+        {
+          "variant": "inner",
+          "dark": 5542,
+          "light": 5542,
+          "darkStill": 5166,
+          "lightStill": 5167
+        },
+        {
+          "variant": "both",
+          "dark": 7032,
+          "light": 7032,
+          "darkStill": 6499,
+          "lightStill": 6500
+        }
+      ]
     },
     {
       "name": "image",
@@ -1168,7 +3169,30 @@
       ],
       "bytes": 4243,
       "gradients": 3,
-      "sha256": "fc319c1bae444c0d59a17c3881831b1c2fe65c28c512ac561a4a8a8604738364"
+      "sha256": "fc319c1bae444c0d59a17c3881831b1c2fe65c28c512ac561a4a8a8604738364",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5788,
+          "light": 5789,
+          "darkStill": 5565,
+          "lightStill": 5566
+        },
+        {
+          "variant": "inner",
+          "dark": 5650,
+          "light": 5650,
+          "darkStill": 5274,
+          "lightStill": 5275
+        },
+        {
+          "variant": "both",
+          "dark": 7104,
+          "light": 7104,
+          "darkStill": 6571,
+          "lightStill": 6572
+        }
+      ]
     },
     {
       "name": "inbox",
@@ -1181,7 +3205,30 @@
       ],
       "bytes": 3992,
       "gradients": 3,
-      "sha256": "b74ec044d1216ef78178ef334cfbe41044ab91fbfde77e70edb4180447da3ae3"
+      "sha256": "b74ec044d1216ef78178ef334cfbe41044ab91fbfde77e70edb4180447da3ae3",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5543,
+          "light": 5544,
+          "darkStill": 5320,
+          "lightStill": 5321
+        },
+        {
+          "variant": "inner",
+          "dark": 5405,
+          "light": 5405,
+          "darkStill": 5029,
+          "lightStill": 5030
+        },
+        {
+          "variant": "both",
+          "dark": 6859,
+          "light": 6859,
+          "darkStill": 6326,
+          "lightStill": 6327
+        }
+      ]
     },
     {
       "name": "info-circle",
@@ -1194,7 +3241,30 @@
       ],
       "bytes": 4719,
       "gradients": 4,
-      "sha256": "61c9865370cc32fd205f3b941bc2f0fad3bcde6c2096203b8edc4716214290d7"
+      "sha256": "61c9865370cc32fd205f3b941bc2f0fad3bcde6c2096203b8edc4716214290d7",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6324,
+          "light": 6325,
+          "darkStill": 6101,
+          "lightStill": 6102
+        },
+        {
+          "variant": "inner",
+          "dark": 6186,
+          "light": 6186,
+          "darkStill": 5810,
+          "lightStill": 5811
+        },
+        {
+          "variant": "both",
+          "dark": 7694,
+          "light": 7694,
+          "darkStill": 7161,
+          "lightStill": 7162
+        }
+      ]
     },
     {
       "name": "key",
@@ -1206,7 +3276,30 @@
       ],
       "bytes": 4399,
       "gradients": 4,
-      "sha256": "0a8d4d9043ba4c508a89910f02ef0c876c54fcd10999a44eda8e96358c29e9db"
+      "sha256": "0a8d4d9043ba4c508a89910f02ef0c876c54fcd10999a44eda8e96358c29e9db",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5922,
+          "light": 5923,
+          "darkStill": 5699,
+          "lightStill": 5700
+        },
+        {
+          "variant": "inner",
+          "dark": 5784,
+          "light": 5784,
+          "darkStill": 5408,
+          "lightStill": 5409
+        },
+        {
+          "variant": "both",
+          "dark": 7220,
+          "light": 7220,
+          "darkStill": 6687,
+          "lightStill": 6688
+        }
+      ]
     },
     {
       "name": "laptop",
@@ -1219,7 +3312,30 @@
       ],
       "bytes": 4257,
       "gradients": 3,
-      "sha256": "20d0fdc249a736bca8547b138668785be9a8fd61ff2b5a34d6e631809c7de756"
+      "sha256": "20d0fdc249a736bca8547b138668785be9a8fd61ff2b5a34d6e631809c7de756",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5813,
+          "light": 5814,
+          "darkStill": 5590,
+          "lightStill": 5591
+        },
+        {
+          "variant": "inner",
+          "dark": 5675,
+          "light": 5675,
+          "darkStill": 5299,
+          "lightStill": 5300
+        },
+        {
+          "variant": "both",
+          "dark": 7138,
+          "light": 7138,
+          "darkStill": 6605,
+          "lightStill": 6606
+        }
+      ]
     },
     {
       "name": "lasso",
@@ -1232,7 +3348,30 @@
       ],
       "bytes": 4162,
       "gradients": 3,
-      "sha256": "f1acf3d87840074afbc62d0e26033f5a4b542c0be493aff65f664efc457fb8f9"
+      "sha256": "f1acf3d87840074afbc62d0e26033f5a4b542c0be493aff65f664efc457fb8f9",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5710,
+          "light": 5711,
+          "darkStill": 5487,
+          "lightStill": 5488
+        },
+        {
+          "variant": "inner",
+          "dark": 5572,
+          "light": 5572,
+          "darkStill": 5196,
+          "lightStill": 5197
+        },
+        {
+          "variant": "both",
+          "dark": 7026,
+          "light": 7026,
+          "darkStill": 6493,
+          "lightStill": 6494
+        }
+      ]
     },
     {
       "name": "leaf",
@@ -1245,7 +3384,30 @@
       ],
       "bytes": 4278,
       "gradients": 3,
-      "sha256": "9b7cd4dcd03f95e06b75954f511660d441dabf1c180cb0d51e3c70a1de0f1cfc"
+      "sha256": "9b7cd4dcd03f95e06b75954f511660d441dabf1c180cb0d51e3c70a1de0f1cfc",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5812,
+          "light": 5813,
+          "darkStill": 5589,
+          "lightStill": 5590
+        },
+        {
+          "variant": "inner",
+          "dark": 5674,
+          "light": 5674,
+          "darkStill": 5298,
+          "lightStill": 5299
+        },
+        {
+          "variant": "both",
+          "dark": 7119,
+          "light": 7119,
+          "darkStill": 6586,
+          "lightStill": 6587
+        }
+      ]
     },
     {
       "name": "lightbulb",
@@ -1258,7 +3420,30 @@
       ],
       "bytes": 4577,
       "gradients": 3,
-      "sha256": "bf0db664c1ed131c68bae8959c4ad67670cca4b4c8d01b1c34f7b9e6a768b88e"
+      "sha256": "bf0db664c1ed131c68bae8959c4ad67670cca4b4c8d01b1c34f7b9e6a768b88e",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6166,
+          "light": 6167,
+          "darkStill": 5943,
+          "lightStill": 5944
+        },
+        {
+          "variant": "inner",
+          "dark": 6028,
+          "light": 6028,
+          "darkStill": 5652,
+          "lightStill": 5653
+        },
+        {
+          "variant": "both",
+          "dark": 7518,
+          "light": 7518,
+          "darkStill": 6985,
+          "lightStill": 6986
+        }
+      ]
     },
     {
       "name": "link",
@@ -1270,7 +3455,30 @@
       ],
       "bytes": 4244,
       "gradients": 3,
-      "sha256": "3b53fd2f12bda9655f431cc35127ae3dbb33d2a1419902a1fffbe281826cae19"
+      "sha256": "3b53fd2f12bda9655f431cc35127ae3dbb33d2a1419902a1fffbe281826cae19",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5781,
+          "light": 5782,
+          "darkStill": 5558,
+          "lightStill": 5559
+        },
+        {
+          "variant": "inner",
+          "dark": 5643,
+          "light": 5643,
+          "darkStill": 5267,
+          "lightStill": 5268
+        },
+        {
+          "variant": "both",
+          "dark": 7088,
+          "light": 7088,
+          "darkStill": 6555,
+          "lightStill": 6556
+        }
+      ]
     },
     {
       "name": "list",
@@ -1283,7 +3491,30 @@
       ],
       "bytes": 4876,
       "gradients": 3,
-      "sha256": "d534b4b66f609c163024715f89323997b6a49617273ea87c10d3c9fb8fc3f611"
+      "sha256": "d534b4b66f609c163024715f89323997b6a49617273ea87c10d3c9fb8fc3f611",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6401,
+          "light": 6402,
+          "darkStill": 6178,
+          "lightStill": 6179
+        },
+        {
+          "variant": "inner",
+          "dark": 6263,
+          "light": 6263,
+          "darkStill": 5887,
+          "lightStill": 5888
+        },
+        {
+          "variant": "both",
+          "dark": 7708,
+          "light": 7708,
+          "darkStill": 7175,
+          "lightStill": 7176
+        }
+      ]
     },
     {
       "name": "lock",
@@ -1296,7 +3527,30 @@
       ],
       "bytes": 4420,
       "gradients": 3,
-      "sha256": "499f9be61ae14c68e3be9961607d2e62b9f9dcedd0443eb12aed0ed0d0020a77"
+      "sha256": "499f9be61ae14c68e3be9961607d2e62b9f9dcedd0443eb12aed0ed0d0020a77",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5951,
+          "light": 5952,
+          "darkStill": 5728,
+          "lightStill": 5729
+        },
+        {
+          "variant": "inner",
+          "dark": 5813,
+          "light": 5813,
+          "darkStill": 5437,
+          "lightStill": 5438
+        },
+        {
+          "variant": "both",
+          "dark": 7258,
+          "light": 7258,
+          "darkStill": 6725,
+          "lightStill": 6726
+        }
+      ]
     },
     {
       "name": "magnet",
@@ -1308,7 +3562,30 @@
       ],
       "bytes": 4279,
       "gradients": 3,
-      "sha256": "f002b8bf706d74ea685e9264e047355c255b4417e45de4cb3350ebdddfaa8217"
+      "sha256": "f002b8bf706d74ea685e9264e047355c255b4417e45de4cb3350ebdddfaa8217",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5835,
+          "light": 5836,
+          "darkStill": 5612,
+          "lightStill": 5613
+        },
+        {
+          "variant": "inner",
+          "dark": 5697,
+          "light": 5697,
+          "darkStill": 5321,
+          "lightStill": 5322
+        },
+        {
+          "variant": "both",
+          "dark": 7160,
+          "light": 7160,
+          "darkStill": 6627,
+          "lightStill": 6628
+        }
+      ]
     },
     {
       "name": "mail",
@@ -1320,7 +3597,30 @@
       ],
       "bytes": 4110,
       "gradients": 3,
-      "sha256": "dba7edbb93834123c00f104055d5e4daa7f27ee5734476577fae1a975da504d8"
+      "sha256": "dba7edbb93834123c00f104055d5e4daa7f27ee5734476577fae1a975da504d8",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5647,
+          "light": 5648,
+          "darkStill": 5424,
+          "lightStill": 5425
+        },
+        {
+          "variant": "inner",
+          "dark": 5509,
+          "light": 5509,
+          "darkStill": 5133,
+          "lightStill": 5134
+        },
+        {
+          "variant": "both",
+          "dark": 6954,
+          "light": 6954,
+          "darkStill": 6421,
+          "lightStill": 6422
+        }
+      ]
     },
     {
       "name": "map",
@@ -1333,7 +3633,30 @@
       ],
       "bytes": 3992,
       "gradients": 3,
-      "sha256": "29dc65956302edec7780320ea6558e8be3dac02f8c51e48c0b6fd707a76f8667"
+      "sha256": "29dc65956302edec7780320ea6558e8be3dac02f8c51e48c0b6fd707a76f8667",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5518,
+          "light": 5519,
+          "darkStill": 5295,
+          "lightStill": 5296
+        },
+        {
+          "variant": "inner",
+          "dark": 5380,
+          "light": 5380,
+          "darkStill": 5004,
+          "lightStill": 5005
+        },
+        {
+          "variant": "both",
+          "dark": 6816,
+          "light": 6816,
+          "darkStill": 6283,
+          "lightStill": 6284
+        }
+      ]
     },
     {
       "name": "megaphone",
@@ -1346,7 +3669,30 @@
       ],
       "bytes": 4296,
       "gradients": 3,
-      "sha256": "dddd6dee801952833126ad6fc398df9e3f28e79e13b176af70d1b9bd31ad22ec"
+      "sha256": "dddd6dee801952833126ad6fc398df9e3f28e79e13b176af70d1b9bd31ad22ec",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5885,
+          "light": 5886,
+          "darkStill": 5662,
+          "lightStill": 5663
+        },
+        {
+          "variant": "inner",
+          "dark": 5747,
+          "light": 5747,
+          "darkStill": 5371,
+          "lightStill": 5372
+        },
+        {
+          "variant": "both",
+          "dark": 7237,
+          "light": 7237,
+          "darkStill": 6704,
+          "lightStill": 6705
+        }
+      ]
     },
     {
       "name": "message",
@@ -1359,7 +3705,30 @@
       ],
       "bytes": 4225,
       "gradients": 3,
-      "sha256": "ba26a621c31e17089fc8d267a1e322eec73c8f5c14009e67b6de4451c18d61f7"
+      "sha256": "ba26a621c31e17089fc8d267a1e322eec73c8f5c14009e67b6de4451c18d61f7",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5795,
+          "light": 5796,
+          "darkStill": 5572,
+          "lightStill": 5573
+        },
+        {
+          "variant": "inner",
+          "dark": 5657,
+          "light": 5657,
+          "darkStill": 5281,
+          "lightStill": 5282
+        },
+        {
+          "variant": "both",
+          "dark": 7129,
+          "light": 7129,
+          "darkStill": 6596,
+          "lightStill": 6597
+        }
+      ]
     },
     {
       "name": "money",
@@ -1372,7 +3741,30 @@
       ],
       "bytes": 4303,
       "gradients": 3,
-      "sha256": "6e0fb081a21a527bd8cbad15acbb5122b876a95afed8e40d227a69739e8480be"
+      "sha256": "6e0fb081a21a527bd8cbad15acbb5122b876a95afed8e40d227a69739e8480be",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5842,
+          "light": 5843,
+          "darkStill": 5619,
+          "lightStill": 5620
+        },
+        {
+          "variant": "inner",
+          "dark": 5704,
+          "light": 5704,
+          "darkStill": 5328,
+          "lightStill": 5329
+        },
+        {
+          "variant": "both",
+          "dark": 7158,
+          "light": 7158,
+          "darkStill": 6625,
+          "lightStill": 6626
+        }
+      ]
     },
     {
       "name": "more",
@@ -1385,7 +3777,30 @@
       ],
       "bytes": 3718,
       "gradients": 3,
-      "sha256": "dd67271eee3f29a7e759bceb69f7fc01096acab2cf854f1ec15b9508a14a5bb3"
+      "sha256": "dd67271eee3f29a7e759bceb69f7fc01096acab2cf854f1ec15b9508a14a5bb3",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5252,
+          "light": 5253,
+          "darkStill": 5029,
+          "lightStill": 5030
+        },
+        {
+          "variant": "inner",
+          "dark": 5114,
+          "light": 5114,
+          "darkStill": 4738,
+          "lightStill": 4739
+        },
+        {
+          "variant": "both",
+          "dark": 6559,
+          "light": 6559,
+          "darkStill": 6026,
+          "lightStill": 6027
+        }
+      ]
     },
     {
       "name": "more-circle",
@@ -1399,7 +3814,30 @@
       ],
       "bytes": 4334,
       "gradients": 4,
-      "sha256": "01315af85648125821c6bb93dd43ff37348d5ea41b2c5eed467d2da3fa63921e"
+      "sha256": "01315af85648125821c6bb93dd43ff37348d5ea41b2c5eed467d2da3fa63921e",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5939,
+          "light": 5940,
+          "darkStill": 5716,
+          "lightStill": 5717
+        },
+        {
+          "variant": "inner",
+          "dark": 5801,
+          "light": 5801,
+          "darkStill": 5425,
+          "lightStill": 5426
+        },
+        {
+          "variant": "both",
+          "dark": 7309,
+          "light": 7309,
+          "darkStill": 6776,
+          "lightStill": 6777
+        }
+      ]
     },
     {
       "name": "music-note-2",
@@ -1412,7 +3850,30 @@
       ],
       "bytes": 4300,
       "gradients": 3,
-      "sha256": "c89659f35d4f19f71535f5d291f9d02cfcb19fabf9c4b8d20f699d9b412a42fd"
+      "sha256": "c89659f35d4f19f71535f5d291f9d02cfcb19fabf9c4b8d20f699d9b412a42fd",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5925,
+          "light": 5926,
+          "darkStill": 5702,
+          "lightStill": 5703
+        },
+        {
+          "variant": "inner",
+          "dark": 5787,
+          "light": 5787,
+          "darkStill": 5411,
+          "lightStill": 5412
+        },
+        {
+          "variant": "both",
+          "dark": 7304,
+          "light": 7304,
+          "darkStill": 6771,
+          "lightStill": 6772
+        }
+      ]
     },
     {
       "name": "open",
@@ -1426,7 +3887,30 @@
       ],
       "bytes": 4300,
       "gradients": 3,
-      "sha256": "2615429b34411740d95a9b8c4b1523c5382463e9fc948334b3f09a3515b9dec0"
+      "sha256": "2615429b34411740d95a9b8c4b1523c5382463e9fc948334b3f09a3515b9dec0",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5837,
+          "light": 5838,
+          "darkStill": 5614,
+          "lightStill": 5615
+        },
+        {
+          "variant": "inner",
+          "dark": 5699,
+          "light": 5699,
+          "darkStill": 5323,
+          "lightStill": 5324
+        },
+        {
+          "variant": "both",
+          "dark": 7144,
+          "light": 7144,
+          "darkStill": 6611,
+          "lightStill": 6612
+        }
+      ]
     },
     {
       "name": "options",
@@ -1438,7 +3922,30 @@
       ],
       "bytes": 4095,
       "gradients": 3,
-      "sha256": "d7da157391be65750fac679fe0c514f7cc063f6ceeb07d30ea86a10f8249d41e"
+      "sha256": "d7da157391be65750fac679fe0c514f7cc063f6ceeb07d30ea86a10f8249d41e",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5662,
+          "light": 5663,
+          "darkStill": 5439,
+          "lightStill": 5440
+        },
+        {
+          "variant": "inner",
+          "dark": 5524,
+          "light": 5524,
+          "darkStill": 5148,
+          "lightStill": 5149
+        },
+        {
+          "variant": "both",
+          "dark": 6996,
+          "light": 6996,
+          "darkStill": 6463,
+          "lightStill": 6464
+        }
+      ]
     },
     {
       "name": "palette",
@@ -1451,7 +3958,30 @@
       ],
       "bytes": 4449,
       "gradients": 3,
-      "sha256": "4fe1e3d3a2c1f0f077920db026d0ed1385441d61b2a17e18bbed93346303858c"
+      "sha256": "4fe1e3d3a2c1f0f077920db026d0ed1385441d61b2a17e18bbed93346303858c",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6007,
+          "light": 6008,
+          "darkStill": 5784,
+          "lightStill": 5785
+        },
+        {
+          "variant": "inner",
+          "dark": 5869,
+          "light": 5869,
+          "darkStill": 5493,
+          "lightStill": 5494
+        },
+        {
+          "variant": "both",
+          "dark": 7341,
+          "light": 7341,
+          "darkStill": 6808,
+          "lightStill": 6809
+        }
+      ]
     },
     {
       "name": "paperclip",
@@ -1464,7 +3994,30 @@
       ],
       "bytes": 4304,
       "gradients": 3,
-      "sha256": "858c180b0e7d84d51b10e87274923cc4bd8308633291893eb934beebb2dbacf7"
+      "sha256": "858c180b0e7d84d51b10e87274923cc4bd8308633291893eb934beebb2dbacf7",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5899,
+          "light": 5900,
+          "darkStill": 5676,
+          "lightStill": 5677
+        },
+        {
+          "variant": "inner",
+          "dark": 5761,
+          "light": 5761,
+          "darkStill": 5385,
+          "lightStill": 5386
+        },
+        {
+          "variant": "both",
+          "dark": 7251,
+          "light": 7251,
+          "darkStill": 6718,
+          "lightStill": 6719
+        }
+      ]
     },
     {
       "name": "parachute",
@@ -1477,7 +4030,30 @@
       ],
       "bytes": 4502,
       "gradients": 3,
-      "sha256": "5dd96bfd8a5d22795ee5d9be68023afd084c5eb0eaea578e8037da9222939ac1"
+      "sha256": "5dd96bfd8a5d22795ee5d9be68023afd084c5eb0eaea578e8037da9222939ac1",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6091,
+          "light": 6092,
+          "darkStill": 5868,
+          "lightStill": 5869
+        },
+        {
+          "variant": "inner",
+          "dark": 5953,
+          "light": 5953,
+          "darkStill": 5577,
+          "lightStill": 5578
+        },
+        {
+          "variant": "both",
+          "dark": 7443,
+          "light": 7443,
+          "darkStill": 6910,
+          "lightStill": 6911
+        }
+      ]
     },
     {
       "name": "pause",
@@ -1489,7 +4065,30 @@
       ],
       "bytes": 4160,
       "gradients": 3,
-      "sha256": "ecc7c27841bb628177dbe36c19ba8c263bf7df397db0f63176b1fda19ed8cabe"
+      "sha256": "ecc7c27841bb628177dbe36c19ba8c263bf7df397db0f63176b1fda19ed8cabe",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5708,
+          "light": 5709,
+          "darkStill": 5485,
+          "lightStill": 5486
+        },
+        {
+          "variant": "inner",
+          "dark": 5570,
+          "light": 5570,
+          "darkStill": 5194,
+          "lightStill": 5195
+        },
+        {
+          "variant": "both",
+          "dark": 7024,
+          "light": 7024,
+          "darkStill": 6491,
+          "lightStill": 6492
+        }
+      ]
     },
     {
       "name": "people",
@@ -1502,7 +4101,30 @@
       ],
       "bytes": 3934,
       "gradients": 3,
-      "sha256": "49c0d87a85e4e77c615659181bb7681155c9e466e130abc999268f2570435e6e"
+      "sha256": "49c0d87a85e4e77c615659181bb7681155c9e466e130abc999268f2570435e6e",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5490,
+          "light": 5491,
+          "darkStill": 5267,
+          "lightStill": 5268
+        },
+        {
+          "variant": "inner",
+          "dark": 5352,
+          "light": 5352,
+          "darkStill": 4976,
+          "lightStill": 4977
+        },
+        {
+          "variant": "both",
+          "dark": 6815,
+          "light": 6815,
+          "darkStill": 6282,
+          "lightStill": 6283
+        }
+      ]
     },
     {
       "name": "person",
@@ -1516,7 +4138,30 @@
       ],
       "bytes": 3897,
       "gradients": 3,
-      "sha256": "38c069107adf90d0ca83bd2a1881563dff86b56cfdf9d3a91afec5cd813c6af5"
+      "sha256": "38c069107adf90d0ca83bd2a1881563dff86b56cfdf9d3a91afec5cd813c6af5",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5456,
+          "light": 5457,
+          "darkStill": 5233,
+          "lightStill": 5234
+        },
+        {
+          "variant": "inner",
+          "dark": 5318,
+          "light": 5318,
+          "darkStill": 4942,
+          "lightStill": 4943
+        },
+        {
+          "variant": "both",
+          "dark": 6781,
+          "light": 6781,
+          "darkStill": 6248,
+          "lightStill": 6249
+        }
+      ]
     },
     {
       "name": "phone",
@@ -1529,7 +4174,30 @@
       ],
       "bytes": 4202,
       "gradients": 3,
-      "sha256": "f8c17b8e579d3717cf2c7975bb7ba65b9c87cb0cfcfb7ad32a86b887bb0e439e"
+      "sha256": "f8c17b8e579d3717cf2c7975bb7ba65b9c87cb0cfcfb7ad32a86b887bb0e439e",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5750,
+          "light": 5751,
+          "darkStill": 5527,
+          "lightStill": 5528
+        },
+        {
+          "variant": "inner",
+          "dark": 5612,
+          "light": 5612,
+          "darkStill": 5236,
+          "lightStill": 5237
+        },
+        {
+          "variant": "both",
+          "dark": 7066,
+          "light": 7066,
+          "darkStill": 6533,
+          "lightStill": 6534
+        }
+      ]
     },
     {
       "name": "pin",
@@ -1541,7 +4209,30 @@
       ],
       "bytes": 4003,
       "gradients": 3,
-      "sha256": "18f524ae8ff47ad53df82dc231c3dcb898fd4f7f8ec2f4bbca91a25ce31aa466"
+      "sha256": "18f524ae8ff47ad53df82dc231c3dcb898fd4f7f8ec2f4bbca91a25ce31aa466",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5529,
+          "light": 5530,
+          "darkStill": 5306,
+          "lightStill": 5307
+        },
+        {
+          "variant": "inner",
+          "dark": 5391,
+          "light": 5391,
+          "darkStill": 5015,
+          "lightStill": 5016
+        },
+        {
+          "variant": "both",
+          "dark": 6827,
+          "light": 6827,
+          "darkStill": 6294,
+          "lightStill": 6295
+        }
+      ]
     },
     {
       "name": "pin-globe",
@@ -1554,7 +4245,30 @@
       ],
       "bytes": 4421,
       "gradients": 3,
-      "sha256": "1c7f42c8a039afb17305252aeb81f555d3b145c139f098663f0bbd10a7c87ba0"
+      "sha256": "1c7f42c8a039afb17305252aeb81f555d3b145c139f098663f0bbd10a7c87ba0",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6010,
+          "light": 6011,
+          "darkStill": 5787,
+          "lightStill": 5788
+        },
+        {
+          "variant": "inner",
+          "dark": 5872,
+          "light": 5872,
+          "darkStill": 5496,
+          "lightStill": 5497
+        },
+        {
+          "variant": "both",
+          "dark": 7362,
+          "light": 7362,
+          "darkStill": 6829,
+          "lightStill": 6830
+        }
+      ]
     },
     {
       "name": "play",
@@ -1567,7 +4281,30 @@
       ],
       "bytes": 3747,
       "gradients": 3,
-      "sha256": "be48536006c1e7e6043002da048259b6b4f483ef6bcc0554a0a66592e11581f4"
+      "sha256": "be48536006c1e7e6043002da048259b6b4f483ef6bcc0554a0a66592e11581f4",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5287,
+          "light": 5288,
+          "darkStill": 5064,
+          "lightStill": 5065
+        },
+        {
+          "variant": "inner",
+          "dark": 5149,
+          "light": 5149,
+          "darkStill": 4773,
+          "lightStill": 4774
+        },
+        {
+          "variant": "both",
+          "dark": 6594,
+          "light": 6594,
+          "darkStill": 6061,
+          "lightStill": 6062
+        }
+      ]
     },
     {
       "name": "play-circle",
@@ -1581,7 +4318,30 @@
       ],
       "bytes": 4310,
       "gradients": 4,
-      "sha256": "73f7e38c91948360563a0fa8b4462d7d2aa9dbb963ea51affc0a11a9ad5d5500"
+      "sha256": "73f7e38c91948360563a0fa8b4462d7d2aa9dbb963ea51affc0a11a9ad5d5500",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5921,
+          "light": 5922,
+          "darkStill": 5698,
+          "lightStill": 5699
+        },
+        {
+          "variant": "inner",
+          "dark": 5783,
+          "light": 5783,
+          "darkStill": 5407,
+          "lightStill": 5408
+        },
+        {
+          "variant": "both",
+          "dark": 7291,
+          "light": 7291,
+          "darkStill": 6758,
+          "lightStill": 6759
+        }
+      ]
     },
     {
       "name": "power",
@@ -1595,7 +4355,30 @@
       ],
       "bytes": 4127,
       "gradients": 3,
-      "sha256": "2b985be1c2c4d70ae0aa496d3efa1035b8e1083e43630d4ad6a18ae195613bdc"
+      "sha256": "2b985be1c2c4d70ae0aa496d3efa1035b8e1083e43630d4ad6a18ae195613bdc",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5675,
+          "light": 5676,
+          "darkStill": 5452,
+          "lightStill": 5453
+        },
+        {
+          "variant": "inner",
+          "dark": 5537,
+          "light": 5537,
+          "darkStill": 5161,
+          "lightStill": 5162
+        },
+        {
+          "variant": "both",
+          "dark": 6991,
+          "light": 6991,
+          "darkStill": 6458,
+          "lightStill": 6459
+        }
+      ]
     },
     {
       "name": "premium",
@@ -1608,7 +4391,30 @@
       ],
       "bytes": 3987,
       "gradients": 3,
-      "sha256": "29986362c0100d15222db52e974441baffac32b8e5c2eb9f739dcdffab5f8117"
+      "sha256": "29986362c0100d15222db52e974441baffac32b8e5c2eb9f739dcdffab5f8117",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5554,
+          "light": 5555,
+          "darkStill": 5331,
+          "lightStill": 5332
+        },
+        {
+          "variant": "inner",
+          "dark": 5416,
+          "light": 5416,
+          "darkStill": 5040,
+          "lightStill": 5041
+        },
+        {
+          "variant": "both",
+          "dark": 6888,
+          "light": 6888,
+          "darkStill": 6355,
+          "lightStill": 6356
+        }
+      ]
     },
     {
       "name": "puzzle-piece",
@@ -1621,7 +4427,30 @@
       ],
       "bytes": 4322,
       "gradients": 3,
-      "sha256": "ab3b1b687134fbf8b501b2f6c8ec717b51c19a4f51fdfb0b2136c9fb67f52142"
+      "sha256": "ab3b1b687134fbf8b501b2f6c8ec717b51c19a4f51fdfb0b2136c9fb67f52142",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5947,
+          "light": 5948,
+          "darkStill": 5724,
+          "lightStill": 5725
+        },
+        {
+          "variant": "inner",
+          "dark": 5809,
+          "light": 5809,
+          "darkStill": 5433,
+          "lightStill": 5434
+        },
+        {
+          "variant": "both",
+          "dark": 7326,
+          "light": 7326,
+          "darkStill": 6793,
+          "lightStill": 6794
+        }
+      ]
     },
     {
       "name": "qr-code",
@@ -1634,7 +4463,30 @@
       ],
       "bytes": 6510,
       "gradients": 3,
-      "sha256": "7b69c0ca36eb32fa93f842d999f6dc53955596cc4c485d52c1eaeab1535f06fb"
+      "sha256": "7b69c0ca36eb32fa93f842d999f6dc53955596cc4c485d52c1eaeab1535f06fb",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 8059,
+          "light": 8060,
+          "darkStill": 7836,
+          "lightStill": 7837
+        },
+        {
+          "variant": "inner",
+          "dark": 7921,
+          "light": 7921,
+          "darkStill": 7545,
+          "lightStill": 7546
+        },
+        {
+          "variant": "both",
+          "dark": 9393,
+          "light": 9393,
+          "darkStill": 8860,
+          "lightStill": 8861
+        }
+      ]
     },
     {
       "name": "radio-button",
@@ -1648,7 +4500,30 @@
       ],
       "bytes": 4763,
       "gradients": 4,
-      "sha256": "8bbd2ba59ab1ac41d7813cbf3224a16e529f0c3a56832775961dff6335b7b529"
+      "sha256": "8bbd2ba59ab1ac41d7813cbf3224a16e529f0c3a56832775961dff6335b7b529",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6379,
+          "light": 6380,
+          "darkStill": 6156,
+          "lightStill": 6157
+        },
+        {
+          "variant": "inner",
+          "dark": 6241,
+          "light": 6241,
+          "darkStill": 5865,
+          "lightStill": 5866
+        },
+        {
+          "variant": "both",
+          "dark": 7758,
+          "light": 7758,
+          "darkStill": 7225,
+          "lightStill": 7226
+        }
+      ]
     },
     {
       "name": "radio-button-empty",
@@ -1662,7 +4537,30 @@
       ],
       "bytes": 4585,
       "gradients": 4,
-      "sha256": "d42d7cff64c27d3b9e3acb0ab2a4327fada1fe20592943df3bbb39316c6532df"
+      "sha256": "d42d7cff64c27d3b9e3acb0ab2a4327fada1fe20592943df3bbb39316c6532df",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6273,
+          "light": 6274,
+          "darkStill": 6050,
+          "lightStill": 6051
+        },
+        {
+          "variant": "inner",
+          "dark": 6135,
+          "light": 6135,
+          "darkStill": 5759,
+          "lightStill": 5760
+        },
+        {
+          "variant": "both",
+          "dark": 7706,
+          "light": 7706,
+          "darkStill": 7173,
+          "lightStill": 7174
+        }
+      ]
     },
     {
       "name": "rating",
@@ -1675,7 +4573,30 @@
       ],
       "bytes": 4224,
       "gradients": 4,
-      "sha256": "f572db9d918a0668aebff4d41f28e5e9340fbd8773a2b46fecc1775738fb2b4a"
+      "sha256": "f572db9d918a0668aebff4d41f28e5e9340fbd8773a2b46fecc1775738fb2b4a",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5780,
+          "light": 5781,
+          "darkStill": 5557,
+          "lightStill": 5558
+        },
+        {
+          "variant": "inner",
+          "dark": 5642,
+          "light": 5642,
+          "darkStill": 5266,
+          "lightStill": 5267
+        },
+        {
+          "variant": "both",
+          "dark": 7105,
+          "light": 7105,
+          "darkStill": 6572,
+          "lightStill": 6573
+        }
+      ]
     },
     {
       "name": "receipt",
@@ -1688,7 +4609,30 @@
       ],
       "bytes": 4277,
       "gradients": 3,
-      "sha256": "65b7497af83b14f99799ee2bb2045e3dc4f64de00b2295caf5b562290f5b1602"
+      "sha256": "65b7497af83b14f99799ee2bb2045e3dc4f64de00b2295caf5b562290f5b1602",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5847,
+          "light": 5848,
+          "darkStill": 5624,
+          "lightStill": 5625
+        },
+        {
+          "variant": "inner",
+          "dark": 5709,
+          "light": 5709,
+          "darkStill": 5333,
+          "lightStill": 5334
+        },
+        {
+          "variant": "both",
+          "dark": 7181,
+          "light": 7181,
+          "darkStill": 6648,
+          "lightStill": 6649
+        }
+      ]
     },
     {
       "name": "record",
@@ -1702,7 +4646,30 @@
       ],
       "bytes": 3695,
       "gradients": 3,
-      "sha256": "b04f17ba16ce9da01ce7c54b09a739fe7dcc11165ac93a82e36ab5f1ed5a8c81"
+      "sha256": "b04f17ba16ce9da01ce7c54b09a739fe7dcc11165ac93a82e36ab5f1ed5a8c81",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5254,
+          "light": 5255,
+          "darkStill": 5031,
+          "lightStill": 5032
+        },
+        {
+          "variant": "inner",
+          "dark": 5116,
+          "light": 5116,
+          "darkStill": 4740,
+          "lightStill": 4741
+        },
+        {
+          "variant": "both",
+          "dark": 6579,
+          "light": 6579,
+          "darkStill": 6046,
+          "lightStill": 6047
+        }
+      ]
     },
     {
       "name": "replay",
@@ -1715,7 +4682,30 @@
       ],
       "bytes": 3926,
       "gradients": 3,
-      "sha256": "12385ef50256d5bec21e79aa130249a679151c075947cb0eddb47f30b6d394a3"
+      "sha256": "12385ef50256d5bec21e79aa130249a679151c075947cb0eddb47f30b6d394a3",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5488,
+          "light": 5489,
+          "darkStill": 5265,
+          "lightStill": 5266
+        },
+        {
+          "variant": "inner",
+          "dark": 5350,
+          "light": 5350,
+          "darkStill": 4974,
+          "lightStill": 4975
+        },
+        {
+          "variant": "both",
+          "dark": 6813,
+          "light": 6813,
+          "darkStill": 6280,
+          "lightStill": 6281
+        }
+      ]
     },
     {
       "name": "restore",
@@ -1728,7 +4718,30 @@
       ],
       "bytes": 4662,
       "gradients": 4,
-      "sha256": "07923a841abb5b96c610a939d8de648decd2f741e33c4032f00f4a182275fdc9"
+      "sha256": "07923a841abb5b96c610a939d8de648decd2f741e33c4032f00f4a182275fdc9",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6226,
+          "light": 6227,
+          "darkStill": 6003,
+          "lightStill": 6004
+        },
+        {
+          "variant": "inner",
+          "dark": 6088,
+          "light": 6088,
+          "darkStill": 5712,
+          "lightStill": 5713
+        },
+        {
+          "variant": "both",
+          "dark": 7560,
+          "light": 7560,
+          "darkStill": 7027,
+          "lightStill": 7028
+        }
+      ]
     },
     {
       "name": "reward",
@@ -1741,7 +4754,30 @@
       ],
       "bytes": 4011,
       "gradients": 3,
-      "sha256": "cd7dc110c7f20a09d22b613c34990ec096233aa0c3daaa93962248897477d9e4"
+      "sha256": "cd7dc110c7f20a09d22b613c34990ec096233aa0c3daaa93962248897477d9e4",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5570,
+          "light": 5571,
+          "darkStill": 5347,
+          "lightStill": 5348
+        },
+        {
+          "variant": "inner",
+          "dark": 5432,
+          "light": 5432,
+          "darkStill": 5056,
+          "lightStill": 5057
+        },
+        {
+          "variant": "both",
+          "dark": 6895,
+          "light": 6895,
+          "darkStill": 6362,
+          "lightStill": 6363
+        }
+      ]
     },
     {
       "name": "rewind",
@@ -1754,7 +4790,30 @@
       ],
       "bytes": 3883,
       "gradients": 3,
-      "sha256": "da2d726e91ac2ac1dea5f59dd39069bffd4a52ca59ea1c9ddbdb68da48d7338a"
+      "sha256": "da2d726e91ac2ac1dea5f59dd39069bffd4a52ca59ea1c9ddbdb68da48d7338a",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5445,
+          "light": 5446,
+          "darkStill": 5222,
+          "lightStill": 5223
+        },
+        {
+          "variant": "inner",
+          "dark": 5307,
+          "light": 5307,
+          "darkStill": 4931,
+          "lightStill": 4932
+        },
+        {
+          "variant": "both",
+          "dark": 6770,
+          "light": 6770,
+          "darkStill": 6237,
+          "lightStill": 6238
+        }
+      ]
     },
     {
       "name": "rocket",
@@ -1767,7 +4826,30 @@
       ],
       "bytes": 4229,
       "gradients": 3,
-      "sha256": "03868d09f6dd40e623db88b212dca85a33ce0ef03ba28453feb7d683db60fa26"
+      "sha256": "03868d09f6dd40e623db88b212dca85a33ce0ef03ba28453feb7d683db60fa26",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5785,
+          "light": 5786,
+          "darkStill": 5562,
+          "lightStill": 5563
+        },
+        {
+          "variant": "inner",
+          "dark": 5647,
+          "light": 5647,
+          "darkStill": 5271,
+          "lightStill": 5272
+        },
+        {
+          "variant": "both",
+          "dark": 7110,
+          "light": 7110,
+          "darkStill": 6577,
+          "lightStill": 6578
+        }
+      ]
     },
     {
       "name": "rss",
@@ -1780,7 +4862,30 @@
       ],
       "bytes": 4180,
       "gradients": 3,
-      "sha256": "eaf8b730b54c17764650ec15055353f1bff827da69757f692f564e795ce3e68b"
+      "sha256": "eaf8b730b54c17764650ec15055353f1bff827da69757f692f564e795ce3e68b",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5703,
+          "light": 5704,
+          "darkStill": 5480,
+          "lightStill": 5481
+        },
+        {
+          "variant": "inner",
+          "dark": 5565,
+          "light": 5565,
+          "darkStill": 5189,
+          "lightStill": 5190
+        },
+        {
+          "variant": "both",
+          "dark": 7001,
+          "light": 7001,
+          "darkStill": 6468,
+          "lightStill": 6469
+        }
+      ]
     },
     {
       "name": "sailboat",
@@ -1793,7 +4898,30 @@
       ],
       "bytes": 4326,
       "gradients": 3,
-      "sha256": "f4593ef62f8095d41fdf3edabeff35d9ac880575e676341c244c00c3a84284eb"
+      "sha256": "f4593ef62f8095d41fdf3edabeff35d9ac880575e676341c244c00c3a84284eb",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5901,
+          "light": 5902,
+          "darkStill": 5678,
+          "lightStill": 5679
+        },
+        {
+          "variant": "inner",
+          "dark": 5763,
+          "light": 5763,
+          "darkStill": 5387,
+          "lightStill": 5388
+        },
+        {
+          "variant": "both",
+          "dark": 7244,
+          "light": 7244,
+          "darkStill": 6711,
+          "lightStill": 6712
+        }
+      ]
     },
     {
       "name": "save",
@@ -1806,7 +4934,30 @@
       ],
       "bytes": 4855,
       "gradients": 4,
-      "sha256": "52f456cd07955dc3a5f98532f03787aeb7e001ec04cc07a1215b40c20ee062c3"
+      "sha256": "52f456cd07955dc3a5f98532f03787aeb7e001ec04cc07a1215b40c20ee062c3",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6383,
+          "light": 6384,
+          "darkStill": 6160,
+          "lightStill": 6161
+        },
+        {
+          "variant": "inner",
+          "dark": 6245,
+          "light": 6245,
+          "darkStill": 5869,
+          "lightStill": 5870
+        },
+        {
+          "variant": "both",
+          "dark": 7690,
+          "light": 7690,
+          "darkStill": 7157,
+          "lightStill": 7158
+        }
+      ]
     },
     {
       "name": "saved",
@@ -1820,7 +4971,30 @@
       ],
       "bytes": 4302,
       "gradients": 3,
-      "sha256": "f47560ebcd6824ab067f859527fe4755e1f122bfe9b2480f9295ff9f6501643a"
+      "sha256": "f47560ebcd6824ab067f859527fe4755e1f122bfe9b2480f9295ff9f6501643a",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5850,
+          "light": 5851,
+          "darkStill": 5627,
+          "lightStill": 5628
+        },
+        {
+          "variant": "inner",
+          "dark": 5712,
+          "light": 5712,
+          "darkStill": 5336,
+          "lightStill": 5337
+        },
+        {
+          "variant": "both",
+          "dark": 7166,
+          "light": 7166,
+          "darkStill": 6633,
+          "lightStill": 6634
+        }
+      ]
     },
     {
       "name": "scooter",
@@ -1834,7 +5008,30 @@
       ],
       "bytes": 4232,
       "gradients": 3,
-      "sha256": "523f2ca555efe3e6acb99849509077c6a28e4d55f7b8554b0b4c8d69ac68d0aa"
+      "sha256": "523f2ca555efe3e6acb99849509077c6a28e4d55f7b8554b0b4c8d69ac68d0aa",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5799,
+          "light": 5800,
+          "darkStill": 5576,
+          "lightStill": 5577
+        },
+        {
+          "variant": "inner",
+          "dark": 5661,
+          "light": 5661,
+          "darkStill": 5285,
+          "lightStill": 5286
+        },
+        {
+          "variant": "both",
+          "dark": 7133,
+          "light": 7133,
+          "darkStill": 6600,
+          "lightStill": 6601
+        }
+      ]
     },
     {
       "name": "search",
@@ -1847,7 +5044,30 @@
       ],
       "bytes": 4252,
       "gradients": 3,
-      "sha256": "14c5e13f8cde76cf6798fafac5e82a92cbebb0b5e89825365ed6ee6df84e925c"
+      "sha256": "14c5e13f8cde76cf6798fafac5e82a92cbebb0b5e89825365ed6ee6df84e925c",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5808,
+          "light": 5809,
+          "darkStill": 5585,
+          "lightStill": 5586
+        },
+        {
+          "variant": "inner",
+          "dark": 5670,
+          "light": 5670,
+          "darkStill": 5294,
+          "lightStill": 5295
+        },
+        {
+          "variant": "both",
+          "dark": 7133,
+          "light": 7133,
+          "darkStill": 6600,
+          "lightStill": 6601
+        }
+      ]
     },
     {
       "name": "send",
@@ -1861,7 +5081,30 @@
       ],
       "bytes": 4022,
       "gradients": 3,
-      "sha256": "292b767366c3681de64ad89cb4eda44c60668ab51ccec9e3ee2f93b02e481f80"
+      "sha256": "292b767366c3681de64ad89cb4eda44c60668ab51ccec9e3ee2f93b02e481f80",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5559,
+          "light": 5560,
+          "darkStill": 5336,
+          "lightStill": 5337
+        },
+        {
+          "variant": "inner",
+          "dark": 5421,
+          "light": 5421,
+          "darkStill": 5045,
+          "lightStill": 5046
+        },
+        {
+          "variant": "both",
+          "dark": 6866,
+          "light": 6866,
+          "darkStill": 6333,
+          "lightStill": 6334
+        }
+      ]
     },
     {
       "name": "settings",
@@ -1874,7 +5117,30 @@
       ],
       "bytes": 4343,
       "gradients": 3,
-      "sha256": "27f771becb6740e2752e9866ab881766da245477d17e82857d9a62f074ebaee2"
+      "sha256": "27f771becb6740e2752e9866ab881766da245477d17e82857d9a62f074ebaee2",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5924,
+          "light": 5925,
+          "darkStill": 5701,
+          "lightStill": 5702
+        },
+        {
+          "variant": "inner",
+          "dark": 5786,
+          "light": 5786,
+          "darkStill": 5410,
+          "lightStill": 5411
+        },
+        {
+          "variant": "both",
+          "dark": 7267,
+          "light": 7267,
+          "darkStill": 6734,
+          "lightStill": 6735
+        }
+      ]
     },
     {
       "name": "share",
@@ -1887,7 +5153,30 @@
       ],
       "bytes": 4142,
       "gradients": 3,
-      "sha256": "14fe5a3f049f6896c11588e99ce016ca416bb0e2981806213f383e82447a8ee5"
+      "sha256": "14fe5a3f049f6896c11588e99ce016ca416bb0e2981806213f383e82447a8ee5",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5684,
+          "light": 5685,
+          "darkStill": 5461,
+          "lightStill": 5462
+        },
+        {
+          "variant": "inner",
+          "dark": 5546,
+          "light": 5546,
+          "darkStill": 5170,
+          "lightStill": 5171
+        },
+        {
+          "variant": "both",
+          "dark": 7000,
+          "light": 7000,
+          "darkStill": 6467,
+          "lightStill": 6468
+        }
+      ]
     },
     {
       "name": "shield-check",
@@ -1900,7 +5189,30 @@
       ],
       "bytes": 4432,
       "gradients": 3,
-      "sha256": "e3dcd6bf8482cce8bdaa45867e223057fbefe95533d167375cb79a6f60ceb248"
+      "sha256": "e3dcd6bf8482cce8bdaa45867e223057fbefe95533d167375cb79a6f60ceb248",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6057,
+          "light": 6058,
+          "darkStill": 5834,
+          "lightStill": 5835
+        },
+        {
+          "variant": "inner",
+          "dark": 5919,
+          "light": 5919,
+          "darkStill": 5543,
+          "lightStill": 5544
+        },
+        {
+          "variant": "both",
+          "dark": 7436,
+          "light": 7436,
+          "darkStill": 6903,
+          "lightStill": 6904
+        }
+      ]
     },
     {
       "name": "sign-in",
@@ -1915,7 +5227,30 @@
       ],
       "bytes": 4566,
       "gradients": 3,
-      "sha256": "858213769d551a55b4a92b221ac473a4e6158cdd429fc33cff3f698a50855ff6"
+      "sha256": "858213769d551a55b4a92b221ac473a4e6158cdd429fc33cff3f698a50855ff6",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6133,
+          "light": 6134,
+          "darkStill": 5910,
+          "lightStill": 5911
+        },
+        {
+          "variant": "inner",
+          "dark": 5995,
+          "light": 5995,
+          "darkStill": 5619,
+          "lightStill": 5620
+        },
+        {
+          "variant": "both",
+          "dark": 7467,
+          "light": 7467,
+          "darkStill": 6934,
+          "lightStill": 6935
+        }
+      ]
     },
     {
       "name": "sign-out",
@@ -1929,7 +5264,30 @@
       ],
       "bytes": 4644,
       "gradients": 3,
-      "sha256": "f028880cf412043fd9bc61d44a2b3688c7b44e0746ee2e373ac44a28a1e9e2e5"
+      "sha256": "f028880cf412043fd9bc61d44a2b3688c7b44e0746ee2e373ac44a28a1e9e2e5",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6222,
+          "light": 6223,
+          "darkStill": 5999,
+          "lightStill": 6000
+        },
+        {
+          "variant": "inner",
+          "dark": 6084,
+          "light": 6084,
+          "darkStill": 5708,
+          "lightStill": 5709
+        },
+        {
+          "variant": "both",
+          "dark": 7565,
+          "light": 7565,
+          "darkStill": 7032,
+          "lightStill": 7033
+        }
+      ]
     },
     {
       "name": "sort",
@@ -1941,7 +5299,30 @@
       ],
       "bytes": 4233,
       "gradients": 3,
-      "sha256": "9910d1917e14a9505b29fc9fb6f97fbd8eb4c540d1e16d058651bc46e0148f07"
+      "sha256": "9910d1917e14a9505b29fc9fb6f97fbd8eb4c540d1e16d058651bc46e0148f07",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5770,
+          "light": 5771,
+          "darkStill": 5547,
+          "lightStill": 5548
+        },
+        {
+          "variant": "inner",
+          "dark": 5632,
+          "light": 5632,
+          "darkStill": 5256,
+          "lightStill": 5257
+        },
+        {
+          "variant": "both",
+          "dark": 7077,
+          "light": 7077,
+          "darkStill": 6544,
+          "lightStill": 6545
+        }
+      ]
     },
     {
       "name": "star",
@@ -1954,7 +5335,30 @@
       ],
       "bytes": 4010,
       "gradients": 3,
-      "sha256": "ed79d3e3d35d0e330f8670671515401a00ab895a7585b078feafbd5ac99d0ed1"
+      "sha256": "ed79d3e3d35d0e330f8670671515401a00ab895a7585b078feafbd5ac99d0ed1",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5547,
+          "light": 5548,
+          "darkStill": 5324,
+          "lightStill": 5325
+        },
+        {
+          "variant": "inner",
+          "dark": 5409,
+          "light": 5409,
+          "darkStill": 5033,
+          "lightStill": 5034
+        },
+        {
+          "variant": "both",
+          "dark": 6854,
+          "light": 6854,
+          "darkStill": 6321,
+          "lightStill": 6322
+        }
+      ]
     },
     {
       "name": "stop-circle",
@@ -1968,7 +5372,30 @@
       ],
       "bytes": 4324,
       "gradients": 4,
-      "sha256": "fb6248f43467a1259ecb5bc28de78475d896afdcaa11948b588e4ac23a370635"
+      "sha256": "fb6248f43467a1259ecb5bc28de78475d896afdcaa11948b588e4ac23a370635",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5935,
+          "light": 5936,
+          "darkStill": 5712,
+          "lightStill": 5713
+        },
+        {
+          "variant": "inner",
+          "dark": 5797,
+          "light": 5797,
+          "darkStill": 5421,
+          "lightStill": 5422
+        },
+        {
+          "variant": "both",
+          "dark": 7305,
+          "light": 7305,
+          "darkStill": 6772,
+          "lightStill": 6773
+        }
+      ]
     },
     {
       "name": "subtract",
@@ -1981,7 +5408,30 @@
       ],
       "bytes": 3946,
       "gradients": 3,
-      "sha256": "d42e61c6b09ef4c45062535c7430f23f55cb47cdb37e5ab3e3adfe4643e540d2"
+      "sha256": "d42e61c6b09ef4c45062535c7430f23f55cb47cdb37e5ab3e3adfe4643e540d2",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5530,
+          "light": 5531,
+          "darkStill": 5307,
+          "lightStill": 5308
+        },
+        {
+          "variant": "inner",
+          "dark": 5392,
+          "light": 5392,
+          "darkStill": 5016,
+          "lightStill": 5017
+        },
+        {
+          "variant": "both",
+          "dark": 6873,
+          "light": 6873,
+          "darkStill": 6340,
+          "lightStill": 6341
+        }
+      ]
     },
     {
       "name": "success-circle",
@@ -1996,7 +5446,30 @@
       ],
       "bytes": 4828,
       "gradients": 4,
-      "sha256": "73c47e699a90565b26286848115cbaaa31c0e44fc6629cf7aa81eb5cfcf51306"
+      "sha256": "73c47e699a90565b26286848115cbaaa31c0e44fc6629cf7aa81eb5cfcf51306",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6469,
+          "light": 6470,
+          "darkStill": 6246,
+          "lightStill": 6247
+        },
+        {
+          "variant": "inner",
+          "dark": 6331,
+          "light": 6331,
+          "darkStill": 5955,
+          "lightStill": 5956
+        },
+        {
+          "variant": "both",
+          "dark": 7866,
+          "light": 7866,
+          "darkStill": 7333,
+          "lightStill": 7334
+        }
+      ]
     },
     {
       "name": "tag",
@@ -2009,7 +5482,30 @@
       ],
       "bytes": 4164,
       "gradients": 3,
-      "sha256": "1d44897c4075836d1e0fb30d6ac5d681c75e6d6d6ff2ffed5d8ac9f4ba13cd2b"
+      "sha256": "1d44897c4075836d1e0fb30d6ac5d681c75e6d6d6ff2ffed5d8ac9f4ba13cd2b",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5684,
+          "light": 5685,
+          "darkStill": 5461,
+          "lightStill": 5462
+        },
+        {
+          "variant": "inner",
+          "dark": 5546,
+          "light": 5546,
+          "darkStill": 5170,
+          "lightStill": 5171
+        },
+        {
+          "variant": "both",
+          "dark": 6982,
+          "light": 6982,
+          "darkStill": 6449,
+          "lightStill": 6450
+        }
+      ]
     },
     {
       "name": "toggle-left",
@@ -2022,7 +5518,30 @@
       ],
       "bytes": 4087,
       "gradients": 3,
-      "sha256": "53180c86c6f82f8ab3a241a9080f4bafec7f5e3265c204e9c3af61f000cc5b2e"
+      "sha256": "53180c86c6f82f8ab3a241a9080f4bafec7f5e3265c204e9c3af61f000cc5b2e",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5701,
+          "light": 5702,
+          "darkStill": 5478,
+          "lightStill": 5479
+        },
+        {
+          "variant": "inner",
+          "dark": 5563,
+          "light": 5563,
+          "darkStill": 5187,
+          "lightStill": 5188
+        },
+        {
+          "variant": "both",
+          "dark": 7071,
+          "light": 7071,
+          "darkStill": 6538,
+          "lightStill": 6539
+        }
+      ]
     },
     {
       "name": "trophy",
@@ -2035,7 +5554,30 @@
       ],
       "bytes": 4140,
       "gradients": 3,
-      "sha256": "1b7e7cb06df867e06e2e6309c01c46b1515f36edad18f41c8b95a1a0a70fa371"
+      "sha256": "1b7e7cb06df867e06e2e6309c01c46b1515f36edad18f41c8b95a1a0a70fa371",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5699,
+          "light": 5700,
+          "darkStill": 5476,
+          "lightStill": 5477
+        },
+        {
+          "variant": "inner",
+          "dark": 5561,
+          "light": 5561,
+          "darkStill": 5185,
+          "lightStill": 5186
+        },
+        {
+          "variant": "both",
+          "dark": 7024,
+          "light": 7024,
+          "darkStill": 6491,
+          "lightStill": 6492
+        }
+      ]
     },
     {
       "name": "umbrella",
@@ -2048,7 +5590,30 @@
       ],
       "bytes": 4161,
       "gradients": 3,
-      "sha256": "b817218c9f9e014ef2f078ffe5c897a19980eb87ff71525230ee4db2726e29b6"
+      "sha256": "b817218c9f9e014ef2f078ffe5c897a19980eb87ff71525230ee4db2726e29b6",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5742,
+          "light": 5743,
+          "darkStill": 5519,
+          "lightStill": 5520
+        },
+        {
+          "variant": "inner",
+          "dark": 5604,
+          "light": 5604,
+          "darkStill": 5228,
+          "lightStill": 5229
+        },
+        {
+          "variant": "both",
+          "dark": 7085,
+          "light": 7085,
+          "darkStill": 6552,
+          "lightStill": 6553
+        }
+      ]
     },
     {
       "name": "unlock",
@@ -2061,7 +5626,30 @@
       ],
       "bytes": 4518,
       "gradients": 3,
-      "sha256": "ba4e85c0cb777261e922d536aa1041eea95c49a3c6f804978d032669e1441660"
+      "sha256": "ba4e85c0cb777261e922d536aa1041eea95c49a3c6f804978d032669e1441660",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6071,
+          "light": 6072,
+          "darkStill": 5848,
+          "lightStill": 5849
+        },
+        {
+          "variant": "inner",
+          "dark": 5933,
+          "light": 5933,
+          "darkStill": 5557,
+          "lightStill": 5558
+        },
+        {
+          "variant": "both",
+          "dark": 7396,
+          "light": 7396,
+          "darkStill": 6863,
+          "lightStill": 6864
+        }
+      ]
     },
     {
       "name": "upload",
@@ -2074,7 +5662,30 @@
       ],
       "bytes": 4331,
       "gradients": 3,
-      "sha256": "fc3fe0ed183334506032ae2b85da503fe231164e3f6b44810fd8b7896096f19e"
+      "sha256": "fc3fe0ed183334506032ae2b85da503fe231164e3f6b44810fd8b7896096f19e",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5890,
+          "light": 5891,
+          "darkStill": 5667,
+          "lightStill": 5668
+        },
+        {
+          "variant": "inner",
+          "dark": 5752,
+          "light": 5752,
+          "darkStill": 5376,
+          "lightStill": 5377
+        },
+        {
+          "variant": "both",
+          "dark": 7215,
+          "light": 7215,
+          "darkStill": 6682,
+          "lightStill": 6683
+        }
+      ]
     },
     {
       "name": "volume-off",
@@ -2088,7 +5699,30 @@
       ],
       "bytes": 4513,
       "gradients": 3,
-      "sha256": "18d4a2e7524e63572bf27a92999f6493b23f10624a947076b297fc49cc065b0f"
+      "sha256": "18d4a2e7524e63572bf27a92999f6493b23f10624a947076b297fc49cc065b0f",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6113,
+          "light": 6114,
+          "darkStill": 5890,
+          "lightStill": 5891
+        },
+        {
+          "variant": "inner",
+          "dark": 5975,
+          "light": 5975,
+          "darkStill": 5599,
+          "lightStill": 5600
+        },
+        {
+          "variant": "both",
+          "dark": 7474,
+          "light": 7474,
+          "darkStill": 6941,
+          "lightStill": 6942
+        }
+      ]
     },
     {
       "name": "volume-on",
@@ -2102,7 +5736,30 @@
       ],
       "bytes": 4530,
       "gradients": 3,
-      "sha256": "085d559bfd3d3a9acede52a7018a3be309e36fd168260d2fb5b78bbbc954d517"
+      "sha256": "085d559bfd3d3a9acede52a7018a3be309e36fd168260d2fb5b78bbbc954d517",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6119,
+          "light": 6120,
+          "darkStill": 5896,
+          "lightStill": 5897
+        },
+        {
+          "variant": "inner",
+          "dark": 5981,
+          "light": 5981,
+          "darkStill": 5605,
+          "lightStill": 5606
+        },
+        {
+          "variant": "both",
+          "dark": 7471,
+          "light": 7471,
+          "darkStill": 6938,
+          "lightStill": 6939
+        }
+      ]
     },
     {
       "name": "warning",
@@ -2115,7 +5772,30 @@
       ],
       "bytes": 4251,
       "gradients": 3,
-      "sha256": "62f992b9738e49cfe6f0912b53f068f62c12ed7ffb258502d10fabca5b7e6099"
+      "sha256": "62f992b9738e49cfe6f0912b53f068f62c12ed7ffb258502d10fabca5b7e6099",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5818,
+          "light": 5819,
+          "darkStill": 5595,
+          "lightStill": 5596
+        },
+        {
+          "variant": "inner",
+          "dark": 5680,
+          "light": 5680,
+          "darkStill": 5304,
+          "lightStill": 5305
+        },
+        {
+          "variant": "both",
+          "dark": 7152,
+          "light": 7152,
+          "darkStill": 6619,
+          "lightStill": 6620
+        }
+      ]
     },
     {
       "name": "weather-moon",
@@ -2129,7 +5809,30 @@
       ],
       "bytes": 4167,
       "gradients": 3,
-      "sha256": "0aba37de0625d91d6b0327050f0691e757fd41430bff5125a1623fae5fc9a99e"
+      "sha256": "0aba37de0625d91d6b0327050f0691e757fd41430bff5125a1623fae5fc9a99e",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5792,
+          "light": 5793,
+          "darkStill": 5569,
+          "lightStill": 5570
+        },
+        {
+          "variant": "inner",
+          "dark": 5654,
+          "light": 5654,
+          "darkStill": 5278,
+          "lightStill": 5279
+        },
+        {
+          "variant": "both",
+          "dark": 7171,
+          "light": 7171,
+          "darkStill": 6638,
+          "lightStill": 6639
+        }
+      ]
     },
     {
       "name": "windmill",
@@ -2143,7 +5846,30 @@
       ],
       "bytes": 4836,
       "gradients": 3,
-      "sha256": "f05cee6612ae6a385d036a5cb2b19043bc81c2ae4372d8be0199dc052e51c2d2"
+      "sha256": "f05cee6612ae6a385d036a5cb2b19043bc81c2ae4372d8be0199dc052e51c2d2",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6405,
+          "light": 6406,
+          "darkStill": 6182,
+          "lightStill": 6183
+        },
+        {
+          "variant": "inner",
+          "dark": 6267,
+          "light": 6267,
+          "darkStill": 5891,
+          "lightStill": 5892
+        },
+        {
+          "variant": "both",
+          "dark": 7748,
+          "light": 7748,
+          "darkStill": 7215,
+          "lightStill": 7216
+        }
+      ]
     }
   ],
   "facets": [
@@ -2227,13 +5953,21 @@
     "unsafe": 0,
     "commitCount": 2,
     "contributors": 1,
-    "firstCommit": "2026-12-01T11:18:56+08:00"
+    "firstCommit": "2026-12-01T11:18:56+08:00",
+    "glowVariants": 3,
+    "glowFiles": 1944,
+    "glowTotalBytes": 11918556,
+    "glowMedianBytes": {
+      "outer": 5850,
+      "inner": 5712,
+      "both": 7181
+    }
   },
   "github": {
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "fetchedAt": "2026-12-01T03:46:46.546Z"
+    "fetchedAt": "2026-12-01T04:42:08.772Z"
   },
-  "generatedAt": "2026-12-01T03:46:46.546Z"
+  "generatedAt": "2026-12-01T04:42:08.773Z"
 }

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-money-title">
+  <title id="kg-money-title">Money (glow inner, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-money-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-money-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-money-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-money-window" d="M5.13 7.13h13.73a2.6 2.6 0 0 1 2.6 2.6v7.39a2.6 2.6 0 0 1 -2.6 2.6h-13.73a2.6 2.6 0 0 1 -2.6 -2.6v-7.39a2.6 2.6 0 0 1 2.6 -2.6Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-money-inside">
+      <use href="#kg-money-window"/>
+    </clipPath>
+    <mask id="kg-money-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-money-window" fill="black"/>
+    </mask>
+    <filter id="kg-money-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-money-rear">
+      <g transform="rotate(-9 12 12)">
+        <path d="M5.69 5.1h13.2a2.25 2.25 0 0 1 2.25 2.25v7.28a2.25 2.25 0 0 1 -2.25 2.25h-13.2a2.25 2.25 0 0 1 -2.25 -2.25v-7.28a2.25 2.25 0 0 1 2.25 -2.25Z" fill="url(#kg-money-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      </g>
+    </g>
+  
+    <g id="kg-money-art"><g mask="url(#kg-money-outside)">
+    <use href="#kg-money-rear"/>
+  </g>
+  <g clip-path="url(#kg-money-inside)">
+    <g filter="url(#kg-money-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-money-rear"/>
+    </g>
+    <use href="#kg-money-window" fill="url(#kg-money-frost)"/>
+    <use href="#kg-money-window" fill="none" stroke="url(#kg-money-edge)" stroke-width="0.95"/>
+  </g>
+  <circle cx="12" cy="13.43" r="3.1" fill="url(#kg-money-graphite)"/>
+  <circle cx="6.36" cy="13.43" r="0.85" fill="url(#kg-money-graphite)"/>
+  <circle cx="17.64" cy="13.43" r="0.85" fill="url(#kg-money-graphite)"/>
+  <path d="M3.74 11.08q0-2.82 2.63-2.82h5.94" fill="none" stroke="url(#kg-money-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <clipPath id="kg-money-glass"><use href="#kg-money-window"/></clipPath><filter id="kg-money-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-money-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-money-art"/>
+  <g clip-path="url(#kg-money-glass)"><g class="kg-rim"><use href="#kg-money-window" filter="url(#kg-money-rim)"/></g><g class="kg-core"><use href="#kg-money-window" filter="url(#kg-money-core)"/></g></g>
+</svg>
