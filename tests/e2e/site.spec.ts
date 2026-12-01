@@ -35,11 +35,13 @@ test("icons: every grid image loads and renders", async ({ page }) => {
   const n = await imgs.count();
   for (let i = 0; i < n; i += 12) await imgs.nth(i).scrollIntoViewIfNeeded();
   await imgs.last().scrollIntoViewIfNeeded();
-  await page.waitForLoadState("networkidle");
-  const broken = await imgs.evaluateAll((els) =>
-    (els as HTMLImageElement[]).filter((e) => !e.complete || e.naturalWidth === 0).map((e) => e.getAttribute("src")),
-  );
-  expect(broken, "broken icon images").toEqual([]);
+  // Lazy images on a cold CDN can still be in flight; poll until every one has decoded (or time out).
+  await expect
+    .poll(
+      () => imgs.evaluateAll((els) => (els as HTMLImageElement[]).filter((e) => !e.complete || e.naturalWidth === 0).map((e) => e.getAttribute("src"))),
+      { message: "broken or unloaded icon images", timeout: 20_000 },
+    )
+    .toEqual([]);
 });
 
 test("search: ranks by name and keywords, and shows an empty state", async ({ page }) => {
