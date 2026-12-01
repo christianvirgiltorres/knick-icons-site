@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="knick-record-title">
+  <title id="knick-record-title">Record</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="knick-record-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="knick-record-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="knick-record-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="knick-record-window" d="M2.57 12a9.43 9.43 0 1 0 18.86 0a9.43 9.43 0 1 0 -18.86 0Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="knick-record-inside">
+      <use href="#knick-record-window"/>
+    </clipPath>
+    <mask id="knick-record-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#knick-record-window" fill="black"/>
+    </mask>
+    <filter id="knick-record-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="knick-record-rear">
+      <circle cx="12" cy="12.6" r="8.65" fill="url(#knick-record-graphite)"/>
+    </g>
+  </defs>
+  <g mask="url(#knick-record-outside)">
+    <use href="#knick-record-rear"/>
+  </g>
+  <g clip-path="url(#knick-record-inside)">
+    <g filter="url(#knick-record-diffuse)" transform="translate(.12 .36)">
+      <use href="#knick-record-rear"/>
+    </g>
+    <use href="#knick-record-window" fill="url(#knick-record-frost)"/>
+    <use href="#knick-record-window" fill="none" stroke="url(#knick-record-edge)" stroke-width="0.95"/>
+  </g>
+  <circle cx="12" cy="12" r="4.72" fill="url(#knick-record-graphite)"/>
+</svg>

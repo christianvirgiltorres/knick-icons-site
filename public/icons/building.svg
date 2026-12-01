@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="knick-building-title">
+  <title id="knick-building-title">Building</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="knick-building-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="knick-building-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
+      <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
+      <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
+      <stop offset="1" stop-color="#434348" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="knick-building-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="knick-building-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="knick-building-window" d="M4.72 6.57h8.16a1.55 1.55 0 0 1 1.55 1.55v11.5a1.55 1.55 0 0 1 -1.55 1.55h-8.16a1.55 1.55 0 0 1 -1.55 -1.55v-11.5a1.55 1.55 0 0 1 1.55 -1.55Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="knick-building-inside">
+      <use href="#knick-building-window"/>
+    </clipPath>
+    <mask id="knick-building-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#knick-building-window" fill="black"/>
+    </mask>
+    <filter id="knick-building-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="knick-building-rear">
+      <path d="M10.62 2.84h8.98q1.04 0 1.04 1.06v17.27H10.62Z" fill="url(#knick-building-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <g mask="url(#knick-building-outside)">
+    <use href="#knick-building-rear"/>
+  </g>
+  <g clip-path="url(#knick-building-inside)">
+    <g filter="url(#knick-building-diffuse)" transform="translate(.12 .36)">
+      <use href="#knick-building-rear"/>
+    </g>
+    <use href="#knick-building-window" fill="url(#knick-building-frost)"/>
+    <use href="#knick-building-window" fill="none" stroke="url(#knick-building-edge)" stroke-width="0.95"/>
+  </g>
+  <path d="M6.3 9.19h0.84a0.4 0.4 0 0 1 0.4 0.4v1.2a0.4 0.4 0 0 1 -0.4 0.4h-0.84a0.4 0.4 0 0 1 -0.4 -0.4v-1.2a0.4 0.4 0 0 1 0.4 -0.4Z" fill="url(#knick-building-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+  <path d="M6.3 13.34h0.84a0.4 0.4 0 0 1 0.4 0.4v1.2a0.4 0.4 0 0 1 -0.4 0.4h-0.84a0.4 0.4 0 0 1 -0.4 -0.4v-1.2a0.4 0.4 0 0 1 0.4 -0.4Z" fill="url(#knick-building-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+  <path d="M9.96 9.19h0.84a0.4 0.4 0 0 1 0.4 0.4v1.2a0.4 0.4 0 0 1 -0.4 0.4h-0.84a0.4 0.4 0 0 1 -0.4 -0.4v-1.2a0.4 0.4 0 0 1 0.4 -0.4Z" fill="url(#knick-building-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+  <path d="M9.96 13.34h0.84a0.4 0.4 0 0 1 0.4 0.4v1.2a0.4 0.4 0 0 1 -0.4 0.4h-0.84a0.4 0.4 0 0 1 -0.4 -0.4v-1.2a0.4 0.4 0 0 1 0.4 -0.4Z" fill="url(#knick-building-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+  <path d="M8.26 17.52h0.84a0.72 0.72 0 0 1 0.72 0.72v2.24a0.72 0.72 0 0 1 -0.72 0.72h-0.84a0.72 0.72 0 0 1 -0.72 -0.72v-2.24a0.72 0.72 0 0 1 0.72 -0.72Z" fill="url(#knick-building-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+  <path d="M16.62 6.41h0.97a0.39 0.39 0 0 1 0.39 0.39v1.12a0.39 0.39 0 0 1 -0.39 0.39h-0.97a0.39 0.39 0 0 1 -0.39 -0.39v-1.12a0.39 0.39 0 0 1 0.39 -0.39Z" fill="url(#knick-building-steel)"/>
+  <path d="M16.62 10.55h0.97a0.39 0.39 0 0 1 0.39 0.39v1.12a0.39 0.39 0 0 1 -0.39 0.39h-0.97a0.39 0.39 0 0 1 -0.39 -0.39v-1.12a0.39 0.39 0 0 1 0.39 -0.39Z" fill="url(#knick-building-steel)"/>
+  <path d="M16.62 14.69h0.97a0.39 0.39 0 0 1 0.39 0.39v1.12a0.39 0.39 0 0 1 -0.39 0.39h-0.97a0.39 0.39 0 0 1 -0.39 -0.39v-1.12a0.39 0.39 0 0 1 0.39 -0.39Z" fill="url(#knick-building-steel)"/>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="knick-bookmark-title">
+  <title id="knick-bookmark-title">Bookmark</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="knick-bookmark-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="knick-bookmark-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="knick-bookmark-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="knick-bookmark-window" d="M5.59 4.92q0-2.16 2.22-2.16h8.38q2.22 0 2.22 2.16v15.31q0 1.38-1.22.57L12 17.28 6.81 20.8q-1.22.81-1.22-.57Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="knick-bookmark-inside">
+      <use href="#knick-bookmark-window"/>
+    </clipPath>
+    <mask id="knick-bookmark-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#knick-bookmark-window" fill="black"/>
+    </mask>
+    <filter id="knick-bookmark-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="knick-bookmark-rear">
+      <path d="M5.5 5q0-2.24 2.19-2.24h2.73v15.53l-3.83 2.5q-1.09.68-1.09-.6Z" fill="url(#knick-bookmark-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <g mask="url(#knick-bookmark-outside)">
+    <use href="#knick-bookmark-rear"/>
+  </g>
+  <g clip-path="url(#knick-bookmark-inside)">
+    <g filter="url(#knick-bookmark-diffuse)" transform="translate(.12 .36)">
+      <use href="#knick-bookmark-rear"/>
+    </g>
+    <use href="#knick-bookmark-window" fill="url(#knick-bookmark-frost)"/>
+    <use href="#knick-bookmark-window" fill="none" stroke="url(#knick-bookmark-edge)" stroke-width="0.95"/>
+    <path d="M7.16 8.54V5.9q0-1.57 1.53-1.57h4.37" fill="none" stroke="url(#knick-bookmark-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

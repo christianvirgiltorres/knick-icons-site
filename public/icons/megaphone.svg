@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="knick-megaphone-title">
+  <title id="knick-megaphone-title">Megaphone</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="knick-megaphone-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="knick-megaphone-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="knick-megaphone-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="knick-megaphone-window" d="M8.5 8.38q4.67-.94 10.44-5.05.92-.65 1.03.56l1.31 13.74q.09 1.11-.93.68-6.37-2.83-11.85-2.57Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="knick-megaphone-inside">
+      <use href="#knick-megaphone-window"/>
+    </clipPath>
+    <mask id="knick-megaphone-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#knick-megaphone-window" fill="black"/>
+    </mask>
+    <filter id="knick-megaphone-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="knick-megaphone-rear">
+      <path d="M5.37 8.43h2.77a2.96 2.96 0 0 1 2.96 2.96v1.52a2.96 2.96 0 0 1 -2.96 2.96h-2.77a2.96 2.96 0 0 1 -2.96 -2.96v-1.52a2.96 2.96 0 0 1 2.96 -2.96Z" fill="url(#knick-megaphone-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      <path d="m6.56 14.15 4.37.05 1.45 5.78q.22 1.07-.85 1.25l-1.71.3q-1.14.18-1.45-.98Z" fill="url(#knick-megaphone-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <g mask="url(#knick-megaphone-outside)">
+    <use href="#knick-megaphone-rear"/>
+  </g>
+  <g clip-path="url(#knick-megaphone-inside)">
+    <g filter="url(#knick-megaphone-diffuse)" transform="translate(.12 .36)">
+      <use href="#knick-megaphone-rear"/>
+    </g>
+    <use href="#knick-megaphone-window" fill="url(#knick-megaphone-frost)"/>
+    <use href="#knick-megaphone-window" fill="none" stroke="url(#knick-megaphone-edge)" stroke-width="0.95"/>
+  </g>
+  <path d="M10.2 9.53q3.96-.99 7.96-3.49" fill="none" stroke="url(#knick-megaphone-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="knick-gas-title">
+  <title id="knick-gas-title">Gas</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="knick-gas-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="knick-gas-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="knick-gas-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="knick-gas-window" d="M5.48 3.69h7.94a1.92 1.92 0 0 1 1.92 1.92v12.67a1.92 1.92 0 0 1 -1.92 1.92h-7.94a1.92 1.92 0 0 1 -1.92 -1.92v-12.67a1.92 1.92 0 0 1 1.92 -1.92Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="knick-gas-inside">
+      <use href="#knick-gas-window"/>
+    </clipPath>
+    <mask id="knick-gas-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#knick-gas-window" fill="black"/>
+    </mask>
+    <filter id="knick-gas-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="knick-gas-rear">
+      <path d="M3.62 18.58h11.68a1.17 1.17 0 0 1 1.17 1.17v0.54a1.17 1.17 0 0 1 -1.17 1.17h-11.68a1.17 1.17 0 0 1 -1.17 -1.17v-0.54a1.17 1.17 0 0 1 1.17 -1.17Z" fill="url(#knick-gas-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      <path d="M14.15 10.62q3.31-.37 3.31 2.35v3.47q0 1.8 1.55 1.8t1.55-1.8V8.55l-3.1-3.55" fill="none" stroke="#929297" stroke-width="1.68" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M14.15 10.62q3.31-.37 3.31 2.35v3.47q0 1.8 1.55 1.8t1.55-1.8V8.55l-3.1-3.55" fill="none" stroke="url(#knick-gas-graphite)" stroke-width="1.47" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <g mask="url(#knick-gas-outside)">
+    <use href="#knick-gas-rear"/>
+  </g>
+  <g clip-path="url(#knick-gas-inside)">
+    <g filter="url(#knick-gas-diffuse)" transform="translate(.12 .36)">
+      <use href="#knick-gas-rear"/>
+    </g>
+    <use href="#knick-gas-window" fill="url(#knick-gas-frost)"/>
+    <use href="#knick-gas-window" fill="none" stroke="url(#knick-gas-edge)" stroke-width="0.95"/>
+  </g>
+  <path d="M6.57 6.03h5.76a0.9 0.9 0 0 1 0.9 0.9v2.93a0.9 0.9 0 0 1 -0.9 0.9h-5.76a0.9 0.9 0 0 1 -0.9 -0.9v-2.93a0.9 0.9 0 0 1 0.9 -0.9Z" fill="url(#knick-gas-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+  <path d="M6.13 14.43h3.82" fill="none" stroke="#929297" stroke-width="1.3399999999999999" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M6.13 14.43h3.82" fill="none" stroke="url(#knick-gas-graphite)" stroke-width="1.13" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

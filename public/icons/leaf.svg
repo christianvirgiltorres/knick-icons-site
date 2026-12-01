@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="knick-leaf-title">
+  <title id="knick-leaf-title">Leaf</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="knick-leaf-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="knick-leaf-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="knick-leaf-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="knick-leaf-window" d="M3.45 15.93C1.77 8.15 9.16 4.78 20.68 2.94c.45 11.68-5.18 17.95-13.31 15.58Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="knick-leaf-inside">
+      <use href="#knick-leaf-window"/>
+    </clipPath>
+    <mask id="knick-leaf-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#knick-leaf-window" fill="black"/>
+    </mask>
+    <filter id="knick-leaf-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="knick-leaf-rear">
+      <path d="M3.05 21.05q4.82-6.37 12.51-12.79" fill="none" stroke="#929297" stroke-width="2.08" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M3.05 21.05q4.82-6.37 12.51-12.79" fill="none" stroke="url(#knick-leaf-graphite)" stroke-width="1.87" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <g mask="url(#knick-leaf-outside)">
+    <use href="#knick-leaf-rear"/>
+  </g>
+  <g clip-path="url(#knick-leaf-inside)">
+    <g filter="url(#knick-leaf-diffuse)" transform="translate(.12 .36)">
+      <use href="#knick-leaf-rear"/>
+    </g>
+    <use href="#knick-leaf-window" fill="url(#knick-leaf-frost)"/>
+    <use href="#knick-leaf-window" fill="none" stroke="url(#knick-leaf-edge)" stroke-width="0.95"/>
+  </g>
+  <path d="M7.25 16.63q2.9-4.12 7.28-7.48" fill="none" stroke="#929297" stroke-width="1.46" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M7.25 16.63q2.9-4.12 7.28-7.48" fill="none" stroke="url(#knick-leaf-graphite)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m11.82 12.2 3.41-.25" fill="none" stroke="url(#knick-leaf-edge)" stroke-width="0.63" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

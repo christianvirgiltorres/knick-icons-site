@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="knick-drag-title">
+  <title id="knick-drag-title">Drag</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="knick-drag-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="knick-drag-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="knick-drag-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="knick-drag-window" d="M6.85 5.35a1.95 1.95 0 1 0 3.9 0a1.95 1.95 0 1 0 -3.9 0Z M6.85 12a1.95 1.95 0 1 0 3.9 0a1.95 1.95 0 1 0 -3.9 0Z M6.85 18.65a1.95 1.95 0 1 0 3.9 0a1.95 1.95 0 1 0 -3.9 0Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="knick-drag-inside">
+      <use href="#knick-drag-window"/>
+    </clipPath>
+    <mask id="knick-drag-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#knick-drag-window" fill="black"/>
+    </mask>
+    <filter id="knick-drag-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="knick-drag-rear">
+      <circle cx="15.2" cy="5.35" r="1.93" fill="url(#knick-drag-graphite)"/>
+      <circle cx="15.2" cy="12" r="1.93" fill="url(#knick-drag-graphite)"/>
+      <circle cx="15.2" cy="18.65" r="1.93" fill="url(#knick-drag-graphite)"/>
+      <circle cx="8.8" cy="5.75" r="1.55" fill="url(#knick-drag-graphite)"/>
+      <circle cx="8.8" cy="12.4" r="1.55" fill="url(#knick-drag-graphite)"/>
+      <circle cx="8.8" cy="19.049999999999997" r="1.55" fill="url(#knick-drag-graphite)"/>
+    </g>
+  </defs>
+  <g mask="url(#knick-drag-outside)">
+    <use href="#knick-drag-rear"/>
+  </g>
+  <g clip-path="url(#knick-drag-inside)">
+    <g filter="url(#knick-drag-diffuse)" transform="translate(.12 .36)">
+      <use href="#knick-drag-rear"/>
+    </g>
+    <use href="#knick-drag-window" fill="url(#knick-drag-frost)"/>
+    <use href="#knick-drag-window" fill="none" stroke="url(#knick-drag-edge)" stroke-width="0.95"/>
+  </g>
+</svg>

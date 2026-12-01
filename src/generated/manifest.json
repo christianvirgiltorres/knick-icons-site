@@ -1,0 +1,2239 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "repo": "christianvirgiltorres/knick-icons",
+    "url": "https://github.com/christianvirgiltorres/knick-icons",
+    "galleryUrl": "https://christianvirgiltorres.github.io/knick-icons/",
+    "commit": "a2124bcd6dcf54cbdf39915aa85b2fc86b4d169b",
+    "commitDate": "2026-12-01T11:29:25+08:00"
+  },
+  "package": {
+    "name": "knick-icons",
+    "version": "0.2.0",
+    "description": "Static glass icons for React and the web.",
+    "license": "MIT",
+    "reactPeer": "^18.0.0 || ^19.0.0",
+    "npmPublished": false
+  },
+  "current": {
+    "version": "0.2.0",
+    "tagged": false,
+    "releaseUrl": null,
+    "date": "2026-12-01T11:29:25+08:00"
+  },
+  "icons": [
+    {
+      "name": "add",
+      "component": "Add",
+      "title": "Add",
+      "keywords": [
+        "plus",
+        "new",
+        "create"
+      ],
+      "bytes": 3942,
+      "gradients": 3,
+      "sha256": "00a53867426e682ab5fad209d36c9ebaf2c1b45b81add05674f9e0b6e196e4d1"
+    },
+    {
+      "name": "airplane",
+      "component": "Airplane",
+      "title": "Airplane",
+      "keywords": [
+        "flight",
+        "travel",
+        "transport"
+      ],
+      "bytes": 4172,
+      "gradients": 3,
+      "sha256": "c83439da5cc8ed92c523c7a67219ec90392d8a926ce6d9508722156b488ef5bb"
+    },
+    {
+      "name": "anchor",
+      "component": "Anchor",
+      "title": "Anchor",
+      "keywords": [
+        "nautical",
+        "ship",
+        "harbor"
+      ],
+      "bytes": 4151,
+      "gradients": 3,
+      "sha256": "6535b1786201ae1a8efffcf15251b0e01650064cdfc42bef1cca01043bba1667"
+    },
+    {
+      "name": "archive",
+      "component": "Archive",
+      "title": "Archive",
+      "keywords": [
+        "store",
+        "box"
+      ],
+      "bytes": 4807,
+      "gradients": 4,
+      "sha256": "736210fb0db1ec1ece16743374cb852503c91eefe8734433a6b3da3a4418570a"
+    },
+    {
+      "name": "arrow-clockwise",
+      "component": "ArrowClockwise",
+      "title": "Arrow Clockwise",
+      "keywords": [
+        "rotate",
+        "refresh",
+        "reload"
+      ],
+      "bytes": 4378,
+      "gradients": 3,
+      "sha256": "b2397717d41b51144ecdd33982d34ec55c3ef494ee1d6eb32f6f6bcf00a626e6"
+    },
+    {
+      "name": "arrow-counterclockwise",
+      "component": "ArrowCounterclockwise",
+      "title": "Arrow Counterclockwise",
+      "keywords": [
+        "rotate",
+        "left",
+        "history"
+      ],
+      "bytes": 4538,
+      "gradients": 3,
+      "sha256": "bd1dffb21ed052e5c329bc5856752a0182e9e4f4476887967db2ecdd7ea8ac51"
+    },
+    {
+      "name": "arrow-down",
+      "component": "ArrowDown",
+      "title": "Arrow Down",
+      "keywords": [
+        "bottom",
+        "downwards"
+      ],
+      "bytes": 4716,
+      "gradients": 3,
+      "sha256": "b1fe5f1bcb0ed39dcb4de3c7ef93e06692c91b61e71e6ee29631de0f21b7aebf"
+    },
+    {
+      "name": "arrow-left",
+      "component": "ArrowLeft",
+      "title": "Arrow Left",
+      "keywords": [
+        "back",
+        "previous",
+        "return"
+      ],
+      "bytes": 4707,
+      "gradients": 3,
+      "sha256": "e78bf83c5288459e692dfb0b2a54d5df8127ffb6939ff36e6c51e30f3a085843"
+    },
+    {
+      "name": "arrow-redo",
+      "component": "ArrowRedo",
+      "title": "Arrow Redo",
+      "keywords": [
+        "repeat",
+        "edit",
+        "forward"
+      ],
+      "bytes": 4379,
+      "gradients": 3,
+      "sha256": "2590462efcc15ee4fb415cb96030945e49e6171e7b5b756d5b086bd06386aa8e"
+    },
+    {
+      "name": "arrow-right",
+      "component": "ArrowRight",
+      "title": "Arrow Right",
+      "keywords": [
+        "forward",
+        "next"
+      ],
+      "bytes": 4785,
+      "gradients": 3,
+      "sha256": "09bd7ecc03cd6faff5b0e9589b3fc0f9b67bf24859352225478ebc8b23975889"
+    },
+    {
+      "name": "arrow-sync",
+      "component": "ArrowSync",
+      "title": "Arrow Sync",
+      "keywords": [
+        "refresh",
+        "synchronize"
+      ],
+      "bytes": 4391,
+      "gradients": 3,
+      "sha256": "2b91628c1d295f3058681d860c6c3acd2043b29369646dffc9c399bcfcd4400e"
+    },
+    {
+      "name": "arrow-undo",
+      "component": "ArrowUndo",
+      "title": "Arrow Undo",
+      "keywords": [
+        "revert",
+        "edit",
+        "back"
+      ],
+      "bytes": 4326,
+      "gradients": 3,
+      "sha256": "88c3ad1b04bcc973a49b529e578df462d4c89318609d3c72a800297dacec4cf2"
+    },
+    {
+      "name": "arrow-up",
+      "component": "ArrowUp",
+      "title": "Arrow Up",
+      "keywords": [
+        "top",
+        "upwards"
+      ],
+      "bytes": 4658,
+      "gradients": 3,
+      "sha256": "7320c568f9e67989d85a115b035a4c0b25fdf6ead9e6a1c8ceec0859b42706ff"
+    },
+    {
+      "name": "balloon",
+      "component": "Balloon",
+      "title": "Balloon",
+      "keywords": [
+        "celebration",
+        "party",
+        "birthday"
+      ],
+      "bytes": 4359,
+      "gradients": 3,
+      "sha256": "a36e46c8a3e4bd9bd561c9fde53d9b095db00272c3f9bd1b5326fbb4601abc55"
+    },
+    {
+      "name": "beach",
+      "component": "Beach",
+      "title": "Beach",
+      "keywords": [
+        "coast",
+        "vacation",
+        "seaside"
+      ],
+      "bytes": 4142,
+      "gradients": 3,
+      "sha256": "bb4b507ab730b6cc9261558dc116f576b6cd9993597a21feea70278f6f5d1616"
+    },
+    {
+      "name": "bed",
+      "component": "Bed",
+      "title": "Bed",
+      "keywords": [
+        "sleep",
+        "lodging",
+        "hotel"
+      ],
+      "bytes": 4189,
+      "gradients": 3,
+      "sha256": "f735f7945e432dfcf8060e5e092442962b90aa090d46c8a0694639b6bdaf1138"
+    },
+    {
+      "name": "bell",
+      "component": "Bell",
+      "title": "Bell",
+      "keywords": [
+        "notify",
+        "notifications",
+        "alerts"
+      ],
+      "bytes": 4096,
+      "gradients": 3,
+      "sha256": "d70359375f0e452c6cc9a318476abbcab4c4e4866c516c857716eff1ee74d630"
+    },
+    {
+      "name": "bell-off",
+      "component": "BellOff",
+      "title": "Bell Off",
+      "keywords": [
+        "silence",
+        "mute",
+        "notifications"
+      ],
+      "bytes": 4461,
+      "gradients": 3,
+      "sha256": "0301833a343e3f3d92c29d768b85ee29d8ed535cbf67612c2f85d00c580c5747"
+    },
+    {
+      "name": "bone",
+      "component": "Bone",
+      "title": "Bone",
+      "keywords": [
+        "pet",
+        "dog",
+        "skeleton"
+      ],
+      "bytes": 4266,
+      "gradients": 3,
+      "sha256": "9457ab20737663d0bdd5630b0238151aa3d8967f09b648e988cc84e418a228d4"
+    },
+    {
+      "name": "book",
+      "component": "Book",
+      "title": "Book",
+      "keywords": [
+        "read",
+        "manual",
+        "documentation"
+      ],
+      "bytes": 4326,
+      "gradients": 3,
+      "sha256": "599a3dd2ae56b704b5aee797ff52096c4fe6217d27d27436e4f09741b29c0307"
+    },
+    {
+      "name": "bookmark",
+      "component": "Bookmark",
+      "title": "Bookmark",
+      "keywords": [
+        "save",
+        "article",
+        "reading",
+        "list"
+      ],
+      "bytes": 4005,
+      "gradients": 3,
+      "sha256": "a983368456c51b02161cb001bc4c1f25447e953fe93d7182f94f2e902f4b2b1b"
+    },
+    {
+      "name": "bot",
+      "component": "Bot",
+      "title": "Bot",
+      "keywords": [
+        "robot",
+        "assistant",
+        "automation"
+      ],
+      "bytes": 4681,
+      "gradients": 3,
+      "sha256": "c8ec0390610588526c5f664fc3886a5ca43fb8448d22dd096ac99e822c3d9c0f"
+    },
+    {
+      "name": "briefcase",
+      "component": "Briefcase",
+      "title": "Briefcase",
+      "keywords": [
+        "work",
+        "business",
+        "portfolio"
+      ],
+      "bytes": 4621,
+      "gradients": 3,
+      "sha256": "3855c4672866f776157a28d6548bc7f6bcc78762b401903d67241a1e0b9c83df"
+    },
+    {
+      "name": "broom",
+      "component": "Broom",
+      "title": "Broom",
+      "keywords": [
+        "clean",
+        "sweep",
+        "cleanup"
+      ],
+      "bytes": 4435,
+      "gradients": 3,
+      "sha256": "11cafcf34d9ba79c0c6a67fe40ce270730b6dfcdedf207778e571f5db2844d7f"
+    },
+    {
+      "name": "bug",
+      "component": "Bug",
+      "title": "Bug",
+      "keywords": [
+        "issue",
+        "debug",
+        "insect"
+      ],
+      "bytes": 4397,
+      "gradients": 3,
+      "sha256": "69af8c8661112e20b9e9907bea1bc68a52dd1c33cdd2992a97b9e0e55b60d188"
+    },
+    {
+      "name": "building",
+      "component": "Building",
+      "title": "Building",
+      "keywords": [
+        "office",
+        "property",
+        "organization"
+      ],
+      "bytes": 6052,
+      "gradients": 4,
+      "sha256": "aec4a5f8a8148966ca91b29e076a71ca6cc2451c91ccd8e93f0299f9c2e693a8"
+    },
+    {
+      "name": "calculator",
+      "component": "Calculator",
+      "title": "Calculator",
+      "keywords": [
+        "arithmetic",
+        "accounting",
+        "math"
+      ],
+      "bytes": 4939,
+      "gradients": 3,
+      "sha256": "bcf284859bc7dd9b077cf5b11ac51094b8e0b3993de838c01b1d1702d584226f"
+    },
+    {
+      "name": "calendar",
+      "component": "Calendar",
+      "title": "Calendar",
+      "keywords": [
+        "date",
+        "event",
+        "schedule"
+      ],
+      "bytes": 4658,
+      "gradients": 3,
+      "sha256": "9d5eacbc745f656a58fd8e8583d2eb14ade82d308c5c76d179af1daebd2b6390"
+    },
+    {
+      "name": "camera",
+      "component": "Camera",
+      "title": "Camera",
+      "keywords": [
+        "photo",
+        "capture",
+        "picture"
+      ],
+      "bytes": 4030,
+      "gradients": 3,
+      "sha256": "c244103c2e6897f82a9822a6006fe50695388d24921207c2208668bae40057ed"
+    },
+    {
+      "name": "campfire",
+      "component": "Campfire",
+      "title": "Campfire",
+      "keywords": [
+        "flame",
+        "camping",
+        "outdoors"
+      ],
+      "bytes": 4306,
+      "gradients": 3,
+      "sha256": "b834b41db517fd4c9600d6afda197b04e9c54d8bab93d3eb737aad3519e74633"
+    },
+    {
+      "name": "cart",
+      "component": "Cart",
+      "title": "Cart",
+      "keywords": [
+        "shopping",
+        "basket",
+        "checkout"
+      ],
+      "bytes": 4315,
+      "gradients": 3,
+      "sha256": "6fe48f194e3bea0338d4b8831accac993fc89784a84885982802baef25f4f3ce"
+    },
+    {
+      "name": "checkbox",
+      "component": "Checkbox",
+      "title": "Checkbox",
+      "keywords": [
+        "unchecked",
+        "form",
+        "select",
+        "multiple"
+      ],
+      "bytes": 4702,
+      "gradients": 4,
+      "sha256": "4b421f968bbb6dcad434cd88401d7d246e35c390e44e855be68ba4c3372be8f9"
+    },
+    {
+      "name": "checkbox-checked",
+      "component": "CheckboxChecked",
+      "title": "Checkbox Checked",
+      "keywords": [
+        "checked",
+        "form",
+        "selected",
+        "multiple"
+      ],
+      "bytes": 4734,
+      "gradients": 3,
+      "sha256": "813913da2a0333f4bc6ecb521f81a7ec144511243c6af9e7293b072d716030c4"
+    },
+    {
+      "name": "checkmark",
+      "component": "Checkmark",
+      "title": "Checkmark",
+      "keywords": [
+        "done",
+        "confirm",
+        "tick"
+      ],
+      "bytes": 4004,
+      "gradients": 3,
+      "sha256": "09cf30741b93770373db6a574aee5466445267a639c97309d96adb147c7fdfb5"
+    },
+    {
+      "name": "chevron-down",
+      "component": "ChevronDown",
+      "title": "Chevron Down",
+      "keywords": [
+        "expand",
+        "dropdown",
+        "disclosure"
+      ],
+      "bytes": 4194,
+      "gradients": 3,
+      "sha256": "f114b8093a9e901b02c70dbbb3eefaf7b4224b1bdec67fddb0f07f6f56b44030"
+    },
+    {
+      "name": "chevron-left",
+      "component": "ChevronLeft",
+      "title": "Chevron Left",
+      "keywords": [
+        "back",
+        "previous",
+        "pagination"
+      ],
+      "bytes": 4192,
+      "gradients": 3,
+      "sha256": "3ea719e55067a340d48d9f214580bc193b59d6edd9c0fe626a935f1ca0a19b84"
+    },
+    {
+      "name": "chevron-right",
+      "component": "ChevronRight",
+      "title": "Chevron Right",
+      "keywords": [
+        "next",
+        "forward",
+        "breadcrumb",
+        "pagination"
+      ],
+      "bytes": 4217,
+      "gradients": 3,
+      "sha256": "6a93d9c203857a947d27106954994377779f07ff87f9911e0bbcdd72df8e1085"
+    },
+    {
+      "name": "chevron-up",
+      "component": "ChevronUp",
+      "title": "Chevron Up",
+      "keywords": [
+        "collapse",
+        "disclosure"
+      ],
+      "bytes": 4146,
+      "gradients": 3,
+      "sha256": "75b51a3b86e14bc68b5ef8b9dda92768d8dc9fedd2a8fa3d33082051c3459353"
+    },
+    {
+      "name": "clipboard",
+      "component": "Clipboard",
+      "title": "Clipboard",
+      "keywords": [
+        "paste"
+      ],
+      "bytes": 4931,
+      "gradients": 3,
+      "sha256": "3073d9e825cf2fc067531255d0bf8804b69b03d59cff1341710cf26d8d64c9e5"
+    },
+    {
+      "name": "clock",
+      "component": "Clock",
+      "title": "Clock",
+      "keywords": [
+        "time",
+        "schedule",
+        "history"
+      ],
+      "bytes": 4323,
+      "gradients": 4,
+      "sha256": "1e06e08d60347df489805e04c705e5fa01d422b7baa4a784b5526d51e431558c"
+    },
+    {
+      "name": "confetti",
+      "component": "Confetti",
+      "title": "Confetti",
+      "keywords": [
+        "celebrate",
+        "party",
+        "success"
+      ],
+      "bytes": 4664,
+      "gradients": 3,
+      "sha256": "482483170112e22801d6816b4b7eee31a1d0981e0ced79de4614207299fc47e0"
+    },
+    {
+      "name": "copy",
+      "component": "Copy",
+      "title": "Copy",
+      "keywords": [
+        "duplicate",
+        "clipboard"
+      ],
+      "bytes": 3983,
+      "gradients": 3,
+      "sha256": "1eb4194342e7ff65c0ac0adc194c771745630ff7942b8425a71df3b49bab5ab5"
+    },
+    {
+      "name": "credit-card",
+      "component": "CreditCard",
+      "title": "Credit Card",
+      "keywords": [
+        "payment",
+        "billing",
+        "checkout"
+      ],
+      "bytes": 5437,
+      "gradients": 4,
+      "sha256": "61363d4e25786eb6b52629bc1b890aed2574d94c82998fdc38f52c66b96b4aa6"
+    },
+    {
+      "name": "cube",
+      "component": "Cube",
+      "title": "Cube",
+      "keywords": [
+        "3d",
+        "box",
+        "object"
+      ],
+      "bytes": 4213,
+      "gradients": 4,
+      "sha256": "1dde26a45d409e06b24b444f63502e24da809ebb8be77d143a4fe8ea71040d16"
+    },
+    {
+      "name": "dashboard",
+      "component": "Dashboard",
+      "title": "Dashboard",
+      "keywords": [
+        "overview",
+        "panels",
+        "layout"
+      ],
+      "bytes": 4462,
+      "gradients": 3,
+      "sha256": "b837c3ec4f3508fa223167a5cd0722da88e260c2e1d6880b5ae9763f1a0c8778"
+    },
+    {
+      "name": "delete",
+      "component": "Delete",
+      "title": "Delete",
+      "keywords": [
+        "trash",
+        "bin",
+        "remove"
+      ],
+      "bytes": 4496,
+      "gradients": 3,
+      "sha256": "af0e6498eda4a082124ad967f5071cfdbac61bb3ec399a827e192d0520f92e53"
+    },
+    {
+      "name": "diamond",
+      "component": "Diamond",
+      "title": "Diamond",
+      "keywords": [
+        "gem",
+        "jewel",
+        "premium"
+      ],
+      "bytes": 4210,
+      "gradients": 3,
+      "sha256": "bcfc4a5957e955504d6c724c771aa38d3d25f400c1a28b5cb2704b3328fb7ea0"
+    },
+    {
+      "name": "dismiss",
+      "component": "Dismiss",
+      "title": "Dismiss",
+      "keywords": [
+        "close",
+        "cancel",
+        "x",
+        "clear"
+      ],
+      "bytes": 3889,
+      "gradients": 3,
+      "sha256": "3bf2982d9ea7b801cae8795ebcbedd4ddde15d60c62a578017c27211a2e7dbbf"
+    },
+    {
+      "name": "door",
+      "component": "Door",
+      "title": "Door",
+      "keywords": [
+        "entrance",
+        "room",
+        "exit"
+      ],
+      "bytes": 3862,
+      "gradients": 3,
+      "sha256": "195e8baef6fede8a1b3c0adae52ae1134d91c402a9506faf80e32de36e437661"
+    },
+    {
+      "name": "download",
+      "component": "Download",
+      "title": "Download",
+      "keywords": [
+        "save",
+        "offline",
+        "transfer"
+      ],
+      "bytes": 4381,
+      "gradients": 3,
+      "sha256": "9fdb4c4c6c7a5c4e1a43994697f43df29e63b330e2fa0d66c59f4b789e9611c4"
+    },
+    {
+      "name": "drag",
+      "component": "Drag",
+      "title": "Drag",
+      "keywords": [
+        "reorder",
+        "grip",
+        "move",
+        "handle"
+      ],
+      "bytes": 4090,
+      "gradients": 3,
+      "sha256": "d22d81c4a59f28fee53875fff4e57210778487ad3a9f3e624355a54c1fd737d4"
+    },
+    {
+      "name": "drop",
+      "component": "Drop",
+      "title": "Drop",
+      "keywords": [
+        "water",
+        "droplet",
+        "liquid"
+      ],
+      "bytes": 3923,
+      "gradients": 3,
+      "sha256": "2aff0a966313c09279c6be05e82188164b8f1079f706aa86bf700e5ba37518c0"
+    },
+    {
+      "name": "dumbbell",
+      "component": "Dumbbell",
+      "title": "Dumbbell",
+      "keywords": [
+        "workout",
+        "weights",
+        "fitness"
+      ],
+      "bytes": 4643,
+      "gradients": 3,
+      "sha256": "c1b7ea32d83181e359064ea02b1e274415374556d1612f08fc7b807551f2e003"
+    },
+    {
+      "name": "earth",
+      "component": "Earth",
+      "title": "Earth",
+      "keywords": [
+        "world",
+        "planet",
+        "geography"
+      ],
+      "bytes": 4261,
+      "gradients": 3,
+      "sha256": "eef1eb12ee4c1212196916171234bdd989fd563e8fc671372252147b577f349b"
+    },
+    {
+      "name": "edit",
+      "component": "Edit",
+      "title": "Edit",
+      "keywords": [
+        "pencil",
+        "write"
+      ],
+      "bytes": 4011,
+      "gradients": 3,
+      "sha256": "ab7cb6fb719f659fa288c2d224165a525639c42d99d82fe3daadaf665031649d"
+    },
+    {
+      "name": "emoji",
+      "component": "Emoji",
+      "title": "Emoji",
+      "keywords": [
+        "face",
+        "smile",
+        "reaction"
+      ],
+      "bytes": 4398,
+      "gradients": 4,
+      "sha256": "3a1852be453a44387d28cac40fef263bac56d0963a427c1fe7d93ecc3d223ce6"
+    },
+    {
+      "name": "emoji-laugh",
+      "component": "EmojiLaugh",
+      "title": "Emoji Laugh",
+      "keywords": [
+        "face",
+        "happy",
+        "laughing",
+        "reaction"
+      ],
+      "bytes": 4743,
+      "gradients": 4,
+      "sha256": "5f8a30f17de43e919c9bd68b168221fa69d66bdeb66309f68003a4041442d064"
+    },
+    {
+      "name": "eraser",
+      "component": "Eraser",
+      "title": "Eraser",
+      "keywords": [
+        "rubber",
+        "clear",
+        "remove"
+      ],
+      "bytes": 4196,
+      "gradients": 3,
+      "sha256": "f7f17515939e10510b19b5bdf2d7cb73f067c711977f09c3566fc776a72b1542"
+    },
+    {
+      "name": "error-circle",
+      "component": "ErrorCircle",
+      "title": "Error Circle",
+      "keywords": [
+        "failure",
+        "invalid",
+        "form",
+        "validation"
+      ],
+      "bytes": 4818,
+      "gradients": 4,
+      "sha256": "1b60f02ae840a8efba9846ece59085a33d3076ac0b3b8508fbd59e2bdb13ea29"
+    },
+    {
+      "name": "export",
+      "component": "Export",
+      "title": "Export",
+      "keywords": [
+        "output",
+        "share",
+        "transfer"
+      ],
+      "bytes": 4391,
+      "gradients": 3,
+      "sha256": "45ec00971ba1cb78ba862fda894c62a8ec6a4af54f4ff18fc2540bbd5de1eeb6"
+    },
+    {
+      "name": "eye",
+      "component": "Eye",
+      "title": "Eye",
+      "keywords": [
+        "show",
+        "password",
+        "visible",
+        "visibility",
+        "preview"
+      ],
+      "bytes": 3758,
+      "gradients": 3,
+      "sha256": "4622cd255f1c6f14b2cc6711b2e2dc449f27f6d88708dcb16c1507b18c29e2df"
+    },
+    {
+      "name": "eye-off",
+      "component": "EyeOff",
+      "title": "Eye Off",
+      "keywords": [
+        "hide",
+        "password",
+        "hidden",
+        "visibility"
+      ],
+      "bytes": 4280,
+      "gradients": 3,
+      "sha256": "1f35c7d2e9389c991ca8c0da7d1805289a4726cb83a67141dff316ff2064a627"
+    },
+    {
+      "name": "fan",
+      "component": "Fan",
+      "title": "Fan",
+      "keywords": [
+        "cool",
+        "air",
+        "ventilation"
+      ],
+      "bytes": 4361,
+      "gradients": 3,
+      "sha256": "3ae2bd20136f1d00ec2803031b61eb82c4b3f39a2988b6cccec67e4ad3bdfbb4"
+    },
+    {
+      "name": "fast-forward",
+      "component": "FastForward",
+      "title": "Fast Forward",
+      "keywords": [
+        "skip",
+        "media",
+        "seek",
+        "ahead"
+      ],
+      "bytes": 3968,
+      "gradients": 3,
+      "sha256": "c18460cc10694a83b0a77b695a66fc779d6afe734e148359ad79405f5721c625"
+    },
+    {
+      "name": "feather",
+      "component": "Feather",
+      "title": "Feather",
+      "keywords": [
+        "quill",
+        "write",
+        "light"
+      ],
+      "bytes": 4204,
+      "gradients": 3,
+      "sha256": "091e84c67152054fac3c4a8b32739a4208a9788e655329d76e00bb4b1bb67f39"
+    },
+    {
+      "name": "file",
+      "component": "File",
+      "title": "File",
+      "keywords": [
+        "document",
+        "page",
+        "attachment"
+      ],
+      "bytes": 4390,
+      "gradients": 3,
+      "sha256": "1c6faa0bd4eff8077a34c65b719526c43dae546707e301bb2a57f32740bfe6ba"
+    },
+    {
+      "name": "filter",
+      "component": "Filter",
+      "title": "Filter",
+      "keywords": [
+        "refine",
+        "funnel",
+        "results"
+      ],
+      "bytes": 3889,
+      "gradients": 3,
+      "sha256": "29e7269f422ba26c181b39096c656fc7d4b845b76dc37b6b28109c15f5e476db"
+    },
+    {
+      "name": "flash",
+      "component": "Flash",
+      "title": "Flash",
+      "keywords": [
+        "bolt",
+        "lightning",
+        "energy"
+      ],
+      "bytes": 4032,
+      "gradients": 3,
+      "sha256": "4c40b37c3e566c0430534c2eac2412e3a3d161e8df4d8090040fd85a8576aea6"
+    },
+    {
+      "name": "flashlight",
+      "component": "Flashlight",
+      "title": "Flashlight",
+      "keywords": [
+        "torch",
+        "light"
+      ],
+      "bytes": 4648,
+      "gradients": 4,
+      "sha256": "fc21d016f5e199455d6a45e2b29c9c4c5eebcc3fec062f80d78b03caf4091d7f"
+    },
+    {
+      "name": "folder",
+      "component": "Folder",
+      "title": "Folder",
+      "keywords": [
+        "directory",
+        "files",
+        "storage"
+      ],
+      "bytes": 3957,
+      "gradients": 3,
+      "sha256": "95e28421c11cd1284e6bd7ce5bc2b7db2e00a1d49868b95f502b0a259018bed8"
+    },
+    {
+      "name": "food",
+      "component": "Food",
+      "title": "Food",
+      "keywords": [
+        "dining",
+        "restaurant",
+        "meal",
+        "utensils"
+      ],
+      "bytes": 3934,
+      "gradients": 3,
+      "sha256": "c5ba74744c27bd40659083a6ee7213faf32b7d78f7fd2b48f290917f1e8c4e14"
+    },
+    {
+      "name": "full-screen-maximize",
+      "component": "FullScreenMaximize",
+      "title": "Full Screen Maximize",
+      "keywords": [
+        "expand",
+        "enter",
+        "fullscreen"
+      ],
+      "bytes": 4537,
+      "gradients": 3,
+      "sha256": "6d431e3e178c7b8e91b6bffaaf2369b7eb7cc69409872b422b21f7dae93fab08"
+    },
+    {
+      "name": "full-screen-minimize",
+      "component": "FullScreenMinimize",
+      "title": "Full Screen Minimize",
+      "keywords": [
+        "collapse",
+        "exit",
+        "fullscreen"
+      ],
+      "bytes": 4567,
+      "gradients": 3,
+      "sha256": "b0cf835f792cd428ea694a8a8a698dc8778efb6b2e42195e97da549067f87dd2"
+    },
+    {
+      "name": "gas",
+      "component": "Gas",
+      "title": "Gas",
+      "keywords": [
+        "petrol",
+        "gasoline",
+        "fuel",
+        "station"
+      ],
+      "bytes": 4775,
+      "gradients": 3,
+      "sha256": "ee6f6d911aa167a554a9aa9f218cf7f9da4a3a737031bd292f17a17b1a9a28a1"
+    },
+    {
+      "name": "ghost",
+      "component": "Ghost",
+      "title": "Ghost",
+      "keywords": [
+        "spooky",
+        "spirit",
+        "halloween"
+      ],
+      "bytes": 4307,
+      "gradients": 3,
+      "sha256": "bd692ce78a63e8ed1a671b93f4c346bf3ac76badc7ff195a34f51654c0cdb0e9"
+    },
+    {
+      "name": "gift",
+      "component": "Gift",
+      "title": "Gift",
+      "keywords": [
+        "present",
+        "celebration",
+        "reward"
+      ],
+      "bytes": 4837,
+      "gradients": 4,
+      "sha256": "ee2f9ab27d94cc94ac732a3800fcde0c91568705ac8fe72a882b6051b78f3b16"
+    },
+    {
+      "name": "glasses",
+      "component": "Glasses",
+      "title": "Glasses",
+      "keywords": [
+        "eyeglasses",
+        "spectacles",
+        "vision"
+      ],
+      "bytes": 4258,
+      "gradients": 3,
+      "sha256": "add1f9ffd1f395ace2ef2e70b85ec9c79444353e3679611aaae078d16627256d"
+    },
+    {
+      "name": "globe",
+      "component": "Globe",
+      "title": "Globe",
+      "keywords": [
+        "world",
+        "international",
+        "language",
+        "web"
+      ],
+      "bytes": 4179,
+      "gradients": 3,
+      "sha256": "c31607e827daed9803e8c0fee187adb2df3726b5b89fe94e3eea66d8e24e9fee"
+    },
+    {
+      "name": "grid",
+      "component": "Grid",
+      "title": "Grid",
+      "keywords": [
+        "tiles",
+        "layout",
+        "gallery",
+        "view"
+      ],
+      "bytes": 4804,
+      "gradients": 4,
+      "sha256": "4862eded69234f31afae5fd87adb1ddcc032338b2381fe2627b5f6d1135dd428"
+    },
+    {
+      "name": "hamburger",
+      "component": "Hamburger",
+      "title": "Hamburger",
+      "keywords": [
+        "menu",
+        "navigation"
+      ],
+      "bytes": 4282,
+      "gradients": 3,
+      "sha256": "650324f92d40c70488ace6ca0c8b6916cba6088a2cd026d5f1e69e9685a7c535"
+    },
+    {
+      "name": "handshake",
+      "component": "Handshake",
+      "title": "Handshake",
+      "keywords": [
+        "agreement",
+        "partnership",
+        "deal"
+      ],
+      "bytes": 4602,
+      "gradients": 3,
+      "sha256": "4be3f65266e0f71192e62ca05b2b5566539bdd806a82901ea84865b06ade2839"
+    },
+    {
+      "name": "headphones",
+      "component": "Headphones",
+      "title": "Headphones",
+      "keywords": [
+        "music",
+        "listening",
+        "audio"
+      ],
+      "bytes": 4755,
+      "gradients": 3,
+      "sha256": "cd43cc06717b50bae72e82e25c86c550d21386f87cf1c8c937ef5a034dd22555"
+    },
+    {
+      "name": "headset",
+      "component": "Headset",
+      "title": "Headset",
+      "keywords": [
+        "support",
+        "microphone",
+        "operator"
+      ],
+      "bytes": 4727,
+      "gradients": 3,
+      "sha256": "f4199b775dd05081182f5dc2239a88745c7a12d7b130796992bf46c323b53b26"
+    },
+    {
+      "name": "heart",
+      "component": "Heart",
+      "title": "Heart",
+      "keywords": [
+        "like",
+        "favorite",
+        "favourite"
+      ],
+      "bytes": 3970,
+      "gradients": 3,
+      "sha256": "0e867c16861e63e092589b656abad81772ff74662b5c248dfd9e7d33aedc3ab6"
+    },
+    {
+      "name": "help-circle",
+      "component": "HelpCircle",
+      "title": "Help Circle",
+      "keywords": [
+        "question",
+        "support",
+        "faq"
+      ],
+      "bytes": 4867,
+      "gradients": 4,
+      "sha256": "20d4c81783c64e4516555da6f8f3402c67cf2a0718621eabd9b212f64f94571d"
+    },
+    {
+      "name": "home",
+      "component": "Home",
+      "title": "Home",
+      "keywords": [
+        "house",
+        "start",
+        "homepage"
+      ],
+      "bytes": 4289,
+      "gradients": 3,
+      "sha256": "e97174349795cba4885858dba782256e897e73c1643aaa2d5b150b0c491de4cf"
+    },
+    {
+      "name": "ice-cream",
+      "component": "IceCream",
+      "title": "Ice Cream",
+      "keywords": [
+        "dessert",
+        "scoop",
+        "cone"
+      ],
+      "bytes": 4088,
+      "gradients": 3,
+      "sha256": "6eb6168154a9124402d9aac610b3fc1a3dc47a0120b56ddb60325a511261dc24"
+    },
+    {
+      "name": "image",
+      "component": "Image",
+      "title": "Image",
+      "keywords": [
+        "photo",
+        "picture",
+        "media"
+      ],
+      "bytes": 4243,
+      "gradients": 3,
+      "sha256": "fc319c1bae444c0d59a17c3881831b1c2fe65c28c512ac561a4a8a8604738364"
+    },
+    {
+      "name": "inbox",
+      "component": "Inbox",
+      "title": "Inbox",
+      "keywords": [
+        "incoming",
+        "mail",
+        "tray"
+      ],
+      "bytes": 3992,
+      "gradients": 3,
+      "sha256": "b74ec044d1216ef78178ef334cfbe41044ab91fbfde77e70edb4180447da3ae3"
+    },
+    {
+      "name": "info-circle",
+      "component": "InfoCircle",
+      "title": "Info Circle",
+      "keywords": [
+        "information",
+        "hint",
+        "status"
+      ],
+      "bytes": 4719,
+      "gradients": 4,
+      "sha256": "61c9865370cc32fd205f3b941bc2f0fad3bcde6c2096203b8edc4716214290d7"
+    },
+    {
+      "name": "key",
+      "component": "Key",
+      "title": "Key",
+      "keywords": [
+        "password",
+        "credential"
+      ],
+      "bytes": 4399,
+      "gradients": 4,
+      "sha256": "0a8d4d9043ba4c508a89910f02ef0c876c54fcd10999a44eda8e96358c29e9db"
+    },
+    {
+      "name": "laptop",
+      "component": "Laptop",
+      "title": "Laptop",
+      "keywords": [
+        "computer",
+        "notebook",
+        "device"
+      ],
+      "bytes": 4257,
+      "gradients": 3,
+      "sha256": "20d0fdc249a736bca8547b138668785be9a8fd61ff2b5a34d6e631809c7de756"
+    },
+    {
+      "name": "lasso",
+      "component": "Lasso",
+      "title": "Lasso",
+      "keywords": [
+        "freehand",
+        "selection",
+        "rope"
+      ],
+      "bytes": 4162,
+      "gradients": 3,
+      "sha256": "f1acf3d87840074afbc62d0e26033f5a4b542c0be493aff65f664efc457fb8f9"
+    },
+    {
+      "name": "leaf",
+      "component": "Leaf",
+      "title": "Leaf",
+      "keywords": [
+        "plant",
+        "nature",
+        "environment"
+      ],
+      "bytes": 4278,
+      "gradients": 3,
+      "sha256": "9b7cd4dcd03f95e06b75954f511660d441dabf1c180cb0d51e3c70a1de0f1cfc"
+    },
+    {
+      "name": "lightbulb",
+      "component": "Lightbulb",
+      "title": "Lightbulb",
+      "keywords": [
+        "idea",
+        "lighting",
+        "lamp"
+      ],
+      "bytes": 4577,
+      "gradients": 3,
+      "sha256": "bf0db664c1ed131c68bae8959c4ad67670cca4b4c8d01b1c34f7b9e6a768b88e"
+    },
+    {
+      "name": "link",
+      "component": "Link",
+      "title": "Link",
+      "keywords": [
+        "url",
+        "hyperlink"
+      ],
+      "bytes": 4244,
+      "gradients": 3,
+      "sha256": "3b53fd2f12bda9655f431cc35127ae3dbb33d2a1419902a1fffbe281826cae19"
+    },
+    {
+      "name": "list",
+      "component": "List",
+      "title": "List",
+      "keywords": [
+        "rows",
+        "layout",
+        "view"
+      ],
+      "bytes": 4876,
+      "gradients": 3,
+      "sha256": "d534b4b66f609c163024715f89323997b6a49617273ea87c10d3c9fb8fc3f611"
+    },
+    {
+      "name": "lock",
+      "component": "Lock",
+      "title": "Lock",
+      "keywords": [
+        "secure",
+        "password",
+        "private"
+      ],
+      "bytes": 4420,
+      "gradients": 3,
+      "sha256": "499f9be61ae14c68e3be9961607d2e62b9f9dcedd0443eb12aed0ed0d0020a77"
+    },
+    {
+      "name": "magnet",
+      "component": "Magnet",
+      "title": "Magnet",
+      "keywords": [
+        "attract",
+        "magnetic"
+      ],
+      "bytes": 4279,
+      "gradients": 3,
+      "sha256": "f002b8bf706d74ea685e9264e047355c255b4417e45de4cb3350ebdddfaa8217"
+    },
+    {
+      "name": "mail",
+      "component": "Mail",
+      "title": "Mail",
+      "keywords": [
+        "email",
+        "envelope"
+      ],
+      "bytes": 4110,
+      "gradients": 3,
+      "sha256": "dba7edbb93834123c00f104055d5e4daa7f27ee5734476577fae1a975da504d8"
+    },
+    {
+      "name": "map",
+      "component": "Map",
+      "title": "Map",
+      "keywords": [
+        "directions",
+        "navigation",
+        "folded"
+      ],
+      "bytes": 3992,
+      "gradients": 3,
+      "sha256": "29dc65956302edec7780320ea6558e8be3dac02f8c51e48c0b6fd707a76f8667"
+    },
+    {
+      "name": "megaphone",
+      "component": "Megaphone",
+      "title": "Megaphone",
+      "keywords": [
+        "announcement",
+        "broadcast",
+        "loudspeaker"
+      ],
+      "bytes": 4296,
+      "gradients": 3,
+      "sha256": "dddd6dee801952833126ad6fc398df9e3f28e79e13b176af70d1b9bd31ad22ec"
+    },
+    {
+      "name": "message",
+      "component": "Message",
+      "title": "Message",
+      "keywords": [
+        "chat",
+        "comment",
+        "conversation"
+      ],
+      "bytes": 4225,
+      "gradients": 3,
+      "sha256": "ba26a621c31e17089fc8d267a1e322eec73c8f5c14009e67b6de4451c18d61f7"
+    },
+    {
+      "name": "money",
+      "component": "Money",
+      "title": "Money",
+      "keywords": [
+        "cash",
+        "banknote",
+        "currency"
+      ],
+      "bytes": 4303,
+      "gradients": 3,
+      "sha256": "6e0fb081a21a527bd8cbad15acbb5122b876a95afed8e40d227a69739e8480be"
+    },
+    {
+      "name": "more",
+      "component": "More",
+      "title": "More",
+      "keywords": [
+        "overflow",
+        "ellipsis",
+        "actions"
+      ],
+      "bytes": 3718,
+      "gradients": 3,
+      "sha256": "dd67271eee3f29a7e759bceb69f7fc01096acab2cf854f1ec15b9508a14a5bb3"
+    },
+    {
+      "name": "more-circle",
+      "component": "MoreCircle",
+      "title": "More Circle",
+      "keywords": [
+        "menu",
+        "ellipsis",
+        "overflow",
+        "actions"
+      ],
+      "bytes": 4334,
+      "gradients": 4,
+      "sha256": "01315af85648125821c6bb93dd43ff37348d5ea41b2c5eed467d2da3fa63921e"
+    },
+    {
+      "name": "music-note-2",
+      "component": "MusicNote2",
+      "title": "Music Note 2",
+      "keywords": [
+        "audio",
+        "song",
+        "melody"
+      ],
+      "bytes": 4300,
+      "gradients": 3,
+      "sha256": "c89659f35d4f19f71535f5d291f9d02cfcb19fabf9c4b8d20f699d9b412a42fd"
+    },
+    {
+      "name": "open",
+      "component": "Open",
+      "title": "Open",
+      "keywords": [
+        "external",
+        "launch",
+        "new",
+        "window"
+      ],
+      "bytes": 4300,
+      "gradients": 3,
+      "sha256": "2615429b34411740d95a9b8c4b1523c5382463e9fc948334b3f09a3515b9dec0"
+    },
+    {
+      "name": "options",
+      "component": "Options",
+      "title": "Options",
+      "keywords": [
+        "preferences",
+        "sliders"
+      ],
+      "bytes": 4095,
+      "gradients": 3,
+      "sha256": "d7da157391be65750fac679fe0c514f7cc063f6ceeb07d30ea86a10f8249d41e"
+    },
+    {
+      "name": "palette",
+      "component": "Palette",
+      "title": "Palette",
+      "keywords": [
+        "color",
+        "paint",
+        "artwork"
+      ],
+      "bytes": 4449,
+      "gradients": 3,
+      "sha256": "4fe1e3d3a2c1f0f077920db026d0ed1385441d61b2a17e18bbed93346303858c"
+    },
+    {
+      "name": "paperclip",
+      "component": "Paperclip",
+      "title": "Paperclip",
+      "keywords": [
+        "attachment",
+        "attach",
+        "file"
+      ],
+      "bytes": 4304,
+      "gradients": 3,
+      "sha256": "858c180b0e7d84d51b10e87274923cc4bd8308633291893eb934beebb2dbacf7"
+    },
+    {
+      "name": "parachute",
+      "component": "Parachute",
+      "title": "Parachute",
+      "keywords": [
+        "canopy",
+        "sky",
+        "landing"
+      ],
+      "bytes": 4502,
+      "gradients": 3,
+      "sha256": "5dd96bfd8a5d22795ee5d9be68023afd084c5eb0eaea578e8037da9222939ac1"
+    },
+    {
+      "name": "pause",
+      "component": "Pause",
+      "title": "Pause",
+      "keywords": [
+        "media",
+        "playback"
+      ],
+      "bytes": 4160,
+      "gradients": 3,
+      "sha256": "ecc7c27841bb628177dbe36c19ba8c263bf7df397db0f63176b1fda19ed8cabe"
+    },
+    {
+      "name": "people",
+      "component": "People",
+      "title": "People",
+      "keywords": [
+        "users",
+        "group",
+        "team"
+      ],
+      "bytes": 3934,
+      "gradients": 3,
+      "sha256": "49c0d87a85e4e77c615659181bb7681155c9e466e130abc999268f2570435e6e"
+    },
+    {
+      "name": "person",
+      "component": "Person",
+      "title": "Person",
+      "keywords": [
+        "user",
+        "profile",
+        "account",
+        "avatar"
+      ],
+      "bytes": 3897,
+      "gradients": 3,
+      "sha256": "38c069107adf90d0ca83bd2a1881563dff86b56cfdf9d3a91afec5cd813c6af5"
+    },
+    {
+      "name": "phone",
+      "component": "Phone",
+      "title": "Phone",
+      "keywords": [
+        "mobile",
+        "smartphone",
+        "device"
+      ],
+      "bytes": 4202,
+      "gradients": 3,
+      "sha256": "f8c17b8e579d3717cf2c7975bb7ba65b9c87cb0cfcfb7ad32a86b887bb0e439e"
+    },
+    {
+      "name": "pin",
+      "component": "Pin",
+      "title": "Pin",
+      "keywords": [
+        "location",
+        "marker"
+      ],
+      "bytes": 4003,
+      "gradients": 3,
+      "sha256": "18f524ae8ff47ad53df82dc231c3dcb898fd4f7f8ec2f4bbca91a25ce31aa466"
+    },
+    {
+      "name": "pin-globe",
+      "component": "PinGlobe",
+      "title": "Pin Globe",
+      "keywords": [
+        "world",
+        "location",
+        "geolocation"
+      ],
+      "bytes": 4421,
+      "gradients": 3,
+      "sha256": "1c7f42c8a039afb17305252aeb81f555d3b145c139f098663f0bbd10a7c87ba0"
+    },
+    {
+      "name": "play",
+      "component": "Play",
+      "title": "Play",
+      "keywords": [
+        "start",
+        "media",
+        "playback"
+      ],
+      "bytes": 3747,
+      "gradients": 3,
+      "sha256": "be48536006c1e7e6043002da048259b6b4f483ef6bcc0554a0a66592e11581f4"
+    },
+    {
+      "name": "play-circle",
+      "component": "PlayCircle",
+      "title": "Play Circle",
+      "keywords": [
+        "start",
+        "media",
+        "playback",
+        "button"
+      ],
+      "bytes": 4310,
+      "gradients": 4,
+      "sha256": "73f7e38c91948360563a0fa8b4462d7d2aa9dbb963ea51affc0a11a9ad5d5500"
+    },
+    {
+      "name": "power",
+      "component": "Power",
+      "title": "Power",
+      "keywords": [
+        "shutdown",
+        "standby",
+        "on",
+        "off"
+      ],
+      "bytes": 4127,
+      "gradients": 3,
+      "sha256": "2b985be1c2c4d70ae0aa496d3efa1035b8e1083e43630d4ad6a18ae195613bdc"
+    },
+    {
+      "name": "premium",
+      "component": "Premium",
+      "title": "Premium",
+      "keywords": [
+        "pro",
+        "crown",
+        "upgrade"
+      ],
+      "bytes": 3987,
+      "gradients": 3,
+      "sha256": "29986362c0100d15222db52e974441baffac32b8e5c2eb9f739dcdffab5f8117"
+    },
+    {
+      "name": "puzzle-piece",
+      "component": "PuzzlePiece",
+      "title": "Puzzle Piece",
+      "keywords": [
+        "extension",
+        "plugin",
+        "integration"
+      ],
+      "bytes": 4322,
+      "gradients": 3,
+      "sha256": "ab3b1b687134fbf8b501b2f6c8ec717b51c19a4f51fdfb0b2136c9fb67f52142"
+    },
+    {
+      "name": "qr-code",
+      "component": "QrCode",
+      "title": "Qr Code",
+      "keywords": [
+        "scan",
+        "barcode",
+        "matrix"
+      ],
+      "bytes": 6510,
+      "gradients": 3,
+      "sha256": "7b69c0ca36eb32fa93f842d999f6dc53955596cc4c485d52c1eaeab1535f06fb"
+    },
+    {
+      "name": "radio-button",
+      "component": "RadioButton",
+      "title": "Radio Button",
+      "keywords": [
+        "form",
+        "selected",
+        "single",
+        "choice"
+      ],
+      "bytes": 4763,
+      "gradients": 4,
+      "sha256": "8bbd2ba59ab1ac41d7813cbf3224a16e529f0c3a56832775961dff6335b7b529"
+    },
+    {
+      "name": "radio-button-empty",
+      "component": "RadioButtonEmpty",
+      "title": "Radio Button Empty",
+      "keywords": [
+        "form",
+        "unselected",
+        "single",
+        "choice"
+      ],
+      "bytes": 4585,
+      "gradients": 4,
+      "sha256": "d42d7cff64c27d3b9e3acb0ab2a4327fada1fe20592943df3bbb39316c6532df"
+    },
+    {
+      "name": "rating",
+      "component": "Rating",
+      "title": "Rating",
+      "keywords": [
+        "review",
+        "score",
+        "favorite"
+      ],
+      "bytes": 4224,
+      "gradients": 4,
+      "sha256": "f572db9d918a0668aebff4d41f28e5e9340fbd8773a2b46fecc1775738fb2b4a"
+    },
+    {
+      "name": "receipt",
+      "component": "Receipt",
+      "title": "Receipt",
+      "keywords": [
+        "bill",
+        "invoice",
+        "purchase"
+      ],
+      "bytes": 4277,
+      "gradients": 3,
+      "sha256": "65b7497af83b14f99799ee2bb2045e3dc4f64de00b2295caf5b562290f5b1602"
+    },
+    {
+      "name": "record",
+      "component": "Record",
+      "title": "Record",
+      "keywords": [
+        "capture",
+        "audio",
+        "video",
+        "recording"
+      ],
+      "bytes": 3695,
+      "gradients": 3,
+      "sha256": "b04f17ba16ce9da01ce7c54b09a739fe7dcc11165ac93a82e36ab5f1ed5a8c81"
+    },
+    {
+      "name": "replay",
+      "component": "Replay",
+      "title": "Replay",
+      "keywords": [
+        "repeat",
+        "playback",
+        "media"
+      ],
+      "bytes": 3926,
+      "gradients": 3,
+      "sha256": "12385ef50256d5bec21e79aa130249a679151c075947cb0eddb47f30b6d394a3"
+    },
+    {
+      "name": "restore",
+      "component": "Restore",
+      "title": "Restore",
+      "keywords": [
+        "recover",
+        "history",
+        "reset"
+      ],
+      "bytes": 4662,
+      "gradients": 4,
+      "sha256": "07923a841abb5b96c610a939d8de648decd2f741e33c4032f00f4a182275fdc9"
+    },
+    {
+      "name": "reward",
+      "component": "Reward",
+      "title": "Reward",
+      "keywords": [
+        "medal",
+        "prize",
+        "achievement"
+      ],
+      "bytes": 4011,
+      "gradients": 3,
+      "sha256": "cd7dc110c7f20a09d22b613c34990ec096233aa0c3daaa93962248897477d9e4"
+    },
+    {
+      "name": "rewind",
+      "component": "Rewind",
+      "title": "Rewind",
+      "keywords": [
+        "seek",
+        "backwards",
+        "media"
+      ],
+      "bytes": 3883,
+      "gradients": 3,
+      "sha256": "da2d726e91ac2ac1dea5f59dd39069bffd4a52ca59ea1c9ddbdb68da48d7338a"
+    },
+    {
+      "name": "rocket",
+      "component": "Rocket",
+      "title": "Rocket",
+      "keywords": [
+        "launch",
+        "spacecraft",
+        "deploy"
+      ],
+      "bytes": 4229,
+      "gradients": 3,
+      "sha256": "03868d09f6dd40e623db88b212dca85a33ce0ef03ba28453feb7d683db60fa26"
+    },
+    {
+      "name": "rss",
+      "component": "Rss",
+      "title": "Rss",
+      "keywords": [
+        "feed",
+        "syndication",
+        "subscribe"
+      ],
+      "bytes": 4180,
+      "gradients": 3,
+      "sha256": "eaf8b730b54c17764650ec15055353f1bff827da69757f692f564e795ce3e68b"
+    },
+    {
+      "name": "sailboat",
+      "component": "Sailboat",
+      "title": "Sailboat",
+      "keywords": [
+        "boat",
+        "yacht",
+        "sailing"
+      ],
+      "bytes": 4326,
+      "gradients": 3,
+      "sha256": "f4593ef62f8095d41fdf3edabeff35d9ac880575e676341c244c00c3a84284eb"
+    },
+    {
+      "name": "save",
+      "component": "Save",
+      "title": "Save",
+      "keywords": [
+        "write",
+        "disk",
+        "persist"
+      ],
+      "bytes": 4855,
+      "gradients": 4,
+      "sha256": "52f456cd07955dc3a5f98532f03787aeb7e001ec04cc07a1215b40c20ee062c3"
+    },
+    {
+      "name": "saved",
+      "component": "Saved",
+      "title": "Saved",
+      "keywords": [
+        "collection",
+        "saved",
+        "items",
+        "complete"
+      ],
+      "bytes": 4302,
+      "gradients": 3,
+      "sha256": "f47560ebcd6824ab067f859527fe4755e1f122bfe9b2480f9295ff9f6501643a"
+    },
+    {
+      "name": "scooter",
+      "component": "Scooter",
+      "title": "Scooter",
+      "keywords": [
+        "ride",
+        "transport",
+        "kick",
+        "scooter"
+      ],
+      "bytes": 4232,
+      "gradients": 3,
+      "sha256": "523f2ca555efe3e6acb99849509077c6a28e4d55f7b8554b0b4c8d69ac68d0aa"
+    },
+    {
+      "name": "search",
+      "component": "Search",
+      "title": "Search",
+      "keywords": [
+        "find",
+        "magnify",
+        "lookup"
+      ],
+      "bytes": 4252,
+      "gradients": 3,
+      "sha256": "14c5e13f8cde76cf6798fafac5e82a92cbebb0b5e89825365ed6ee6df84e925c"
+    },
+    {
+      "name": "send",
+      "component": "Send",
+      "title": "Send",
+      "keywords": [
+        "submit",
+        "paper",
+        "plane",
+        "message"
+      ],
+      "bytes": 4022,
+      "gradients": 3,
+      "sha256": "292b767366c3681de64ad89cb4eda44c60668ab51ccec9e3ee2f93b02e481f80"
+    },
+    {
+      "name": "settings",
+      "component": "Settings",
+      "title": "Settings",
+      "keywords": [
+        "preferences",
+        "gear",
+        "cog"
+      ],
+      "bytes": 4343,
+      "gradients": 3,
+      "sha256": "27f771becb6740e2752e9866ab881766da245477d17e82857d9a62f074ebaee2"
+    },
+    {
+      "name": "share",
+      "component": "Share",
+      "title": "Share",
+      "keywords": [
+        "forward",
+        "distribute",
+        "social"
+      ],
+      "bytes": 4142,
+      "gradients": 3,
+      "sha256": "14fe5a3f049f6896c11588e99ce016ca416bb0e2981806213f383e82447a8ee5"
+    },
+    {
+      "name": "shield-check",
+      "component": "ShieldCheck",
+      "title": "Shield Check",
+      "keywords": [
+        "security",
+        "verified",
+        "protection"
+      ],
+      "bytes": 4432,
+      "gradients": 3,
+      "sha256": "e3dcd6bf8482cce8bdaa45867e223057fbefe95533d167375cb79a6f60ceb248"
+    },
+    {
+      "name": "sign-in",
+      "component": "SignIn",
+      "title": "Sign In",
+      "keywords": [
+        "login",
+        "log",
+        "in",
+        "authenticate",
+        "enter"
+      ],
+      "bytes": 4566,
+      "gradients": 3,
+      "sha256": "858213769d551a55b4a92b221ac473a4e6158cdd429fc33cff3f698a50855ff6"
+    },
+    {
+      "name": "sign-out",
+      "component": "SignOut",
+      "title": "Sign Out",
+      "keywords": [
+        "logout",
+        "log",
+        "out",
+        "exit"
+      ],
+      "bytes": 4644,
+      "gradients": 3,
+      "sha256": "f028880cf412043fd9bc61d44a2b3688c7b44e0746ee2e373ac44a28a1e9e2e5"
+    },
+    {
+      "name": "sort",
+      "component": "Sort",
+      "title": "Sort",
+      "keywords": [
+        "order",
+        "rearrange"
+      ],
+      "bytes": 4233,
+      "gradients": 3,
+      "sha256": "9910d1917e14a9505b29fc9fb6f97fbd8eb4c540d1e16d058651bc46e0148f07"
+    },
+    {
+      "name": "star",
+      "component": "Star",
+      "title": "Star",
+      "keywords": [
+        "favorite",
+        "favourite",
+        "rating"
+      ],
+      "bytes": 4010,
+      "gradients": 3,
+      "sha256": "ed79d3e3d35d0e330f8670671515401a00ab895a7585b078feafbd5ac99d0ed1"
+    },
+    {
+      "name": "stop-circle",
+      "component": "StopCircle",
+      "title": "Stop Circle",
+      "keywords": [
+        "stop",
+        "media",
+        "playback",
+        "button"
+      ],
+      "bytes": 4324,
+      "gradients": 4,
+      "sha256": "fb6248f43467a1259ecb5bc28de78475d896afdcaa11948b588e4ac23a370635"
+    },
+    {
+      "name": "subtract",
+      "component": "Subtract",
+      "title": "Subtract",
+      "keywords": [
+        "minus",
+        "remove",
+        "decrease"
+      ],
+      "bytes": 3946,
+      "gradients": 3,
+      "sha256": "d42e61c6b09ef4c45062535c7430f23f55cb47cdb37e5ab3e3adfe4643e540d2"
+    },
+    {
+      "name": "success-circle",
+      "component": "SuccessCircle",
+      "title": "Success Circle",
+      "keywords": [
+        "done",
+        "confirmation",
+        "valid",
+        "form",
+        "validation"
+      ],
+      "bytes": 4828,
+      "gradients": 4,
+      "sha256": "73c47e699a90565b26286848115cbaaa31c0e44fc6629cf7aa81eb5cfcf51306"
+    },
+    {
+      "name": "tag",
+      "component": "Tag",
+      "title": "Tag",
+      "keywords": [
+        "label",
+        "price",
+        "category"
+      ],
+      "bytes": 4164,
+      "gradients": 3,
+      "sha256": "1d44897c4075836d1e0fb30d6ac5d681c75e6d6d6ff2ffed5d8ac9f4ba13cd2b"
+    },
+    {
+      "name": "toggle-left",
+      "component": "ToggleLeft",
+      "title": "Toggle Left",
+      "keywords": [
+        "switch",
+        "off",
+        "disabled"
+      ],
+      "bytes": 4087,
+      "gradients": 3,
+      "sha256": "53180c86c6f82f8ab3a241a9080f4bafec7f5e3265c204e9c3af61f000cc5b2e"
+    },
+    {
+      "name": "trophy",
+      "component": "Trophy",
+      "title": "Trophy",
+      "keywords": [
+        "winner",
+        "award",
+        "cup"
+      ],
+      "bytes": 4140,
+      "gradients": 3,
+      "sha256": "1b7e7cb06df867e06e2e6309c01c46b1515f36edad18f41c8b95a1a0a70fa371"
+    },
+    {
+      "name": "umbrella",
+      "component": "Umbrella",
+      "title": "Umbrella",
+      "keywords": [
+        "rain",
+        "shelter",
+        "protection"
+      ],
+      "bytes": 4161,
+      "gradients": 3,
+      "sha256": "b817218c9f9e014ef2f078ffe5c897a19980eb87ff71525230ee4db2726e29b6"
+    },
+    {
+      "name": "unlock",
+      "component": "Unlock",
+      "title": "Unlock",
+      "keywords": [
+        "unlocked",
+        "access",
+        "permissions"
+      ],
+      "bytes": 4518,
+      "gradients": 3,
+      "sha256": "ba4e85c0cb777261e922d536aa1041eea95c49a3c6f804978d032669e1441660"
+    },
+    {
+      "name": "upload",
+      "component": "Upload",
+      "title": "Upload",
+      "keywords": [
+        "transfer",
+        "send",
+        "file"
+      ],
+      "bytes": 4331,
+      "gradients": 3,
+      "sha256": "fc3fe0ed183334506032ae2b85da503fe231164e3f6b44810fd8b7896096f19e"
+    },
+    {
+      "name": "volume-off",
+      "component": "VolumeOff",
+      "title": "Volume Off",
+      "keywords": [
+        "mute",
+        "audio",
+        "sound",
+        "speaker"
+      ],
+      "bytes": 4513,
+      "gradients": 3,
+      "sha256": "18d4a2e7524e63572bf27a92999f6493b23f10624a947076b297fc49cc065b0f"
+    },
+    {
+      "name": "volume-on",
+      "component": "VolumeOn",
+      "title": "Volume On",
+      "keywords": [
+        "unmute",
+        "audio",
+        "sound",
+        "speaker"
+      ],
+      "bytes": 4530,
+      "gradients": 3,
+      "sha256": "085d559bfd3d3a9acede52a7018a3be309e36fd168260d2fb5b78bbbc954d517"
+    },
+    {
+      "name": "warning",
+      "component": "Warning",
+      "title": "Warning",
+      "keywords": [
+        "alert",
+        "caution",
+        "error"
+      ],
+      "bytes": 4251,
+      "gradients": 3,
+      "sha256": "62f992b9738e49cfe6f0912b53f068f62c12ed7ffb258502d10fabca5b7e6099"
+    },
+    {
+      "name": "weather-moon",
+      "component": "WeatherMoon",
+      "title": "Weather Moon",
+      "keywords": [
+        "night",
+        "lunar",
+        "dark",
+        "mode"
+      ],
+      "bytes": 4167,
+      "gradients": 3,
+      "sha256": "0aba37de0625d91d6b0327050f0691e757fd41430bff5125a1623fae5fc9a99e"
+    },
+    {
+      "name": "windmill",
+      "component": "Windmill",
+      "title": "Windmill",
+      "keywords": [
+        "mill",
+        "blades",
+        "wind",
+        "energy"
+      ],
+      "bytes": 4836,
+      "gradients": 3,
+      "sha256": "f05cee6612ae6a385d036a5cb2b19043bc81c2ae4372d8be0199dc052e51c2d2"
+    }
+  ],
+  "facets": [
+    {
+      "term": "media",
+      "count": 8
+    },
+    {
+      "term": "form",
+      "count": 6
+    },
+    {
+      "term": "audio",
+      "count": 5
+    },
+    {
+      "term": "playback",
+      "count": 5
+    },
+    {
+      "term": "forward",
+      "count": 4
+    },
+    {
+      "term": "password",
+      "count": 4
+    },
+    {
+      "term": "back",
+      "count": 3
+    },
+    {
+      "term": "exit",
+      "count": 3
+    },
+    {
+      "term": "favorite",
+      "count": 3
+    },
+    {
+      "term": "history",
+      "count": 3
+    },
+    {
+      "term": "layout",
+      "count": 3
+    },
+    {
+      "term": "remove",
+      "count": 3
+    }
+  ],
+  "releases": [],
+  "history": [
+    {
+      "hash": "a2124bcd6dcf54cbdf39915aa85b2fc86b4d169b",
+      "short": "a2124bc",
+      "date": "2026-12-01T11:29:25+08:00",
+      "subject": "Link the live gallery from the README",
+      "author": "christianvirgiltorres",
+      "url": "https://github.com/christianvirgiltorres/knick-icons/commit/a2124bcd6dcf54cbdf39915aa85b2fc86b4d169b"
+    },
+    {
+      "hash": "51efb1cf182c9cc26301e528300d567b53976539",
+      "short": "51efb1c",
+      "date": "2026-12-01T11:18:56+08:00",
+      "subject": "Initial commit: Knick icons 0.2.0",
+      "author": "christianvirgiltorres",
+      "url": "https://github.com/christianvirgiltorres/knick-icons/commit/51efb1cf182c9cc26301e528300d567b53976539"
+    }
+  ],
+  "stats": {
+    "iconCount": 162,
+    "reactComponents": 162,
+    "keywordTerms": 399,
+    "totalBytes": 704591,
+    "medianBytes": 4300,
+    "withTitle": 162,
+    "onGrid24": 162,
+    "withLicense": 162,
+    "unsafe": 0,
+    "commitCount": 2,
+    "contributors": 1,
+    "firstCommit": "2026-12-01T11:18:56+08:00"
+  },
+  "github": {
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "fetchedAt": "2026-12-01T03:46:46.546Z"
+  },
+  "generatedAt": "2026-12-01T03:46:46.546Z"
+}

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="knick-windmill-title">
+  <title id="knick-windmill-title">Windmill</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="knick-windmill-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="knick-windmill-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="knick-windmill-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="knick-windmill-window" d="M9.35 10.02h5.3l2.62 11.09H6.73Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="knick-windmill-inside">
+      <use href="#knick-windmill-window"/>
+    </clipPath>
+    <mask id="knick-windmill-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#knick-windmill-window" fill="black"/>
+    </mask>
+    <filter id="knick-windmill-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="knick-windmill-rear">
+      <g transform="rotate(0 12 10.1)">
+        <path d="M11.36 9.92 9.72 3.65l3.06-1.53.12 7.8Z" fill="url(#knick-windmill-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(90 12 10.1)">
+        <path d="M11.36 9.92 9.72 3.65l3.06-1.53.12 7.8Z" fill="url(#knick-windmill-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(180 12 10.1)">
+        <path d="M11.36 9.92 9.72 3.65l3.06-1.53.12 7.8Z" fill="url(#knick-windmill-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(270 12 10.1)">
+        <path d="M11.36 9.92 9.72 3.65l3.06-1.53.12 7.8Z" fill="url(#knick-windmill-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </defs>
+  <g mask="url(#knick-windmill-outside)">
+    <use href="#knick-windmill-rear"/>
+  </g>
+  <g clip-path="url(#knick-windmill-inside)">
+    <g filter="url(#knick-windmill-diffuse)" transform="translate(.12 .36)">
+      <use href="#knick-windmill-rear"/>
+    </g>
+    <use href="#knick-windmill-window" fill="url(#knick-windmill-frost)"/>
+    <use href="#knick-windmill-window" fill="none" stroke="url(#knick-windmill-edge)" stroke-width="0.95"/>
+  </g>
+  <circle cx="12" cy="10.1" r="1.65" fill="url(#knick-windmill-graphite)"/>
+  <path d="M11.81 17.18h0.38a1.05 1.05 0 0 1 1.05 1.05v1.72a1.05 1.05 0 0 1 -1.05 1.05h-0.38a1.05 1.05 0 0 1 -1.05 -1.05v-1.72a1.05 1.05 0 0 1 1.05 -1.05Z" fill="url(#knick-windmill-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+</svg>

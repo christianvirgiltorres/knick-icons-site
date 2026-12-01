@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="knick-warning-title">
+  <title id="knick-warning-title">Warning</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="knick-warning-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="knick-warning-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="knick-warning-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="knick-warning-window" d="M10.09 3.98q1.91-3.35 3.82 0l7.48 13.52q1.76 3.26-1.97 3.26H4.58q-3.73 0-1.97-3.26Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="knick-warning-inside">
+      <use href="#knick-warning-window"/>
+    </clipPath>
+    <mask id="knick-warning-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#knick-warning-window" fill="black"/>
+    </mask>
+    <filter id="knick-warning-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="knick-warning-rear">
+      <path d="m4.12 18.77 7.84-13.95 3.44 6.18" fill="none" stroke="#929297" stroke-width="2.46" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="m4.12 18.77 7.84-13.95 3.44 6.18" fill="none" stroke="url(#knick-warning-graphite)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <g mask="url(#knick-warning-outside)">
+    <use href="#knick-warning-rear"/>
+  </g>
+  <g clip-path="url(#knick-warning-inside)">
+    <g filter="url(#knick-warning-diffuse)" transform="translate(.12 .36)">
+      <use href="#knick-warning-rear"/>
+    </g>
+    <use href="#knick-warning-window" fill="url(#knick-warning-frost)"/>
+    <use href="#knick-warning-window" fill="none" stroke="url(#knick-warning-edge)" stroke-width="0.95"/>
+  </g>
+  <path d="M12 8.86v5.17" fill="none" stroke="#929297" stroke-width="2.11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 8.86v5.17" fill="none" stroke="url(#knick-warning-graphite)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="12" cy="16.97" r="1.03" fill="url(#knick-warning-graphite)"/>
+</svg>

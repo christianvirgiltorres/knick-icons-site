@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="knick-broom-title">
+  <title id="knick-broom-title">Broom</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="knick-broom-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="knick-broom-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="knick-broom-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="knick-broom-window" d="M8.48 11.82q2.19-2.36 5.05-.43l2.95 2.08-4.73 8.66q-5.2-.89-9.15-4.75Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="knick-broom-inside">
+      <use href="#knick-broom-window"/>
+    </clipPath>
+    <mask id="knick-broom-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#knick-broom-window" fill="black"/>
+    </mask>
+    <filter id="knick-broom-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="knick-broom-rear">
+      <path d="m12.96 12.34 7.63-9.64" fill="none" stroke="#929297" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="m12.96 12.34 7.63-9.64" fill="none" stroke="url(#knick-broom-graphite)" stroke-width="2.04" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="m8.59 11.73 6.95 4.61" fill="none" stroke="#929297" stroke-width="2.51" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="m8.59 11.73 6.95 4.61" fill="none" stroke="url(#knick-broom-graphite)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <g mask="url(#knick-broom-outside)">
+    <use href="#knick-broom-rear"/>
+  </g>
+  <g clip-path="url(#knick-broom-inside)">
+    <g filter="url(#knick-broom-diffuse)" transform="translate(.12 .36)">
+      <use href="#knick-broom-rear"/>
+    </g>
+    <use href="#knick-broom-window" fill="url(#knick-broom-frost)"/>
+    <use href="#knick-broom-window" fill="none" stroke="url(#knick-broom-edge)" stroke-width="0.95"/>
+  </g>
+  <path d="m7.49 16.55-2.02 2.61m5.14-1.01L9 20.6" fill="none" stroke="#929297" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m7.49 16.55-2.02 2.61m5.14-1.01L9 20.6" fill="none" stroke="url(#knick-broom-graphite)" stroke-width="1.04" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

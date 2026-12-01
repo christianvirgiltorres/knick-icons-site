@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="knick-lightbulb-title">
+  <title id="knick-lightbulb-title">Lightbulb</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="knick-lightbulb-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="knick-lightbulb-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="knick-lightbulb-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="knick-lightbulb-window" d="M5.03 9.05a6.97 6.97 0 1 1 13.94 0q-.03 3.33-2.44 5.63-1.25 1.27-1.41 2.78H8.88q-.27-1.71-1.53-2.94-2.32-2.19-2.32-5.47Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="knick-lightbulb-inside">
+      <use href="#knick-lightbulb-window"/>
+    </clipPath>
+    <mask id="knick-lightbulb-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#knick-lightbulb-window" fill="black"/>
+    </mask>
+    <filter id="knick-lightbulb-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="knick-lightbulb-rear">
+      <path d="M10.33 15.55h3.34a1.58 1.58 0 0 1 1.58 1.58v1.88a1.58 1.58 0 0 1 -1.58 1.58h-3.34a1.58 1.58 0 0 1 -1.58 -1.58v-1.88a1.58 1.58 0 0 1 1.58 -1.58Z" fill="url(#knick-lightbulb-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      <path d="M10.24 21.1h3.52" fill="none" stroke="#929297" stroke-width="1.66" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M10.24 21.1h3.52" fill="none" stroke="url(#knick-lightbulb-graphite)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <g mask="url(#knick-lightbulb-outside)">
+    <use href="#knick-lightbulb-rear"/>
+  </g>
+  <g clip-path="url(#knick-lightbulb-inside)">
+    <g filter="url(#knick-lightbulb-diffuse)" transform="translate(.12 .36)">
+      <use href="#knick-lightbulb-rear"/>
+    </g>
+    <use href="#knick-lightbulb-window" fill="url(#knick-lightbulb-frost)"/>
+    <use href="#knick-lightbulb-window" fill="none" stroke="url(#knick-lightbulb-edge)" stroke-width="0.95"/>
+  </g>
+  <path d="m9.23 10.23 2.77 2.58 2.77-2.58m-2.77 2.58v3.54" fill="none" stroke="#929297" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m9.23 10.23 2.77 2.58 2.77-2.58m-2.77 2.58v3.54" fill="none" stroke="url(#knick-lightbulb-graphite)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
