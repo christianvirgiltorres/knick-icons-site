@@ -1,0 +1,23 @@
+# deps
+/node_modules
+# next
+/.next/
+/out/
+/build
+next-env.d.ts
+*.tsbuildinfo
+# env and secrets: never commit
+.env
+.env*
+!.env.example
+.vercel
+# library checkout used by kn (regenerate with `npm run kn -- fetch`)
+/.knick-source
+# test output
+/test-results/
+/playwright-report/
+/coverage
+# os
+.DS_Store
+*.pem
+npm-debug.log*
