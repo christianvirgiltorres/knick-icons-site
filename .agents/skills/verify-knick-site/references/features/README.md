@@ -15,5 +15,5 @@ Each feature: what it does, how a person reaches it, and how an agent drives or 
 | Releases | Current version (tagged or not), published releases, changelog from git. | `#releases`. | `npm run kn -- releases --json`. |
 | Footer | Library, site source, license, Glow lab, gallery links; synced commit. | Bottom of page. | `manifest.source.commit`. |
 | Data pipeline | Library → manifest + icons. | n/a | `npm run kn -- doctor | fetch | sync | check`. |
-| Glow variants | 3 generated variants per icon (outer, inner, both) × dark/light × moving/still = 1,944 files in `public/icons-glow/`, listed in the manifest. | Detail sheet switcher; Install card. | `npm run kn -- glow <icon> --dry-run`; `kn check` catches drift; `committed.test.ts`; ADRs 0004–0007. |
+| Glow variants | 3 variants per icon (outer, inner, both) × dark/light × moving/still = 1,944 files, generated in the library's `glow/` and copied to `public/icons-glow/`, listed in the manifest. | Detail sheet switcher; Install card. | `kn check` catches drift (missing, changed, extra); `glow.test.ts` checks the files' invariants; `committed.test.ts`; ADRs 0004–0008. |
 | Glow lab | `/lab/glow`: search and heart in every variant on dark and light at 160/48/24px, with notes. noindex. | Footer → "Glow lab". | e2e `lab:` tests. |

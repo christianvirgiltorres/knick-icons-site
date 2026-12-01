@@ -1,6 +1,6 @@
 # 0007: The generator is the lever; files and manifest are its output
 
-- Status: accepted, 2026-12-01
+- Status: accepted, 2026-12-01; the generator's location is superseded by 0008 (it moves to the library)
 - Context: 1,944 files cannot be reviewed or edited by hand, and a tweak to one palette value touches all of
   them. 0001 already makes the library the source of truth for icons; the glow files need the same discipline.
 - Decision:

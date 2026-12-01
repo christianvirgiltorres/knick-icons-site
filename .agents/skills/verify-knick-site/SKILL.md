@@ -23,9 +23,10 @@ If the library checkout is missing: `npm run kn -- fetch`. If Chromium is missin
 npm run kn -- check --json  # {"ok": true, ...} or a "drift" list
 ```
 
-`check` also covers the 1,944 generated glow files in `public/icons-glow/` (missing, changed or extra files).
+`check` also covers the 1,944 glow files in `public/icons-glow/`, copied from the library's `glow/` (missing, changed or extra files).
+If it reports "the library checkout has no glow variants", the checkout predates knick-icons 0.3.0: `npm run kn -- fetch`.
 On drift: `npm run kn -- sync`, review `git diff --stat src/generated public/icons public/icons-glow`, commit.
-To change how the glow looks, edit `src/lib/glow/generate.ts` and sync; never edit the files (ADR 0007). If sync fails, it prints
+To change how the glow looks, edit `scripts/glow.py` in the library and rebuild there, then sync here; never edit the files (ADRs 0007, 0008). If sync fails, it prints
 every library problem with a fix; the fix belongs in the library repo, not here.
 
 ## 3. Full verification (the definition of done)
@@ -51,8 +52,8 @@ The Playwright suite (`tests/e2e/site.spec.ts`) asserts:
 - lab (`tests/e2e/lab.spec.ts`): `/lab/glow` renders all variants, is noindex, is linked from the footer,
   and swaps to stills under reduced motion
 
-Unit tests also enforce the motion rules on every stylesheet (`tests/unit/css-rules.test.ts`), check the glow
-generator (`glow.test.ts`), and check that the committed manifest lists every glow file at its real byte size
+Unit tests also enforce the motion rules on every stylesheet (`tests/unit/css-rules.test.ts`), check the copied glow
+files against ADRs 0004–0006 (`glow.test.ts`), and check that the committed manifest lists every glow file at its real byte size
 with no strays (`committed.test.ts`).
 
 ### Performance check for the glow (manual, when touching the grid or GlowIcon)
