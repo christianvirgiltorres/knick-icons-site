@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import { GLOW_BOX, glowPath, type GlowVariant } from "@/lib/glow/generate";
+import { GLOW_BOX, glowPath, type GlowVariant } from "@/lib/glow/paths";
 
 export type IconVariant = "original" | GlowVariant;
 export type Surface = "dark" | "light";

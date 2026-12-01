@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { inspectSvg } from "./inspect-svg";
-import { glowFiles, GLOW_VARIANTS, GlowError, type GlowFile } from "../glow/generate";
+import { glowEntries, GLOW_VARIANTS, type GlowFile } from "../glow/paths";
 import { ICON_NAME, manifestSchema, type Commit, type Manifest, type Release } from "./schema";
 
 /** Everything the pipeline reads from the library, already loaded. No I/O here. */
@@ -10,6 +10,8 @@ export interface SourceSnapshot {
   packageJson: Record<string, unknown>;
   keywords: Record<string, unknown>;
   svgs: { name: string; source: string }[];
+  /** The library's generated glow/ folder: path inside glow/ (e.g. "outer/heart.svg") -> contents. */
+  glow: Record<string, string>;
   reactComponents: number;
   commits: Omit<Commit, "url">[];
   releases: Release[];
@@ -47,21 +49,33 @@ export interface SiteData {
   files: Map<string, string>;
 }
 
+export const GLOW_FIX = "the library generates glow/ with `python3 scripts/build.py` (added in knick-icons 0.3.0); update the checkout with `npm run kn -- fetch`, then `npm run kn -- sync`";
+
 export function buildSiteData(snap: SourceSnapshot): SiteData {
   const files = new Map<string, string>();
   const glow = new Map<string, GlowFile[]>();
   const issues: Issue[] = [];
+  const used = new Set<string>();
+  const libraryHasGlow = Object.keys(snap.glow).length > 0;
+  if (!libraryHasGlow && snap.svgs.length) issues.push({ where: "glow/", problem: "the library checkout has no glow variants", fix: GLOW_FIX });
   for (const { name, source } of snap.svgs) {
     files.set(`icons/${name}.svg`, source);
-    try {
-      const g = glowFiles(name, source);
-      glow.set(name, g);
-      for (const f of g) files.set(f.path, f.content);
-    } catch (e) {
-      if (e instanceof GlowError) issues.push({ where: `icons/${name}.svg`, problem: e.message, fix: e.fix });
-      else throw e;
+    const found: GlowFile[] = [];
+    const missing: string[] = [];
+    for (const entry of glowEntries(name)) {
+      const content = snap.glow[entry.libraryPath];
+      used.add(entry.libraryPath);
+      if (content === undefined) missing.push(entry.libraryPath);
+      else {
+        found.push({ ...entry, content });
+        files.set(entry.path, content);
+      }
     }
+    if (libraryHasGlow && missing.length) issues.push({ where: `glow/ (${name})`, problem: `missing ${missing.length} of 12 glow files: ${missing.slice(0, 3).join(", ")}${missing.length > 3 ? ", …" : ""}`, fix: GLOW_FIX });
+    glow.set(name, found);
   }
+  const strays = Object.keys(snap.glow).filter((p) => !used.has(p));
+  if (strays.length) issues.push({ where: "glow/", problem: `${strays.length} glow file(s) with no matching icon: ${strays.slice(0, 3).join(", ")}`, fix: "rebuild glow/ in the library with `python3 scripts/build.py` (it prunes stale files)" });
   // Report glow problems together with any manifest problems, so one run lists every fix.
   try {
     const manifest = buildManifest(snap, glow);

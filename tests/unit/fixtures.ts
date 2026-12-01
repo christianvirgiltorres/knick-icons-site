@@ -1,4 +1,9 @@
 import { buildSiteData, type SourceSnapshot } from "@/lib/manifest/build";
+import { glowEntries } from "@/lib/glow/paths";
+
+/** Stand-in for the library's generated glow/ folder: 12 distinct files per icon. */
+export const fakeGlow = (names: string[]) =>
+  Object.fromEntries(names.flatMap((n) => glowEntries(n).map((e) => [e.libraryPath, `<svg xmlns="http://www.w3.org/2000/svg"><!-- ${e.libraryPath} --></svg>\n`])));
 
 /** The manifest exactly as `kn sync` would build it, glow variants included. */
 export const manifestOf = (snap: SourceSnapshot) => buildSiteData(snap).manifest;
@@ -12,7 +17,7 @@ export const svg = (name: string, extra = "") => `<svg xmlns="http://www.w3.org/
 </svg>`;
 
 export function snapshot(over: Partial<SourceSnapshot> = {}): SourceSnapshot {
-  return {
+  const base: Omit<SourceSnapshot, "glow"> = {
     repo: "christianvirgiltorres/knick-icons",
     galleryUrl: "https://christianvirgiltorres.github.io/knick-icons/",
     packageJson: { name: "knick-icons", version: "0.2.0", description: "d", license: "MIT", peerDependencies: { react: "^18.0.0 || ^19.0.0" } },
@@ -33,4 +38,5 @@ export function snapshot(over: Partial<SourceSnapshot> = {}): SourceSnapshot {
     now: "2026-12-01T00:00:00.000Z",
     ...over,
   };
+  return { ...base, glow: over.glow ?? fakeGlow(base.svgs.map((s) => s.name)) };
 }

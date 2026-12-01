@@ -10,7 +10,6 @@ import { join } from "node:path";
 import { parseArgs } from "node:util";
 import { buildSiteData, diffManifests, ManifestError, type SiteData } from "../src/lib/manifest/build";
 import { manifestSchema, type Manifest } from "../src/lib/manifest/schema";
-import { glowFiles, GlowError, GLOW_VARIANTS, type GlowVariant } from "../src/lib/glow/generate";
 import { assertSource, fetchSource, readSource, resolveSource, SourceError } from "./lib/source";
 
 const MANIFEST = "src/generated/manifest.json";
@@ -31,7 +30,6 @@ Commands (start with doctor):
   check      Fail if the committed data has drifted from the library (CI uses this)
   releases   Print the current version, releases and history the site shows
   verify     Run lint, typecheck, unit tests, check, build and the Playwright suite
-  glow       (experimental) Generate animated glow variants of icons into public/icons-glow/
 
 Global options:
   --source <path>   Library checkout (default: $KNICK_SOURCE or .knick-source)
@@ -48,25 +46,18 @@ or fast-forwards it if it already exists.`,
   sync: `kn sync [--dry-run] [--offline] [--json] [--source <path>]
 Reads icons/*.svg, keywords.json, package.json, dist/index.js and git history from the
 library, plus GitHub releases/stars and npm status, validates everything, then writes
-${MANIFEST}, copies the SVGs into ${PUBLIC_ICONS}/ and generates every glow variant into
-${PUBLIC_GLOW}/ (162 icons x 3 variants x 2 surfaces x moving/still).
+${MANIFEST}, copies the SVGs into ${PUBLIC_ICONS}/ and the library's generated glow/ folder into
+${PUBLIC_GLOW}/ (12 files per icon: 3 variants x 2 surfaces x moving/still). Every icon must have all 12;
+the glow itself is generated in the library (scripts/glow.py), see docs/decisions/0008.
   --dry-run   Validate and report what would change; write nothing
   --offline   Skip network; reuse releases, npm status and GitHub stats from the committed manifest`,
   check: `kn check [--offline] [--json] [--source <path>]
 Rebuilds the manifest in memory and compares it with the committed one (ignoring
 generatedAt and GitHub stats), and compares ${PUBLIC_ICONS}/ and ${PUBLIC_GLOW}/ byte-for-byte with
-what the library and the glow generator produce (missing, changed and extra files).
+the library's icons/ and glow/ (missing, changed and extra files).
 Exits 1 with a list of differences; fix with \`npm run kn -- sync\`.`,
   releases: `kn releases [--json]
 Prints what the Releases section renders, from the committed manifest. No network.`,
-  glow: `kn glow <icon...> [--variant outer|inner|both|all] [--dry-run] [--json] [--source <path>]
-Reads icons/<icon>.svg from the library and writes
-public/icons-glow/<variant>/<icon>.svg (for dark surfaces) and <icon>.light.svg (for light
-surfaces), plus .still.svg frames for reduced motion: a self-contained animated variant (CSS transform/opacity
-inside the SVG, 4px padding so the halo never clips). \`kn sync\` writes all of them for every icon; use this to
-inspect one icon or one variant. See docs/decisions/0004-0007.
-  --variant   outer (gliding halo), inner (breathing glass), both, or all (default: all)
-  --all       every icon in the library instead of naming them`,
   verify: `kn verify [--json] [--skip-build] [--base-url <url>]
 Runs, in order: lint, typecheck, unit tests, check --offline, next build, Playwright e2e.
 --base-url runs only the Playwright suite against a deployed URL (e.g. production).`,
@@ -214,38 +205,6 @@ const commands: Record<string, (v: Record<string, string | boolean | undefined>,
     );
   },
 
-  glow(v, positionals: string[] = []) {
-    const source = resolveSource(v.source as string | undefined);
-    try { assertSource(source); } catch (e) { fail(2, (e as Error).message, (e as SourceError).fix); }
-    const available = readdirSync(join(source, "icons")).filter((f) => f.endsWith(".svg")).map((f) => f.slice(0, -4));
-    const names = v.all ? available : positionals;
-    if (!names.length) fail(2, "name at least one icon, e.g. kn glow search heart", "npm run kn -- glow --help");
-    const unknown = names.filter((n) => !available.includes(n));
-    if (unknown.length) fail(2, `unknown icon(s): ${unknown.join(", ")}`, "use the file name without .svg, e.g. arrow-left");
-    const wanted = (v.variant as string | undefined) ?? "all";
-    if (wanted !== "all" && !GLOW_VARIANTS.includes(wanted as GlowVariant)) fail(2, `unknown variant "${wanted}"`, `use one of ${GLOW_VARIANTS.join(", ")}, all`);
-    const variants = wanted === "all" ? GLOW_VARIANTS : [wanted as GlowVariant];
-    const written: { icon: string; variant: string; path: string; bytes: number; sourceBytes: number }[] = [];
-    for (const name of names) {
-      const src = readFileSync(join(source, "icons", `${name}.svg`), "utf8");
-      let files;
-      try { files = glowFiles(name, src); } catch (e) {
-        if (e instanceof GlowError) fail(2, e.message, e.fix);
-        throw e;
-      }
-      for (const f of files.filter((f) => variants.includes(f.variant))) {
-        const path = join("public", f.path);
-        if (!v["dry-run"]) { mkdirSync(join(path, ".."), { recursive: true }); writeFileSync(path, f.content); }
-        written.push({ icon: name, variant: f.variant, path, bytes: Buffer.byteLength(f.content), sourceBytes: Buffer.byteLength(src) });
-      }
-    }
-    print(
-      `${v["dry-run"] ? "would write" : "wrote"} ${written.length} glow file(s), ${(written.reduce((n, w) => n + w.bytes, 0) / 1024).toFixed(0)} KB total` +
-        (written.length > 24 ? " (run with --json for the full list)" : ":\n" + written.map((w) => `  ${w.path}  ${(w.bytes / 1024).toFixed(1)} KB (source ${(w.sourceBytes / 1024).toFixed(1)} KB, +${(((w.bytes - w.sourceBytes) / w.sourceBytes) * 100).toFixed(0)}%)`).join("\n")),
-      { ok: true, dryRun: !!v["dry-run"], files: written },
-    );
-  },
-
   verify(v) {
     const base = v["base-url"] as string | undefined;
     const steps: [string, string, string[], Record<string, string>?][] = base
@@ -283,10 +242,9 @@ async function main() {
       options: {
         source: { type: "string" }, json: { type: "boolean" }, help: { type: "boolean", short: "h" },
         "dry-run": { type: "boolean" }, offline: { type: "boolean" }, "skip-build": { type: "boolean" }, "base-url": { type: "string" },
-        variant: { type: "string" }, all: { type: "boolean" },
       },
       strict: true,
-      allowPositionals: cmd === "glow",
+      allowPositionals: false,
     }));
   } catch (e) {
     fail(2, (e as Error).message, `npm run kn -- ${cmd} --help`);

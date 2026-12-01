@@ -2,7 +2,7 @@ import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { manifestSchema } from "@/lib/manifest/schema";
-import { glowPath } from "@/lib/glow/generate";
+import { glowPath } from "@/lib/glow/paths";
 
 const root = join(__dirname, "../..");
 const manifest = manifestSchema.parse(JSON.parse(readFileSync(join(root, "src/generated/manifest.json"), "utf8")));
