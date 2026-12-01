@@ -17,11 +17,11 @@ src/features/<feature>/   UI per feature: nav, hero, icon-grid, icon-detail, ins
 src/components/           shared UI (CopyButton, GlowIcon: variant file URLs + reduced-motion <picture>)
 src/lib/                  pure logic, unit-tested: search ranking, snippets, format, clipboard
 src/lib/manifest/         schema.ts (zod), inspect-svg.ts, build.ts (SourceSnapshot -> manifest + generated files, diff)
-src/lib/glow/generate.ts  the glow generator: 12 files per icon (outer/inner/both × dark/light × moving/still)
+src/lib/glow/paths.ts     glow file naming: the 12 files per icon the library's glow/ must provide
 src/lib/data.ts           the only place the site reads the manifest (parses it, so bad data fails the build)
 src/generated/            manifest.json (generated, committed)
 public/icons/             the library SVGs (generated, committed)
-public/icons-glow/        1,944 glow variant files (generated, committed; never edit by hand)
+public/icons-glow/        1,944 glow variant files copied from the library's glow/ (committed; never edit by hand)
 app/lab/glow/             documented lab comparing the variants (noindex, linked from the footer)
 scripts/kn.ts             the CLI (doctor, fetch, sync, check, releases, verify, glow)
 scripts/lib/source.ts     the only I/O in the pipeline: library checkout, git, GitHub API, npm registry
@@ -35,13 +35,13 @@ docs/decisions/           ADRs (index and open questions in docs/MEMORY.md; syst
 ## Data flow
 
 ```
-knick-icons repo (icons/*.svg, keywords.json, package.json, dist/, git log/tags)
+knick-icons repo (icons/*.svg, glow/**, keywords.json, package.json, dist/, git log/tags)
    + GitHub API (releases, stars) + npm registry (published?)
         │  scripts/lib/source.ts  → SourceSnapshot (raw, no decisions)
         ▼
    src/lib/manifest/build.ts  → validate every icon, collect ALL issues with fixes, derive stats
         ▼
-   + src/lib/glow/generate.ts → 3 glow variants per icon, listed in the manifest with byte sizes
+   + every icon's 12 glow files from the library, listed in the manifest with byte sizes
         ▼
    src/generated/manifest.json + public/icons/*.svg + public/icons-glow/**   (committed; Vercel builds offline from these)
         ▼
@@ -49,7 +49,7 @@ knick-icons repo (icons/*.svg, keywords.json, package.json, dist/, git log/tags)
 ```
 
 `kn check` rebuilds the manifest and every generated file in memory and diffs them against the committed ones
-(ignoring `generatedAt` and GitHub stats), so CI catches drift between the site, the generator and the library.
+(ignoring `generatedAt` and GitHub stats), so CI catches drift between the site and the library.
 Full map, boundaries and invariants: `docs/ARCHITECTURE.md`. Start a session by reading `docs/MEMORY.md`.
 
 ## Commands
@@ -59,7 +59,6 @@ Full map, boundaries and invariants: `docs/ARCHITECTURE.md`. Start a session by 
 | `npm run kn -- doctor` | Start here. Checks node, library checkout, manifest freshness, icons, Playwright, Vercel link; prints fixes. |
 | `npm run kn -- fetch` | Clone/update the library into `.knick-source/` (gitignored). |
 | `npm run kn -- sync [--dry-run] [--offline] [--json]` | Regenerate the manifest, `public/icons/` and `public/icons-glow/`. |
-| `npm run kn -- glow <icon…> \| --all [--variant …] [--dry-run]` | Write glow variants for some icons, to inspect a generator change. |
 | `npm run kn -- check [--offline] [--json]` | Exit 1 if committed data drifted from the library. |
 | `npm run kn -- releases [--json]` | What the Releases section will show. |
 | `npm run verify` | lint → typecheck → unit → check → build → Playwright. The definition of done. |
@@ -69,7 +68,7 @@ Every command has `--help`. `--json` gives machine-readable output; failures pri
 
 ## Rules
 
-- Don't edit `src/generated/`, `public/icons/` or `public/icons-glow/` by hand; change the generator and sync. Don't add facts the manifest can't back up
+- Don't edit `src/generated/`, `public/icons/` or `public/icons-glow/` by hand. The glow generator lives in the library (`scripts/glow.py`, ADR 0008): change it there, rebuild, then sync here. Don't add facts the manifest can't back up
   (no invented release notes, download counts, stars or "achievements").
 - Pure logic goes in `src/lib/` with a unit test. I/O stays in `scripts/lib/source.ts`.
 - Design tokens live in `app/globals.css` and are documented in `DESIGN.md`. Motion: transform/opacity only,

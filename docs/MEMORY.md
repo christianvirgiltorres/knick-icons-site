@@ -13,7 +13,8 @@ Dates are Asia/Manila. Add a line here whenever you add an ADR or learn somethin
 | [0004](decisions/0004-glow-variants.md) | 2026-12-01 | accepted | Three glow variants (outer, inner, both) for every icon, played one icon at a time, never the grid. |
 | [0005](decisions/0005-surface-specific-files.md) | 2026-12-01 | accepted | Separate dark and light files with their own palettes; the caller picks the surface. |
 | [0006](decisions/0006-reduced-motion-stills.md) | 2026-12-01 | accepted | A still file per variant, swapped in with `<picture media>` because SVG `<img>` ignores reduced motion. |
-| [0007](decisions/0007-generator-as-lever.md) | 2026-12-01 | accepted | `generate.ts` + `kn sync/check` own all 1,944 glow files; never edit them by hand. |
+| [0007](decisions/0007-generator-as-lever.md) | 2026-12-01 | accepted, location superseded by 0008 | Generated glow files are never edited by hand; `kn sync/check` own them in this repo. |
+| [0008](decisions/0008-glow-lives-in-the-library.md) | 2026-12-01 | proposed (waits on knick-icons#2) | The glow generator and `GlowIcon` move to the npm library; the site copies `glow/` and checks it. |
 
 ## What we know
 
@@ -29,6 +30,8 @@ Dates are Asia/Manila. Add a line here whenever you add an ADR or learn somethin
 - Vercel serves static files with `Content-Disposition: inline; filename="<file>"`, which beats `<a download>`.
   Downloads are saved from a blob URL so the name carries the variant (`heart-outer-light.svg`). Only the
   production e2e run caught this; `next start` sends no such header.
+- The library's Python port (`scripts/glow.py`) produces byte-identical files to the site's original TypeScript
+  generator for all 162 icons (Dec 1, 2026).
 - Chrome ignores the page's `prefers-reduced-motion` inside SVG `<img>`; the `<picture>` swap works (tested).
 - Files: 1,944 glow files, 11.9 MB raw / 3.9 MB gzipped; median moving file 5.7 KB (outer), 5.6 KB (inner), 7.0 KB (both).
   Each carries the library's MIT `<metadata>` (~1.1 KB).
@@ -39,8 +42,9 @@ Dates are Asia/Manila. Add a line here whenever you add an ADR or learn somethin
 - **A cheaper route:** render the glow as separate layers (a static halo image plus a GPU-composited rotating
   element via CSS transform outside the SVG) so the browser composites instead of re-rasterizing. Could make a
   multi-icon glow affordable. Not built.
-- **Glow in the npm package:** `GlowIcon` and the files live only in this site repo. Proposing them to the library
-  (lupin's repo) is Christian's call.
+- **Glow in the npm package:** proposed in christianvirgiltorres/knick-icons#2 (0.3.0, not merged or published).
+  Tarball 101.0 kB → 346.4 kB, unpacked 1.4 MB → 13.3 MB. If install size matters, the glow files could become a
+  separate package. This site's switch (branch `chore/consume-library-glow`) waits on that merge.
 - **Repo weight:** ~12 MB of generated SVG is committed. If it grows (more variants or surfaces), consider
   generating at build time instead of committing.
 - **CI is staged, not running** (`ci/workflows/`, needs the `workflow` scope) and **Vercel Git auto-deploy is not

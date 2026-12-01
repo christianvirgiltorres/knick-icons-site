@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { buildSiteData, diffManifests, ManifestError } from "@/lib/manifest/build";
-import { glowPath } from "@/lib/glow/generate";
+import { glowPath } from "@/lib/glow/paths";
 import { inspectSvg } from "@/lib/manifest/inspect-svg";
 import { snapshot, svg } from "./fixtures";
 import { manifestOf as buildManifest } from "./fixtures";
@@ -94,15 +94,32 @@ describe("glow variants in the site data", () => {
     expect(files.size).toBe(manifest.icons.length * 13);
   });
 
-  it("fails with a fix when an icon lacks the window/rear ids the glow is built from", () => {
-    const broken = snapshot({ svgs: [...snapshot().svgs.filter((s) => s.name !== "rocket"), { name: "rocket", source: svg("rocket").replace(/ id="knick-rocket-window"/, "") }] });
+  it("fails with a fix when the library is missing some glow files", () => {
+    const glow = { ...snapshot().glow };
+    delete glow["inner/rocket.light.still.svg"];
     try {
-      buildSiteData(broken);
+      buildSiteData(snapshot({ glow }));
       throw new Error("expected failure");
     } catch (e) {
       expect(e).toBeInstanceOf(ManifestError);
-      const issue = (e as ManifestError).issues.find((i) => i.where === "icons/rocket.svg");
-      expect(issue?.fix).toBeTruthy();
+      const issue = (e as ManifestError).issues.find((i) => i.where === "glow/ (rocket)");
+      expect(issue?.problem).toContain("inner/rocket.light.still.svg");
+      expect(issue?.fix).toContain("scripts/build.py");
     }
+  });
+
+  it("fails once, with a fix, when the library predates glow/", () => {
+    try {
+      buildSiteData(snapshot({ glow: {} }));
+      throw new Error("expected failure");
+    } catch (e) {
+      const issues = (e as ManifestError).issues.filter((i) => i.where.startsWith("glow/"));
+      expect(issues).toHaveLength(1);
+      expect(issues[0].fix).toContain("kn -- fetch");
+    }
+  });
+
+  it("rejects glow files that belong to no icon", () => {
+    expect(() => buildSiteData(snapshot({ glow: { ...snapshot().glow, "outer/ghost-icon.svg": "<svg/>" } }))).toThrow(/no matching icon/);
   });
 });

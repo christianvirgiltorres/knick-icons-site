@@ -78,6 +78,19 @@ async function npmPublished(name: string): Promise<boolean> {
   return true;
 }
 
+/** The library's generated glow/ folder, as path-inside-glow -> contents. Empty when the library predates it. */
+function readGlow(glowDir: string): Record<string, string> {
+  const out: Record<string, string> = {};
+  if (!existsSync(glowDir)) return out;
+  for (const variant of readdirSync(glowDir, { withFileTypes: true })) {
+    if (!variant.isDirectory()) continue;
+    for (const f of readdirSync(join(glowDir, variant.name))) {
+      if (f.endsWith(".svg")) out[`${variant.name}/${f}`] = readFileSync(join(glowDir, variant.name, f), "utf8");
+    }
+  }
+  return out;
+}
+
 export async function readSource(dir: string, opts: { offline: boolean; previous: Manifest | null }): Promise<SourceSnapshot> {
   assertSource(dir);
   const iconDir = join(dir, "icons");
@@ -88,7 +101,9 @@ export async function readSource(dir: string, opts: { offline: boolean; previous
   const keywordsPath = join(dir, "keywords.json");
   const keywords = existsSync(keywordsPath) ? JSON.parse(readFileSync(keywordsPath, "utf8")) : {};
   const distIndex = join(dir, "dist", "index.js");
-  const reactComponents = existsSync(distIndex) ? (readFileSync(distIndex, "utf8").match(/^export \{/gm) ?? []).length : 0;
+  // One `export { Name } from "./slug.js";` line per icon component; the glow re-export (0.3.0+) lists several names and is not counted.
+  const reactComponents = existsSync(distIndex) ? (readFileSync(distIndex, "utf8").match(/^export \{ [A-Z]\w* \} from "\.\/[a-z0-9-]+\.js";$/gm) ?? []).length : 0;
+  const glow = readGlow(join(dir, "glow"));
   const commits = readCommits(dir);
   const tags = readGitTags(dir);
 
@@ -121,6 +136,7 @@ export async function readSource(dir: string, opts: { offline: boolean; previous
     packageJson,
     keywords,
     svgs,
+    glow,
     reactComponents,
     commits,
     releases,

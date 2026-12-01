@@ -13,7 +13,7 @@ icons for React and the web. Live at **https://knick-icons.vercel.app**.
 ## How the data works
 
 The icon library is the source of truth. `npm run kn -- sync` reads it and writes
-`src/generated/manifest.json` plus `public/icons/`, and generates the glow variants into `public/icons-glow/`. Both are committed, so the Vercel build never needs the
+`src/generated/manifest.json` plus `public/icons/`, and copies the library's glow variants (`glow/`) into `public/icons-glow/`. Both are committed, so the Vercel build never needs the
 network. CI runs `kn check` to fail if the site drifts from the library. See [AGENTS.md](AGENTS.md).
 
 ```sh

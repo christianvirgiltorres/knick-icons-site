@@ -25,7 +25,7 @@ export default function GlowLab() {
       <header className={`container ${styles.head}`}>
         <p className="eyebrow">Knick lab · side-by-side comparison of the glow variants</p>
         <h1 className={styles.title}>
-          Glow variant. <span className={styles.tail}>Generated from the real SVGs by <code>npm run kn -- sync</code> (or <code>kn glow &lt;icon&gt;</code>). The shipped variants live in each icon&apos;s detail panel. Compare each option on a dark and a light stage at 160, 48 and 24px.</span>
+          Glow variant. <span className={styles.tail}>Generated from the real SVGs by the library&apos;s <code>scripts/glow.py</code> and copied here by <code>npm run kn -- sync</code>. The shipped variants live in each icon&apos;s detail panel. Compare each option on a dark and a light stage at 160, 48 and 24px.</span>
         </h1>
       </header>
 
