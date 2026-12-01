@@ -7,7 +7,7 @@
   - Public GitHub repo `christianvirgiltorres/knick-icons-site`, scanned for secrets before the first push;
     `.env*` and `.vercel/` are gitignored.
   - New Vercel project `knick-icons`, Git-connected so `main` deploys to production and PRs get previews.
-  - CI (GitHub Actions) runs lint, typecheck, unit tests, `kn check` and the Playwright suite. Nothing in CI
+  - CI (GitHub Actions, in `ci/workflows/` until enabled; see `ci/README.md`) runs lint, typecheck, unit tests, `kn check` and the Playwright suite. Nothing in CI
     publishes or deploys; the scheduled library-sync workflow only opens a PR for a human to merge.
 - Consequences: Rolling back is a Vercel "promote previous deployment" or a git revert. The npm package is not
   published by this repo; that stays a human decision in the library repo.

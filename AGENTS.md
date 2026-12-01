@@ -25,6 +25,7 @@ scripts/lib/source.ts     the only I/O in the pipeline: library checkout, git, G
 tests/unit/               vitest: manifest validation, search, snippets, milestones, CSS motion rules
 tests/e2e/                Playwright: boots the prod build (or BASE_URL) at 390/820/1440
 .agents/skills/verify-knick-site/   how an agent proves the site works + the Feature Map
+ci/workflows/             GitHub Actions, staged until the workflow scope is granted (see ci/README.md)
 docs/decisions/           ADRs
 ```
 
