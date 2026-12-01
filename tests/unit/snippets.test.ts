@@ -1,9 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { GITHUB_INSTALL, imgTag, reactImport, reactUsage } from "@/lib/snippets";
+import { GITHUB_INSTALL, glowUsage, imgTag, reactImport, reactUsage } from "@/lib/snippets";
+import { variantFileName, variantSrc } from "@/components/GlowIcon";
 import { formatPeerRange } from "@/lib/format";
 import { deriveMilestones } from "@/features/milestones/derive";
-import { buildManifest } from "@/lib/manifest/build";
 import { snapshot } from "./fixtures";
+import { manifestOf as buildManifest } from "./fixtures";
 
 describe("snippets", () => {
   const icon = { name: "shield-check", component: "ShieldCheck", title: 'Shield "check"' };
@@ -27,5 +28,20 @@ describe("milestones", () => {
     expect(ms.find((m) => m.label === "original icons")?.value).toBe("3");
     expect(ms.find((m) => m.label.includes("tagged release"))?.value).toBe("0");
     expect(ms.every((m) => m.source.length > 0)).toBe(true);
+  });
+});
+
+describe("glow snippets and file names", () => {
+  it("builds the GlowIcon JSX, omitting the default dark surface", () => {
+    expect(glowUsage({ name: "heart" }, "outer")).toBe('<GlowIcon name="heart" variant="outer" />');
+    expect(glowUsage({ name: "heart" }, "inner", "light")).toBe('<GlowIcon name="heart" variant="inner" surface="light" />');
+  });
+  it("maps variants to the generated files and download names", () => {
+    expect(variantSrc("heart", "original")).toBe("/icons/heart.svg");
+    expect(variantSrc("heart", "outer")).toBe("/icons-glow/outer/heart.svg");
+    expect(variantSrc("heart", "both", "light", true)).toBe("/icons-glow/both/heart.light.still.svg");
+    expect(variantFileName("heart", "original")).toBe("heart.svg");
+    expect(variantFileName("heart", "outer")).toBe("heart-outer.svg");
+    expect(variantFileName("heart", "inner", "light")).toBe("heart-inner-light.svg");
   });
 });

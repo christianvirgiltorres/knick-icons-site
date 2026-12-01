@@ -1,10 +1,14 @@
-import type { SourceSnapshot } from "@/lib/manifest/build";
+import { buildSiteData, type SourceSnapshot } from "@/lib/manifest/build";
+
+/** The manifest exactly as `kn sync` would build it, glow variants included. */
+export const manifestOf = (snap: SourceSnapshot) => buildSiteData(snap).manifest;
 
 export const svg = (name: string, extra = "") => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="knick-${name}-title">
   <title id="knick-${name}-title">${name}</title>
   <metadata>MIT License</metadata>
   <defs><linearGradient id="knick-${name}-a"/></defs>${extra}
-  <path d="M1 1h22v22H1z" fill="url(#knick-${name}-a)"/>
+  <path id="knick-${name}-rear" d="M3 3h18v18H3z" fill="#333"/>
+  <path id="knick-${name}-window" d="M1 1h22v22H1z" fill="url(#knick-${name}-a)"/>
 </svg>`;
 
 export function snapshot(over: Partial<SourceSnapshot> = {}): SourceSnapshot {

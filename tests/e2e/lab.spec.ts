@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-test("lab: glow prototype renders every variant and stays unlinked", async ({ page }) => {
+test("lab: renders every glow variant and is linked from the footer", async ({ page }) => {
   const res = await page.goto("/lab/glow", { waitUntil: "networkidle" });
   expect(res?.status()).toBe(200);
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
@@ -13,7 +13,7 @@ test("lab: glow prototype renders every variant and stays unlinked", async ({ pa
   const sw = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
   expect(sw).toBeLessThanOrEqual(0);
   await page.goto("/");
-  await expect(page.locator('a[href*="/lab"]')).toHaveCount(0);
+  await expect(page.locator('footer a[href="/lab/glow"]')).toHaveCount(1);
 });
 
 test("lab: reduced motion swaps to the still files", async ({ browser }) => {

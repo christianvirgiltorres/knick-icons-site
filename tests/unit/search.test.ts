@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { buildManifest } from "@/lib/manifest/build";
 import { scoreIcon, searchIcons } from "@/lib/search";
 import { snapshot } from "./fixtures";
+import { manifestOf as buildManifest } from "./fixtures";
 
 const { icons } = buildManifest(snapshot());
 
