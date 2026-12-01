@@ -45,7 +45,11 @@
   background: var(--stage-card); cursor: pointer;
   transition: transform var(--t-fast) var(--ease-out), opacity var(--t-fast) var(--ease-out);
 }
-.cell img { width: 40px; height: 40px; transition: transform var(--t-move) var(--ease-out); }
+.art { position: relative; width: 40px; height: 40px; flex: none; transition: transform var(--t-move) var(--ease-out); }
+.original { display: block; width: 40px; height: 40px; }
+/* Glow overlay for the single active cell. Opacity only; the file itself carries the motion. */
+.glow { position: absolute; left: 0; top: 0; opacity: 0; pointer-events: none; transition: opacity var(--t-move) var(--ease-out); }
+.glowReady { opacity: 1; }
 .cell:active { transform: scale(0.96); }
 .name {
   max-width: 100%; font-size: 11.5px; line-height: 1.2; color: var(--stage-ink-2);
@@ -53,7 +57,7 @@
 }
 @media (hover: hover) {
   .cell:hover { background: var(--stage-card-hover); }
-  .cell:hover img { transform: translateY(-2px) scale(1.08); }
+  .cell:hover .art { transform: translateY(-2px) scale(1.08); }
 }
 .empty { margin-top: var(--s-8); padding: var(--s-10) var(--s-6); border-radius: var(--r-card); background: var(--stage-card); text-align: center; display: grid; gap: var(--s-3); justify-items: center; }
 .emptyHint { color: var(--stage-ink-2); font-size: var(--type-meta); }

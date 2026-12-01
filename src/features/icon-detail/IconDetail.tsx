@@ -3,7 +3,8 @@ import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
 import type { Icon } from "@/lib/manifest/schema";
 import { CopyButton } from "@/components/CopyButton";
-import { imgTag, reactImport, reactUsage, svgPath } from "@/lib/snippets";
+import { glowUsage, imgTag, reactImport, reactUsage } from "@/lib/snippets";
+import { GlowIcon, ICON_VARIANTS, variantFileName, variantSrc, type IconVariant } from "@/components/GlowIcon";
 import { formatKB } from "@/lib/format";
 import styles from "./detail.module.css";
 
@@ -15,22 +16,28 @@ interface Props {
 }
 
 const svgCache = new Map<string, Promise<string>>();
-const loadSvg = (name: string) => {
-  if (!svgCache.has(name)) svgCache.set(name, fetch(svgPath(name)).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.text(); }));
-  return svgCache.get(name)!;
+const loadSvg = (src: string) => {
+  if (!svgCache.has(src)) svgCache.set(src, fetch(src).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.text(); }));
+  return svgCache.get(src)!;
 };
+
+const VARIANT_LABEL: Record<IconVariant, string> = { original: "Original", outer: "Outer", inner: "Inner", both: "Both" };
 
 export function IconDetail({ icon, repo, onClose, onStep }: Props) {
   const ref = useRef<HTMLDialogElement>(null);
   const [backdrop, setBackdrop] = useState<"dark" | "light">("dark");
+  const [variant, setVariant] = useState<IconVariant>("original");
   const [toast, setToast] = useState("");
+  const surface = backdrop;
+  const src = icon ? variantSrc(icon.name, variant, surface) : "";
+  const sizes = icon && variant !== "original" ? icon.variants.find((v) => v.variant === variant) : undefined;
 
   useEffect(() => {
     const d = ref.current;
     if (!d) return;
     if (icon && !d.open) d.showModal();
     if (!icon && d.open) d.close();
-    if (icon) void loadSvg(icon.name).catch(() => undefined);
+    if (icon) void loadSvg(variantSrc(icon.name, "original")).catch(() => undefined);
   }, [icon]);
 
   useEffect(() => {
@@ -71,29 +78,51 @@ export function IconDetail({ icon, repo, onClose, onStep }: Props) {
           </header>
 
           <div className={styles.preview} data-backdrop={backdrop}>
-            <img key={icon.name} src={svgPath(icon.name)} alt={`${icon.title} icon preview`} width={144} height={144} />
+            <GlowIcon key={`${icon.name}-${variant}-${surface}`} name={icon.name} variant={variant} surface={surface} size={144} alt={`${icon.title} icon preview, ${VARIANT_LABEL[variant].toLowerCase()}${variant === "original" ? "" : " glow"}`} />
             <div className={styles.toggle} role="group" aria-label="Preview backdrop">
               <button type="button" aria-pressed={backdrop === "dark"} onClick={() => setBackdrop("dark")}>Dark</button>
               <button type="button" aria-pressed={backdrop === "light"} onClick={() => setBackdrop("light")}>Light</button>
             </div>
             <div className={styles.sizes} aria-hidden="true">
-              {[16, 20, 24, 32].map((s) => <img key={s} src={svgPath(icon.name)} alt="" width={s} height={s} />)}
+              {[16, 20, 24, 32].map((s) => <GlowIcon key={s} name={icon.name} variant={variant} surface={surface} size={s} still />)}
             </div>
             <button type="button" className={`${styles.nav} ${styles.prev}`} onClick={() => onStep(-1)} aria-label="Previous icon">‹</button>
             <button type="button" className={`${styles.nav} ${styles.next}`} onClick={() => onStep(1)} aria-label="Next icon">›</button>
           </div>
 
+          <div className={styles.variants} role="group" aria-label="Variant" data-testid="variant-switcher">
+            {ICON_VARIANTS.map((v) => (
+              <button key={v} type="button" aria-pressed={variant === v} onClick={() => setVariant(v)}>{VARIANT_LABEL[v]}</button>
+            ))}
+          </div>
+          {variant !== "original" && (
+            <p className={styles.variantNote} data-testid="variant-note">
+              {surface === "light" && variant !== "outer"
+                ? "Inner glow reads as grey smoke on light surfaces. Outer is the better pick here."
+                : `Generated ${variant} glow for ${surface} surfaces · ${formatKB(surface === "light" ? sizes!.light : sizes!.dark)}, still frame ${formatKB(surface === "light" ? sizes!.lightStill : sizes!.darkStill)}.`}
+            </p>
+          )}
+
           <div className={styles.actions}>
-            <CopyButton label="Copy SVG" value={() => loadSvg(icon.name)} className={`btn btn-primary ${styles.action}`} onCopied={() => setToast("SVG copied")} />
-            <a className={`btn ${styles.action}`} href={svgPath(icon.name)} download={`${icon.name}.svg`} data-testid="download-svg">Download SVG</a>
-            <CopyButton label="Copy import" value={reactImport(icon)} className={`btn ${styles.action}`} onCopied={() => setToast("Import copied")} />
+            <CopyButton label="Copy SVG" value={() => loadSvg(src)} className={`btn btn-primary ${styles.action}`} onCopied={() => setToast("SVG copied")} />
+            <a className={`btn ${styles.action}`} href={src} download={variantFileName(icon.name, variant, surface)} data-testid="download-svg">Download SVG</a>
+            <CopyButton label="Copy React" value={variant === "original" ? reactImport(icon) : glowUsage(icon, variant, surface)} className={`btn ${styles.action}`} onCopied={() => setToast(variant === "original" ? "Import copied" : "JSX copied")} />
             <CopyButton label="Copy name" value={icon.name} className={`btn ${styles.action}`} onCopied={() => setToast("Name copied")} />
           </div>
 
           <details className={styles.more} open>
             <summary>Usage</summary>
-            <pre className="code"><code>{`${reactImport(icon)}\n\n${reactUsage(icon)}`}</code></pre>
-            <pre className="code"><code>{imgTag(icon)}</code></pre>
+            {variant === "original" ? (
+              <>
+                <pre className="code"><code>{`${reactImport(icon)}\n\n${reactUsage(icon)}`}</code></pre>
+                <pre className="code"><code>{imgTag(icon)}</code></pre>
+              </>
+            ) : (
+              <>
+                <pre className="code"><code>{`// GlowIcon is not in the knick-icons package yet. Copy it from Install.\n${glowUsage(icon, variant, surface)}`}</code></pre>
+                <pre className="code"><code>{imgTag(icon, 24, src)}</code></pre>
+              </>
+            )}
           </details>
 
           <dl className={styles.facts}>

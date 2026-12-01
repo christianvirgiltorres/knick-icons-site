@@ -3,6 +3,7 @@ import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } f
 import type { Icon } from "@/lib/manifest/schema";
 import { searchIcons } from "@/lib/search";
 import { IconDetail } from "@/features/icon-detail/IconDetail";
+import { GridGlow } from "./GridGlow";
 import styles from "./grid.module.css";
 
 interface Props {
@@ -26,6 +27,19 @@ export function IconBrowser({ icons, facets, repo }: Props) {
   const [query, setQuery] = useState("");
   const [facet, setFacet] = useState<string | null>(null);
   const [selected, setSelected] = useState<string | null>(null);
+  const [hovered, setHovered] = useState<string | null>(null);
+  const [focused, setFocused] = useState<string | null>(null);
+  const canHover = useRef(false);
+  useEffect(() => {
+    const mq = window.matchMedia("(hover: hover)");
+    canHover.current = mq.matches;
+    const on = () => { canHover.current = mq.matches; };
+    mq.addEventListener("change", on);
+    return () => mq.removeEventListener("change", on);
+  }, []);
+  // At most one grid icon glows: the hovered one, else the focused one (docs/decisions/0004).
+  // While the detail panel is open it covers the grid, so the grid glows nothing and the panel carries the motion.
+  const glowing = selected ? null : hovered ?? focused;
   const input = useRef<HTMLInputElement>(null);
   const deferred = useDeferredValue(query);
   const results = useMemo(() => searchIcons(icons, deferred, facet), [icons, deferred, facet]);
@@ -113,8 +127,21 @@ export function IconBrowser({ icons, facets, repo }: Props) {
         <ul className={styles.grid} data-testid="icon-grid">
           {results.map((icon) => (
             <li key={icon.name}>
-              <button type="button" className={styles.cell} onClick={() => open(icon.name)} aria-label={`${icon.title} icon, open details`} data-icon={icon.name}>
-                <img src={`/icons/${icon.name}.svg`} alt="" width={40} height={40} loading="lazy" decoding="async" />
+              <button
+                type="button"
+                className={styles.cell}
+                onClick={() => open(icon.name)}
+                onPointerEnter={(e) => { if (e.pointerType === "mouse" && canHover.current) setHovered(icon.name); }}
+                onPointerLeave={() => setHovered((h) => (h === icon.name ? null : h))}
+                onFocus={() => setFocused(icon.name)}
+                onBlur={() => setFocused((f) => (f === icon.name ? null : f))}
+                aria-label={`${icon.title} icon, open details`}
+                data-icon={icon.name}
+              >
+                <span className={styles.art}>
+                  <img className={styles.original} src={`/icons/${icon.name}.svg`} alt="" width={40} height={40} loading="lazy" decoding="async" />
+                  {glowing === icon.name && <GridGlow name={icon.name} />}
+                </span>
                 <span className={styles.name}>{icon.name}</span>
               </button>
             </li>

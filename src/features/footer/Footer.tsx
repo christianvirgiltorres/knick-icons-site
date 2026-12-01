@@ -14,6 +14,7 @@ export function Footer({ m }: { m: Manifest }) {
           <a href={m.source.url} target="_blank" rel="noreferrer">Library on GitHub</a>
           <a href="https://github.com/christianvirgiltorres/knick-icons-site" target="_blank" rel="noreferrer">This site&apos;s source</a>
           <a href={`${m.source.url}/blob/main/LICENSE`} target="_blank" rel="noreferrer">{m.package.license} License</a>
+          <a href="/lab/glow">Glow lab</a>
           {m.source.galleryUrl && <a href={m.source.galleryUrl} target="_blank" rel="noreferrer">Offline gallery</a>}
         </nav>
         <p className={styles.small}>

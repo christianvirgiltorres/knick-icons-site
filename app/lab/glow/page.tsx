@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
 import { statSync } from "node:fs";
 import { join } from "node:path";
-import { GlowIcon, type GlowOption } from "@/features/lab/GlowIcon";
+import { GlowIcon, type IconVariant } from "@/components/GlowIcon";
 import styles from "./lab.module.css";
 
 export const metadata: Metadata = {
-  title: "Lab: glow variant (prototype) — Knick",
+  title: "Lab: glow variants side by side — Knick",
   robots: { index: false, follow: false },
 };
 
 const ICONS = ["search", "heart"] as const;
-const OPTIONS: { key: GlowOption; label: string; blurb: string }[] = [
+const OPTIONS: { key: IconVariant; label: string; blurb: string }[] = [
   { key: "original", label: "Original", blurb: "The library icon as it ships today, for reference." },
   { key: "outer", label: "A · Outer glow", blurb: "A soft halo just outside the silhouette, with a light that glides around the icon every 6s." },
   { key: "inner", label: "B · Inner glow", blurb: "Radiance breathing inside the frosted glass every 3.6s, against a counter-pulsing dark rim." },
@@ -23,9 +23,9 @@ export default function GlowLab() {
   return (
     <main className={styles.page}>
       <header className={`container ${styles.head}`}>
-        <p className="eyebrow">Knick lab · prototype · not linked from the site</p>
+        <p className="eyebrow">Knick lab · side-by-side comparison of the glow variants</p>
         <h1 className={styles.title}>
-          Glow variant. <span className={styles.tail}>Generated from the real SVGs by <code>npm run kn -- glow search heart</code>. Compare each option on a dark and a light stage at 160, 48 and 24px.</span>
+          Glow variant. <span className={styles.tail}>Generated from the real SVGs by <code>npm run kn -- sync</code> (or <code>kn glow &lt;icon&gt;</code>). The shipped variants live in each icon&apos;s detail panel. Compare each option on a dark and a light stage at 160, 48 and 24px.</span>
         </h1>
       </header>
 
@@ -42,10 +42,10 @@ export default function GlowLab() {
                 <div className={styles.icons}>
                   {ICONS.map((name) => (
                     <figure key={name} className={styles.figure}>
-                      <div className={styles.big}><GlowIcon name={name} option={o.key} tone={tone} size={160} alt={`${name}, ${o.label}, ${tone} stage`} /></div>
+                      <div className={styles.big}><GlowIcon name={name} variant={o.key} surface={tone} size={160} alt={`${name}, ${o.label}, ${tone} stage`} /></div>
                       <div className={styles.small}>
-                        <GlowIcon name={name} option={o.key} tone={tone} size={48} />
-                        <GlowIcon name={name} option={o.key} tone={tone} size={24} />
+                        <GlowIcon name={name} variant={o.key} surface={tone} size={48} />
+                        <GlowIcon name={name} variant={o.key} surface={tone} size={24} />
                       </div>
                       <figcaption className={styles.caption}>
                         {name} · {o.key === "original" ? kb(`icons/${name}.svg`) : kb(`icons-glow/${o.key}/${tone === "dark" ? name : `${name}.light`}.svg`)}
