@@ -15,6 +15,18 @@ export const iconSchema = z.object({
   bytes: z.number().int().positive(),
   gradients: z.number().int().nonnegative(),
   sha256: z.string().regex(/^[a-f0-9]{64}$/),
+  /** Generated glow variants (see docs/decisions/0004). Byte sizes of each generated file. */
+  variants: z
+    .array(
+      z.object({
+        variant: z.enum(["outer", "inner", "both"]),
+        dark: z.number().int().positive(),
+        light: z.number().int().positive(),
+        darkStill: z.number().int().positive(),
+        lightStill: z.number().int().positive(),
+      }),
+    )
+    .length(3, "every icon must list the outer, inner and both glow variants"),
 });
 
 export const commitSchema = z.object({
@@ -76,6 +88,11 @@ export const manifestSchema = z.object({
     commitCount: z.number().int().positive(),
     contributors: z.number().int().positive(),
     firstCommit: z.string().datetime({ offset: true }),
+    glowVariants: z.number().int().positive(),
+    glowFiles: z.number().int().positive(),
+    glowTotalBytes: z.number().int().positive(),
+    /** Median size of the moving dark-surface file, per variant. */
+    glowMedianBytes: z.object({ outer: z.number().int(), inner: z.number().int(), both: z.number().int() }),
   }),
   /** Volatile, network-derived facts. Excluded from drift checks. */
   github: z

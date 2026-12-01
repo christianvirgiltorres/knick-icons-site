@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-broom-title">
+  <title id="kg-broom-title">Broom (glow outer, dark surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="kg-broom-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-broom-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-broom-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-broom-window" d="M8.48 11.82q2.19-2.36 5.05-.43l2.95 2.08-4.73 8.66q-5.2-.89-9.15-4.75Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-broom-inside">
+      <use href="#kg-broom-window"/>
+    </clipPath>
+    <mask id="kg-broom-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-broom-window" fill="black"/>
+    </mask>
+    <filter id="kg-broom-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-broom-rear">
+      <path d="m12.96 12.34 7.63-9.64" fill="none" stroke="#929297" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="m12.96 12.34 7.63-9.64" fill="none" stroke="url(#kg-broom-graphite)" stroke-width="2.04" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="m8.59 11.73 6.95 4.61" fill="none" stroke="#929297" stroke-width="2.51" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="m8.59 11.73 6.95 4.61" fill="none" stroke="url(#kg-broom-graphite)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-broom-art"><g mask="url(#kg-broom-outside)">
+    <use href="#kg-broom-rear"/>
+  </g>
+  <g clip-path="url(#kg-broom-inside)">
+    <g filter="url(#kg-broom-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-broom-rear"/>
+    </g>
+    <use href="#kg-broom-window" fill="url(#kg-broom-frost)"/>
+    <use href="#kg-broom-window" fill="none" stroke="url(#kg-broom-edge)" stroke-width="0.95"/>
+  </g>
+  <path d="m7.49 16.55-2.02 2.61m5.14-1.01L9 20.6" fill="none" stroke="#929297" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m7.49 16.55-2.02 2.61m5.14-1.01L9 20.6" fill="none" stroke="url(#kg-broom-graphite)" stroke-width="1.04" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <filter id="kg-broom-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-broom-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-broom-art" filter="url(#kg-broom-halo)"/></mask><radialGradient id="kg-broom-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-broom-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-broom-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-broom-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-broom-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-broom-art"/>
+</svg>

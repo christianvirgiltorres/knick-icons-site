@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-building-title">
+  <title id="kg-building-title">Building (glow inner, dark surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-building-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-building-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
+      <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
+      <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
+      <stop offset="1" stop-color="#434348" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-building-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-building-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-building-window" d="M4.72 6.57h8.16a1.55 1.55 0 0 1 1.55 1.55v11.5a1.55 1.55 0 0 1 -1.55 1.55h-8.16a1.55 1.55 0 0 1 -1.55 -1.55v-11.5a1.55 1.55 0 0 1 1.55 -1.55Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-building-inside">
+      <use href="#kg-building-window"/>
+    </clipPath>
+    <mask id="kg-building-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-building-window" fill="black"/>
+    </mask>
+    <filter id="kg-building-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-building-rear">
+      <path d="M10.62 2.84h8.98q1.04 0 1.04 1.06v17.27H10.62Z" fill="url(#kg-building-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-building-art"><g mask="url(#kg-building-outside)">
+    <use href="#kg-building-rear"/>
+  </g>
+  <g clip-path="url(#kg-building-inside)">
+    <g filter="url(#kg-building-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-building-rear"/>
+    </g>
+    <use href="#kg-building-window" fill="url(#kg-building-frost)"/>
+    <use href="#kg-building-window" fill="none" stroke="url(#kg-building-edge)" stroke-width="0.95"/>
+  </g>
+  <path d="M6.3 9.19h0.84a0.4 0.4 0 0 1 0.4 0.4v1.2a0.4 0.4 0 0 1 -0.4 0.4h-0.84a0.4 0.4 0 0 1 -0.4 -0.4v-1.2a0.4 0.4 0 0 1 0.4 -0.4Z" fill="url(#kg-building-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+  <path d="M6.3 13.34h0.84a0.4 0.4 0 0 1 0.4 0.4v1.2a0.4 0.4 0 0 1 -0.4 0.4h-0.84a0.4 0.4 0 0 1 -0.4 -0.4v-1.2a0.4 0.4 0 0 1 0.4 -0.4Z" fill="url(#kg-building-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+  <path d="M9.96 9.19h0.84a0.4 0.4 0 0 1 0.4 0.4v1.2a0.4 0.4 0 0 1 -0.4 0.4h-0.84a0.4 0.4 0 0 1 -0.4 -0.4v-1.2a0.4 0.4 0 0 1 0.4 -0.4Z" fill="url(#kg-building-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+  <path d="M9.96 13.34h0.84a0.4 0.4 0 0 1 0.4 0.4v1.2a0.4 0.4 0 0 1 -0.4 0.4h-0.84a0.4 0.4 0 0 1 -0.4 -0.4v-1.2a0.4 0.4 0 0 1 0.4 -0.4Z" fill="url(#kg-building-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+  <path d="M8.26 17.52h0.84a0.72 0.72 0 0 1 0.72 0.72v2.24a0.72 0.72 0 0 1 -0.72 0.72h-0.84a0.72 0.72 0 0 1 -0.72 -0.72v-2.24a0.72 0.72 0 0 1 0.72 -0.72Z" fill="url(#kg-building-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+  <path d="M16.62 6.41h0.97a0.39 0.39 0 0 1 0.39 0.39v1.12a0.39 0.39 0 0 1 -0.39 0.39h-0.97a0.39 0.39 0 0 1 -0.39 -0.39v-1.12a0.39 0.39 0 0 1 0.39 -0.39Z" fill="url(#kg-building-steel)"/>
+  <path d="M16.62 10.55h0.97a0.39 0.39 0 0 1 0.39 0.39v1.12a0.39 0.39 0 0 1 -0.39 0.39h-0.97a0.39 0.39 0 0 1 -0.39 -0.39v-1.12a0.39 0.39 0 0 1 0.39 -0.39Z" fill="url(#kg-building-steel)"/>
+  <path d="M16.62 14.69h0.97a0.39 0.39 0 0 1 0.39 0.39v1.12a0.39 0.39 0 0 1 -0.39 0.39h-0.97a0.39 0.39 0 0 1 -0.39 -0.39v-1.12a0.39 0.39 0 0 1 0.39 -0.39Z" fill="url(#kg-building-steel)"/></g>
+    <clipPath id="kg-building-glass"><use href="#kg-building-window"/></clipPath><filter id="kg-building-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-building-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-building-art"/>
+  <g clip-path="url(#kg-building-glass)"><g class="kg-rim"><use href="#kg-building-window" filter="url(#kg-building-rim)"/></g><g class="kg-core"><use href="#kg-building-window" filter="url(#kg-building-core)"/></g></g>
+</svg>

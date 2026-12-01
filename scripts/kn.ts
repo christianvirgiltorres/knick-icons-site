@@ -8,13 +8,16 @@ import { execFileSync, spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
-import { buildManifest, diffManifests, ManifestError } from "../src/lib/manifest/build";
+import { buildSiteData, diffManifests, ManifestError, type SiteData } from "../src/lib/manifest/build";
 import { manifestSchema, type Manifest } from "../src/lib/manifest/schema";
-import { generateGlow, GlowError, GLOW_TONES, GLOW_VARIANTS, type GlowVariant } from "../src/lib/glow/generate";
+import { glowFiles, GlowError, GLOW_VARIANTS, type GlowVariant } from "../src/lib/glow/generate";
 import { assertSource, fetchSource, readSource, resolveSource, SourceError } from "./lib/source";
 
 const MANIFEST = "src/generated/manifest.json";
 const PUBLIC_ICONS = "public/icons";
+const PUBLIC_GLOW = "public/icons-glow";
+/** Folders kn owns completely: everything in them is generated. */
+const GENERATED_DIRS = [PUBLIC_ICONS, PUBLIC_GLOW];
 
 const HELP: Record<string, string> = {
   main: `kn - data pipeline and verification lever for the Knick icons site
@@ -24,7 +27,7 @@ Usage: npm run kn -- <command> [options]
 Commands (start with doctor):
   doctor     Check the environment and tell you what to fix next
   fetch      Clone or update the knick-icons library into .knick-source
-  sync       Regenerate ${MANIFEST} and ${PUBLIC_ICONS}/ from the library
+  sync       Regenerate ${MANIFEST}, ${PUBLIC_ICONS}/ and ${PUBLIC_GLOW}/ from the library
   check      Fail if the committed data has drifted from the library (CI uses this)
   releases   Print the current version, releases and history the site shows
   verify     Run lint, typecheck, unit tests, check, build and the Playwright suite
@@ -45,20 +48,23 @@ or fast-forwards it if it already exists.`,
   sync: `kn sync [--dry-run] [--offline] [--json] [--source <path>]
 Reads icons/*.svg, keywords.json, package.json, dist/index.js and git history from the
 library, plus GitHub releases/stars and npm status, validates everything, then writes
-${MANIFEST} and copies the SVGs into ${PUBLIC_ICONS}/.
+${MANIFEST}, copies the SVGs into ${PUBLIC_ICONS}/ and generates every glow variant into
+${PUBLIC_GLOW}/ (162 icons x 3 variants x 2 surfaces x moving/still).
   --dry-run   Validate and report what would change; write nothing
   --offline   Skip network; reuse releases, npm status and GitHub stats from the committed manifest`,
   check: `kn check [--offline] [--json] [--source <path>]
 Rebuilds the manifest in memory and compares it with the committed one (ignoring
-generatedAt and GitHub stats), and compares ${PUBLIC_ICONS}/ byte-for-byte with the library.
+generatedAt and GitHub stats), and compares ${PUBLIC_ICONS}/ and ${PUBLIC_GLOW}/ byte-for-byte with
+what the library and the glow generator produce (missing, changed and extra files).
 Exits 1 with a list of differences; fix with \`npm run kn -- sync\`.`,
   releases: `kn releases [--json]
 Prints what the Releases section renders, from the committed manifest. No network.`,
   glow: `kn glow <icon...> [--variant outer|inner|both|all] [--dry-run] [--json] [--source <path>]
-Experimental. Reads icons/<icon>.svg from the library and writes
+Reads icons/<icon>.svg from the library and writes
 public/icons-glow/<variant>/<icon>.svg (for dark surfaces) and <icon>.light.svg (for light
 surfaces), plus .still.svg frames for reduced motion: a self-contained animated variant (CSS transform/opacity
-inside the SVG, still under prefers-reduced-motion, 4px padding so the halo never clips).
+inside the SVG, 4px padding so the halo never clips). \`kn sync\` writes all of them for every icon; use this to
+inspect one icon or one variant. See docs/decisions/0004-0007.
   --variant   outer (gliding halo), inner (breathing glass), both, or all (default: all)
   --all       every icon in the library instead of naming them`,
   verify: `kn verify [--json] [--skip-build] [--base-url <url>]
@@ -78,16 +84,21 @@ function fail(code: number, message: string, fix?: string, extra: Out = {}): nev
   process.exit(code);
 }
 
-const readCommitted = (): Manifest | null => {
+/** lenient: a manifest from an older schema is treated as absent (sync replaces it) instead of failing. */
+const readCommitted = (lenient = false): Manifest | null => {
   if (!existsSync(MANIFEST)) return null;
   const parsed = manifestSchema.safeParse(JSON.parse(readFileSync(MANIFEST, "utf8")));
+  if (!parsed.success && lenient) {
+    if (!JSON_MODE) process.stderr.write(`kn: ${MANIFEST} uses an older schema; it will be regenerated\n`);
+    return null;
+  }
   if (!parsed.success) fail(2, `${MANIFEST} does not match the schema: ${parsed.error.issues[0]?.message}`, "run npm run kn -- sync to regenerate it");
   return parsed.data;
 };
 
-async function build(source: string, offline: boolean) {
+async function build(source: string, offline: boolean): Promise<SiteData> {
   try {
-    return await readSource(source, { offline, previous: readCommitted() }).then(buildManifest);
+    return await readSource(source, { offline, previous: readCommitted(true) }).then(buildSiteData);
   } catch (e) {
     if (e instanceof SourceError) fail(2, e.message, e.fix);
     if (e instanceof ManifestError) fail(2, e.message, "fix the library (it is the source of truth), then rerun sync", { issues: e.issues });
@@ -95,15 +106,17 @@ async function build(source: string, offline: boolean) {
   }
 }
 
-function iconDrift(source: string): string[] {
-  const want = new Map(readdirSync(join(source, "icons")).filter((f) => f.endsWith(".svg")).map((f) => [f, readFileSync(join(source, "icons", f))]));
-  const have = existsSync(PUBLIC_ICONS) ? readdirSync(PUBLIC_ICONS).filter((f) => f.endsWith(".svg")) : [];
+const listFiles = (dir: string, base = dir): string[] =>
+  !existsSync(dir) ? [] : readdirSync(dir, { withFileTypes: true }).flatMap((d) => (d.isDirectory() ? listFiles(join(dir, d.name), base) : [join(dir, d.name)]));
+
+/** Compare generated folders on disk with what the pipeline produces. */
+function fileDrift(files: Map<string, string>): string[] {
   const out: string[] = [];
-  for (const f of have) if (!want.has(f)) out.push(`public/icons/${f} is not in the library`);
-  for (const [f, buf] of want) {
-    const p = join(PUBLIC_ICONS, f);
-    if (!existsSync(p)) out.push(`public/icons/${f} is missing`);
-    else if (!readFileSync(p).equals(buf)) out.push(`public/icons/${f} differs from the library`);
+  const have = new Set(GENERATED_DIRS.flatMap((d) => listFiles(d)).map((p) => p.replace(/^public\//, "")));
+  for (const p of have) if (!files.has(p)) out.push(`public/${p} is not generated by the pipeline`);
+  for (const [p, content] of files) {
+    if (!have.has(p)) out.push(`public/${p} is missing`);
+    else if (readFileSync(join("public", p), "utf8") !== content) out.push(`public/${p} differs from the generated output`);
   }
   return out;
 }
@@ -112,7 +125,7 @@ function iconDrift(source: string): string[] {
 function summarize(lines: string[]): string[] {
   const groups = new Map<string, string[]>();
   for (const l of lines) {
-    const kind = l.replace(/^public\/icons\/\S+ /, "public/icons/<file> ").replace(/^(icon [a-z ]+): .*/, "$1");
+    const kind = l.replace(/^public\/([\w-]+)\/\S+ /, "public/$1/<file> ").replace(/^(icon [a-z ]+): .*/, "$1");
     groups.set(kind, [...(groups.get(kind) ?? []), l]);
   }
   return [...groups.entries()].flatMap(([kind, ls]) => (ls.length > 8 ? [`${ls.length} x ${kind}`] : ls));
@@ -139,6 +152,8 @@ const commands: Record<string, (v: Record<string, string | boolean | undefined>,
     }
     const publicCount = existsSync(PUBLIC_ICONS) ? readdirSync(PUBLIC_ICONS).filter((f) => f.endsWith(".svg")).length : 0;
     checks.push({ name: "public icons", ok: !!committed && publicCount === committed.stats.iconCount, detail: `${publicCount} files`, fix: "npm run kn -- sync" });
+    const glowCount = listFiles(PUBLIC_GLOW).length;
+    checks.push({ name: "glow variants", ok: !!committed && glowCount === committed.stats.glowFiles, detail: `${glowCount} files (manifest expects ${committed?.stats.glowFiles ?? "?"})`, fix: "npm run kn -- sync" });
     let pw = false;
     try { pw = existsSync(execFileSync("node", ["-e", "console.log(require('playwright-core').chromium.executablePath())"], { encoding: "utf8" }).trim()); } catch {}
     checks.push({ name: "playwright chromium", ok: pw, detail: pw ? "installed" : "missing", fix: "npx playwright install chromium" });
@@ -157,22 +172,24 @@ const commands: Record<string, (v: Record<string, string | boolean | undefined>,
 
   async sync(v) {
     const source = resolveSource(v.source as string | undefined);
-    const manifest = await build(source, !!v.offline);
-    const committed = readCommitted();
+    const { manifest, files } = await build(source, !!v.offline);
+    const committed = readCommitted(true);
     const changes = committed ? diffManifests(committed, manifest) : ["manifest created"];
-    const iconChanges = iconDrift(source);
+    const iconChanges = fileDrift(files);
     if (!v["dry-run"]) {
       mkdirSync("src/generated", { recursive: true });
       writeFileSync(MANIFEST, JSON.stringify(manifest, null, 2) + "\n");
-      rmSync(PUBLIC_ICONS, { recursive: true, force: true });
-      mkdirSync(PUBLIC_ICONS, { recursive: true });
-      for (const f of readdirSync(join(source, "icons")).filter((f) => f.endsWith(".svg"))) writeFileSync(join(PUBLIC_ICONS, f), readFileSync(join(source, "icons", f)));
+      for (const d of GENERATED_DIRS) rmSync(d, { recursive: true, force: true });
+      for (const [p, content] of files) {
+        mkdirSync(join("public", p, ".."), { recursive: true });
+        writeFileSync(join("public", p), content);
+      }
     }
     const verb = v["dry-run"] ? "would write" : "wrote";
     print(
-      `${verb} ${MANIFEST}: ${manifest.stats.iconCount} icons, v${manifest.package.version}, ${manifest.releases.length} releases, ${manifest.history.length} commits (library @ ${manifest.source.commit.slice(0, 7)})\n` +
+      `${verb} ${MANIFEST}: ${manifest.stats.iconCount} icons (+${manifest.stats.glowFiles} glow files), v${manifest.package.version}, ${manifest.releases.length} releases, ${manifest.history.length} commits (library @ ${manifest.source.commit.slice(0, 7)})\n` +
         (changes.length || iconChanges.length ? summarize([...changes, ...iconChanges]).map((c) => `  ~ ${c}`).join("\n") : "  no content changes"),
-      { ok: true, dryRun: !!v["dry-run"], manifest: MANIFEST, iconCount: manifest.stats.iconCount, version: manifest.package.version, releases: manifest.releases.length, commit: manifest.source.commit, changes, iconChanges },
+      { ok: true, dryRun: !!v["dry-run"], manifest: MANIFEST, iconCount: manifest.stats.iconCount, glowFiles: manifest.stats.glowFiles, version: manifest.package.version, releases: manifest.releases.length, commit: manifest.source.commit, changes, iconChanges },
     );
   },
 
@@ -180,10 +197,10 @@ const commands: Record<string, (v: Record<string, string | boolean | undefined>,
     const source = resolveSource(v.source as string | undefined);
     const committed = readCommitted();
     if (!committed) fail(1, `${MANIFEST} is missing`, "npm run kn -- sync");
-    const fresh = await build(source, !!v.offline);
-    const drift = [...diffManifests(committed, fresh), ...iconDrift(source)];
+    const { manifest: fresh, files } = await build(source, !!v.offline);
+    const drift = [...diffManifests(committed, fresh), ...fileDrift(files)];
     if (drift.length) fail(1, `site data has drifted from the library (${drift.length} difference(s)):\n${summarize(drift).map((d) => `  ~ ${d}`).join("\n")}`, "npm run kn -- sync, review the diff, commit", { drift });
-    print(`in sync with ${committed.source.repo} @ ${committed.source.commit.slice(0, 7)} (${committed.stats.iconCount} icons, v${committed.package.version})`, { ok: true, commit: committed.source.commit, iconCount: committed.stats.iconCount });
+    print(`in sync with ${committed.source.repo} @ ${committed.source.commit.slice(0, 7)} (${committed.stats.iconCount} icons, ${committed.stats.glowFiles} glow files, v${committed.package.version})`, { ok: true, commit: committed.source.commit, iconCount: committed.stats.iconCount });
   },
 
   releases() {
@@ -211,19 +228,20 @@ const commands: Record<string, (v: Record<string, string | boolean | undefined>,
     const written: { icon: string; variant: string; path: string; bytes: number; sourceBytes: number }[] = [];
     for (const name of names) {
       const src = readFileSync(join(source, "icons", `${name}.svg`), "utf8");
-      for (const variant of variants) for (const tone of GLOW_TONES) for (const animate of [true, false]) {
-        let out: string;
-        try { out = generateGlow(name, src, variant, { tone, animate }); } catch (e) {
-          if (e instanceof GlowError) fail(2, e.message, e.fix);
-          throw e;
-        }
-        const path = join("public/icons-glow", variant, `${name}${tone === "light" ? ".light" : ""}${animate ? "" : ".still"}.svg`);
-        if (!v["dry-run"]) { mkdirSync(join("public/icons-glow", variant), { recursive: true }); writeFileSync(path, out); }
-        written.push({ icon: name, variant, path, bytes: Buffer.byteLength(out), sourceBytes: Buffer.byteLength(src) });
+      let files;
+      try { files = glowFiles(name, src); } catch (e) {
+        if (e instanceof GlowError) fail(2, e.message, e.fix);
+        throw e;
+      }
+      for (const f of files.filter((f) => variants.includes(f.variant))) {
+        const path = join("public", f.path);
+        if (!v["dry-run"]) { mkdirSync(join(path, ".."), { recursive: true }); writeFileSync(path, f.content); }
+        written.push({ icon: name, variant: f.variant, path, bytes: Buffer.byteLength(f.content), sourceBytes: Buffer.byteLength(src) });
       }
     }
     print(
-      `${v["dry-run"] ? "would write" : "wrote"} ${written.length} glow file(s):\n` + written.map((w) => `  ${w.path}  ${(w.bytes / 1024).toFixed(1)} KB (source ${(w.sourceBytes / 1024).toFixed(1)} KB, +${(((w.bytes - w.sourceBytes) / w.sourceBytes) * 100).toFixed(0)}%)`).join("\n"),
+      `${v["dry-run"] ? "would write" : "wrote"} ${written.length} glow file(s), ${(written.reduce((n, w) => n + w.bytes, 0) / 1024).toFixed(0)} KB total` +
+        (written.length > 24 ? " (run with --json for the full list)" : ":\n" + written.map((w) => `  ${w.path}  ${(w.bytes / 1024).toFixed(1)} KB (source ${(w.sourceBytes / 1024).toFixed(1)} KB, +${(((w.bytes - w.sourceBytes) / w.sourceBytes) * 100).toFixed(0)}%)`).join("\n")),
       { ok: true, dryRun: !!v["dry-run"], files: written },
     );
   },

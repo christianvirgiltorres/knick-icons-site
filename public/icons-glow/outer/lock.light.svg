@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-lock-title">
+  <title id="kg-lock-title">Lock (glow outer, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
+  <defs>
+    <linearGradient id="kg-lock-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-lock-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-lock-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-lock-window" d="M7.55 10.1h8.8a3.95 3.95 0 0 1 3.95 3.95v3.55a3.95 3.95 0 0 1 -3.95 3.95h-8.8a3.95 3.95 0 0 1 -3.95 -3.95v-3.55a3.95 3.95 0 0 1 3.95 -3.95Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-lock-inside">
+      <use href="#kg-lock-window"/>
+    </clipPath>
+    <mask id="kg-lock-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-lock-window" fill="black"/>
+    </mask>
+    <filter id="kg-lock-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-lock-rear">
+      <path d="M7.91 14.02V7.42a4.09 4.09 0 0 1 8.18 0v6.6" fill="none" stroke="#929297" stroke-width="2.27" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M7.91 14.02V7.42a4.09 4.09 0 0 1 8.18 0v6.6" fill="none" stroke="url(#kg-lock-graphite)" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-lock-art"><g mask="url(#kg-lock-outside)">
+    <use href="#kg-lock-rear"/>
+  </g>
+  <g clip-path="url(#kg-lock-inside)">
+    <g filter="url(#kg-lock-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-lock-rear"/>
+    </g>
+    <use href="#kg-lock-window" fill="url(#kg-lock-frost)"/>
+    <use href="#kg-lock-window" fill="none" stroke="url(#kg-lock-edge)" stroke-width="0.95"/>
+    <path d="M4.45 14.15q0-3.3 3.5-3.3h5.8" fill="none" stroke="url(#kg-lock-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle cx="11.95" cy="15.06" r="1.14" fill="url(#kg-lock-graphite)"/>
+  <path d="M11.95 15.7v1.72" fill="none" stroke="#929297" stroke-width="1.56" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M11.95 15.7v1.72" fill="none" stroke="url(#kg-lock-graphite)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <filter id="kg-lock-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-lock-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-lock-art" filter="url(#kg-lock-halo)"/></mask><radialGradient id="kg-lock-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-lock-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-lock-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-lock-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-lock-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-lock-art"/>
+</svg>

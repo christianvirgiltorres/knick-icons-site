@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-volume-off-title">
+  <title id="kg-volume-off-title">Volume Off (glow both, dark surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-volume-off-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-volume-off-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-volume-off-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-volume-off-window" d="M7.53 8.62c1.97-.78 4.22-2.55 6.18-4.22 1.1-.93 2.44-.42 2.44 1.04v13.12c0 1.46-1.34 1.97-2.44 1.04-1.96-1.67-4.21-3.44-6.18-4.22q-1.18-.49-1.18-1.69v-3.38q0-1.2 1.18-1.69Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-volume-off-inside">
+      <use href="#kg-volume-off-window"/>
+    </clipPath>
+    <mask id="kg-volume-off-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-volume-off-window" fill="black"/>
+    </mask>
+    <filter id="kg-volume-off-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-volume-off-rear">
+      <path d="M4.39 8.45h3.57a2.74 2.74 0 0 1 2.74 2.74v1.62a2.74 2.74 0 0 1 -2.74 2.74h-3.57a2.74 2.74 0 0 1 -2.74 -2.74v-1.62a2.74 2.74 0 0 1 2.74 -2.74Z" fill="url(#kg-volume-off-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-volume-off-art"><g mask="url(#kg-volume-off-outside)">
+    <use href="#kg-volume-off-rear"/>
+  </g>
+  <g clip-path="url(#kg-volume-off-inside)">
+    <g filter="url(#kg-volume-off-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-volume-off-rear"/>
+    </g>
+    <use href="#kg-volume-off-window" fill="url(#kg-volume-off-frost)"/>
+    <use href="#kg-volume-off-window" fill="none" stroke="url(#kg-volume-off-edge)" stroke-width="0.95"/>
+    <path d="M14.74 5.29c-2.12 1.81-4.24 3.2-6.39 4.06" fill="none" stroke="url(#kg-volume-off-edge)" stroke-width="0.53" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="m18.45 9.95 3.4 4.1m0-4.1-3.4 4.1" fill="none" stroke="#929297" stroke-width="1.76" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m18.45 9.95 3.4 4.1m0-4.1-3.4 4.1" fill="none" stroke="url(#kg-volume-off-graphite)" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <filter id="kg-volume-off-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-volume-off-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-volume-off-art" filter="url(#kg-volume-off-halo)"/></mask><radialGradient id="kg-volume-off-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-volume-off-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-volume-off-glass"><use href="#kg-volume-off-window"/></clipPath><filter id="kg-volume-off-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-volume-off-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-volume-off-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-volume-off-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-volume-off-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-volume-off-art"/>
+  <g clip-path="url(#kg-volume-off-glass)"><g class="kg-rim"><use href="#kg-volume-off-window" filter="url(#kg-volume-off-rim)"/></g><g class="kg-core"><use href="#kg-volume-off-window" filter="url(#kg-volume-off-core)"/></g></g>
+</svg>

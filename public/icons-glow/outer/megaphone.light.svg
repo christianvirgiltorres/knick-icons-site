@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-megaphone-title">
+  <title id="kg-megaphone-title">Megaphone (glow outer, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
+  <defs>
+    <linearGradient id="kg-megaphone-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-megaphone-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-megaphone-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-megaphone-window" d="M8.5 8.38q4.67-.94 10.44-5.05.92-.65 1.03.56l1.31 13.74q.09 1.11-.93.68-6.37-2.83-11.85-2.57Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-megaphone-inside">
+      <use href="#kg-megaphone-window"/>
+    </clipPath>
+    <mask id="kg-megaphone-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-megaphone-window" fill="black"/>
+    </mask>
+    <filter id="kg-megaphone-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-megaphone-rear">
+      <path d="M5.37 8.43h2.77a2.96 2.96 0 0 1 2.96 2.96v1.52a2.96 2.96 0 0 1 -2.96 2.96h-2.77a2.96 2.96 0 0 1 -2.96 -2.96v-1.52a2.96 2.96 0 0 1 2.96 -2.96Z" fill="url(#kg-megaphone-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      <path d="m6.56 14.15 4.37.05 1.45 5.78q.22 1.07-.85 1.25l-1.71.3q-1.14.18-1.45-.98Z" fill="url(#kg-megaphone-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-megaphone-art"><g mask="url(#kg-megaphone-outside)">
+    <use href="#kg-megaphone-rear"/>
+  </g>
+  <g clip-path="url(#kg-megaphone-inside)">
+    <g filter="url(#kg-megaphone-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-megaphone-rear"/>
+    </g>
+    <use href="#kg-megaphone-window" fill="url(#kg-megaphone-frost)"/>
+    <use href="#kg-megaphone-window" fill="none" stroke="url(#kg-megaphone-edge)" stroke-width="0.95"/>
+  </g>
+  <path d="M10.2 9.53q3.96-.99 7.96-3.49" fill="none" stroke="url(#kg-megaphone-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <filter id="kg-megaphone-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-megaphone-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-megaphone-art" filter="url(#kg-megaphone-halo)"/></mask><radialGradient id="kg-megaphone-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-megaphone-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-megaphone-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-megaphone-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-megaphone-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-megaphone-art"/>
+</svg>

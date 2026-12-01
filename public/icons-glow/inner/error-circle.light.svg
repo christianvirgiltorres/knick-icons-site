@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-error-circle-title">
+  <title id="kg-error-circle-title">Error Circle (glow inner, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-error-circle-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-error-circle-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
+      <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
+      <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
+      <stop offset="1" stop-color="#434348" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-error-circle-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-error-circle-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-error-circle-window" d="M2.45 11.8a9.55 9.55 0 1 0 19.1 0a9.55 9.55 0 1 0 -19.1 0Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-error-circle-inside">
+      <use href="#kg-error-circle-window"/>
+    </clipPath>
+    <mask id="kg-error-circle-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-error-circle-window" fill="black"/>
+    </mask>
+    <filter id="kg-error-circle-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.8"/>
+    </filter>
+    <g id="kg-error-circle-rear">
+      <path d="M3.57 14.4c1.36 3.19 4.2 5.84 8.48 5.84s7.27-2.54 8.58-5.82c-.63 4.42-4.08 7.2-8.58 7.2s-7.91-2.81-8.48-7.22Z" fill="url(#kg-error-circle-steel)"/>
+    </g>
+  
+    <g id="kg-error-circle-art"><g mask="url(#kg-error-circle-outside)">
+    <use href="#kg-error-circle-rear"/>
+  </g>
+  <g clip-path="url(#kg-error-circle-inside)">
+    <g filter="url(#kg-error-circle-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-error-circle-rear"/>
+    </g>
+    <use href="#kg-error-circle-window" fill="url(#kg-error-circle-frost)"/>
+    <use href="#kg-error-circle-window" fill="none" stroke="url(#kg-error-circle-edge)" stroke-width="0.95"/>
+    <path d="M4.45 8.65a8.3 8.3 0 0 1 6.9-5.17" fill="none" stroke="url(#kg-error-circle-edge)" stroke-width="0.49" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="m9.02 8.9 5.96 5.96m0-5.96-5.96 5.96" fill="none" stroke="#ffffff" stroke-width="2.4899999999999998" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m9.02 8.9 5.96 5.96m0-5.96-5.96 5.96" fill="none" stroke="#929297" stroke-width="2.12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m9.02 8.9 5.96 5.96m0-5.96-5.96 5.96" fill="none" stroke="url(#kg-error-circle-graphite)" stroke-width="1.91" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <clipPath id="kg-error-circle-glass"><use href="#kg-error-circle-window"/></clipPath><filter id="kg-error-circle-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-error-circle-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-error-circle-art"/>
+  <g clip-path="url(#kg-error-circle-glass)"><g class="kg-rim"><use href="#kg-error-circle-window" filter="url(#kg-error-circle-rim)"/></g><g class="kg-core"><use href="#kg-error-circle-window" filter="url(#kg-error-circle-core)"/></g></g>
+</svg>

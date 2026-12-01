@@ -133,3 +133,27 @@ ${css ? `  <style>${css}</style>\n` : ""}  <defs>${rename(defs)}
 </svg>
 `;
 }
+
+export interface GlowFile {
+  /** Path relative to public/, e.g. icons-glow/outer/heart.light.still.svg */
+  path: string;
+  variant: GlowVariant;
+  tone: GlowTone;
+  animate: boolean;
+  content: string;
+}
+
+/** File name convention for one generated file. Shared by the generator, the manifest and the UI. */
+export function glowPath(name: string, variant: GlowVariant, tone: GlowTone = "dark", animate = true): string {
+  return `icons-glow/${variant}/${name}${tone === "light" ? ".light" : ""}${animate ? "" : ".still"}.svg`;
+}
+
+/** Every glow file for one icon: 3 variants x 2 surfaces x (moving, still) = 12 files. */
+export function glowFiles(name: string, source: string): GlowFile[] {
+  const out: GlowFile[] = [];
+  for (const variant of GLOW_VARIANTS)
+    for (const tone of GLOW_TONES)
+      for (const animate of [true, false])
+        out.push({ path: glowPath(name, variant, tone, animate), variant, tone, animate, content: generateGlow(name, source, variant, { tone, animate }) });
+  return out;
+}

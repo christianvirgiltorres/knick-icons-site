@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-fan-title">
+  <title id="kg-fan-title">Fan (glow both, dark surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-fan-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-fan-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-fan-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-fan-window" d="M10.76 10.94C8.39 8.61 7.28 4.45 9.69 2.72c2.9-2.08 7.69.96 7.82 3.39.1 1.85-1.88 1.61-3.07 2.7-.97.87-1.07 1.49-1.41 2.3Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-fan-inside">
+      <use href="#kg-fan-window"/>
+    </clipPath>
+    <mask id="kg-fan-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-fan-window" fill="black"/>
+    </mask>
+    <filter id="kg-fan-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-fan-rear">
+      <g transform="rotate(120 12 12)">
+        <path d="M10.76 10.94C8.39 8.61 7.28 4.45 9.69 2.72c2.9-2.08 7.69.96 7.82 3.39.1 1.85-1.88 1.61-3.07 2.7-.97.87-1.07 1.49-1.41 2.3Z" fill="url(#kg-fan-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(240 12 12)">
+        <path d="M10.76 10.94C8.39 8.61 7.28 4.45 9.69 2.72c2.9-2.08 7.69.96 7.82 3.39.1 1.85-1.88 1.61-3.07 2.7-.97.87-1.07 1.49-1.41 2.3Z" fill="url(#kg-fan-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      </g>
+      <circle cx="12" cy="11.95" r="2.3" fill="url(#kg-fan-graphite)"/>
+    </g>
+  
+    <g id="kg-fan-art"><g mask="url(#kg-fan-outside)">
+    <use href="#kg-fan-rear"/>
+  </g>
+  <g clip-path="url(#kg-fan-inside)">
+    <g filter="url(#kg-fan-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-fan-rear"/>
+    </g>
+    <use href="#kg-fan-window" fill="url(#kg-fan-frost)"/>
+    <use href="#kg-fan-window" fill="none" stroke="url(#kg-fan-edge)" stroke-width="0.95"/>
+  </g>
+  <circle cx="12" cy="11.95" r="1.7" fill="url(#kg-fan-graphite)"/>
+  <circle cx="11.61" cy="11.47" r="0.44" fill="#e2e2e2"/></g>
+    <filter id="kg-fan-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-fan-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-fan-art" filter="url(#kg-fan-halo)"/></mask><radialGradient id="kg-fan-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-fan-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-fan-glass"><use href="#kg-fan-window"/></clipPath><filter id="kg-fan-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-fan-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-fan-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-fan-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-fan-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-fan-art"/>
+  <g clip-path="url(#kg-fan-glass)"><g class="kg-rim"><use href="#kg-fan-window" filter="url(#kg-fan-rim)"/></g><g class="kg-core"><use href="#kg-fan-window" filter="url(#kg-fan-core)"/></g></g>
+</svg>

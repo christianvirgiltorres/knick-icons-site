@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-paperclip-title">
+  <title id="kg-paperclip-title">Paperclip (glow inner, dark surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-paperclip-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-paperclip-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-paperclip-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-paperclip-window" d="M9.4 4.57c2.58-2.63 6.24-2.84 8.84-.68 2.99 2.45 3.1 6.54.28 9.37l-2.52 2.52c-.79.81-1.95.84-2.64.12-.65-.69-.59-1.75.18-2.53l2.63-2.63c1.65-1.65 1.6-3.51.29-4.7-1.32-1.19-3.2-.99-4.72.55L9.95 8.37c-.71.74-1.74.84-2.41.16-.68-.69-.65-1.73.11-2.49Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-paperclip-inside">
+      <use href="#kg-paperclip-window"/>
+    </clipPath>
+    <mask id="kg-paperclip-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-paperclip-window" fill="black"/>
+    </mask>
+    <filter id="kg-paperclip-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.65"/>
+    </filter>
+    <g id="kg-paperclip-rear">
+      <path d="M8.45 15.45 15.4 8.5a1.58 1.58 0 0 0-2.23-2.23L5.6 13.84a3.6 3.6 0 0 0 5.09 5.1l7.32-7.32a5.25 5.25 0 0 0-7.42-7.43L4.44 10.34" fill="none" stroke="#929297" stroke-width="2.21" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M8.45 15.45 15.4 8.5a1.58 1.58 0 0 0-2.23-2.23L5.6 13.84a3.6 3.6 0 0 0 5.09 5.1l7.32-7.32a5.25 5.25 0 0 0-7.42-7.43L4.44 10.34" fill="none" stroke="url(#kg-paperclip-graphite)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-paperclip-art"><g mask="url(#kg-paperclip-outside)">
+    <use href="#kg-paperclip-rear"/>
+  </g>
+  <g clip-path="url(#kg-paperclip-inside)">
+    <g filter="url(#kg-paperclip-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-paperclip-rear"/>
+    </g>
+    <use href="#kg-paperclip-window" fill="url(#kg-paperclip-frost)"/>
+    <use href="#kg-paperclip-window" fill="none" stroke="url(#kg-paperclip-edge)" stroke-width="0.95"/>
+  </g></g>
+    <clipPath id="kg-paperclip-glass"><use href="#kg-paperclip-window"/></clipPath><filter id="kg-paperclip-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-paperclip-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-paperclip-art"/>
+  <g clip-path="url(#kg-paperclip-glass)"><g class="kg-rim"><use href="#kg-paperclip-window" filter="url(#kg-paperclip-rim)"/></g><g class="kg-core"><use href="#kg-paperclip-window" filter="url(#kg-paperclip-core)"/></g></g>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-dumbbell-title">
+  <title id="kg-dumbbell-title">Dumbbell (glow inner, dark surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-dumbbell-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-dumbbell-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-dumbbell-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-dumbbell-window" d="M5.66 5.74h1.15a1.61 1.61 0 0 1 1.61 1.61v9.3a1.61 1.61 0 0 1 -1.61 1.61h-1.15a1.61 1.61 0 0 1 -1.61 -1.61v-9.3a1.61 1.61 0 0 1 1.61 -1.61ZM17.19 5.74h1.15a1.61 1.61 0 0 1 1.61 1.61v9.3a1.61 1.61 0 0 1 -1.61 1.61h-1.15a1.61 1.61 0 0 1 -1.61 -1.61v-9.3a1.61 1.61 0 0 1 1.61 -1.61Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-dumbbell-inside">
+      <use href="#kg-dumbbell-window"/>
+    </clipPath>
+    <mask id="kg-dumbbell-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-dumbbell-window" fill="black"/>
+    </mask>
+    <filter id="kg-dumbbell-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-dumbbell-rear">
+      <path d="M2.12 12h19.76" fill="none" stroke="#929297" stroke-width="3.43" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M2.12 12h19.76" fill="none" stroke="url(#kg-dumbbell-graphite)" stroke-width="3.22" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M3.28 8.42h0.6a1.19 1.19 0 0 1 1.19 1.19v4.78a1.19 1.19 0 0 1 -1.19 1.19h-0.6a1.19 1.19 0 0 1 -1.19 -1.19v-4.78a1.19 1.19 0 0 1 1.19 -1.19Z" fill="url(#kg-dumbbell-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      <path d="M20.12 8.42h0.6a1.19 1.19 0 0 1 1.19 1.19v4.78a1.19 1.19 0 0 1 -1.19 1.19h-0.6a1.19 1.19 0 0 1 -1.19 -1.19v-4.78a1.19 1.19 0 0 1 1.19 -1.19Z" fill="url(#kg-dumbbell-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-dumbbell-art"><g mask="url(#kg-dumbbell-outside)">
+    <use href="#kg-dumbbell-rear"/>
+  </g>
+  <g clip-path="url(#kg-dumbbell-inside)">
+    <g filter="url(#kg-dumbbell-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-dumbbell-rear"/>
+    </g>
+    <use href="#kg-dumbbell-window" fill="url(#kg-dumbbell-frost)"/>
+    <use href="#kg-dumbbell-window" fill="none" stroke="url(#kg-dumbbell-edge)" stroke-width="0.95"/>
+  </g></g>
+    <clipPath id="kg-dumbbell-glass"><use href="#kg-dumbbell-window"/></clipPath><filter id="kg-dumbbell-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-dumbbell-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-dumbbell-art"/>
+  <g clip-path="url(#kg-dumbbell-glass)"><g class="kg-rim"><use href="#kg-dumbbell-window" filter="url(#kg-dumbbell-rim)"/></g><g class="kg-core"><use href="#kg-dumbbell-window" filter="url(#kg-dumbbell-core)"/></g></g>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-shield-check-title">
+  <title id="kg-shield-check-title">Shield Check (glow inner, dark surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-shield-check-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-shield-check-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-shield-check-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-shield-check-window" d="M12 3.55q3.9 2.1 7.85 2.62v5.2c0 4.44-2.86 7.82-7.85 10.35-4.99-2.53-7.85-5.91-7.85-10.35v-5.2q3.95-.52 7.85-2.62Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-shield-check-inside">
+      <use href="#kg-shield-check-window"/>
+    </clipPath>
+    <mask id="kg-shield-check-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-shield-check-window" fill="black"/>
+    </mask>
+    <filter id="kg-shield-check-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.8"/>
+    </filter>
+    <g id="kg-shield-check-rear">
+      <path d="M11.6 2.1q4.5 2.38 8.6 2.72v6q0 4.8-3.76 7.76l-4.84 2.3-5.7-3.8Q3.4 14.5 3.4 10.9V4.85q4.15-.55 8.2-2.75Z" fill="url(#kg-shield-check-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+    </g>
+  
+    <g id="kg-shield-check-art"><g mask="url(#kg-shield-check-outside)">
+    <use href="#kg-shield-check-rear"/>
+  </g>
+  <g clip-path="url(#kg-shield-check-inside)">
+    <g filter="url(#kg-shield-check-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-shield-check-rear"/>
+    </g>
+    <use href="#kg-shield-check-window" fill="url(#kg-shield-check-frost)"/>
+    <use href="#kg-shield-check-window" fill="none" stroke="url(#kg-shield-check-edge)" stroke-width="0.95"/>
+  </g>
+  <path d="m8.5 12.1 2.35 2.4 4.8-5.05" fill="none" stroke="#ffffff" stroke-width="2.42" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m8.5 12.1 2.35 2.4 4.8-5.05" fill="none" stroke="#929297" stroke-width="2.0500000000000003" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m8.5 12.1 2.35 2.4 4.8-5.05" fill="none" stroke="url(#kg-shield-check-graphite)" stroke-width="1.84" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <clipPath id="kg-shield-check-glass"><use href="#kg-shield-check-window"/></clipPath><filter id="kg-shield-check-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-shield-check-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-shield-check-art"/>
+  <g clip-path="url(#kg-shield-check-glass)"><g class="kg-rim"><use href="#kg-shield-check-window" filter="url(#kg-shield-check-rim)"/></g><g class="kg-core"><use href="#kg-shield-check-window" filter="url(#kg-shield-check-core)"/></g></g>
+</svg>
