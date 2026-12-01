@@ -1,0 +1,12 @@
+.cols { margin-top: var(--s-10); display: grid; gap: var(--s-4); grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 900px) { .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.card { min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: var(--s-4); padding: var(--s-6) var(--s-5); border-radius: var(--r-card); border: 1px solid var(--line); }
+@media (min-width: 720px) { .card { padding: var(--s-8); } }
+.h3 { font-size: var(--type-question); font-weight: var(--weight-heading); letter-spacing: var(--tracking-heading); }
+.p { font-size: var(--type-reading); line-height: var(--line-reading); color: var(--ink-2); }
+.p a { color: var(--ink); }
+.note { font-size: var(--type-meta); line-height: 1.55; color: var(--ink-2); }
+.note code, .p code { font-size: 0.92em; }
+.cmd { position: relative; }
+.cmd pre { padding-right: 92px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.copy { position: absolute; top: 8px; right: 8px; height: 36px; padding-inline: var(--s-4); font-size: 14px; background: var(--paper); }

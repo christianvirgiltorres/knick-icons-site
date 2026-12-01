@@ -1,0 +1,34 @@
+.bar {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255, 255, 255, 0.86);
+  -webkit-backdrop-filter: saturate(1.4) blur(16px);
+  backdrop-filter: saturate(1.4) blur(16px);
+  border-bottom: 1px solid var(--line);
+}
+.inner { height: var(--nav-h); display: flex; align-items: center; gap: var(--s-4); }
+.brand {
+  display: inline-flex; align-items: center; gap: var(--s-2); text-decoration: none;
+  font-size: 19px; font-weight: 600; letter-spacing: -0.02em; line-height: 1; min-height: 44px;
+}
+.brand img { background: var(--ink); border-radius: 7px; padding: 3px; width: 26px; height: 26px; }
+.version { font-size: var(--type-caption); font-weight: 500; color: var(--ink-2); letter-spacing: 0; padding-top: 2px; }
+.links { display: none; list-style: none; margin: 0 0 0 auto; padding: 0; gap: var(--s-1); }
+.links a {
+  display: inline-flex; align-items: center; height: 40px; padding-inline: var(--s-3); border-radius: var(--r-pill);
+  text-decoration: none; font-size: 15px; color: var(--ink-2);
+  transition: opacity var(--t-fast) var(--ease-out);
+}
+.github {
+  margin-left: auto; display: inline-flex; align-items: center; gap: var(--s-2);
+  height: 40px; padding-inline: var(--s-4); border-radius: var(--r-pill);
+  background: var(--ink); color: var(--paper); text-decoration: none; font-size: 15px; font-weight: 600;
+  transition: opacity var(--t-fast) var(--ease-out);
+}
+@media (min-width: 760px) {
+  .links { display: flex; }
+  .github { margin-left: var(--s-2); }
+}
+@media (hover: hover) {
+  .links a:hover { color: var(--ink); background: var(--card); }
+  .github:hover { opacity: 0.86; }
+}

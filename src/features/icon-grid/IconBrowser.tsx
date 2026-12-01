@@ -1,0 +1,137 @@
+"use client";
+import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
+import type { Icon } from "@/lib/manifest/schema";
+import { searchIcons } from "@/lib/search";
+import { IconDetail } from "@/features/icon-detail/IconDetail";
+import styles from "./grid.module.css";
+
+interface Props {
+  icons: Icon[];
+  facets: { term: string; count: number }[];
+  repo: string;
+}
+
+const readParam = (k: string) => (typeof window === "undefined" ? null : new URLSearchParams(window.location.search).get(k));
+
+function writeParams(next: Record<string, string | null>) {
+  const url = new URL(window.location.href);
+  for (const [k, v] of Object.entries(next)) {
+    if (v) url.searchParams.set(k, v);
+    else url.searchParams.delete(k);
+  }
+  window.history.replaceState(null, "", url);
+}
+
+export function IconBrowser({ icons, facets, repo }: Props) {
+  const [query, setQuery] = useState("");
+  const [facet, setFacet] = useState<string | null>(null);
+  const [selected, setSelected] = useState<string | null>(null);
+  const input = useRef<HTMLInputElement>(null);
+  const deferred = useDeferredValue(query);
+  const results = useMemo(() => searchIcons(icons, deferred, facet), [icons, deferred, facet]);
+  const byName = useMemo(() => new Map(icons.map((i) => [i.name, i])), [icons]);
+
+  // Restore state from the URL once on mount so links like ?icon=rocket are shareable.
+  // The page is prerendered without a URL, so this runs after hydration (deferred one tick).
+  useEffect(() => {
+    const id = setTimeout(() => {
+      const q = readParam("q");
+      const icon = readParam("icon");
+      if (q) setQuery(q);
+      if (icon && byName.has(icon)) setSelected(icon);
+    }, 0);
+    return () => clearTimeout(id);
+  }, [byName]);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const t = e.target as HTMLElement;
+      if (e.key === "/" && !/INPUT|TEXTAREA/.test(t.tagName) && !t.isContentEditable) {
+        e.preventDefault();
+        input.current?.focus();
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
+  const open = useCallback((name: string | null) => {
+    setSelected(name);
+    writeParams({ icon: name });
+  }, []);
+
+  const step = useCallback(
+    (dir: 1 | -1) => {
+      if (!selected) return;
+      const list = results.length ? results : icons;
+      const idx = list.findIndex((i) => i.name === selected);
+      const next = list[(idx + dir + list.length) % list.length];
+      if (next) open(next.name);
+    },
+    [selected, results, icons, open],
+  );
+
+  const current = selected ? byName.get(selected) ?? null : null;
+
+  return (
+    <div className={styles.browser}>
+      <div className={styles.controls}>
+        <label className={styles.search}>
+          <span className="sr-only">Search icons</span>
+          <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M8.5 3a5.5 5.5 0 1 0 3.4 9.83l3.63 3.64a.75.75 0 1 0 1.06-1.06l-3.64-3.63A5.5 5.5 0 0 0 8.5 3Zm-4 5.5a4 4 0 1 1 8 0 4 4 0 0 1-8 0Z" fill="currentColor" /></svg>
+          <input
+            ref={input}
+            type="search"
+            inputMode="search"
+            autoComplete="off"
+            spellCheck={false}
+            placeholder={`Search ${icons.length} icons by name or use`}
+            value={query}
+            onChange={(e) => {
+              setQuery(e.target.value);
+              writeParams({ q: e.target.value || null });
+            }}
+            data-testid="icon-search"
+          />
+          <kbd className={styles.kbd} aria-hidden="true">/</kbd>
+        </label>
+        <div className={styles.facets} role="group" aria-label="Filter by tag">
+          <button type="button" aria-pressed={facet === null} onClick={() => setFacet(null)}>All</button>
+          {facets.map((f) => (
+            <button key={f.term} type="button" aria-pressed={facet === f.term} onClick={() => setFacet(facet === f.term ? null : f.term)}>
+              {f.term} <span aria-hidden="true">{f.count}</span>
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <p className={styles.count} aria-live="polite" data-testid="result-count">
+        {results.length === icons.length ? `${icons.length} icons` : `${results.length} of ${icons.length} icons`}
+      </p>
+
+      {results.length > 0 ? (
+        <ul className={styles.grid} data-testid="icon-grid">
+          {results.map((icon) => (
+            <li key={icon.name}>
+              <button type="button" className={styles.cell} onClick={() => open(icon.name)} aria-label={`${icon.title} icon, open details`} data-icon={icon.name}>
+                <img src={`/icons/${icon.name}.svg`} alt="" width={40} height={40} loading="lazy" decoding="async" />
+                <span className={styles.name}>{icon.name}</span>
+              </button>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <div className={styles.empty}>
+          <p>No icon matches “{query}”{facet ? ` in ${facet}` : ""}.</p>
+          <p className={styles.emptyHint}>
+            Missing one?{" "}
+            <a href={`https://github.com/${repo}/issues/new?title=${encodeURIComponent(`Icon request: ${query}`)}`} target="_blank" rel="noreferrer">Request it on GitHub</a>
+          </p>
+          <button type="button" className="btn" onClick={() => { setQuery(""); setFacet(null); writeParams({ q: null }); }}>Clear search</button>
+        </div>
+      )}
+
+      <IconDetail icon={current} repo={repo} onClose={() => open(null)} onStep={step} />
+    </div>
+  );
+}
