@@ -23,7 +23,9 @@ If the library checkout is missing: `npm run kn -- fetch`. If Chromium is missin
 npm run kn -- check --json  # {"ok": true, ...} or a "drift" list
 ```
 
-On drift: `npm run kn -- sync`, review `git diff src/generated public/icons`, commit. If sync fails, it prints
+`check` also covers the 1,944 generated glow files in `public/icons-glow/` (missing, changed or extra files).
+On drift: `npm run kn -- sync`, review `git diff --stat src/generated public/icons public/icons-glow`, commit.
+To change how the glow looks, edit `src/lib/glow/generate.ts` and sync; never edit the files (ADR 0007). If sync fails, it prints
 every library problem with a fix; the fix belongs in the library repo, not here.
 
 ## 3. Full verification (the definition of done)
@@ -42,8 +44,28 @@ The Playwright suite (`tests/e2e/site.spec.ts`) asserts:
 - no horizontal scroll and the nav stays sticky and aligned with content in every section
 - every image has alt, every control has a name, one h1, contrast ≥ 4.5:1 (≥ 3:1 for display tails)
 - no console errors
+- variants (`variants:` tests): the switcher swaps the preview; Download and Copy SVG for Outer/Dark, Outer/Light and
+  Both/Dark are byte-identical to `public/icons-glow/…` with names like `heart-outer-light.svg`; Copy React gives
+  `<GlowIcon name="heart" variant="both" />`; Inner + Light shows the warning; the grid shows no glow until a cell
+  is hovered (only where `(hover: hover)`) or focused, and never more than one; reduced motion serves `.still.svg`
+- lab (`tests/e2e/lab.spec.ts`): `/lab/glow` renders all variants, is noindex, is linked from the footer,
+  and swaps to stills under reduced motion
 
-Unit tests also enforce the motion rules on every stylesheet (`tests/unit/css-rules.test.ts`).
+Unit tests also enforce the motion rules on every stylesheet (`tests/unit/css-rules.test.ts`), check the glow
+generator (`glow.test.ts`), and check that the committed manifest lists every glow file at its real byte size
+with no strays (`committed.test.ts`).
+
+### Performance check for the glow (manual, when touching the grid or GlowIcon)
+
+The idle grid must cost nothing. With a production server running, trace it with CPU throttled 4x: the grid with
+nothing hovered should show 0 ms/s paint + raster, and one hovered cell is about 270 ms/s (ADR 0004 has the numbers).
+A script that does this lives outside the repo (`/workspace/pwtest/gridperf.cjs` on the agent box); the method is
+in ADR 0004.
+
+### Visual review of all variants
+
+Render a contact sheet of every icon in every variant on dark and light (dark files on black, light files on white)
+and look for clipped, muddy or broken icons. Known weak spots are listed in `docs/MEMORY.md`.
 
 ## 4. Production
 

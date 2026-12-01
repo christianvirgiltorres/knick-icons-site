@@ -95,3 +95,15 @@ so their left edges line up at every breakpoint (asserted by the e2e suite).
 - **Icon cell**: square, 12px radius, 5% white; icon lifts 2px and scales 1.08 on hover (hover devices only).
 - **Detail sheet**: native `<dialog>` (focus trap, Esc), portalled to `<body>`. Bottom sheet under 720px,
   centred card above. Arrow keys step through results.
+
+## Glow motion (ADRs 0004–0006)
+
+- The motion is inside each generated SVG: outer = a glint and a shade orbiting every 6s (linear); inner = a core breathing over 3.6s (ease-in-out) (opacity .08 → peak, scale .92 → 1.03,
+  never 0) against a rim pulsing .75 → .2. Transform and opacity only. These are loops, so they use linear and
+  ease-in-out; anything that enters or responds to the user on the page uses the ease-out curve.
+- On the page: the grid fades a cell's glow in with opacity (320ms ease-out) once the file decodes; only the hovered
+  (behind `(hover: hover)`) or focused cell glows. The detail panel plays the chosen variant at 144px; the size row
+  uses still frames.
+- Surfaces: dark files on dark backgrounds, `.light` files on light ones. Recommend outer on light; inner and both
+  look smoky there.
+- Reduced motion: still files via `<picture media>`, because SVG `<img>` ignores the page's preference.
