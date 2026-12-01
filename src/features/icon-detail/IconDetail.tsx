@@ -105,7 +105,29 @@ export function IconDetail({ icon, repo, onClose, onStep }: Props) {
 
           <div className={styles.actions}>
             <CopyButton label="Copy SVG" value={() => loadSvg(src)} className={`btn btn-primary ${styles.action}`} onCopied={() => setToast("SVG copied")} />
-            <a className={`btn ${styles.action}`} href={src} download={variantFileName(icon.name, variant, surface)} data-testid="download-svg">Download SVG</a>
+            <a
+              className={`btn ${styles.action}`}
+              href={src}
+              download={variantFileName(icon.name, variant, surface)}
+              onClick={(e) => {
+                // The CDN sends Content-Disposition with the file's own name (heart.svg), which beats the download
+                // attribute. Save from a blob URL so the name says which variant it is.
+                e.preventDefault();
+                const name = variantFileName(icon.name, variant, surface);
+                void loadSvg(src).then((text) => {
+                  const url = URL.createObjectURL(new Blob([text], { type: "image/svg+xml" }));
+                  const a = Object.assign(document.createElement("a"), { href: url, download: name });
+                  document.body.append(a);
+                  a.click();
+                  a.remove();
+                  setTimeout(() => URL.revokeObjectURL(url), 1000);
+                  setToast(`Saved ${name}`);
+                }, () => { window.location.href = src; });
+              }}
+              data-testid="download-svg"
+            >
+              Download SVG
+            </a>
             <CopyButton label="Copy React" value={variant === "original" ? reactImport(icon) : glowUsage(icon, variant, surface)} className={`btn ${styles.action}`} onCopied={() => setToast(variant === "original" ? "Import copied" : "JSX copied")} />
             <CopyButton label="Copy name" value={icon.name} className={`btn ${styles.action}`} onCopied={() => setToast("Name copied")} />
           </div>

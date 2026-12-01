@@ -26,6 +26,9 @@ Dates are Asia/Manila. Add a line here whenever you add an ADR or learn somethin
 - No glow file clips: every still file was drawn to a canvas and none has opaque pixels on its edge (Dec 1, 2026).
 - Cost (Chrome, CPU 4x): an animated SVG image re-rasterizes every frame. Idle grid 0 ms/s; one hovered 40px cell
   ~273 ms/s paint + raster; the 144px panel preview ~801 ms/s. 24 animated 48px icons cost 548–1020 ms/s in the prototype.
+- Vercel serves static files with `Content-Disposition: inline; filename="<file>"`, which beats `<a download>`.
+  Downloads are saved from a blob URL so the name carries the variant (`heart-outer-light.svg`). Only the
+  production e2e run caught this; `next start` sends no such header.
 - Chrome ignores the page's `prefers-reduced-motion` inside SVG `<img>`; the `<picture>` swap works (tested).
 - Files: 1,944 glow files, 11.9 MB raw / 3.9 MB gzipped; median moving file 5.7 KB (outer), 5.6 KB (inner), 7.0 KB (both).
   Each carries the library's MIT `<metadata>` (~1.1 KB).
