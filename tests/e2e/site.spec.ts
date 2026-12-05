@@ -258,3 +258,28 @@ test("loading shapes keep the glow selection and expose a motion-safe original",
   await expect(detail.getByRole("button", { name: "Inner", exact: true })).toHaveAttribute("aria-pressed", "true");
   await expect.poll(() => preview.evaluate((img: HTMLImageElement) => img.currentSrc)).toMatch(/inner\/loading-pulse\.still\.svg$/);
 });
+
+test("playback morphs between the exported Play and Pause contours", async ({ page }) => {
+  await openPage(page, "/?icon=play");
+  const detail = page.getByTestId("icon-detail");
+  const states = detail.getByRole("group", { name: "Playback" });
+  const shape = detail.locator('svg[aria-label*="icon preview"] > path');
+  const play = readFileSync("public/icons/play.svg", "utf8").match(/-window" d="([^"]+)"/)![1];
+  const pause = readFileSync("public/icons/pause.svg", "utf8").match(/-window" d="([^"]+)"/)![1];
+  await expect(shape).toHaveAttribute("d", play);
+
+  await page.clock.install();
+  await page.clock.pauseAt(await page.evaluate(() => Date.now() + 1000));
+  await states.getByRole("button", { name: "Pause" }).evaluate((button: HTMLButtonElement) => button.click());
+  await page.clock.runFor(100);
+  const middle = await shape.getAttribute("d");
+  expect(middle).not.toEqual(play);
+  expect(middle).not.toEqual(pause);
+  await page.clock.runFor(300);
+  await expect(shape).toHaveAttribute("d", pause);
+  await expect(page).toHaveURL(/icon=pause/);
+
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await states.getByRole("button", { name: "Play" }).evaluate((button: HTMLButtonElement) => button.click());
+  await expect(detail.getByRole("img", { name: /Play icon preview/ })).toHaveAttribute("src", "/icons/play.svg");
+});

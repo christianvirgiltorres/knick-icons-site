@@ -7,6 +7,9 @@ import { glowUsage, imgTag, reactImport, reactUsage } from "@/lib/snippets";
 import { GlowIcon, ICON_VARIANTS, variantFileName, variantSrc, type IconVariant } from "@/components/GlowIcon";
 import { isLoadingShape, loadingShapes } from "@/lib/loading-shapes";
 import { formatKB } from "@/lib/format";
+import { findStatePair } from "./state-pairs";
+import { StatePreview } from "./StatePreview";
+import { motionPreference, subscribeToMotion } from "./motion-preference";
 import styles from "./detail.module.css";
 
 interface Props {
@@ -25,14 +28,6 @@ const loadSvg = (src: string) => {
 
 const VARIANT_LABEL: Record<IconVariant, string> = { original: "Original", outer: "Outer", inner: "Inner", both: "Both" };
 
-const motionPreference = "(prefers-reduced-motion: reduce)";
-
-function subscribeToMotion(onChange: () => void) {
-  const media = window.matchMedia(motionPreference);
-  media.addEventListener("change", onChange);
-  return () => media.removeEventListener("change", onChange);
-}
-
 function LoadingPreview({ name, variant, surface, label }: { name: string; variant: IconVariant; surface: "dark" | "light"; label: string }) {
   const reduced = useSyncExternalStore(subscribeToMotion, () => window.matchMedia(motionPreference).matches, () => true);
   if (reduced) return <GlowIcon name={name} variant={variant} surface={surface} size={144} alt={label} still />;
@@ -50,6 +45,7 @@ export function IconDetail({ icon, repo, onSelect, onClose, onStep }: Props) {
   const [variant, setVariant] = useState<IconVariant>("original");
   const [toast, setToast] = useState("");
   const surface = backdrop;
+  const pair = icon && findStatePair(icon.name);
   const src = icon ? variantSrc(icon.name, variant, surface) : "";
   const sizes = icon && variant !== "original" ? icon.variants.find((v) => v.variant === variant) : undefined;
 
@@ -101,6 +97,9 @@ export function IconDetail({ icon, repo, onSelect, onClose, onStep }: Props) {
           <div className={styles.preview} data-backdrop={backdrop}>
             {isLoadingShape(icon.name) ? (
               <LoadingPreview key={src} name={icon.name} variant={variant} surface={surface} label={`${icon.title} icon preview`} />
+            ) : pair && variant === "original" ? (
+              <StatePreview key={pair.label} pair={pair} name={icon.name} title={icon.title} loadSvg={loadSvg}
+                fallback={<GlowIcon name={icon.name} size={144} alt={`${icon.title} icon preview, original`} />} />
             ) : (
               <GlowIcon key={`${icon.name}-${variant}-${surface}`} name={icon.name} variant={variant} surface={surface} size={144} alt={`${icon.title} icon preview, ${VARIANT_LABEL[variant].toLowerCase()}${variant === "original" ? "" : " glow"}`} />
             )}
@@ -115,6 +114,15 @@ export function IconDetail({ icon, repo, onSelect, onClose, onStep }: Props) {
             <button type="button" className={`${styles.nav} ${styles.next}`} onClick={() => onStep(1)} aria-label="Next icon">›</button>
           </div>
 
+          {pair && (
+            <div className={`${styles.variants} ${styles.pair}`} role="group" aria-label={pair.label}>
+              {pair.states.map((state) => (
+                <button type="button" key={state.name} aria-pressed={icon.name === state.name} onClick={() => onSelect(state.name)}>
+                  {state.label}
+                </button>
+              ))}
+            </div>
+          )}
           {isLoadingShape(icon.name) && (
             <div className={styles.variants} role="group" aria-label="Loading shape">
               {loadingShapes.map((shape) => (

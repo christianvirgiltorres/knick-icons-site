@@ -22,20 +22,16 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <path id="kg-dismiss-window" d="M18.01 4.79 19.21 5.99Q20.12 6.89 19.21 7.8L16 11.02Q15.05 11.96 16 12.91L19.21 16.13Q20.12 17.03 19.21 17.94L18.01 19.14Q17.11 20.05 16.2 19.14L12.98 15.92Q12.04 14.98 11.09 15.92L7.87 19.14Q6.97 20.05 6.06 19.14L4.86 17.94Q3.95 17.03 4.86 16.13L8.08 12.91Q9.02 11.96 8.08 11.02L4.86 7.8Q3.95 6.89 4.86 5.99L6.06 4.79Q6.97 3.88 7.87 4.79L11.09 8Q12.04 8.95 12.98 8L16.2 4.79Q17.11 3.88 18.01 4.79Z"/>
-    <linearGradient id="kg-dismiss-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="kg-dismiss-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
     </linearGradient>
-    <linearGradient id="kg-dismiss-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
-    </linearGradient>
-    <g id="kg-dismiss-art"><use id="kg-dismiss-rear" href="#kg-dismiss-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#kg-dismiss-window" fill="url(#kg-dismiss-face)" stroke="url(#kg-dismiss-rim)" stroke-width=".34"/></g>
+    <path id="kg-dismiss-window" transform="rotate(45 12 12)" d="M11.15 2.65h1.7q1.28 0 1.28 1.28v4.55q0 1.34 1.34 1.34h4.55q1.28 0 1.28 1.28v1.7q0 1.28-1.28 1.28h-4.55q-1.34 0-1.34 1.34v4.55q0 1.28-1.28 1.28h-1.7q-1.28 0-1.28-1.28v-4.55q0-1.34-1.34-1.34H3.98q-1.28 0-1.28-1.28v-1.7q0-1.28 1.28-1.28h4.55q1.34 0 1.34-1.34V3.93q0-1.28 1.28-1.28Z"/>
+    <g id="kg-dismiss-rear">
+      <path d="M11.15 2.65h1.7q1.28 0 1.28 1.28v4.55q0 1.34 1.34 1.34h4.55q1.28 0 1.28 1.28v1.7q0 1.28-1.28 1.28h-4.55q-1.34 0-1.34 1.34v4.55q0 1.28-1.28 1.28h-1.7q-1.28 0-1.28-1.28v-4.55q0-1.34-1.34-1.34H3.98q-1.28 0-1.28-1.28v-1.7q0-1.28 1.28-1.28h4.55q1.34 0 1.34-1.34V3.93q0-1.28 1.28-1.28Z" fill="url(#kg-dismiss-metal)" transform="rotate(45 12 12)"/>
+    </g>
+    <g id="kg-dismiss-art"><use href="#kg-dismiss-rear"/></g>
     <filter id="kg-dismiss-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-dismiss-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-dismiss-art" filter="url(#kg-dismiss-halo)"/></mask><radialGradient id="kg-dismiss-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-dismiss-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-dismiss-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-dismiss-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-dismiss-shade)" opacity="0.9"/></g></g>
