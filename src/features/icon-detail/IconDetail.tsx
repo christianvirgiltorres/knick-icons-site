@@ -5,12 +5,14 @@ import type { Icon } from "@/lib/manifest/schema";
 import { CopyButton } from "@/components/CopyButton";
 import { glowUsage, imgTag, reactImport, reactUsage } from "@/lib/snippets";
 import { GlowIcon, ICON_VARIANTS, variantFileName, variantSrc, type IconVariant } from "@/components/GlowIcon";
+import { isLoadingShape, loadingShapes } from "@/lib/loading-shapes";
 import { formatKB } from "@/lib/format";
 import styles from "./detail.module.css";
 
 interface Props {
   icon: Icon | null;
   repo: string;
+  onSelect: (name: string) => void;
   onClose: () => void;
   onStep: (dir: 1 | -1) => void;
 }
@@ -23,7 +25,7 @@ const loadSvg = (src: string) => {
 
 const VARIANT_LABEL: Record<IconVariant, string> = { original: "Original", outer: "Outer", inner: "Inner", both: "Both" };
 
-export function IconDetail({ icon, repo, onClose, onStep }: Props) {
+export function IconDetail({ icon, repo, onSelect, onClose, onStep }: Props) {
   const ref = useRef<HTMLDialogElement>(null);
   const [backdrop, setBackdrop] = useState<"dark" | "light">("dark");
   const [variant, setVariant] = useState<IconVariant>("original");
@@ -90,6 +92,15 @@ export function IconDetail({ icon, repo, onClose, onStep }: Props) {
             <button type="button" className={`${styles.nav} ${styles.next}`} onClick={() => onStep(1)} aria-label="Next icon">›</button>
           </div>
 
+          {isLoadingShape(icon.name) && (
+            <div className={styles.variants} role="group" aria-label="Loading shape">
+              {loadingShapes.map((shape) => (
+                <button type="button" key={shape.name} aria-pressed={icon.name === shape.name} onClick={() => onSelect(shape.name)}>
+                  {shape.label}
+                </button>
+              ))}
+            </div>
+          )}
           <div className={styles.variants} role="group" aria-label="Variant" data-testid="variant-switcher">
             {ICON_VARIANTS.map((v) => (
               <button key={v} type="button" aria-pressed={variant === v} onClick={() => setVariant(v)}>{VARIANT_LABEL[v]}</button>

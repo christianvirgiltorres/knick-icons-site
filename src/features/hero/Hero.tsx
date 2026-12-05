@@ -14,7 +14,7 @@ export function Hero({ m }: { m: Manifest }) {
         <h1 id="hero-title" className={styles.title}>
           Glass icons, drawn by hand.{" "}
           <span className={styles.tail}>
-            {m.stats.iconCount} static graphite-and-frost SVGs on a 24&nbsp;×&nbsp;24 grid, each with a React component.
+            {m.stats.iconCount} graphite-and-frost SVGs on a 24&nbsp;×&nbsp;24 grid, each with a React component.
           </span>
         </h1>
         <div className={styles.actions}>

@@ -80,7 +80,9 @@ export function generateGlow(name: string, source: string, variant: GlowVariant,
         `@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:${c.corePeak};transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}`,
     `@media (prefers-reduced-motion:reduce){${[outer && ".kg-orbit", inner && ".kg-core,.kg-rim"].filter(Boolean).join(",")}{animation:none}${still}}`,
   ].filter(Boolean).join("");
-  const css = animate ? animated : still;
+  // Keep the moving artwork, halo and clip in one coordinate system.
+  const motion = animate && source.match(/<style data-knick-motion="">([\s\S]*?)<\/style>/)?.[1];
+  const css = (animate ? animated : still) + (motion ? rename(motion) : "");
 
   const glowDefs = [
     `<g id="${id("art")}">${rename(drawing)}</g>`,
@@ -129,7 +131,7 @@ export function generateGlow(name: string, source: string, variant: GlowVariant,
 ${css ? `  <style>${css}</style>\n` : ""}  <defs>${rename(defs)}
     ${glowDefs}
   </defs>
-  ${layers}
+  ${motion ? `<g class="${id("motion")}">${layers.replaceAll("\n  ", "")}</g>` : layers}
 </svg>
 `;
 }

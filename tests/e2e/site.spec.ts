@@ -21,7 +21,7 @@ test("data: manifest icon count equals SVG files, and the UI shows it", async ({
   const errors = await openPage(page);
   await expect(page.getByTestId("result-count")).toHaveText(`${svgFiles.length} icons`);
   await expect(page.getByTestId("icon-grid").locator("li")).toHaveCount(svgFiles.length);
-  await expect(page.locator("#hero-title")).toContainText(`${svgFiles.length} static`);
+  await expect(page.locator("#hero-title")).toContainText(`${svgFiles.length} graphite-and-frost`);
   await expect(page.getByTestId("current-release")).toContainText(`v${manifest.package.version}`);
   const pkg = manifest.package.version;
   expect(pkg).toMatch(/^\d+\.\d+\.\d+/);
@@ -242,4 +242,19 @@ test("variants: reduced motion shows the still frame in the detail panel", async
   const preview = sheet.locator('img[alt^="Heart icon preview"]');
   await expect.poll(() => preview.evaluate((e: HTMLImageElement) => e.currentSrc)).toMatch(/\/icons-glow\/outer\/heart\.still\.svg$/);
   await ctx.close();
+});
+
+test("loading shapes keep the glow selection and expose a motion-safe original", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await openPage(page, "/?icon=loading");
+  const detail = page.getByTestId("icon-detail");
+  const shapes = detail.getByRole("group", { name: "Loading shape" });
+  const preview = detail.locator('img[alt*="icon preview"]');
+  await shapes.getByRole("button", { name: "Dots" }).click();
+  await expect(page).toHaveURL(/icon=loading-dots/);
+  await expect.poll(() => preview.evaluate((img: HTMLImageElement) => img.currentSrc)).toMatch(/icons\/still\/loading-dots\.svg$/);
+  await detail.getByRole("button", { name: "Inner", exact: true }).click();
+  await shapes.getByRole("button", { name: "Pulse" }).click();
+  await expect(detail.getByRole("button", { name: "Inner", exact: true })).toHaveAttribute("aria-pressed", "true");
+  await expect.poll(() => preview.evaluate((img: HTMLImageElement) => img.currentSrc)).toMatch(/inner\/loading-pulse\.still\.svg$/);
 });

@@ -3,6 +3,7 @@ import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } f
 import type { Icon } from "@/lib/manifest/schema";
 import { searchIcons } from "@/lib/search";
 import { IconDetail } from "@/features/icon-detail/IconDetail";
+import { originalSrc, isLoadingShape } from "@/lib/loading-shapes";
 import { GridGlow } from "./GridGlow";
 import styles from "./grid.module.css";
 
@@ -138,8 +139,8 @@ export function IconBrowser({ icons, facets, repo }: Props) {
                 aria-label={`${icon.title} icon, open details`}
                 data-icon={icon.name}
               >
-                <span className={styles.art}>
-                  <img className={styles.original} src={`/icons/${icon.name}.svg`} alt="" width={40} height={40} loading="lazy" decoding="async" />
+                <span className={styles.art} data-moving={isLoadingShape(icon.name) || undefined}>
+                  <img className={styles.original} src={originalSrc(icon.name, true)} alt="" width={40} height={40} loading="lazy" decoding="async" />
                   {glowing === icon.name && <GridGlow name={icon.name} />}
                 </span>
                 <span className={styles.name}>{icon.name}</span>
@@ -158,7 +159,7 @@ export function IconBrowser({ icons, facets, repo }: Props) {
         </div>
       )}
 
-      <IconDetail icon={current} repo={repo} onClose={() => open(null)} onStep={step} />
+      <IconDetail icon={current} repo={repo} onSelect={open} onClose={() => open(null)} onStep={step} />
     </div>
   );
 }

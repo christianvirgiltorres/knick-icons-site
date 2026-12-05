@@ -22,16 +22,18 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="kg-loading-metal" gradientUnits="userSpaceOnUse" x1="13" y1="3" x2="19" y2="13">
-      <stop stop-color="#d1d1d7"/>
-      <stop offset=".48" stop-color="#85858e"/>
-      <stop offset="1" stop-color="#585862"/>
+    <linearGradient id="kg-loading-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop stop-color="#bcbcc5"/>
+      <stop offset=".54" stop-color="#91919b"/>
+      <stop offset="1" stop-color="#61616c"/>
     </linearGradient>
-    <path id="kg-loading-window" d="M21.27 8.71Q23.67 15.47 17.95 19.81Q12.24 24.14 6.38 20Q0.52 15.86 2.7 9.02Q4.88 2.19 12.05 2.2Q12.34 2.2 12.61 2.31Q12.87 2.42 13.08 2.63Q13.28 2.83 13.39 3.1Q13.5 3.36 13.5 3.65Q13.5 3.94 13.39 4.21Q13.28 4.47 13.07 4.68Q12.87 4.88 12.6 4.99Q12.34 5.1 12.05 5.1Q6.99 5.09 5.46 9.9Q3.92 14.72 8.05 17.63Q12.18 20.55 16.2 17.5Q20.23 14.45 18.53 9.69Q18.44 9.41 18.45 9.13Q18.47 8.84 18.59 8.58Q18.71 8.32 18.93 8.12Q19.14 7.93 19.41 7.83Q19.69 7.74 19.97 7.75Q20.26 7.77 20.52 7.89Q20.78 8.01 20.98 8.23Q21.17 8.44 21.27 8.71Z"/>
+    <path id="kg-loading-window" d="M18.15 5.45C21.88 8.19 22.61 13.77 19.95 17.62C17.05 21.89 10.95 23.05 6.63 19.82C2.69 16.87 1.91 11.64 4.14 7.81C5.75 5.06 8.49 3.27 11.78 3.1C12.1 3.08 12.15 3.49 11.85 3.56C8.97 4.2 6.89 6.06 5.86 8.63C4.58 11.83 5.6 15.5 8.31 17.42C11.34 19.57 15.69 18.82 17.72 15.78C19.47 13.15 18.88 9.76 16.19 7.9C14.56 6.77 16.3 4.09 18.15 5.45Z"/>
     <g id="kg-loading-rear">
-      <use href="#kg-loading-window" fill="url(#kg-loading-metal)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.18" stroke-linejoin="round"/>
+      <use href="#kg-loading-window" fill="url(#kg-loading-metal)"/>
     </g>
-    <g id="kg-loading-art"><use href="#kg-loading-rear"/></g>
+    <g id="kg-loading-art"><g class="kg-loading-motion">
+    <use href="#kg-loading-rear"/>
+  </g></g>
     <filter id="kg-loading-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-loading-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-loading-art" filter="url(#kg-loading-halo)"/></mask><radialGradient id="kg-loading-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-loading-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-loading-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-loading-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-loading-shade)" opacity="0.9"/></g></g>

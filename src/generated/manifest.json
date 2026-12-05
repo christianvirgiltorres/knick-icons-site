@@ -4,8 +4,8 @@
     "repo": "christianvirgiltorres/knick-icons",
     "url": "https://github.com/christianvirgiltorres/knick-icons",
     "galleryUrl": "https://christianvirgiltorres.github.io/knick-icons/",
-    "commit": "873ddcdda8c98d21f452f81d648780b398096c99",
-    "commitDate": "2026-12-05T15:46:15+08:00"
+    "commit": "fa33784d7d9c14881b965e77c2ef37b2a4670f20",
+    "commitDate": "2026-12-05T17:16:51+08:00"
   },
   "package": {
     "name": "knick-icons",
@@ -19,7 +19,7 @@
     "version": "0.3.0",
     "tagged": false,
     "releaseUrl": null,
-    "date": "2026-12-05T15:46:15+08:00"
+    "date": "2026-12-05T17:16:51+08:00"
   },
   "icons": [
     {
@@ -4586,32 +4586,160 @@
         "pending",
         "processing",
         "busy",
-        "progress"
+        "progress",
+        "sweep",
+        "comet",
+        "ring"
       ],
-      "bytes": 2369,
+      "bytes": 2459,
       "gradients": 1,
-      "sha256": "c6eb7be9dc8f65fce84b66c8d495434514d171259d9d62bccd04035aa9ecfcc3",
+      "sha256": "baf932722594d7635a4274e730142cb417b16d238d490a07c85dc2f7d2e518df",
       "variants": [
         {
           "variant": "outer",
-          "dark": 3981,
-          "light": 3982,
-          "darkStill": 3758,
-          "lightStill": 3759
+          "dark": 4050,
+          "light": 4051,
+          "darkStill": 3527,
+          "lightStill": 3528
         },
         {
           "variant": "inner",
-          "dark": 3843,
-          "light": 3843,
-          "darkStill": 3467,
-          "lightStill": 3468
+          "dark": 3912,
+          "light": 3912,
+          "darkStill": 3236,
+          "lightStill": 3237
         },
         {
           "variant": "both",
-          "dark": 5315,
-          "light": 5315,
-          "darkStill": 4782,
-          "lightStill": 4783
+          "dark": 5381,
+          "light": 5381,
+          "darkStill": 4551,
+          "lightStill": 4552
+        }
+      ]
+    },
+    {
+      "name": "loading-dots",
+      "component": "LoadingDots",
+      "title": "Loading Dots",
+      "keywords": [
+        "spinner",
+        "pending",
+        "processing",
+        "busy",
+        "progress",
+        "dots",
+        "orbit",
+        "circular"
+      ],
+      "bytes": 2632,
+      "gradients": 1,
+      "sha256": "b6bd27d34f27bc2ead7437b81f1957b491deed5ba75dc8a2e1607c16637f620a",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4283,
+          "light": 4284,
+          "darkStill": 3733,
+          "lightStill": 3734
+        },
+        {
+          "variant": "inner",
+          "dark": 4145,
+          "light": 4145,
+          "darkStill": 3442,
+          "lightStill": 3443
+        },
+        {
+          "variant": "both",
+          "dark": 5659,
+          "light": 5659,
+          "darkStill": 4802,
+          "lightStill": 4803
+        }
+      ]
+    },
+    {
+      "name": "loading-pulse",
+      "component": "LoadingPulse",
+      "title": "Loading Pulse",
+      "keywords": [
+        "spinner",
+        "pending",
+        "processing",
+        "busy",
+        "progress",
+        "pulse",
+        "morph",
+        "stretch",
+        "horizontal"
+      ],
+      "bytes": 3044,
+      "gradients": 1,
+      "sha256": "02464e75325ada66b38e14147064079e5f67f6bf0041b6bc072ce54619fec991",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4689,
+          "light": 4690,
+          "darkStill": 3797,
+          "lightStill": 3798
+        },
+        {
+          "variant": "inner",
+          "dark": 4551,
+          "light": 4551,
+          "darkStill": 3506,
+          "lightStill": 3507
+        },
+        {
+          "variant": "both",
+          "dark": 6074,
+          "light": 6074,
+          "darkStill": 4875,
+          "lightStill": 4876
+        }
+      ]
+    },
+    {
+      "name": "loading-spokes",
+      "component": "LoadingSpokes",
+      "title": "Loading Spokes",
+      "keywords": [
+        "spinner",
+        "pending",
+        "processing",
+        "busy",
+        "progress",
+        "radial",
+        "dial",
+        "segmented",
+        "ticks"
+      ],
+      "bytes": 3071,
+      "gradients": 1,
+      "sha256": "aa1995dd2015bf78933a72ad744b7fa8e9af1f43e491bc32ef1b9b93055a8590",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4746,
+          "light": 4747,
+          "darkStill": 4187,
+          "lightStill": 4188
+        },
+        {
+          "variant": "inner",
+          "dark": 4608,
+          "light": 4608,
+          "darkStill": 3896,
+          "lightStill": 3897
+        },
+        {
+          "variant": "both",
+          "dark": 6140,
+          "light": 6140,
+          "darkStill": 5274,
+          "lightStill": 5275
         }
       ]
     },
@@ -6366,30 +6494,30 @@
         "magnify",
         "lookup"
       ],
-      "bytes": 3163,
-      "gradients": 2,
-      "sha256": "fdb4b6524332d53a5f055fc9587fb1cafa8f080bfbcbf62abef3ee96a40691d5",
+      "bytes": 2412,
+      "gradients": 1,
+      "sha256": "c85cd8e0986ff3457ea5fb134fd6afa763921b34965b69f425670ffd186272cf",
       "variants": [
         {
           "variant": "outer",
-          "dark": 4758,
-          "light": 4759,
-          "darkStill": 4535,
-          "lightStill": 4536
+          "dark": 4013,
+          "light": 4014,
+          "darkStill": 3790,
+          "lightStill": 3791
         },
         {
           "variant": "inner",
-          "dark": 4620,
-          "light": 4620,
-          "darkStill": 4244,
-          "lightStill": 4245
+          "dark": 3875,
+          "light": 3875,
+          "darkStill": 3499,
+          "lightStill": 3500
         },
         {
           "variant": "both",
-          "dark": 6083,
-          "light": 6083,
-          "darkStill": 5550,
-          "lightStill": 5551
+          "dark": 5338,
+          "light": 5338,
+          "darkStill": 4805,
+          "lightStill": 4806
         }
       ]
     },
@@ -7705,30 +7833,30 @@
         "enlarge",
         "increase"
       ],
-      "bytes": 3706,
+      "bytes": 3211,
       "gradients": 2,
-      "sha256": "3c65cd6d7bc58a42a0766dff7afbb81af7d9e153ade0014e2dd1e600a1a81711",
+      "sha256": "8910267f4d03bdcebe9c9fe6ece2d0aa6c86a70d5f790e3c93a43391738d40b6",
       "variants": [
         {
           "variant": "outer",
-          "dark": 5309,
-          "light": 5310,
-          "darkStill": 5086,
-          "lightStill": 5087
+          "dark": 4817,
+          "light": 4818,
+          "darkStill": 4594,
+          "lightStill": 4595
         },
         {
           "variant": "inner",
-          "dark": 5171,
-          "light": 5171,
-          "darkStill": 4795,
-          "lightStill": 4796
+          "dark": 4679,
+          "light": 4679,
+          "darkStill": 4303,
+          "lightStill": 4304
         },
         {
           "variant": "both",
-          "dark": 6643,
-          "light": 6643,
-          "darkStill": 6110,
-          "lightStill": 6111
+          "dark": 6151,
+          "light": 6151,
+          "darkStill": 5618,
+          "lightStill": 5619
         }
       ]
     },
@@ -7742,30 +7870,30 @@
         "reduce",
         "decrease"
       ],
-      "bytes": 3508,
+      "bytes": 3012,
       "gradients": 2,
-      "sha256": "91a3fb8a0473859e6645f8c0bdb6cf92d166900d980ad7e4b4414e479b037118",
+      "sha256": "8e250cba46dd2394482bf8ae501e98c7782a14b850bcbeb6cd29bac2ba529614",
       "variants": [
         {
           "variant": "outer",
-          "dark": 5122,
-          "light": 5123,
-          "darkStill": 4899,
-          "lightStill": 4900
+          "dark": 4629,
+          "light": 4630,
+          "darkStill": 4406,
+          "lightStill": 4407
         },
         {
           "variant": "inner",
-          "dark": 4984,
-          "light": 4984,
-          "darkStill": 4608,
-          "lightStill": 4609
+          "dark": 4491,
+          "light": 4491,
+          "darkStill": 4115,
+          "lightStill": 4116
         },
         {
           "variant": "both",
-          "dark": 6465,
-          "light": 6465,
-          "darkStill": 5932,
-          "lightStill": 5933
+          "dark": 5972,
+          "light": 5972,
+          "darkStill": 5439,
+          "lightStill": 5440
         }
       ]
     }
@@ -7822,6 +7950,30 @@
   ],
   "releases": [],
   "history": [
+    {
+      "hash": "fa33784d7d9c14881b965e77c2ef37b2a4670f20",
+      "short": "fa33784",
+      "date": "2026-12-05T17:16:51+08:00",
+      "subject": "Morph the pulse through a continuous profile in WebKit and Chromium",
+      "author": "christianvirgiltorres",
+      "url": "https://github.com/christianvirgiltorres/knick-icons/commit/fa33784d7d9c14881b965e77c2ef37b2a4670f20"
+    },
+    {
+      "hash": "e26401574bf1c20ed1ea6d81868fead3412a5b91",
+      "short": "e264015",
+      "date": "2026-12-05T17:14:45+08:00",
+      "subject": "Serve dedicated still frames for loading indicators",
+      "author": "christianvirgiltorres",
+      "url": "https://github.com/christianvirgiltorres/knick-icons/commit/e26401574bf1c20ed1ea6d81868fead3412a5b91"
+    },
+    {
+      "hash": "9e8ec2699fde05a00d16c290a40b12f53a208470",
+      "short": "9e8ec26",
+      "date": "2026-12-05T17:13:34+08:00",
+      "subject": "Add four moving loading shapes and unify magnifier contours",
+      "author": "christianvirgiltorres",
+      "url": "https://github.com/christianvirgiltorres/knick-icons/commit/9e8ec2699fde05a00d16c290a40b12f53a208470"
+    },
     {
       "hash": "873ddcdda8c98d21f452f81d648780b398096c99",
       "short": "873ddcd",
@@ -7904,32 +8056,32 @@
     }
   ],
   "stats": {
-    "iconCount": 212,
-    "reactComponents": 212,
-    "keywordTerms": 535,
-    "totalBytes": 784717,
-    "medianBytes": 3964,
-    "withTitle": 212,
-    "onGrid24": 212,
-    "withLicense": 212,
+    "iconCount": 215,
+    "reactComponents": 215,
+    "keywordTerms": 548,
+    "totalBytes": 791812,
+    "medianBytes": 3934,
+    "withTitle": 215,
+    "onGrid24": 215,
+    "withLicense": 215,
     "unsafe": 0,
-    "commitCount": 10,
+    "commitCount": 13,
     "contributors": 2,
     "firstCommit": "2026-12-01T11:18:56+08:00",
     "glowVariants": 3,
-    "glowFiles": 2544,
-    "glowTotalBytes": 14001704,
+    "glowFiles": 2580,
+    "glowTotalBytes": 14144792,
     "glowMedianBytes": {
-      "outer": 5514,
-      "inner": 5376,
-      "both": 6819
+      "outer": 5487,
+      "inner": 5349,
+      "both": 6812
     }
   },
   "github": {
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "fetchedAt": "2026-12-05T07:46:29.499Z"
+    "fetchedAt": "2026-12-05T09:16:56.437Z"
   },
-  "generatedAt": "2026-12-05T07:46:29.501Z"
+  "generatedAt": "2026-12-05T09:16:56.438Z"
 }

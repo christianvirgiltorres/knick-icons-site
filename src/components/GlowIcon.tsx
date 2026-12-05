@@ -1,3 +1,4 @@
+import { originalSrc, isLoadingShape } from "@/lib/loading-shapes";
 import type { CSSProperties } from "react";
 import { GLOW_BOX, glowPath, type GlowVariant } from "@/lib/glow/generate";
 
@@ -8,7 +9,7 @@ export const ICON_VARIANTS: IconVariant[] = ["original", "outer", "inner", "both
 
 /** Public URL of the file for one icon, variant and surface. */
 export function variantSrc(name: string, variant: IconVariant, surface: Surface = "dark", still = false): string {
-  return variant === "original" ? `/icons/${name}.svg` : `/${glowPath(name, variant, surface, !still)}`;
+  return variant === "original" ? originalSrc(name, still) : `/${glowPath(name, variant, surface, !still)}`;
 }
 
 /** Download file name, e.g. heart.svg, heart-outer.svg, heart-inner-light.svg */
@@ -37,7 +38,9 @@ interface Props {
  */
 export function GlowIcon({ name, variant = "original", surface = "dark", size = 24, alt = "", className, style, onLoad, still = false }: Props) {
   if (variant === "original") {
-    return <img src={variantSrc(name, "original")} width={size} height={size} alt={alt} className={className} style={style} onLoad={onLoad} decoding="async" />;
+    const img = <img src={originalSrc(name, still)} width={size} height={size} alt={alt} className={className} style={style} onLoad={onLoad} decoding="async" />;
+    if (still || !isLoadingShape(name)) return img;
+    return <picture><source media="(prefers-reduced-motion: reduce)" srcSet={originalSrc(name, true)} />{img}</picture>;
   }
   const drawn = (size * GLOW_BOX) / 24;
   const bleed = (drawn - size) / 2;

@@ -59,6 +59,8 @@ export function buildSiteData(snap: SourceSnapshot): SiteData {
   const issues: Issue[] = [];
   for (const { name, source } of snap.svgs) {
     files.set(`icons/${name}.svg`, source);
+    const still = source.replace(/  <style data-knick-motion="">[\s\S]*?<\/style>\n/, "");
+    if (still !== source) files.set(`icons/still/${name}.svg`, still);
     try {
       const g = glowFiles(name, source);
       glow.set(name, g);

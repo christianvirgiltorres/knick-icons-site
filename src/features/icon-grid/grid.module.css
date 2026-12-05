@@ -50,6 +50,7 @@
 /* Glow overlay for the single active cell. Opacity only; the file itself carries the motion. */
 .glow { position: absolute; left: 0; top: 0; opacity: 0; pointer-events: none; transition: opacity var(--t-move) var(--ease-out); }
 .glowReady { opacity: 1; }
+.art[data-moving]:has(.glowReady) .original { visibility: hidden; }
 .cell:active { transform: scale(0.96); }
 .name {
   max-width: 100%; font-size: 11.5px; line-height: 1.2; color: var(--stage-ink-2);
