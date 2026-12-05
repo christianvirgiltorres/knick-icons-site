@@ -37,6 +37,7 @@
   background: radial-gradient(120% 120% at 50% 0%, #1c1c1e 0%, #000 70%);
 }
 .preview[data-backdrop="light"] { background: #f2f2f3; }
+.movingPreview { display: block; pointer-events: none; max-width: none; }
 .preview > img { width: 144px; height: 144px; }
 @media (prefers-reduced-motion: no-preference) { .preview > img, .preview > picture > img { animation: pop var(--t-move) var(--ease-out); } }
 .toggle {

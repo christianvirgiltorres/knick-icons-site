@@ -25,6 +25,25 @@ const loadSvg = (src: string) => {
 
 const VARIANT_LABEL: Record<IconVariant, string> = { original: "Original", outer: "Outer", inner: "Inner", both: "Both" };
 
+const motionPreference = "(prefers-reduced-motion: reduce)";
+
+function subscribeToMotion(onChange: () => void) {
+  const media = window.matchMedia(motionPreference);
+  media.addEventListener("change", onChange);
+  return () => media.removeEventListener("change", onChange);
+}
+
+function LoadingPreview({ name, variant, surface, label }: { name: string; variant: IconVariant; surface: "dark" | "light"; label: string }) {
+  const reduced = useSyncExternalStore(subscribeToMotion, () => window.matchMedia(motionPreference).matches, () => true);
+  if (reduced) return <GlowIcon name={name} variant={variant} surface={surface} size={144} alt={label} still />;
+
+  // WebKit can freeze an animated image when its dialog first opens. Give the
+  // live specimen its own SVG document and keep the surrounding controls in HTML.
+  const size = variant === "original" ? 144 : 192;
+  return <object className={styles.movingPreview} data={variantSrc(name, variant, surface)} type="image/svg+xml"
+    width={size} height={size} style={{ margin: (144 - size) / 2 }} role="img" aria-label={label} tabIndex={-1} />;
+}
+
 export function IconDetail({ icon, repo, onSelect, onClose, onStep }: Props) {
   const ref = useRef<HTMLDialogElement>(null);
   const [backdrop, setBackdrop] = useState<"dark" | "light">("dark");
@@ -80,7 +99,11 @@ export function IconDetail({ icon, repo, onSelect, onClose, onStep }: Props) {
           </header>
 
           <div className={styles.preview} data-backdrop={backdrop}>
-            <GlowIcon key={`${icon.name}-${variant}-${surface}`} name={icon.name} variant={variant} surface={surface} size={144} alt={`${icon.title} icon preview, ${VARIANT_LABEL[variant].toLowerCase()}${variant === "original" ? "" : " glow"}`} />
+            {isLoadingShape(icon.name) ? (
+              <LoadingPreview key={src} name={icon.name} variant={variant} surface={surface} label={`${icon.title} icon preview`} />
+            ) : (
+              <GlowIcon key={`${icon.name}-${variant}-${surface}`} name={icon.name} variant={variant} surface={surface} size={144} alt={`${icon.title} icon preview, ${VARIANT_LABEL[variant].toLowerCase()}${variant === "original" ? "" : " glow"}`} />
+            )}
             <div className={styles.toggle} role="group" aria-label="Preview backdrop">
               <button type="button" aria-pressed={backdrop === "dark"} onClick={() => setBackdrop("dark")}>Dark</button>
               <button type="button" aria-pressed={backdrop === "light"} onClick={() => setBackdrop("light")}>Light</button>
