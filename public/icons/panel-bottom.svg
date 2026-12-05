@@ -22,22 +22,21 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-panel-bottom-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="knick-panel-bottom-metal" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
+      <stop stop-color="#b6b6bc"/>
+      <stop offset=".48" stop-color="#85858e"/>
+      <stop offset="1" stop-color="#56565e"/>
     </linearGradient>
-    <linearGradient id="knick-panel-bottom-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
-      <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
-      <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
-      <stop offset="1" stop-color="#56565c" stop-opacity="1"/>
+    <linearGradient id="knick-panel-bottom-glass" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
+      <stop stop-color="#e4e4e8"/>
+      <stop offset=".48" stop-color="#c1c1c9"/>
+      <stop offset="1" stop-color="#9898a3"/>
     </linearGradient>
-    <path id="knick-panel-bottom-window" d="M4.8 5.6h14.4q1.2 0 1.2 1.2v10.4q0 1.2 -1.2 1.2h-14.4q-1.2 0 -1.2 -1.2v-10.4q0 -1.2 1.2 -1.2Z"/>
+    <path id="knick-panel-bottom-window" d="M20.05 14.6V17Q20.05 18.15 18.9 18.15H5.1Q3.95 18.15 3.95 17V14.6H20.05Z"/>
     <g id="knick-panel-bottom-rear">
-      <rect x="2" y="4" width="20" height="16" rx="2.6" fill="url(#knick-panel-bottom-graphite)"/>
+      <path d="M5.05 4.05H18.95Q21.85 4.05 21.85 6.95V17.05Q21.85 19.95 18.95 19.95H5.05Q2.15 19.95 2.15 17.05V6.95Q2.15 4.05 5.05 4.05ZM5.1 5.85Q3.95 5.85 3.95 7V17Q3.95 18.15 5.1 18.15H18.9Q20.05 18.15 20.05 17V7Q20.05 5.85 18.9 5.85Z" fill="url(#knick-panel-bottom-metal)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round"/>
     </g>
   </defs>
   <use href="#knick-panel-bottom-rear"/>
-  <rect x="3.6" y="5.6" width="16.8" height="12.8" rx="1.2" fill="#f4f4f5"/>
-  <rect x="3.6" y="13" width="16.8" height="5.4" rx="1.1" fill="url(#knick-panel-bottom-steel)"/>
+  <use href="#knick-panel-bottom-window" fill="url(#knick-panel-bottom-glass)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.12" stroke-linejoin="round"/>
 </svg>

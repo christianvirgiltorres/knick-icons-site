@@ -23,36 +23,28 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-scissors-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-scissors-mist" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
+      <stop stop-color="#c9c9d0"/>
+      <stop offset=".48" stop-color="#aba9b3"/>
+      <stop offset="1" stop-color="#777782"/>
     </linearGradient>
-    <linearGradient id="kg-scissors-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
-      <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
-      <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
-      <stop offset="1" stop-color="#56565c" stop-opacity="1"/>
+    <linearGradient id="kg-scissors-metal" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
+      <stop stop-color="#b6b6bc"/>
+      <stop offset=".48" stop-color="#85858e"/>
+      <stop offset="1" stop-color="#56565e"/>
     </linearGradient>
-    <linearGradient id="kg-scissors-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-scissors-glass" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
+      <stop stop-color="#e4e4e8"/>
+      <stop offset=".48" stop-color="#c1c1c9"/>
+      <stop offset="1" stop-color="#9898a3"/>
     </linearGradient>
-    <linearGradient id="kg-scissors-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
-    <path id="kg-scissors-window" d="M4.7 18a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z M16.7 18a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"/>
+    <path id="kg-scissors-window" d="M3.2 2.25Q5.84 3.35 8.63 6.13L15.1 13.61L15.99 14.68C16.44 14.48 16.93 14.37 17.45 14.37C19.43 14.37 21.03 15.97 21.03 17.95C21.03 19.93 19.43 21.53 17.45 21.53C15.47 21.53 13.87 19.93 13.87 17.95C13.87 17.29 14.05 16.68 14.35 16.15L7.22 8.12Q4.62 5.1 3.2 2.25ZM15.59 17.95C15.59 18.98 16.42 19.81 17.45 19.81C18.48 19.81 19.31 18.98 19.31 17.95C19.31 16.92 18.48 16.09 17.45 16.09C16.42 16.09 15.59 16.92 15.59 17.95Z"/>
     <g id="kg-scissors-rear">
-      <path d="M7 17 18.8 3.9M17 17 5.2 3.9" fill="none" stroke="url(#kg-scissors-steel)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <use href="#kg-scissors-window" fill="url(#kg-scissors-mist)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round"/>
     </g>
     <g id="kg-scissors-art"><use href="#kg-scissors-rear"/>
-  <circle cx="6" cy="18" r="3.1" fill="url(#kg-scissors-graphite)"/><circle cx="6" cy="18" r="1.3" fill="url(#kg-scissors-frost)" stroke="url(#kg-scissors-edge)" stroke-width=".65"/>
-  <circle cx="18" cy="18" r="3.1" fill="url(#kg-scissors-graphite)"/><circle cx="18" cy="18" r="1.3" fill="url(#kg-scissors-frost)" stroke="url(#kg-scissors-edge)" stroke-width=".65"/>
-  <circle cx="12" cy="11.3" r="1.3" fill="url(#kg-scissors-graphite)"/></g>
+  <path d="M20.8 2.25Q18.16 3.35 15.37 6.13L8.9 13.61L8.01 14.68C7.56 14.48 7.07 14.37 6.55 14.37C4.57 14.37 2.97 15.97 2.97 17.95C2.97 19.93 4.57 21.53 6.55 21.53C8.53 21.53 10.13 19.93 10.13 17.95C10.13 17.29 9.95 16.68 9.65 16.15L16.78 8.12Q19.38 5.1 20.8 2.25ZM8.41 17.95C8.41 18.98 7.58 19.81 6.55 19.81C5.52 19.81 4.69 18.98 4.69 17.95C4.69 16.92 5.52 16.09 6.55 16.09C7.58 16.09 8.41 16.92 8.41 17.95Z" fill="url(#kg-scissors-metal)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round"/>
+  <path d="M11.15 11.55C11.15 12.01 11.52 12.38 11.98 12.38C12.44 12.38 12.81 12.01 12.81 11.55C12.81 11.09 12.44 10.72 11.98 10.72C11.52 10.72 11.15 11.09 11.15 11.55Z" fill="url(#kg-scissors-glass)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.1" stroke-linejoin="round"/></g>
     <clipPath id="kg-scissors-glass"><use href="#kg-scissors-window"/></clipPath><filter id="kg-scissors-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-scissors-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-scissors-art"/>

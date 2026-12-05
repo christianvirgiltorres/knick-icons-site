@@ -4,8 +4,8 @@
     "repo": "christianvirgiltorres/knick-icons",
     "url": "https://github.com/christianvirgiltorres/knick-icons",
     "galleryUrl": "https://christianvirgiltorres.github.io/knick-icons/",
-    "commit": "f57b04db820839c7f835a3d98a180b2e386180d4",
-    "commitDate": "2026-12-05T12:25:17+08:00"
+    "commit": "873ddcdda8c98d21f452f81d648780b398096c99",
+    "commitDate": "2026-12-05T15:46:15+08:00"
   },
   "package": {
     "name": "knick-icons",
@@ -19,7 +19,7 @@
     "version": "0.3.0",
     "tagged": false,
     "releaseUrl": null,
-    "date": "2026-12-05T12:25:17+08:00"
+    "date": "2026-12-05T15:46:15+08:00"
   },
   "icons": [
     {
@@ -2030,30 +2030,30 @@
         "panels",
         "layout"
       ],
-      "bytes": 4462,
-      "gradients": 3,
-      "sha256": "72272922da93f0e8e5f44a13095893e5b242c646f8a91628e2efa6faa8e4e41c",
+      "bytes": 2709,
+      "gradients": 2,
+      "sha256": "2bcde7c0147678e0e153325cee391047d8999347813a31a83ccce8716d3fa629",
       "variants": [
         {
           "variant": "outer",
-          "dark": 6048,
-          "light": 6049,
-          "darkStill": 5825,
-          "lightStill": 5826
+          "dark": 4337,
+          "light": 4338,
+          "darkStill": 4114,
+          "lightStill": 4115
         },
         {
           "variant": "inner",
-          "dark": 5910,
-          "light": 5910,
-          "darkStill": 5534,
-          "lightStill": 5535
+          "dark": 4199,
+          "light": 4199,
+          "darkStill": 3823,
+          "lightStill": 3824
         },
         {
           "variant": "both",
-          "dark": 7400,
-          "light": 7400,
-          "darkStill": 6867,
-          "lightStill": 6868
+          "dark": 5689,
+          "light": 5689,
+          "darkStill": 5156,
+          "lightStill": 5157
         }
       ]
     },
@@ -2760,30 +2760,30 @@
         "air",
         "ventilation"
       ],
-      "bytes": 4361,
-      "gradients": 3,
-      "sha256": "aafaabcb96e7d393b5ce586242740bfaf591bbd2488693696d88cad6e4e3b391",
+      "bytes": 2867,
+      "gradients": 2,
+      "sha256": "b1642d9d989bc52bdcc36d800be7dd64d60a2301c39b5ce476166d6a754c912e",
       "variants": [
         {
           "variant": "outer",
-          "dark": 5878,
-          "light": 5879,
-          "darkStill": 5655,
-          "lightStill": 5656
+          "dark": 4429,
+          "light": 4430,
+          "darkStill": 4206,
+          "lightStill": 4207
         },
         {
           "variant": "inner",
-          "dark": 5740,
-          "light": 5740,
-          "darkStill": 5364,
-          "lightStill": 5365
+          "dark": 4291,
+          "light": 4291,
+          "darkStill": 3915,
+          "lightStill": 3916
         },
         {
           "variant": "both",
-          "dark": 7176,
-          "light": 7176,
-          "darkStill": 6643,
-          "lightStill": 6644
+          "dark": 5727,
+          "light": 5727,
+          "darkStill": 5194,
+          "lightStill": 5195
         }
       ]
     },
@@ -3605,30 +3605,30 @@
         "version",
         "control"
       ],
-      "bytes": 3608,
-      "gradients": 3,
-      "sha256": "720d92e7c8d432840e5ac9b5403d6402e9e81611e246ad7a8a4ab40e8a964747",
+      "bytes": 3162,
+      "gradients": 1,
+      "sha256": "9b7a7dea05f21aefd88fb8faf7d4a2c8377aa197e29ddb012f62934e2108b153",
       "variants": [
         {
           "variant": "outer",
-          "dark": 5289,
-          "light": 5290,
-          "darkStill": 5066,
-          "lightStill": 5067
+          "dark": 4873,
+          "light": 4874,
+          "darkStill": 4650,
+          "lightStill": 4651
         },
         {
           "variant": "inner",
-          "dark": 5151,
-          "light": 5151,
-          "darkStill": 4775,
-          "lightStill": 4776
+          "dark": 4735,
+          "light": 4735,
+          "darkStill": 4359,
+          "lightStill": 4360
         },
         {
           "variant": "both",
-          "dark": 6704,
-          "light": 6704,
-          "darkStill": 6171,
-          "lightStill": 6172
+          "dark": 6288,
+          "light": 6288,
+          "darkStill": 5755,
+          "lightStill": 5756
         }
       ]
     },
@@ -3788,30 +3788,30 @@
         "canvas",
         "tool"
       ],
-      "bytes": 2990,
-      "gradients": 3,
-      "sha256": "db611860683716a6fc083562dd04c312791bef7a0eeb48ed2f424c080529ed29",
+      "bytes": 2574,
+      "gradients": 1,
+      "sha256": "a6931e95ed861683aaf77c64d1d5bb841f17ad756f935bb49a41d8263a6e4cfb",
       "variants": [
         {
           "variant": "outer",
-          "dark": 4560,
-          "light": 4561,
-          "darkStill": 4337,
-          "lightStill": 4338
+          "dark": 4153,
+          "light": 4154,
+          "darkStill": 3930,
+          "lightStill": 3931
         },
         {
           "variant": "inner",
-          "dark": 4422,
-          "light": 4422,
-          "darkStill": 4046,
-          "lightStill": 4047
+          "dark": 4015,
+          "light": 4015,
+          "darkStill": 3639,
+          "lightStill": 3640
         },
         {
           "variant": "both",
-          "dark": 5867,
-          "light": 5867,
-          "darkStill": 5334,
-          "lightStill": 5335
+          "dark": 5460,
+          "light": 5460,
+          "darkStill": 4927,
+          "lightStill": 4928
         }
       ]
     },
@@ -3824,30 +3824,30 @@
         "partnership",
         "deal"
       ],
-      "bytes": 4602,
+      "bytes": 4390,
       "gradients": 3,
-      "sha256": "1f991a517e8c244eb91eb142f8b9e1db4d5862f9ab067d02726ed4515970cad5",
+      "sha256": "09e503d1ba74bbf1a4825991cefdf96cd9a80bfe3ed8d37b959ef06ddae26763",
       "variants": [
         {
           "variant": "outer",
-          "dark": 6185,
-          "light": 6186,
-          "darkStill": 5962,
-          "lightStill": 5963
+          "dark": 6009,
+          "light": 6010,
+          "darkStill": 5786,
+          "lightStill": 5787
         },
         {
           "variant": "inner",
-          "dark": 6047,
-          "light": 6047,
-          "darkStill": 5671,
-          "lightStill": 5672
+          "dark": 5871,
+          "light": 5871,
+          "darkStill": 5495,
+          "lightStill": 5496
         },
         {
           "variant": "both",
-          "dark": 7537,
-          "light": 7537,
-          "darkStill": 7004,
-          "lightStill": 7005
+          "dark": 7361,
+          "light": 7361,
+          "darkStill": 6828,
+          "lightStill": 6829
         }
       ]
     },
@@ -4370,30 +4370,30 @@
         "selection",
         "rope"
       ],
-      "bytes": 4162,
-      "gradients": 3,
-      "sha256": "a368d731cf6edc06380789a0be6493d575f7d5dd06e7b73b4980838f63a8c96d",
+      "bytes": 3143,
+      "gradients": 2,
+      "sha256": "751cad334b3ab3370999165f5603bf878e7ef4d5d6a35efe20ef58b3f83f6da6",
       "variants": [
         {
           "variant": "outer",
-          "dark": 5707,
-          "light": 5708,
-          "darkStill": 5484,
-          "lightStill": 5485
+          "dark": 4727,
+          "light": 4728,
+          "darkStill": 4504,
+          "lightStill": 4505
         },
         {
           "variant": "inner",
-          "dark": 5569,
-          "light": 5569,
-          "darkStill": 5193,
-          "lightStill": 5194
+          "dark": 4589,
+          "light": 4589,
+          "darkStill": 4213,
+          "lightStill": 4214
         },
         {
           "variant": "both",
-          "dark": 7023,
-          "light": 7023,
-          "darkStill": 6490,
-          "lightStill": 6491
+          "dark": 6043,
+          "light": 6043,
+          "darkStill": 5510,
+          "lightStill": 5511
         }
       ]
     },
@@ -4588,30 +4588,30 @@
         "busy",
         "progress"
       ],
-      "bytes": 2850,
-      "gradients": 2,
-      "sha256": "3a2cd4dfbe6616a142fc1b7cd94f95a2626d5e2a1da9b254320e2c52a9612176",
+      "bytes": 2369,
+      "gradients": 1,
+      "sha256": "c6eb7be9dc8f65fce84b66c8d495434514d171259d9d62bccd04035aa9ecfcc3",
       "variants": [
         {
           "variant": "outer",
-          "dark": 4459,
-          "light": 4460,
-          "darkStill": 4236,
-          "lightStill": 4237
+          "dark": 3981,
+          "light": 3982,
+          "darkStill": 3758,
+          "lightStill": 3759
         },
         {
           "variant": "inner",
-          "dark": 4321,
-          "light": 4321,
-          "darkStill": 3945,
-          "lightStill": 3946
+          "dark": 3843,
+          "light": 3843,
+          "darkStill": 3467,
+          "lightStill": 3468
         },
         {
           "variant": "both",
-          "dark": 5793,
-          "light": 5793,
-          "darkStill": 5260,
-          "lightStill": 5261
+          "dark": 5315,
+          "light": 5315,
+          "darkStill": 4782,
+          "lightStill": 4783
         }
       ]
     },
@@ -5169,30 +5169,30 @@
         "navigation",
         "bottom"
       ],
-      "bytes": 2480,
+      "bytes": 2578,
       "gradients": 2,
-      "sha256": "77bef52e675b49d24d2551815536a85c9e6795a4d2ec64862412114bde2c36ce",
+      "sha256": "8c789254f9abb73fa7426b7ba1105e3d256c16ea6e2d7eab9b44c25e37afe50b",
       "variants": [
         {
           "variant": "outer",
-          "dark": 4144,
-          "light": 4145,
-          "darkStill": 3921,
-          "lightStill": 3922
+          "dark": 4239,
+          "light": 4240,
+          "darkStill": 4016,
+          "lightStill": 4017
         },
         {
           "variant": "inner",
-          "dark": 4006,
-          "light": 4006,
-          "darkStill": 3630,
-          "lightStill": 3631
+          "dark": 4101,
+          "light": 4101,
+          "darkStill": 3725,
+          "lightStill": 3726
         },
         {
           "variant": "both",
-          "dark": 5523,
-          "light": 5523,
-          "darkStill": 4990,
-          "lightStill": 4991
+          "dark": 5618,
+          "light": 5618,
+          "darkStill": 5085,
+          "lightStill": 5086
         }
       ]
     },
@@ -5748,30 +5748,30 @@
         "barcode",
         "matrix"
       ],
-      "bytes": 6510,
-      "gradients": 3,
-      "sha256": "b9bf3d9d3b88cc5732cb6488263e86ae1571d496a701d3f29073435642cce31b",
+      "bytes": 3356,
+      "gradients": 1,
+      "sha256": "6bdd8caccb81e82d184abbb5198008554663999b80483dc3beecdf10680b4f4f",
       "variants": [
         {
           "variant": "outer",
-          "dark": 8056,
-          "light": 8057,
-          "darkStill": 7833,
-          "lightStill": 7834
+          "dark": 4968,
+          "light": 4969,
+          "darkStill": 4745,
+          "lightStill": 4746
         },
         {
           "variant": "inner",
-          "dark": 7918,
-          "light": 7918,
-          "darkStill": 7542,
-          "lightStill": 7543
+          "dark": 4830,
+          "light": 4830,
+          "darkStill": 4454,
+          "lightStill": 4455
         },
         {
           "variant": "both",
-          "dark": 9390,
-          "light": 9390,
-          "darkStill": 8857,
-          "lightStill": 8858
+          "dark": 6302,
+          "light": 6302,
+          "darkStill": 5769,
+          "lightStill": 5770
         }
       ]
     },
@@ -6293,30 +6293,30 @@
         "trim",
         "snip"
       ],
-      "bytes": 3602,
-      "gradients": 4,
-      "sha256": "2db2ad78c378f21f9ac2e309ef608588d357c6adf8e5734a9d22920a297d64ca",
+      "bytes": 3600,
+      "gradients": 3,
+      "sha256": "ba4f1d0b058efd452e8d55349b511db8399fe85702ce1f9456b3fc693d331cb3",
       "variants": [
         {
           "variant": "outer",
-          "dark": 5198,
-          "light": 5199,
-          "darkStill": 4975,
-          "lightStill": 4976
+          "dark": 5211,
+          "light": 5212,
+          "darkStill": 4988,
+          "lightStill": 4989
         },
         {
           "variant": "inner",
-          "dark": 5060,
-          "light": 5060,
-          "darkStill": 4684,
-          "lightStill": 4685
+          "dark": 5073,
+          "light": 5073,
+          "darkStill": 4697,
+          "lightStill": 4698
         },
         {
           "variant": "both",
-          "dark": 6541,
-          "light": 6541,
-          "darkStill": 6008,
-          "lightStill": 6009
+          "dark": 6554,
+          "light": 6554,
+          "darkStill": 6021,
+          "lightStill": 6022
         }
       ]
     },
@@ -6366,30 +6366,30 @@
         "magnify",
         "lookup"
       ],
-      "bytes": 4252,
-      "gradients": 3,
-      "sha256": "65990b3b1a4073800c83e3fa939c7db04b8adb750bd1a74c9a7952af3c4c7de0",
+      "bytes": 3163,
+      "gradients": 2,
+      "sha256": "fdb4b6524332d53a5f055fc9587fb1cafa8f080bfbcbf62abef3ee96a40691d5",
       "variants": [
         {
           "variant": "outer",
-          "dark": 5805,
-          "light": 5806,
-          "darkStill": 5582,
-          "lightStill": 5583
+          "dark": 4758,
+          "light": 4759,
+          "darkStill": 4535,
+          "lightStill": 4536
         },
         {
           "variant": "inner",
-          "dark": 5667,
-          "light": 5667,
-          "darkStill": 5291,
-          "lightStill": 5292
+          "dark": 4620,
+          "light": 4620,
+          "darkStill": 4244,
+          "lightStill": 4245
         },
         {
           "variant": "both",
-          "dark": 7130,
-          "light": 7130,
-          "darkStill": 6597,
-          "lightStill": 6598
+          "dark": 6083,
+          "light": 6083,
+          "darkStill": 5550,
+          "lightStill": 5551
         }
       ]
     },
@@ -6626,30 +6626,30 @@
         "navigation",
         "left"
       ],
-      "bytes": 2481,
+      "bytes": 2570,
       "gradients": 2,
-      "sha256": "b7d866bd4b6a7d61e6f0fc03868a605c92db037dfa9d6ccbcd7db31963ee7984",
+      "sha256": "441647f8c2c1b0c17373db0806b3fc3b46af898089ea0dcdfc1dfede183d0eb8",
       "variants": [
         {
           "variant": "outer",
-          "dark": 4145,
-          "light": 4146,
-          "darkStill": 3922,
-          "lightStill": 3923
+          "dark": 4231,
+          "light": 4232,
+          "darkStill": 4008,
+          "lightStill": 4009
         },
         {
           "variant": "inner",
-          "dark": 4007,
-          "light": 4007,
-          "darkStill": 3631,
-          "lightStill": 3632
+          "dark": 4093,
+          "light": 4093,
+          "darkStill": 3717,
+          "lightStill": 3718
         },
         {
           "variant": "both",
-          "dark": 5524,
-          "light": 5524,
-          "darkStill": 4991,
-          "lightStill": 4992
+          "dark": 5610,
+          "light": 5610,
+          "darkStill": 5077,
+          "lightStill": 5078
         }
       ]
     },
@@ -6665,30 +6665,30 @@
         "navigation",
         "right"
       ],
-      "bytes": 2492,
+      "bytes": 2589,
       "gradients": 2,
-      "sha256": "1f4ba99fe2c281dd19cdfed43b0793732dfe147e9c8dc53c4ee3054a941721bb",
+      "sha256": "12060ddb33ebe9cd58f5a2a3ef7713d801c0974f739bd2cbdc0cbdbef3c34974",
       "variants": [
         {
           "variant": "outer",
-          "dark": 4167,
-          "light": 4168,
-          "darkStill": 3944,
-          "lightStill": 3945
+          "dark": 4261,
+          "light": 4262,
+          "darkStill": 4038,
+          "lightStill": 4039
         },
         {
           "variant": "inner",
-          "dark": 4029,
-          "light": 4029,
-          "darkStill": 3653,
-          "lightStill": 3654
+          "dark": 4123,
+          "light": 4123,
+          "darkStill": 3747,
+          "lightStill": 3748
         },
         {
           "variant": "both",
-          "dark": 5555,
-          "light": 5555,
-          "darkStill": 5022,
-          "lightStill": 5023
+          "dark": 5649,
+          "light": 5649,
+          "darkStill": 5116,
+          "lightStill": 5117
         }
       ]
     },
@@ -6703,30 +6703,30 @@
         "authenticate",
         "enter"
       ],
-      "bytes": 4566,
-      "gradients": 3,
-      "sha256": "126a75f1e5bbeb6accb4b20f5b70f5257677f1e5d421b5596d552bd9f13253fc",
+      "bytes": 3229,
+      "gradients": 2,
+      "sha256": "9e7648f32428c345d81612d97c33bccd33a6ab3c4ca07b41371dbd30ff6db6b9",
       "variants": [
         {
           "variant": "outer",
-          "dark": 6130,
-          "light": 6131,
-          "darkStill": 5907,
-          "lightStill": 5908
+          "dark": 4835,
+          "light": 4836,
+          "darkStill": 4612,
+          "lightStill": 4613
         },
         {
           "variant": "inner",
-          "dark": 5992,
-          "light": 5992,
-          "darkStill": 5616,
-          "lightStill": 5617
+          "dark": 4697,
+          "light": 4697,
+          "darkStill": 4321,
+          "lightStill": 4322
         },
         {
           "variant": "both",
-          "dark": 7464,
-          "light": 7464,
-          "darkStill": 6931,
-          "lightStill": 6932
+          "dark": 6169,
+          "light": 6169,
+          "darkStill": 5636,
+          "lightStill": 5637
         }
       ]
     },
@@ -6740,30 +6740,30 @@
         "out",
         "exit"
       ],
-      "bytes": 4644,
-      "gradients": 3,
-      "sha256": "5a4eab34da07d3ea584bd7af5e6d42f3f1f6627add8e907d8185570f3f62037d",
+      "bytes": 3269,
+      "gradients": 2,
+      "sha256": "0a723ba498ba59e58bcb2f44982362a1a89c4d3182b8f93d96b951d43b679059",
       "variants": [
         {
           "variant": "outer",
-          "dark": 6219,
-          "light": 6220,
-          "darkStill": 5996,
-          "lightStill": 5997
+          "dark": 4886,
+          "light": 4887,
+          "darkStill": 4663,
+          "lightStill": 4664
         },
         {
           "variant": "inner",
-          "dark": 6081,
-          "light": 6081,
-          "darkStill": 5705,
-          "lightStill": 5706
+          "dark": 4748,
+          "light": 4748,
+          "darkStill": 4372,
+          "lightStill": 4373
         },
         {
           "variant": "both",
-          "dark": 7562,
-          "light": 7562,
-          "darkStill": 7029,
-          "lightStill": 7030
+          "dark": 6229,
+          "light": 6229,
+          "darkStill": 5696,
+          "lightStill": 5697
         }
       ]
     },
@@ -6887,30 +6887,30 @@
         "formatting",
         "strike"
       ],
-      "bytes": 3056,
+      "bytes": 2944,
       "gradients": 2,
-      "sha256": "78f7503353d0a4bffccbf6558395661a39bacb1fa0722c66a1694bcd30b77fca",
+      "sha256": "e820ca7bb7aaae7a64c3128b50539318f81043319994518f39856f5725808f2c",
       "variants": [
         {
           "variant": "outer",
-          "dark": 4728,
-          "light": 4729,
-          "darkStill": 4505,
-          "lightStill": 4506
+          "dark": 4616,
+          "light": 4617,
+          "darkStill": 4393,
+          "lightStill": 4394
         },
         {
           "variant": "inner",
-          "dark": 4590,
-          "light": 4590,
-          "darkStill": 4214,
-          "lightStill": 4215
+          "dark": 4478,
+          "light": 4478,
+          "darkStill": 4102,
+          "lightStill": 4103
         },
         {
           "variant": "both",
-          "dark": 6116,
-          "light": 6116,
-          "darkStill": 5583,
-          "lightStill": 5584
+          "dark": 6004,
+          "light": 6004,
+          "darkStill": 5471,
+          "lightStill": 5472
         }
       ]
     },
@@ -7407,30 +7407,30 @@
         "sound",
         "speaker"
       ],
-      "bytes": 4513,
+      "bytes": 3325,
       "gradients": 3,
-      "sha256": "456d43dd57731df8a530c6e169d572c41448a6f5bd69ec7ef619040d29b8cf1c",
+      "sha256": "06ae3bced210990b5d6fcd96a9c6f5227f2b5a5c17de5c88b8ea4643f88a3c42",
       "variants": [
         {
           "variant": "outer",
-          "dark": 6110,
-          "light": 6111,
-          "darkStill": 5887,
-          "lightStill": 5888
+          "dark": 4958,
+          "light": 4959,
+          "darkStill": 4735,
+          "lightStill": 4736
         },
         {
           "variant": "inner",
-          "dark": 5972,
-          "light": 5972,
-          "darkStill": 5596,
-          "lightStill": 5597
+          "dark": 4820,
+          "light": 4820,
+          "darkStill": 4444,
+          "lightStill": 4445
         },
         {
           "variant": "both",
-          "dark": 7471,
-          "light": 7471,
-          "darkStill": 6938,
-          "lightStill": 6939
+          "dark": 6319,
+          "light": 6319,
+          "darkStill": 5786,
+          "lightStill": 5787
         }
       ]
     },
@@ -7444,30 +7444,30 @@
         "sound",
         "speaker"
       ],
-      "bytes": 4530,
+      "bytes": 3330,
       "gradients": 3,
-      "sha256": "d1a641a0d341249e67b8a0820fa8df1c9af9ee93e0d3e1436fc02155d7a8d2c9",
+      "sha256": "715b79b9eecd0334dc746e26e999b4a00460027417c6c35204e113f3f5cd7d12",
       "variants": [
         {
           "variant": "outer",
-          "dark": 6116,
-          "light": 6117,
-          "darkStill": 5893,
-          "lightStill": 5894
+          "dark": 4952,
+          "light": 4953,
+          "darkStill": 4729,
+          "lightStill": 4730
         },
         {
           "variant": "inner",
-          "dark": 5978,
-          "light": 5978,
-          "darkStill": 5602,
-          "lightStill": 5603
+          "dark": 4814,
+          "light": 4814,
+          "darkStill": 4438,
+          "lightStill": 4439
         },
         {
           "variant": "both",
-          "dark": 7468,
-          "light": 7468,
-          "darkStill": 6935,
-          "lightStill": 6936
+          "dark": 6304,
+          "light": 6304,
+          "darkStill": 5771,
+          "lightStill": 5772
         }
       ]
     },
@@ -7555,30 +7555,30 @@
         "trigger",
         "endpoint"
       ],
-      "bytes": 2709,
-      "gradients": 2,
-      "sha256": "d8d32610e64a0d351a1bc198d6f952e31b6bbc79d637ecbb5bc98cba3751714d",
+      "bytes": 3133,
+      "gradients": 1,
+      "sha256": "6f007b9bad5415d7527589fd7b73147c807fc5681caf4e5cdd6020abc8e48cd4",
       "variants": [
         {
           "variant": "outer",
-          "dark": 4312,
-          "light": 4313,
-          "darkStill": 4089,
-          "lightStill": 4090
+          "dark": 4745,
+          "light": 4746,
+          "darkStill": 4522,
+          "lightStill": 4523
         },
         {
           "variant": "inner",
-          "dark": 4174,
-          "light": 4174,
-          "darkStill": 3798,
-          "lightStill": 3799
+          "dark": 4607,
+          "light": 4607,
+          "darkStill": 4231,
+          "lightStill": 4232
         },
         {
           "variant": "both",
-          "dark": 5646,
-          "light": 5646,
-          "darkStill": 5113,
-          "lightStill": 5114
+          "dark": 6079,
+          "light": 6079,
+          "darkStill": 5546,
+          "lightStill": 5547
         }
       ]
     },
@@ -7668,30 +7668,30 @@
         "wind",
         "energy"
       ],
-      "bytes": 4836,
-      "gradients": 3,
-      "sha256": "a7f78d6a5cce5d71beb3358df2e632254f791a5a34c2d139866ca89cce138ddd",
+      "bytes": 3643,
+      "gradients": 4,
+      "sha256": "49bd4b4e6b46fc8320c66c7c0dc6eb765620e3b07c219d8967ebf2d7e5cea22a",
       "variants": [
         {
           "variant": "outer",
-          "dark": 6402,
-          "light": 6403,
-          "darkStill": 6179,
-          "lightStill": 6180
+          "dark": 5248,
+          "light": 5249,
+          "darkStill": 5025,
+          "lightStill": 5026
         },
         {
           "variant": "inner",
-          "dark": 6264,
-          "light": 6264,
-          "darkStill": 5888,
-          "lightStill": 5889
+          "dark": 5110,
+          "light": 5110,
+          "darkStill": 4734,
+          "lightStill": 4735
         },
         {
           "variant": "both",
-          "dark": 7745,
-          "light": 7745,
-          "darkStill": 7212,
-          "lightStill": 7213
+          "dark": 6591,
+          "light": 6591,
+          "darkStill": 6058,
+          "lightStill": 6059
         }
       ]
     },
@@ -7705,30 +7705,30 @@
         "enlarge",
         "increase"
       ],
-      "bytes": 4435,
-      "gradients": 3,
-      "sha256": "6b7202eb51ffe6e18f50b39d7a7984dbdc64d054d9d5a2711ea949e723d0173e",
+      "bytes": 3706,
+      "gradients": 2,
+      "sha256": "3c65cd6d7bc58a42a0766dff7afbb81af7d9e153ade0014e2dd1e600a1a81711",
       "variants": [
         {
           "variant": "outer",
-          "dark": 5996,
-          "light": 5997,
-          "darkStill": 5773,
-          "lightStill": 5774
+          "dark": 5309,
+          "light": 5310,
+          "darkStill": 5086,
+          "lightStill": 5087
         },
         {
           "variant": "inner",
-          "dark": 5858,
-          "light": 5858,
-          "darkStill": 5482,
-          "lightStill": 5483
+          "dark": 5171,
+          "light": 5171,
+          "darkStill": 4795,
+          "lightStill": 4796
         },
         {
           "variant": "both",
-          "dark": 7330,
-          "light": 7330,
-          "darkStill": 6797,
-          "lightStill": 6798
+          "dark": 6643,
+          "light": 6643,
+          "darkStill": 6110,
+          "lightStill": 6111
         }
       ]
     },
@@ -7742,30 +7742,30 @@
         "reduce",
         "decrease"
       ],
-      "bytes": 4446,
-      "gradients": 3,
-      "sha256": "da95a217720006cf379d3b99bdb39455bc9248a1bf5507bfc7379200c46c45dd",
+      "bytes": 3508,
+      "gradients": 2,
+      "sha256": "91a3fb8a0473859e6645f8c0bdb6cf92d166900d980ad7e4b4414e479b037118",
       "variants": [
         {
           "variant": "outer",
-          "dark": 6018,
-          "light": 6019,
-          "darkStill": 5795,
-          "lightStill": 5796
+          "dark": 5122,
+          "light": 5123,
+          "darkStill": 4899,
+          "lightStill": 4900
         },
         {
           "variant": "inner",
-          "dark": 5880,
-          "light": 5880,
-          "darkStill": 5504,
-          "lightStill": 5505
+          "dark": 4984,
+          "light": 4984,
+          "darkStill": 4608,
+          "lightStill": 4609
         },
         {
           "variant": "both",
-          "dark": 7361,
-          "light": 7361,
-          "darkStill": 6828,
-          "lightStill": 6829
+          "dark": 6465,
+          "light": 6465,
+          "darkStill": 5932,
+          "lightStill": 5933
         }
       ]
     }
@@ -7822,6 +7822,14 @@
   ],
   "releases": [],
   "history": [
+    {
+      "hash": "873ddcdda8c98d21f452f81d648780b398096c99",
+      "short": "873ddcd",
+      "date": "2026-12-05T15:46:15+08:00",
+      "subject": "Redraw 22 interface icons for clearer silhouettes and actions",
+      "author": "christianvirgiltorres",
+      "url": "https://github.com/christianvirgiltorres/knick-icons/commit/873ddcdda8c98d21f452f81d648780b398096c99"
+    },
     {
       "hash": "f57b04db820839c7f835a3d98a180b2e386180d4",
       "short": "f57b04d",
@@ -7899,29 +7907,29 @@
     "iconCount": 212,
     "reactComponents": 212,
     "keywordTerms": 535,
-    "totalBytes": 802147,
-    "medianBytes": 4088,
+    "totalBytes": 784717,
+    "medianBytes": 3964,
     "withTitle": 212,
     "onGrid24": 212,
     "withLicense": 212,
     "unsafe": 0,
-    "commitCount": 9,
+    "commitCount": 10,
     "contributors": 2,
     "firstCommit": "2026-12-01T11:18:56+08:00",
     "glowVariants": 3,
     "glowFiles": 2544,
-    "glowTotalBytes": 14203592,
+    "glowTotalBytes": 14001704,
     "glowMedianBytes": {
-      "outer": 5636,
-      "inner": 5498,
-      "both": 6943
+      "outer": 5514,
+      "inner": 5376,
+      "both": 6819
     }
   },
   "github": {
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "fetchedAt": "2026-12-05T06:47:52.099Z"
+    "fetchedAt": "2026-12-05T07:46:29.499Z"
   },
-  "generatedAt": "2026-12-05T06:47:52.100Z"
+  "generatedAt": "2026-12-05T07:46:29.501Z"
 }

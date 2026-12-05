@@ -23,56 +23,16 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
   <defs>
-    <linearGradient id="kg-qr-code-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-qr-code-metal" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
+      <stop stop-color="#b6b6bc"/>
+      <stop offset=".48" stop-color="#85858e"/>
+      <stop offset="1" stop-color="#56565e"/>
     </linearGradient>
-    <linearGradient id="kg-qr-code-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-qr-code-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
-    <path id="kg-qr-code-window" d="M15.1 2.7h4.6a1.25 1.25 0 0 1 1.25 1.25v4.6a1.25 1.25 0 0 1 -1.25 1.25h-4.6a1.25 1.25 0 0 1 -1.25 -1.25v-4.6a1.25 1.25 0 0 1 1.25 -1.25Z M15.85 4.15h3.1a0.55 0.55 0 0 1 0.55 0.55v3.1a0.55 0.55 0 0 1 -0.55 0.55h-3.1a0.55 0.55 0 0 1 -0.55 -0.55v-3.1a0.55 0.55 0 0 1 0.55 -0.55Z" fill-rule="evenodd" clip-rule="evenodd"/>
-    <clipPath id="kg-qr-code-inside">
-      <use href="#kg-qr-code-window"/>
-    </clipPath>
-    <mask id="kg-qr-code-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
-      <rect width="24" height="24" fill="white"/>
-      <use href="#kg-qr-code-window" fill="black"/>
-    </mask>
-    <filter id="kg-qr-code-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="0.48"/>
-    </filter>
+    <path id="kg-qr-code-window" d="M3.75 2.5H9.25Q10.5 2.5 10.5 3.75V9.25Q10.5 10.5 9.25 10.5H3.75Q2.5 10.5 2.5 9.25V3.75Q2.5 2.5 3.75 2.5ZM14.75 2.5H20.25Q21.5 2.5 21.5 3.75V9.25Q21.5 10.5 20.25 10.5H14.75Q13.5 10.5 13.5 9.25V3.75Q13.5 2.5 14.75 2.5ZM3.75 13.5H9.25Q10.5 13.5 10.5 14.75V20.25Q10.5 21.5 9.25 21.5H3.75Q2.5 21.5 2.5 20.25V14.75Q2.5 13.5 3.75 13.5ZM13.65 13.5H15.35Q15.5 13.5 15.5 13.65V15.65Q15.5 15.5 15.65 15.5H17.65Q17.5 15.5 17.5 15.35V13.65Q17.5 13.5 17.65 13.5H21.35Q21.5 13.5 21.5 13.65V15.35Q21.5 15.5 21.35 15.5H19.35Q19.5 15.5 19.5 15.65V17.35Q19.5 17.5 19.35 17.5H15.65Q15.5 17.5 15.5 17.35Q15.5 17.5 15.35 17.5H13.65Q13.5 17.5 13.5 17.35V13.65Q13.5 13.5 13.65 13.5ZM4.48 4.1Q4.1 4.1 4.1 4.48V8.52Q4.1 8.9 4.48 8.9H8.52Q8.9 8.9 8.9 8.52V4.48Q8.9 4.1 8.52 4.1ZM15.48 4.1Q15.1 4.1 15.1 4.48V8.52Q15.1 8.9 15.48 8.9H19.52Q19.9 8.9 19.9 8.52V4.48Q19.9 4.1 19.52 4.1ZM4.48 15.1Q4.1 15.1 4.1 15.48V19.52Q4.1 19.9 4.48 19.9H8.52Q8.9 19.9 8.9 19.52V15.48Q8.9 15.1 8.52 15.1ZM13.65 19.5H17.35Q17.5 19.5 17.5 19.65V21.35Q17.5 21.5 17.35 21.5H13.65Q13.5 21.5 13.5 21.35V19.65Q13.5 19.5 13.65 19.5ZM16.52 5.3H18.48Q18.7 5.3 18.7 5.52V7.48Q18.7 7.7 18.48 7.7H16.52Q16.3 7.7 16.3 7.48V5.52Q16.3 5.3 16.52 5.3ZM5.52 16.3H7.48Q7.7 16.3 7.7 16.52V18.48Q7.7 18.7 7.48 18.7H5.52Q5.3 18.7 5.3 18.48V16.52Q5.3 16.3 5.52 16.3ZM5.52 5.3H7.48Q7.7 5.3 7.7 5.52V7.48Q7.7 7.7 7.48 7.7H5.52Q5.3 7.7 5.3 7.48V5.52Q5.3 5.3 5.52 5.3ZM19.65 19.5H21.35Q21.5 19.5 21.5 19.65V21.35Q21.5 21.5 21.35 21.5H19.65Q19.5 21.5 19.5 21.35V19.65Q19.5 19.5 19.65 19.5Z"/>
     <g id="kg-qr-code-rear">
-      <path d="M3.95 2.7h4.6a1.25 1.25 0 0 1 1.25 1.25v4.6a1.25 1.25 0 0 1 -1.25 1.25h-4.6a1.25 1.25 0 0 1 -1.25 -1.25v-4.6a1.25 1.25 0 0 1 1.25 -1.25Z M4.7 4.15h3.1a0.55 0.55 0 0 1 0.55 0.55v3.1a0.55 0.55 0 0 1 -0.55 0.55h-3.1a0.55 0.55 0 0 1 -0.55 -0.55v-3.1a0.55 0.55 0 0 1 0.55 -0.55Z" fill="url(#kg-qr-code-graphite)" fill-rule="evenodd"/>
-      <path d="M15.1 2.7h4.6a1.25 1.25 0 0 1 1.25 1.25v4.6a1.25 1.25 0 0 1 -1.25 1.25h-4.6a1.25 1.25 0 0 1 -1.25 -1.25v-4.6a1.25 1.25 0 0 1 1.25 -1.25Z M15.85 4.15h3.1a0.55 0.55 0 0 1 0.55 0.55v3.1a0.55 0.55 0 0 1 -0.55 0.55h-3.1a0.55 0.55 0 0 1 -0.55 -0.55v-3.1a0.55 0.55 0 0 1 0.55 -0.55Z" fill="url(#kg-qr-code-graphite)" fill-rule="evenodd"/>
-      <path d="M3.95 13.85h4.6a1.25 1.25 0 0 1 1.25 1.25v4.6a1.25 1.25 0 0 1 -1.25 1.25h-4.6a1.25 1.25 0 0 1 -1.25 -1.25v-4.6a1.25 1.25 0 0 1 1.25 -1.25Z M4.7 15.3h3.1a0.55 0.55 0 0 1 0.55 0.55v3.1a0.55 0.55 0 0 1 -0.55 0.55h-3.1a0.55 0.55 0 0 1 -0.55 -0.55v-3.1a0.55 0.55 0 0 1 0.55 -0.55Z" fill="url(#kg-qr-code-graphite)" fill-rule="evenodd"/>
+      <use href="#kg-qr-code-window" fill="url(#kg-qr-code-metal)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.12" stroke-linejoin="round"/>
     </g>
-    <g id="kg-qr-code-art"><g mask="url(#kg-qr-code-outside)">
-    <use href="#kg-qr-code-rear"/>
-  </g>
-  <g clip-path="url(#kg-qr-code-inside)">
-    <g filter="url(#kg-qr-code-diffuse)" transform="translate(.12 .36)">
-      <use href="#kg-qr-code-rear"/>
-    </g>
-    <use href="#kg-qr-code-window" fill="url(#kg-qr-code-frost)"/>
-    <use href="#kg-qr-code-window" fill="none" stroke="url(#kg-qr-code-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="M5.5 5.18h1.48a0.32 0.32 0 0 1 0.32 0.32v1.48a0.32 0.32 0 0 1 -0.32 0.32h-1.48a0.32 0.32 0 0 1 -0.32 -0.32v-1.48a0.32 0.32 0 0 1 0.32 -0.32Z" fill="url(#kg-qr-code-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
-  <path d="M16.65 5.18h1.48a0.32 0.32 0 0 1 0.32 0.32v1.48a0.32 0.32 0 0 1 -0.32 0.32h-1.48a0.32 0.32 0 0 1 -0.32 -0.32v-1.48a0.32 0.32 0 0 1 0.32 -0.32Z" fill="url(#kg-qr-code-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
-  <path d="M5.5 16.33h1.48a0.32 0.32 0 0 1 0.32 0.32v1.48a0.32 0.32 0 0 1 -0.32 0.32h-1.48a0.32 0.32 0 0 1 -0.32 -0.32v-1.48a0.32 0.32 0 0 1 0.32 -0.32Z" fill="url(#kg-qr-code-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
-  <path d="M14.27 13.95h1.72a0.35 0.35 0 0 1 0.35 0.35v1.72a0.35 0.35 0 0 1 -0.35 0.35h-1.72a0.35 0.35 0 0 1 -0.35 -0.35v-1.72a0.35 0.35 0 0 1 0.35 -0.35Z" fill="url(#kg-qr-code-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
-  <path d="M18.99 18.68h1.72a0.35 0.35 0 0 1 0.35 0.35v1.72a0.35 0.35 0 0 1 -0.35 0.35h-1.72a0.35 0.35 0 0 1 -0.35 -0.35v-1.72a0.35 0.35 0 0 1 0.35 -0.35Z" fill="url(#kg-qr-code-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
-  <path d="M20.19 14.56h-2.93v2.72H14.2v3.06" fill="none" stroke="#929297" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M20.19 14.56h-2.93v2.72H14.2v3.06" fill="none" stroke="url(#kg-qr-code-graphite)" stroke-width="1.74" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="kg-qr-code-art"><use href="#kg-qr-code-rear"/></g>
     <filter id="kg-qr-code-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-qr-code-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-qr-code-art" filter="url(#kg-qr-code-halo)"/></mask><radialGradient id="kg-qr-code-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-qr-code-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-qr-code-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-qr-code-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-qr-code-shade)" opacity="0.6"/></g></g>

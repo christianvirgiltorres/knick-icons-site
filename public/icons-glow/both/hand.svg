@@ -23,29 +23,17 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-hand-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-hand-metal" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
+      <stop stop-color="#b6b6bc"/>
+      <stop offset=".48" stop-color="#85858e"/>
+      <stop offset="1" stop-color="#56565e"/>
     </linearGradient>
-    <linearGradient id="kg-hand-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-hand-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
-    <path id="kg-hand-window" d="M8.2 14q4.9-3.7 11.2-1.9v2.5q0 5.9-5.6 5.9-2.9 0-5.6-6.5Z"/>
+    <path id="kg-hand-window" d="M8.9 20.6C7.4 19.52 6.28 17.9 5.28 16.38L2.49 12C1.79 10.82 2.96 9.46 4.11 10.21L7.33 12.94C7.83 13.37 8.19 13.07 8.05 12.43L5.98 5.8C5.44 4.11 7.64 3.4 8.27 4.95L10.39 10.3C10.58 10.73 10.92 10.61 10.87 10.19L9.85 3.38C9.58 1.64 11.97 1.27 12.29 3.01L13.49 9.61C13.57 10.04 13.91 10.01 13.92 9.59L14.08 4.08C14.12 2.38 16.41 2.36 16.45 4.05L16.57 10.33C16.58 10.73 16.9 10.8 17.02 10.39L17.95 6.92C18.4 5.34 20.54 5.89 20.24 7.45L19.23 13.87C18.97 15.97 18.45 17.68 17.25 19.45C16.82 20.13 16.63 20.57 16.53 21.41Q12.57 22.64 9.32 20.6H8.9Z"/>
     <g id="kg-hand-rear">
-      <path d="M7.3 12.1V6a1.45 1.45 0 0 1 2.9 0v4.9h.5V4.2a1.5 1.5 0 0 1 3 0v6.5h.5V5.6a1.45 1.45 0 0 1 2.9 0v5.9h.5V8.7a1.45 1.45 0 0 1 2.9 0v5.8c0 5.2-2.5 7.1-6.7 7.1-3.6 0-5.4-1.5-7.3-4.2L3.2 12c-.9-1.7 1.1-3.2 2.5-1.9Z" fill="url(#kg-hand-graphite)"/>
+      <use href="#kg-hand-window" fill="url(#kg-hand-metal)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round"/>
     </g>
     <g id="kg-hand-art"><use href="#kg-hand-rear"/>
-  <path d="M8.2 14q4.9-3.7 11.2-1.9v2.5q0 5.9-5.6 5.9-2.9 0-5.6-6.5Z" fill="url(#kg-hand-frost)" stroke="url(#kg-hand-edge)" stroke-width=".65"/></g>
+  <path d="M4.29 11.21Q6.26 12.59 7.57 14.96Q7.64 15.09 7.62 15.18Q7.59 15.28 7.46 15.35Q7.21 15.49 7.07 15.24Q5.82 12.99 3.95 11.69Q3.72 11.52 3.88 11.28Q3.97 11.17 4.07 11.15Q4.17 11.13 4.29 11.21Z" fill="#c9c9d0"/></g>
     <filter id="kg-hand-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-hand-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-hand-art" filter="url(#kg-hand-halo)"/></mask><radialGradient id="kg-hand-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-hand-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-hand-glass"><use href="#kg-hand-window"/></clipPath><filter id="kg-hand-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-hand-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>
