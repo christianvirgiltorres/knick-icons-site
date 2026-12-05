@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-fingerprint-title">
+  <title id="kg-fingerprint-title">Fingerprint (glow outer, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="kg-fingerprint-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-fingerprint-window" d="M2.43 11.9Q2.43 7.93 5.23 5.13Q8.03 2.33 12 2.33Q15.97 2.32 18.77 5.13Q21.58 7.93 21.58 11.9V15.45Q21.57 15.75 21.36 15.96Q21.15 16.17 20.85 16.17Q20.55 16.17 20.34 15.96Q20.12 15.75 20.12 15.45V11.9Q20.12 8.53 17.75 6.15Q15.37 3.78 12 3.78Q8.63 3.78 6.25 6.15Q3.88 8.53 3.88 11.9Q3.87 12.2 3.66 12.41Q3.45 12.62 3.15 12.62Q2.85 12.62 2.64 12.41Q2.43 12.2 2.43 11.9ZM5.02 15.57Q6.47 13.6 6.47 11.85Q6.47 9.56 8.09 7.94Q9.71 6.33 12 6.33Q14.3 6.33 15.9 7.91Q17.52 9.52 17.52 11.85Q17.52 17.33 15.5 20.26Q15.33 20.51 15.03 20.56Q14.73 20.62 14.49 20.45Q14.24 20.28 14.19 19.98Q14.13 19.68 14.3 19.44Q16.07 16.87 16.07 11.85Q16.07 7.78 12 7.78Q7.92 7.78 7.92 11.85Q7.92 14.08 6.18 16.43Q6 16.67 5.71 16.72Q5.41 16.76 5.17 16.58Q4.93 16.4 4.88 16.11Q4.84 15.81 5.02 15.57ZM7.52 18.71Q10.47 15.53 10.47 11.85Q10.47 10.32 12 10.32Q13.53 10.32 13.53 11.85Q13.53 17.14 11.39 21.05Q11.24 21.31 10.95 21.4Q10.67 21.48 10.4 21.34Q10.14 21.19 10.05 20.9Q9.97 20.62 10.11 20.35Q12.07 16.76 12.07 11.85Q12.07 11.78 12 11.78Q11.93 11.78 11.93 11.85Q11.93 16.11 8.58 19.69Q8.38 19.91 8.08 19.92Q7.78 19.94 7.56 19.73Q7.34 19.53 7.33 19.23Q7.31 18.93 7.52 18.71ZM18.33 17.93Q19.12 18.42 19.5 18.49Q19.57 18.26 19.77 18.11Q20.02 17.94 20.31 17.98Q20.61 18.03 20.79 18.27Q20.96 18.52 20.92 18.81Q20.72 20.03 19.5 19.95Q18.76 19.9 17.57 19.17Q17.31 19.01 17.24 18.72Q17.18 18.42 17.33 18.17Q17.49 17.91 17.78 17.84Q18.08 17.78 18.33 17.93Z"/>
+    <g id="kg-fingerprint-rear">
+      <path d="M2.43 11.9Q2.43 7.93 5.23 5.13Q8.03 2.33 12 2.33Q15.97 2.32 18.77 5.13Q21.58 7.93 21.58 11.9V15.45Q21.57 15.75 21.36 15.96Q21.15 16.17 20.85 16.17Q20.55 16.17 20.34 15.96Q20.12 15.75 20.12 15.45V11.9Q20.12 8.53 17.75 6.15Q15.37 3.78 12 3.78Q8.63 3.78 6.25 6.15Q3.88 8.53 3.88 11.9Q3.87 12.2 3.66 12.41Q3.45 12.62 3.15 12.62Q2.85 12.62 2.64 12.41Q2.43 12.2 2.43 11.9ZM5.02 15.57Q6.47 13.6 6.47 11.85Q6.47 9.56 8.09 7.94Q9.71 6.33 12 6.33Q14.3 6.33 15.9 7.91Q17.52 9.52 17.52 11.85Q17.52 17.33 15.5 20.26Q15.33 20.51 15.03 20.56Q14.73 20.62 14.49 20.45Q14.24 20.28 14.19 19.98Q14.13 19.68 14.3 19.44Q16.07 16.87 16.07 11.85Q16.07 7.78 12 7.78Q7.92 7.78 7.92 11.85Q7.92 14.08 6.18 16.43Q6 16.67 5.71 16.72Q5.41 16.76 5.17 16.58Q4.93 16.4 4.88 16.11Q4.84 15.81 5.02 15.57ZM7.52 18.71Q10.47 15.53 10.47 11.85Q10.47 10.32 12 10.32Q13.53 10.32 13.53 11.85Q13.53 17.14 11.39 21.05Q11.24 21.31 10.95 21.4Q10.67 21.48 10.4 21.34Q10.14 21.19 10.05 20.9Q9.97 20.62 10.11 20.35Q12.07 16.76 12.07 11.85Q12.07 11.78 12 11.78Q11.93 11.78 11.93 11.85Q11.93 16.11 8.58 19.69Q8.38 19.91 8.08 19.92Q7.78 19.94 7.56 19.73Q7.34 19.53 7.33 19.23Q7.31 18.93 7.52 18.71ZM18.33 17.93Q19.12 18.42 19.5 18.49Q19.57 18.26 19.77 18.11Q20.02 17.94 20.31 17.98Q20.61 18.03 20.79 18.27Q20.96 18.52 20.92 18.81Q20.72 20.03 19.5 19.95Q18.76 19.9 17.57 19.17Q17.31 19.01 17.24 18.72Q17.18 18.42 17.33 18.17Q17.49 17.91 17.78 17.84Q18.08 17.78 18.33 17.93Z" fill="url(#kg-fingerprint-metal)"/>
+    </g>
+    <g id="kg-fingerprint-art"><use href="#kg-fingerprint-rear"/></g>
+    <filter id="kg-fingerprint-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-fingerprint-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-fingerprint-art" filter="url(#kg-fingerprint-halo)"/></mask><radialGradient id="kg-fingerprint-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-fingerprint-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-fingerprint-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-fingerprint-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-fingerprint-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-fingerprint-art"/>
+</svg>

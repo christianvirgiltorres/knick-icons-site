@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-breadcrumb-title">
+  <title id="kg-breadcrumb-title">Breadcrumb (glow both, dark surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-breadcrumb-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <linearGradient id="kg-breadcrumb-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <path id="kg-breadcrumb-window" d="M11 10H13.3Q14.3 10 14.3 11V13Q14.3 14 13.3 14H11Q10 14 10 13V11Q10 10 11 10ZM3.8 10H6.1Q7.1 10 7.1 11V13Q7.1 14 6.1 14H3.8Q2.8 14 2.8 13V11Q2.8 10 3.8 10ZM18.2 10H20.5Q21.5 10 21.5 11V13Q21.5 14 20.5 14H18.2Q17.2 14 17.2 13V11Q17.2 10 18.2 10Z"/>
+    <g id="kg-breadcrumb-rear">
+      <path d="M11 10H13.3Q14.3 10 14.3 11V13Q14.3 14 13.3 14H11Q10 14 10 13V11Q10 10 11 10ZM3.8 10H6.1Q7.1 10 7.1 11V13Q7.1 14 6.1 14H3.8Q2.8 14 2.8 13V11Q2.8 10 3.8 10ZM18.2 10H20.5Q21.5 10 21.5 11V13Q21.5 14 20.5 14H18.2Q17.2 14 17.2 13V11Q17.2 10 18.2 10Z" fill="url(#kg-breadcrumb-metal)"/>
+      <path d="M15.7 10.48 16.78 11.68Q17.07 12 16.78 12.32L15.7 13.52Q15.39 13.87 15.03 13.55Q14.68 13.24 15 12.88L15.79 12L15 11.12Q14.68 10.76 15.03 10.45Q15.39 10.13 15.7 10.48ZM8.5 10.48 9.58 11.68Q9.87 12 9.58 12.32L8.5 13.52Q8.34 13.69 8.18 13.7Q8.01 13.71 7.83 13.55Q7.48 13.24 7.8 12.88L8.59 12L7.8 11.12Q7.48 10.76 7.83 10.45Q8.01 10.29 8.18 10.3Q8.34 10.31 8.5 10.48Z" fill="url(#kg-breadcrumb-smoke)"/>
+    </g>
+    <g id="kg-breadcrumb-art"><use href="#kg-breadcrumb-rear"/></g>
+    <filter id="kg-breadcrumb-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-breadcrumb-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-breadcrumb-art" filter="url(#kg-breadcrumb-halo)"/></mask><radialGradient id="kg-breadcrumb-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-breadcrumb-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-breadcrumb-glass"><use href="#kg-breadcrumb-window"/></clipPath><filter id="kg-breadcrumb-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-breadcrumb-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-breadcrumb-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-breadcrumb-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-breadcrumb-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-breadcrumb-art"/>
+  <g clip-path="url(#kg-breadcrumb-glass)"><g class="kg-rim"><use href="#kg-breadcrumb-window" filter="url(#kg-breadcrumb-rim)"/></g><g class="kg-core"><use href="#kg-breadcrumb-window" filter="url(#kg-breadcrumb-core)"/></g></g>
+</svg>

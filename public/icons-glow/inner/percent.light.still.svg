@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-percent-title">
+  <title id="kg-percent-title">Percent (glow inner, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-percent-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-percent-window" d="M4.85 17.75 17.75 4.85Q18.04 4.56 18.45 4.56Q18.86 4.56 19.15 4.85Q19.44 5.14 19.44 5.55Q19.44 5.96 19.15 6.25L6.25 19.15Q5.96 19.44 5.55 19.44Q5.14 19.44 4.85 19.15Q4.56 18.86 4.56 18.45Q4.56 18.04 4.85 17.75ZM4.05 7.1C4.05 5.42 5.42 4.05 7.1 4.05C8.78 4.05 10.15 5.42 10.15 7.1C10.15 8.78 8.78 10.15 7.1 10.15C5.42 10.15 4.05 8.78 4.05 7.1ZM13.85 16.9C13.85 15.22 15.22 13.85 16.9 13.85C18.58 13.85 19.95 15.22 19.95 16.9C19.95 18.58 18.58 19.95 16.9 19.95C15.22 19.95 13.85 18.58 13.85 16.9ZM15.55 16.9C15.55 17.65 16.15 18.25 16.9 18.25C17.65 18.25 18.25 17.65 18.25 16.9C18.25 16.15 17.65 15.55 16.9 15.55C16.15 15.55 15.55 16.15 15.55 16.9ZM5.75 7.1C5.75 7.85 6.35 8.45 7.1 8.45C7.85 8.45 8.45 7.85 8.45 7.1C8.45 6.35 7.85 5.75 7.1 5.75C6.35 5.75 5.75 6.35 5.75 7.1Z"/>
+    <g id="kg-percent-rear">
+      <path d="M4.85 17.75 17.75 4.85Q18.04 4.56 18.45 4.56Q18.86 4.56 19.15 4.85Q19.44 5.14 19.44 5.55Q19.44 5.96 19.15 6.25L6.25 19.15Q5.96 19.44 5.55 19.44Q5.14 19.44 4.85 19.15Q4.56 18.86 4.56 18.45Q4.56 18.04 4.85 17.75ZM4.05 7.1C4.05 5.42 5.42 4.05 7.1 4.05C8.78 4.05 10.15 5.42 10.15 7.1C10.15 8.78 8.78 10.15 7.1 10.15C5.42 10.15 4.05 8.78 4.05 7.1ZM13.85 16.9C13.85 15.22 15.22 13.85 16.9 13.85C18.58 13.85 19.95 15.22 19.95 16.9C19.95 18.58 18.58 19.95 16.9 19.95C15.22 19.95 13.85 18.58 13.85 16.9ZM15.55 16.9C15.55 17.65 16.15 18.25 16.9 18.25C17.65 18.25 18.25 17.65 18.25 16.9C18.25 16.15 17.65 15.55 16.9 15.55C16.15 15.55 15.55 16.15 15.55 16.9ZM5.75 7.1C5.75 7.85 6.35 8.45 7.1 8.45C7.85 8.45 8.45 7.85 8.45 7.1C8.45 6.35 7.85 5.75 7.1 5.75C6.35 5.75 5.75 6.35 5.75 7.1Z" fill="url(#kg-percent-metal)"/>
+    </g>
+    <g id="kg-percent-art"><use href="#kg-percent-rear"/></g>
+    <clipPath id="kg-percent-glass"><use href="#kg-percent-window"/></clipPath><filter id="kg-percent-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-percent-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-percent-art"/>
+  <g clip-path="url(#kg-percent-glass)"><g class="kg-rim"><use href="#kg-percent-window" filter="url(#kg-percent-rim)"/></g><g class="kg-core"><use href="#kg-percent-window" filter="url(#kg-percent-core)"/></g></g>
+</svg>

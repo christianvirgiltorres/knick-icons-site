@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-chart-pie-title">
+  <title id="kg-chart-pie-title">Chart Pie (glow inner, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-chart-pie-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <linearGradient id="kg-chart-pie-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#e1e1e7"/>
+      <stop offset=".5" stop-color="#adaeb8"/>
+      <stop offset="1" stop-color="#757683"/>
+    </linearGradient>
+    <path id="kg-chart-pie-window" d="M11 3C6.23 3.49 2.65 7.59 2.81 12.38C2.98 17.18 6.82 21.02 11.62 21.19C16.41 21.35 20.51 17.77 21 13H11V3Z"/>
+    <g id="kg-chart-pie-rear">
+      <path d="M11 3C6.23 3.49 2.65 7.59 2.81 12.38C2.98 17.18 6.82 21.02 11.62 21.19C16.41 21.35 20.51 17.77 21 13H11V3Z" fill="url(#kg-chart-pie-metal)"/>
+      <path d="M13 3.02V11H21C20.91 6.62 17.38 3.1 13 3.02Z" fill="url(#kg-chart-pie-frost)"/>
+    </g>
+    <g id="kg-chart-pie-art"><use href="#kg-chart-pie-rear"/></g>
+    <clipPath id="kg-chart-pie-glass"><use href="#kg-chart-pie-window"/></clipPath><filter id="kg-chart-pie-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-chart-pie-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-chart-pie-art"/>
+  <g clip-path="url(#kg-chart-pie-glass)"><g class="kg-rim"><use href="#kg-chart-pie-window" filter="url(#kg-chart-pie-rim)"/></g><g class="kg-core"><use href="#kg-chart-pie-window" filter="url(#kg-chart-pie-core)"/></g></g>
+</svg>

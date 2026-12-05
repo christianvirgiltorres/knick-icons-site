@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-mail-check-title">
+  <title id="kg-mail-check-title">Mail Check (glow inner, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-mail-check-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <linearGradient id="kg-mail-check-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-mail-check-window" d="M4.92 5H19.08Q21.5 5 21.5 7.42V13.67C21.05 13.08 20.47 12.61 19.8 12.28V7.78Q19.78 7.79 19.76 7.81L12.48 13.08Q12 13.43 11.52 13.08L4.24 7.81Q4.22 7.79 4.2 7.78V16.58Q4.2 17.3 4.92 17.3H12.82C12.9 17.91 13.1 18.48 13.38 19H4.92Q2.5 19 2.5 16.58V7.42Q2.5 5 4.92 5ZM18.51 6.7H5.49L12 11.41Z"/>
+    <g id="kg-mail-check-rear">
+      <path d="M4.92 5H19.08Q21.5 5 21.5 7.42V13.67C21.05 13.08 20.47 12.61 19.8 12.28V7.78Q19.78 7.79 19.76 7.81L12.48 13.08Q12 13.43 11.52 13.08L4.24 7.81Q4.22 7.79 4.2 7.78V16.58Q4.2 17.3 4.92 17.3H12.82C12.9 17.91 13.1 18.48 13.38 19H4.92Q2.5 19 2.5 16.58V7.42Q2.5 5 4.92 5ZM18.51 6.7H5.49L12 11.41Z" fill="url(#kg-mail-check-smoke)"/>
+      <path d="M13.85 16.65C13.85 14.55 15.55 12.85 17.65 12.85C19.75 12.85 21.45 14.55 21.45 16.65C21.45 18.75 19.75 20.45 17.65 20.45C15.55 20.45 13.85 18.75 13.85 16.65ZM15.88 16.13Q15.68 15.93 15.4 15.93Q15.12 15.92 14.93 16.12Q14.73 16.32 14.73 16.6Q14.72 16.88 14.92 17.07L16.4 18.57Q16.6 18.77 16.88 18.77Q17.16 18.78 17.35 18.58Q17.36 18.57 17.37 18.56L20.25 15.47Q20.44 15.27 20.43 14.99Q20.42 14.71 20.22 14.52Q20.02 14.33 19.74 14.34Q19.46 14.35 19.27 14.55L16.87 17.12Z" fill="url(#kg-mail-check-metal)"/>
+    </g>
+    <g id="kg-mail-check-art"><use href="#kg-mail-check-rear"/></g>
+    <clipPath id="kg-mail-check-glass"><use href="#kg-mail-check-window"/></clipPath><filter id="kg-mail-check-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-mail-check-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-mail-check-art"/>
+  <g clip-path="url(#kg-mail-check-glass)"><g class="kg-rim"><use href="#kg-mail-check-window" filter="url(#kg-mail-check-rim)"/></g><g class="kg-core"><use href="#kg-mail-check-window" filter="url(#kg-mail-check-core)"/></g></g>
+</svg>

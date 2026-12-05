@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-select-title">
+  <title id="kg-select-title">Select (glow both, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-select-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <linearGradient id="kg-select-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-select-window" d="M4.8 6.25H19.2Q21.65 6.25 21.65 8.7V15.3Q21.65 17.75 19.2 17.75H4.8Q2.35 17.75 2.35 15.3V8.7Q2.35 6.25 4.8 6.25ZM4.8 7.97Q4.07 7.97 4.07 8.7V15.3Q4.07 16.03 4.8 16.03H19.2Q19.93 16.03 19.93 15.3V8.7Q19.93 7.97 19.2 7.97Z"/>
+    <g id="kg-select-rear">
+      <path d="M4.8 6.25H19.2Q21.65 6.25 21.65 8.7V15.3Q21.65 17.75 19.2 17.75H4.8Q2.35 17.75 2.35 15.3V8.7Q2.35 6.25 4.8 6.25ZM4.8 7.97Q4.07 7.97 4.07 8.7V15.3Q4.07 16.03 4.8 16.03H19.2Q19.93 16.03 19.93 15.3V8.7Q19.93 7.97 19.2 7.97Z" fill="url(#kg-select-smoke)"/>
+      <path d="M15.61 10.02 17 11.41 18.39 10.02Q18.62 9.79 18.95 9.79Q19.28 9.79 19.51 10.02Q19.74 10.25 19.74 10.58Q19.74 10.91 19.51 11.14L17.56 13.09Q17.33 13.32 17 13.32Q16.67 13.32 16.44 13.09L14.49 11.14Q14.26 10.91 14.26 10.58Q14.26 10.25 14.49 10.02Q14.72 9.79 15.05 9.79Q15.38 9.79 15.61 10.02ZM5.85 11.21H11.25Q11.58 11.21 11.81 11.44Q12.04 11.67 12.04 12Q12.04 12.33 11.81 12.56Q11.58 12.79 11.25 12.79H5.85Q5.52 12.79 5.29 12.56Q5.06 12.33 5.06 12Q5.06 11.67 5.29 11.44Q5.52 11.21 5.85 11.21Z" fill="url(#kg-select-metal)"/>
+    </g>
+    <g id="kg-select-art"><use href="#kg-select-rear"/></g>
+    <filter id="kg-select-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-select-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-select-art" filter="url(#kg-select-halo)"/></mask><radialGradient id="kg-select-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-select-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-select-glass"><use href="#kg-select-window"/></clipPath><filter id="kg-select-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-select-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-select-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-select-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-select-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-select-art"/>
+  <g clip-path="url(#kg-select-glass)"><g class="kg-rim"><use href="#kg-select-window" filter="url(#kg-select-rim)"/></g><g class="kg-core"><use href="#kg-select-window" filter="url(#kg-select-core)"/></g></g>
+</svg>

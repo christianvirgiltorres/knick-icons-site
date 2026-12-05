@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="knick-activity-title">
+  <title id="knick-activity-title">Activity</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="knick-activity-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="knick-activity-window" d="M2.6 11.02H6.69L8.79 5.69Q8.94 5.32 9.31 5.16Q9.68 4.99 10.06 5.14Q10.5 5.32 10.63 5.77L13.58 15.44L15.31 11.6Q15.57 11.02 16.2 11.02H21.4Q21.8 11.02 22.09 11.31Q22.38 11.6 22.38 12Q22.38 12.4 22.09 12.69Q21.8 12.97 21.4 12.98H16.83L14.29 18.6Q14.11 19 13.68 19.13Q13.3 19.25 12.94 19.06Q12.58 18.87 12.47 18.48L9.58 9.01L8.26 12.36Q8.01 12.98 7.35 12.98H2.6Q2.2 12.97 1.91 12.69Q1.62 12.4 1.62 12Q1.62 11.6 1.91 11.31Q2.2 11.02 2.6 11.02Z"/>
+    <g id="knick-activity-rear">
+      <path d="M2.6 11.02H6.69L8.79 5.69Q8.94 5.32 9.31 5.16Q9.68 4.99 10.06 5.14Q10.5 5.32 10.63 5.77L13.58 15.44L15.31 11.6Q15.57 11.02 16.2 11.02H21.4Q21.8 11.02 22.09 11.31Q22.38 11.6 22.38 12Q22.38 12.4 22.09 12.69Q21.8 12.97 21.4 12.98H16.83L14.29 18.6Q14.11 19 13.68 19.13Q13.3 19.25 12.94 19.06Q12.58 18.87 12.47 18.48L9.58 9.01L8.26 12.36Q8.01 12.98 7.35 12.98H2.6Q2.2 12.97 1.91 12.69Q1.62 12.4 1.62 12Q1.62 11.6 1.91 11.31Q2.2 11.02 2.6 11.02Z" fill="url(#knick-activity-metal)"/>
+    </g>
+  </defs>
+  <use href="#knick-activity-rear"/>
+</svg>

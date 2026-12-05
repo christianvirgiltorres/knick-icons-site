@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-focus-title">
+  <title id="kg-focus-title">Focus (glow outer, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
+  <defs>
+    <linearGradient id="kg-focus-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <linearGradient id="kg-focus-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#e1e1e7"/>
+      <stop offset=".5" stop-color="#adaeb8"/>
+      <stop offset="1" stop-color="#757683"/>
+    </linearGradient>
+    <path id="kg-focus-window" d="M2.41 8.6V5.25Q2.41 2.41 5.25 2.41H8.6Q8.99 2.41 9.26 2.69Q9.53 2.96 9.53 3.35Q9.53 3.74 9.26 4.01Q8.99 4.28 8.6 4.28H5.25Q4.28 4.28 4.28 5.25V8.6Q4.28 8.99 4.01 9.26Q3.74 9.53 3.35 9.53Q2.96 9.53 2.69 9.26Q2.41 8.99 2.41 8.6ZM15.4 2.41H18.75Q21.58 2.41 21.58 5.25V8.6Q21.58 8.99 21.31 9.26Q21.04 9.53 20.65 9.53Q20.26 9.53 19.99 9.26Q19.71 8.99 19.72 8.6V5.25Q19.72 4.28 18.75 4.28H15.4Q15.01 4.28 14.74 4.01Q14.46 3.74 14.46 3.35Q14.46 2.96 14.74 2.69Q15.01 2.41 15.4 2.41ZM8.6 21.58H5.25Q2.41 21.58 2.41 18.75V15.4Q2.41 15.01 2.69 14.74Q2.96 14.46 3.35 14.46Q3.74 14.46 4.01 14.74Q4.28 15.01 4.28 15.4V18.75Q4.28 19.72 5.25 19.72H8.6Q8.99 19.72 9.26 19.99Q9.53 20.26 9.53 20.65Q9.53 21.04 9.26 21.31Q8.99 21.58 8.6 21.58ZM21.58 15.4V18.75Q21.58 21.58 18.75 21.58H15.4Q15.01 21.58 14.74 21.31Q14.46 21.04 14.46 20.65Q14.46 20.26 14.74 19.99Q15.01 19.72 15.4 19.72H18.75Q19.72 19.72 19.72 18.75V15.4Q19.71 15.01 19.99 14.74Q20.26 14.46 20.65 14.46Q21.04 14.46 21.31 14.74Q21.58 15.01 21.58 15.4Z"/>
+    <g id="kg-focus-rear">
+      <path d="M2.41 8.6V5.25Q2.41 2.41 5.25 2.41H8.6Q8.99 2.41 9.26 2.69Q9.53 2.96 9.53 3.35Q9.53 3.74 9.26 4.01Q8.99 4.28 8.6 4.28H5.25Q4.28 4.28 4.28 5.25V8.6Q4.28 8.99 4.01 9.26Q3.74 9.53 3.35 9.53Q2.96 9.53 2.69 9.26Q2.41 8.99 2.41 8.6ZM15.4 2.41H18.75Q21.58 2.41 21.58 5.25V8.6Q21.58 8.99 21.31 9.26Q21.04 9.53 20.65 9.53Q20.26 9.53 19.99 9.26Q19.71 8.99 19.72 8.6V5.25Q19.72 4.28 18.75 4.28H15.4Q15.01 4.28 14.74 4.01Q14.46 3.74 14.46 3.35Q14.46 2.96 14.74 2.69Q15.01 2.41 15.4 2.41ZM8.6 21.58H5.25Q2.41 21.58 2.41 18.75V15.4Q2.41 15.01 2.69 14.74Q2.96 14.46 3.35 14.46Q3.74 14.46 4.01 14.74Q4.28 15.01 4.28 15.4V18.75Q4.28 19.72 5.25 19.72H8.6Q8.99 19.72 9.26 19.99Q9.53 20.26 9.53 20.65Q9.53 21.04 9.26 21.31Q8.99 21.58 8.6 21.58ZM21.58 15.4V18.75Q21.58 21.58 18.75 21.58H15.4Q15.01 21.58 14.74 21.31Q14.46 21.04 14.46 20.65Q14.46 20.26 14.74 19.99Q15.01 19.72 15.4 19.72H18.75Q19.72 19.72 19.72 18.75V15.4Q19.71 15.01 19.99 14.74Q20.26 14.46 20.65 14.46Q21.04 14.46 21.31 14.74Q21.58 15.01 21.58 15.4Z" fill="url(#kg-focus-metal)"/>
+      <path d="M8.52 12C8.52 10.08 10.08 8.52 12 8.52C13.92 8.52 15.48 10.08 15.48 12C15.48 13.92 13.92 15.48 12 15.48C10.08 15.48 8.52 13.92 8.52 12ZM9.87 12C9.87 13.18 10.82 14.13 12 14.13C13.18 14.13 14.13 13.18 14.13 12C14.13 10.82 13.18 9.87 12 9.87C10.82 9.87 9.87 10.82 9.87 12ZM11.2 12C11.2 11.56 11.56 11.2 12 11.2C12.44 11.2 12.8 11.56 12.8 12C12.8 12.44 12.44 12.8 12 12.8C11.56 12.8 11.2 12.44 11.2 12Z" fill="url(#kg-focus-frost)"/>
+    </g>
+    <g id="kg-focus-art"><use href="#kg-focus-rear"/></g>
+    <filter id="kg-focus-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-focus-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-focus-art" filter="url(#kg-focus-halo)"/></mask><radialGradient id="kg-focus-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-focus-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-focus-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-focus-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-focus-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-focus-art"/>
+</svg>

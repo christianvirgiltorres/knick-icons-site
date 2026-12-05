@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="knick-pointer-click-title">
+  <title id="knick-pointer-click-title">Pointer Click</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="knick-pointer-click-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <linearGradient id="knick-pointer-click-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#e1e1e7"/>
+      <stop offset=".5" stop-color="#adaeb8"/>
+      <stop offset="1" stop-color="#757683"/>
+    </linearGradient>
+    <path id="knick-pointer-click-window" d="M5.6 7.15 17.7 13.2Q18.5 13.65 17.76 14.47L13.19 15.43L10.15 20.05Q9.4 20.65 8.97 19.68L5.6 7.15Z"/>
+    <g id="knick-pointer-click-rear">
+      <path d="M5.6 7.15 17.7 13.2Q18.5 13.65 17.76 14.47L13.19 15.43L10.15 20.05Q9.4 20.65 8.97 19.68L5.6 7.15Z" fill="url(#knick-pointer-click-metal)"/>
+      <path d="M4.27 9.73 2.61 10.18Q2.32 10.25 2.07 10.11Q1.81 9.96 1.73 9.68Q1.66 9.39 1.8 9.14Q1.95 8.88 2.23 8.8L3.89 8.35Q4.18 8.28 4.43 8.42Q4.69 8.57 4.77 8.85Q4.84 9.14 4.7 9.39Q4.55 9.65 4.27 9.73ZM12.44 7.36 10.94 8.08Q10.67 8.21 10.39 8.11Q10.12 8.01 9.99 7.75Q9.86 7.48 9.96 7.2Q10.06 6.93 10.32 6.8L11.82 6.08Q12.09 5.95 12.37 6.05Q12.64 6.15 12.77 6.41Q12.9 6.68 12.8 6.96Q12.7 7.23 12.44 7.36ZM9.72 4.66 8.55 5.81Q8.34 6.01 8.04 6.01Q7.75 6.01 7.54 5.8Q7.34 5.59 7.34 5.29Q7.34 5 7.55 4.79L8.72 3.64Q8.93 3.44 9.23 3.44Q9.52 3.44 9.73 3.65Q9.93 3.86 9.93 4.16Q9.93 4.45 9.72 4.66ZM6.09 3.05V4.4Q6.09 4.69 5.88 4.9Q5.67 5.11 5.38 5.11Q5.09 5.11 4.88 4.9Q4.67 4.69 4.67 4.4V3.05Q4.67 2.76 4.88 2.55Q5.09 2.34 5.38 2.34Q5.67 2.34 5.88 2.55Q6.09 2.76 6.09 3.05Z" fill="url(#knick-pointer-click-frost)"/>
+    </g>
+  </defs>
+  <use href="#knick-pointer-click-rear"/>
+</svg>

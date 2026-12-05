@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="knick-avatar-title">
+  <title id="knick-avatar-title">Avatar</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="knick-avatar-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <linearGradient id="knick-avatar-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="knick-avatar-window" d="M2.45 12C2.45 6.73 6.73 2.45 12 2.45C17.27 2.45 21.55 6.73 21.55 12C21.55 17.27 17.27 21.55 12 21.55C6.73 21.55 2.45 17.27 2.45 12ZM4.25 12C4.25 16.28 7.72 19.75 12 19.75C16.28 19.75 19.75 16.28 19.75 12C19.75 7.72 16.28 4.25 12 4.25C7.72 4.25 4.25 7.72 4.25 12Z"/>
+    <g id="knick-avatar-rear">
+      <path d="M2.45 12C2.45 6.73 6.73 2.45 12 2.45C17.27 2.45 21.55 6.73 21.55 12C21.55 17.27 17.27 21.55 12 21.55C6.73 21.55 2.45 17.27 2.45 12ZM4.25 12C4.25 16.28 7.72 19.75 12 19.75C16.28 19.75 19.75 16.28 19.75 12C19.75 7.72 16.28 4.25 12 4.25C7.72 4.25 4.25 7.72 4.25 12Z" fill="url(#knick-avatar-smoke)"/>
+      <path d="M5.65 17.65Q6.3 12.5 12 12.5Q17.7 12.5 18.35 17.65Q15.99 20.85 12 20.85Q8.01 20.85 5.65 17.65ZM9.1 8.65C9.1 7.05 10.4 5.75 12 5.75C13.6 5.75 14.9 7.05 14.9 8.65C14.9 10.25 13.6 11.55 12 11.55C10.4 11.55 9.1 10.25 9.1 8.65Z" fill="url(#knick-avatar-metal)"/>
+    </g>
+  </defs>
+  <use href="#knick-avatar-rear"/>
+</svg>

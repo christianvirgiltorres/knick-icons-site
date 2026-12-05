@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-backslash-title">
+  <title id="kg-backslash-title">Backslash (glow outer, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="kg-backslash-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-backslash-window" d="M7 3.43 18.8 19.23Q19.08 19.6 19.01 20.06Q18.95 20.52 18.57 20.8Q18.2 21.08 17.74 21.01Q17.28 20.95 17 20.57L5.2 4.77Q4.92 4.4 4.99 3.94Q5.05 3.48 5.43 3.2Q5.8 2.92 6.26 2.99Q6.72 3.05 7 3.43Z"/>
+    <g id="kg-backslash-rear">
+      <path d="M7 3.43 18.8 19.23Q19.08 19.6 19.01 20.06Q18.95 20.52 18.57 20.8Q18.2 21.08 17.74 21.01Q17.28 20.95 17 20.57L5.2 4.77Q4.92 4.4 4.99 3.94Q5.05 3.48 5.43 3.2Q5.8 2.92 6.26 2.99Q6.72 3.05 7 3.43Z" fill="url(#kg-backslash-metal)"/>
+    </g>
+    <g id="kg-backslash-art"><use href="#kg-backslash-rear"/></g>
+    <filter id="kg-backslash-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-backslash-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-backslash-art" filter="url(#kg-backslash-halo)"/></mask><radialGradient id="kg-backslash-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-backslash-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-backslash-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-backslash-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-backslash-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-backslash-art"/>
+</svg>

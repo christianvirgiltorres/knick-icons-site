@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-hash-title">
+  <title id="kg-hash-title">Hash (glow both, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-hash-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-hash-window" d="M10.86 3.82 10.13 8.02H15.25L16.04 3.48Q16.11 3.09 16.44 2.85Q16.77 2.62 17.17 2.69Q17.56 2.76 17.8 3.09Q18.03 3.42 17.96 3.82L17.23 8.02H20Q20.4 8.02 20.69 8.31Q20.97 8.6 20.97 9Q20.97 9.4 20.69 9.69Q20.4 9.98 20 9.98H16.89L16.19 14.02H19Q19.4 14.02 19.69 14.31Q19.97 14.6 19.97 15Q19.97 15.4 19.69 15.69Q19.4 15.97 19 15.98H15.85L15.06 20.52Q14.99 20.91 14.66 21.15Q14.33 21.38 13.93 21.31Q13.54 21.24 13.3 20.91Q13.07 20.58 13.14 20.18L13.87 15.98H8.75L7.96 20.52Q7.89 20.91 7.56 21.15Q7.23 21.38 6.83 21.31Q6.44 21.24 6.2 20.91Q5.97 20.58 6.04 20.18L6.77 15.98H4Q3.6 15.97 3.31 15.69Q3.02 15.4 3.02 15Q3.02 14.6 3.31 14.31Q3.6 14.02 4 14.02H7.11L7.81 9.98H5Q4.6 9.98 4.31 9.69Q4.02 9.4 4.02 9Q4.02 8.6 4.31 8.31Q4.6 8.02 5 8.02H8.15L8.94 3.48Q9.01 3.09 9.34 2.85Q9.67 2.62 10.07 2.69Q10.46 2.76 10.7 3.09Q10.93 3.42 10.86 3.82ZM9.79 9.98 9.09 14.02H14.21L14.91 9.98H9.79Z"/>
+    <g id="kg-hash-rear">
+      <path d="M10.86 3.82 10.13 8.02H15.25L16.04 3.48Q16.11 3.09 16.44 2.85Q16.77 2.62 17.17 2.69Q17.56 2.76 17.8 3.09Q18.03 3.42 17.96 3.82L17.23 8.02H20Q20.4 8.02 20.69 8.31Q20.97 8.6 20.97 9Q20.97 9.4 20.69 9.69Q20.4 9.98 20 9.98H16.89L16.19 14.02H19Q19.4 14.02 19.69 14.31Q19.97 14.6 19.97 15Q19.97 15.4 19.69 15.69Q19.4 15.97 19 15.98H15.85L15.06 20.52Q14.99 20.91 14.66 21.15Q14.33 21.38 13.93 21.31Q13.54 21.24 13.3 20.91Q13.07 20.58 13.14 20.18L13.87 15.98H8.75L7.96 20.52Q7.89 20.91 7.56 21.15Q7.23 21.38 6.83 21.31Q6.44 21.24 6.2 20.91Q5.97 20.58 6.04 20.18L6.77 15.98H4Q3.6 15.97 3.31 15.69Q3.02 15.4 3.02 15Q3.02 14.6 3.31 14.31Q3.6 14.02 4 14.02H7.11L7.81 9.98H5Q4.6 9.98 4.31 9.69Q4.02 9.4 4.02 9Q4.02 8.6 4.31 8.31Q4.6 8.02 5 8.02H8.15L8.94 3.48Q9.01 3.09 9.34 2.85Q9.67 2.62 10.07 2.69Q10.46 2.76 10.7 3.09Q10.93 3.42 10.86 3.82ZM9.79 9.98 9.09 14.02H14.21L14.91 9.98H9.79Z" fill="url(#kg-hash-metal)"/>
+    </g>
+    <g id="kg-hash-art"><use href="#kg-hash-rear"/></g>
+    <filter id="kg-hash-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-hash-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-hash-art" filter="url(#kg-hash-halo)"/></mask><radialGradient id="kg-hash-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-hash-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-hash-glass"><use href="#kg-hash-window"/></clipPath><filter id="kg-hash-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-hash-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-hash-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-hash-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-hash-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-hash-art"/>
+  <g clip-path="url(#kg-hash-glass)"><g class="kg-rim"><use href="#kg-hash-window" filter="url(#kg-hash-rim)"/></g><g class="kg-core"><use href="#kg-hash-window" filter="url(#kg-hash-core)"/></g></g>
+</svg>

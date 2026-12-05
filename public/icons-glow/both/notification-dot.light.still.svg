@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-notification-dot-title">
+  <title id="kg-notification-dot-title">Notification Dot (glow both, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-notification-dot-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <linearGradient id="kg-notification-dot-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#e1e1e7"/>
+      <stop offset=".5" stop-color="#adaeb8"/>
+      <stop offset="1" stop-color="#757683"/>
+    </linearGradient>
+    <path id="kg-notification-dot-window" d="M4.45 16.35C6.6 14.41 6.85 12.13 6.85 9.15C6.85 6.31 9.16 4 12 4C12.91 4 13.76 4.23 14.5 4.64C14.48 4.8 14.47 4.96 14.47 5.12C14.47 6.89 15.58 8.41 17.15 9C17.15 9.05 17.15 9.1 17.15 9.15C17.15 12.13 17.4 14.41 19.55 16.35Q19.91 16.78 19.81 17.05Q19.72 17.31 19.2 17.42H4.8Q4.28 17.31 4.19 17.05Q4.09 16.78 4.45 16.35ZM9.5 18.97H14.5Q14 21.02 12 21.02Q10 21.02 9.5 18.97Z"/>
+    <g id="kg-notification-dot-rear">
+      <path d="M4.45 16.35C6.6 14.41 6.85 12.13 6.85 9.15C6.85 6.31 9.16 4 12 4C12.91 4 13.76 4.23 14.5 4.64C14.48 4.8 14.47 4.96 14.47 5.12C14.47 6.89 15.58 8.41 17.15 9C17.15 9.05 17.15 9.1 17.15 9.15C17.15 12.13 17.4 14.41 19.55 16.35Q19.91 16.78 19.81 17.05Q19.72 17.31 19.2 17.42H4.8Q4.28 17.31 4.19 17.05Q4.09 16.78 4.45 16.35ZM9.5 18.97H14.5Q14 21.02 12 21.02Q10 21.02 9.5 18.97Z" fill="url(#kg-notification-dot-metal)"/>
+      <path d="M15.94 5.12C15.94 6.6 17.14 7.8 18.62 7.8C20.1 7.8 21.3 6.6 21.3 5.12C21.3 3.64 20.1 2.44 18.62 2.44C17.14 2.44 15.94 3.64 15.94 5.12Z" fill="url(#kg-notification-dot-frost)"/>
+    </g>
+    <g id="kg-notification-dot-art"><use href="#kg-notification-dot-rear"/></g>
+    <filter id="kg-notification-dot-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-notification-dot-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-notification-dot-art" filter="url(#kg-notification-dot-halo)"/></mask><radialGradient id="kg-notification-dot-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-notification-dot-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-notification-dot-glass"><use href="#kg-notification-dot-window"/></clipPath><filter id="kg-notification-dot-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-notification-dot-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-notification-dot-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-notification-dot-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-notification-dot-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-notification-dot-art"/>
+  <g clip-path="url(#kg-notification-dot-glass)"><g class="kg-rim"><use href="#kg-notification-dot-window" filter="url(#kg-notification-dot-rim)"/></g><g class="kg-core"><use href="#kg-notification-dot-window" filter="url(#kg-notification-dot-core)"/></g></g>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-mail-open-title">
+  <title id="kg-mail-open-title">Mail Open (glow inner, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-mail-open-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <linearGradient id="kg-mail-open-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#e1e1e7"/>
+      <stop offset=".5" stop-color="#adaeb8"/>
+      <stop offset="1" stop-color="#757683"/>
+    </linearGradient>
+    <linearGradient id="kg-mail-open-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-mail-open-window" d="M2.5 9.65 11.05 3.08Q12 2.32 12.95 3.08L21.5 9.65L12 15.05L2.5 9.65Z"/>
+    <g id="kg-mail-open-rear">
+      <path d="M2.5 9.65 11.05 3.08Q12 2.32 12.95 3.08L21.5 9.65L12 15.05L2.5 9.65Z" fill="url(#kg-mail-open-smoke)"/>
+      <path d="M7.83 7.2H16.17Q17.25 7.2 17.25 8.28V14.22Q17.25 15.3 16.17 15.3H7.83Q6.75 15.3 6.75 14.22V8.28Q6.75 7.2 7.83 7.2ZM8.45 9.83Q8.1 9.83 8.1 10.18V10.68Q8.1 11.03 8.45 11.03H15.55Q15.9 11.03 15.9 10.68V10.18Q15.9 9.83 15.55 9.83Z" fill="url(#kg-mail-open-frost)"/>
+      <path d="M2.5 10.55 11.06 15.1Q12 15.6 12.94 15.1L21.5 10.55V18.42Q21.5 20.15 19.7 20.15H4.3Q2.5 20.15 2.5 18.42V10.55Z" fill="url(#kg-mail-open-metal)"/>
+    </g>
+    <g id="kg-mail-open-art"><use href="#kg-mail-open-rear"/></g>
+    <clipPath id="kg-mail-open-glass"><use href="#kg-mail-open-window"/></clipPath><filter id="kg-mail-open-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-mail-open-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-mail-open-art"/>
+  <g clip-path="url(#kg-mail-open-glass)"><g class="kg-rim"><use href="#kg-mail-open-window" filter="url(#kg-mail-open-rim)"/></g><g class="kg-core"><use href="#kg-mail-open-window" filter="url(#kg-mail-open-core)"/></g></g>
+</svg>

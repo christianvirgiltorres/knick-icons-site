@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-coins-title">
+  <title id="kg-coins-title">Coins (glow outer, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
+  <defs>
+    <linearGradient id="kg-coins-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <linearGradient id="kg-coins-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <linearGradient id="kg-coins-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#e1e1e7"/>
+      <stop offset=".5" stop-color="#adaeb8"/>
+      <stop offset="1" stop-color="#757683"/>
+    </linearGradient>
+    <path id="kg-coins-window" d="M10.07 5.24C11.23 3.64 13.12 2.6 15.25 2.6C18.78 2.6 21.65 5.47 21.65 9C21.65 11.9 19.72 14.36 17.07 15.14C17.21 14.56 17.28 13.95 17.29 13.32C18.91 12.56 20.03 10.91 20.03 9C20.03 6.36 17.89 4.22 15.25 4.22C13.92 4.22 12.72 4.76 11.86 5.63C11.29 5.44 10.69 5.31 10.07 5.24Z"/>
+    <g id="kg-coins-rear">
+      <path d="M10.07 5.24C11.23 3.64 13.12 2.6 15.25 2.6C18.78 2.6 21.65 5.47 21.65 9C21.65 11.9 19.72 14.36 17.07 15.14C17.21 14.56 17.28 13.95 17.29 13.32C18.91 12.56 20.03 10.91 20.03 9C20.03 6.36 17.89 4.22 15.25 4.22C13.92 4.22 12.72 4.76 11.86 5.63C11.29 5.44 10.69 5.31 10.07 5.24Z" fill="url(#kg-coins-smoke)"/>
+      <path d="M2.09 13.25C2.09 9.3 5.29 6.1 9.24 6.1C13.19 6.1 16.39 9.3 16.39 13.25C16.39 17.2 13.19 20.4 9.24 20.4C5.29 20.4 2.09 17.2 2.09 13.25ZM3.92 13.25C3.92 16.19 6.3 18.57 9.24 18.57C12.18 18.57 14.56 16.19 14.56 13.25C14.56 10.31 12.18 7.93 9.24 7.93C6.3 7.93 3.92 10.31 3.92 13.25Z" fill="url(#kg-coins-metal)"/>
+      <path d="M6.95 12.3Q7.53 11.24 8.82 11.11V10.13Q8.82 9.73 9.23 9.73Q9.63 9.73 9.63 10.13V11.11Q11.03 11.25 11.49 12.27Q11.49 12.28 11.5 12.29Q11.8 13.06 11.2 13.58Q10.73 13.99 9.64 14.19Q9.64 14.19 9.63 14.19V15.57Q9.67 15.57 9.7 15.58Q10.51 15.57 11.35 15Q11.68 14.77 11.91 15.1Q12.14 15.43 11.81 15.66Q10.77 16.39 9.68 16.38Q9.66 16.38 9.63 16.38V16.61Q9.63 17.02 9.23 17.02Q8.82 17.02 8.82 16.61V16.28Q7.77 16 7.57 15.03Q7.57 15.02 7.57 15.02Q7.45 14.34 8.06 13.9Q8.35 13.69 8.82 13.55V11.93Q8.01 12.05 7.65 12.7Q7.56 12.87 7.42 12.91Q7.28 12.95 7.1 12.85Q6.75 12.66 6.95 12.3ZM9.63 11.93V13.37Q10.39 13.21 10.67 12.97Q10.83 12.83 10.75 12.6Q10.49 12.04 9.63 11.93ZM8.82 14.4Q8.65 14.47 8.53 14.56Q8.34 14.7 8.37 14.88Q8.44 15.24 8.82 15.42V14.4Z" fill="url(#kg-coins-frost)"/>
+    </g>
+    <g id="kg-coins-art"><use href="#kg-coins-rear"/></g>
+    <filter id="kg-coins-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-coins-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-coins-art" filter="url(#kg-coins-halo)"/></mask><radialGradient id="kg-coins-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-coins-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-coins-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-coins-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-coins-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-coins-art"/>
+</svg>

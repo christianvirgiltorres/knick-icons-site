@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-sitemap-title">
+  <title id="kg-sitemap-title">Sitemap (glow both, dark surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-sitemap-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <linearGradient id="kg-sitemap-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-sitemap-window" d="M12.82 7V11.18H19.15Q19.49 11.18 19.73 11.42Q19.97 11.66 19.98 12V16.3Q19.97 16.64 19.73 16.88Q19.49 17.12 19.15 17.12Q18.81 17.12 18.57 16.88Q18.32 16.64 18.32 16.3V12.82H12.82V16.4Q12.82 16.74 12.58 16.98Q12.34 17.22 12 17.22Q11.66 17.22 11.42 16.98Q11.17 16.74 11.18 16.4V12.82H5.67V16.3Q5.67 16.64 5.43 16.88Q5.19 17.12 4.85 17.12Q4.51 17.12 4.27 16.88Q4.02 16.64 4.03 16.3V12Q4.02 11.66 4.27 11.42Q4.51 11.18 4.85 11.18H11.18V7Q11.17 6.66 11.42 6.42Q11.66 6.18 12 6.18Q12.34 6.18 12.58 6.42Q12.82 6.66 12.82 7Z"/>
+    <g id="kg-sitemap-rear">
+      <path d="M12.82 7V11.18H19.15Q19.49 11.18 19.73 11.42Q19.97 11.66 19.98 12V16.3Q19.97 16.64 19.73 16.88Q19.49 17.12 19.15 17.12Q18.81 17.12 18.57 16.88Q18.32 16.64 18.32 16.3V12.82H12.82V16.4Q12.82 16.74 12.58 16.98Q12.34 17.22 12 17.22Q11.66 17.22 11.42 16.98Q11.17 16.74 11.18 16.4V12.82H5.67V16.3Q5.67 16.64 5.43 16.88Q5.19 17.12 4.85 17.12Q4.51 17.12 4.27 16.88Q4.02 16.64 4.03 16.3V12Q4.02 11.66 4.27 11.42Q4.51 11.18 4.85 11.18H11.18V7Q11.17 6.66 11.42 6.42Q11.66 6.18 12 6.18Q12.34 6.18 12.58 6.42Q12.82 6.66 12.82 7Z" fill="url(#kg-sitemap-smoke)"/>
+      <path d="M9.92 2.6H14.08Q15 2.6 15 3.52V6.13Q15 7.05 14.08 7.05H9.92Q9 7.05 9 6.13V3.52Q9 2.6 9.92 2.6ZM10.45 16.2H13.55Q14.55 16.2 14.55 17.2V20.3Q14.55 21.3 13.55 21.3H10.45Q9.45 21.3 9.45 20.3V17.2Q9.45 16.2 10.45 16.2ZM17.6 16.2H20.7Q21.7 16.2 21.7 17.2V20.3Q21.7 21.3 20.7 21.3H17.6Q16.6 21.3 16.6 20.3V17.2Q16.6 16.2 17.6 16.2ZM3.3 16.2H6.4Q7.4 16.2 7.4 17.2V20.3Q7.4 21.3 6.4 21.3H3.3Q2.3 21.3 2.3 20.3V17.2Q2.3 16.2 3.3 16.2Z" fill="url(#kg-sitemap-metal)"/>
+    </g>
+    <g id="kg-sitemap-art"><use href="#kg-sitemap-rear"/></g>
+    <filter id="kg-sitemap-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-sitemap-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-sitemap-art" filter="url(#kg-sitemap-halo)"/></mask><radialGradient id="kg-sitemap-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-sitemap-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-sitemap-glass"><use href="#kg-sitemap-window"/></clipPath><filter id="kg-sitemap-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-sitemap-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-sitemap-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-sitemap-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-sitemap-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-sitemap-art"/>
+  <g clip-path="url(#kg-sitemap-glass)"><g class="kg-rim"><use href="#kg-sitemap-window" filter="url(#kg-sitemap-rim)"/></g><g class="kg-core"><use href="#kg-sitemap-window" filter="url(#kg-sitemap-core)"/></g></g>
+</svg>

@@ -4,8 +4,8 @@
     "repo": "christianvirgiltorres/knick-icons",
     "url": "https://github.com/christianvirgiltorres/knick-icons",
     "galleryUrl": "https://christianvirgiltorres.github.io/knick-icons/",
-    "commit": "c868cd98821aab455d49a7aef86e38dae2783a90",
-    "commitDate": "2026-12-06T00:34:01+08:00"
+    "commit": "974c8b9697f5860316e28b7584a1d714351deb6b",
+    "commitDate": "2026-12-06T01:03:42+08:00"
   },
   "package": {
     "name": "knick-icons",
@@ -19,9 +19,87 @@
     "version": "0.3.0",
     "tagged": false,
     "releaseUrl": null,
-    "date": "2026-12-06T00:34:01+08:00"
+    "date": "2026-12-06T01:03:42+08:00"
   },
   "icons": [
+    {
+      "name": "accordion",
+      "component": "Accordion",
+      "title": "Accordion",
+      "keywords": [
+        "expand",
+        "collapse",
+        "disclosure",
+        "sections",
+        "accessible",
+        "panels"
+      ],
+      "bytes": 3591,
+      "gradients": 1,
+      "sha256": "35116c4244edc22ce3698961d6547d8636147cee50074b8eebb909fd86860082",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5228,
+          "light": 5229,
+          "darkStill": 5005,
+          "lightStill": 5006
+        },
+        {
+          "variant": "inner",
+          "dark": 5090,
+          "light": 5090,
+          "darkStill": 4714,
+          "lightStill": 4715
+        },
+        {
+          "variant": "both",
+          "dark": 6580,
+          "light": 6580,
+          "darkStill": 6047,
+          "lightStill": 6048
+        }
+      ]
+    },
+    {
+      "name": "activity",
+      "component": "Activity",
+      "title": "Activity",
+      "keywords": [
+        "activity",
+        "pulse",
+        "heartbeat",
+        "telemetry",
+        "monitoring",
+        "waveform"
+      ],
+      "bytes": 2633,
+      "gradients": 1,
+      "sha256": "aedcd215130f17f9865489de3b4cfd190864c5fa2905ab3d6335e1f9a661e8c3",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4259,
+          "light": 4260,
+          "darkStill": 4036,
+          "lightStill": 4037
+        },
+        {
+          "variant": "inner",
+          "dark": 4121,
+          "light": 4121,
+          "darkStill": 3745,
+          "lightStill": 3746
+        },
+        {
+          "variant": "both",
+          "dark": 5602,
+          "light": 5602,
+          "darkStill": 5069,
+          "lightStill": 5070
+        }
+      ]
+    },
     {
       "name": "add",
       "component": "Add",
@@ -676,6 +754,123 @@
       ]
     },
     {
+      "name": "at-sign",
+      "component": "AtSign",
+      "title": "At Sign",
+      "keywords": [
+        "at",
+        "sign",
+        "mention",
+        "handle",
+        "email",
+        "username"
+      ],
+      "bytes": 3285,
+      "gradients": 1,
+      "sha256": "4e213ed8a257c67029945adba4726739516bb1f5ba2d0168a7a0ca12d1537691",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4900,
+          "light": 4901,
+          "darkStill": 4677,
+          "lightStill": 4678
+        },
+        {
+          "variant": "inner",
+          "dark": 4762,
+          "light": 4762,
+          "darkStill": 4386,
+          "lightStill": 4387
+        },
+        {
+          "variant": "both",
+          "dark": 6234,
+          "light": 6234,
+          "darkStill": 5701,
+          "lightStill": 5702
+        }
+      ]
+    },
+    {
+      "name": "avatar",
+      "component": "Avatar",
+      "title": "Avatar",
+      "keywords": [
+        "user",
+        "profile",
+        "avatar",
+        "account",
+        "portrait",
+        "contact"
+      ],
+      "bytes": 2803,
+      "gradients": 2,
+      "sha256": "7fd6e443502034cf21f5412da84eb76f2f8131e78e9f4450bafe8b4ec55fb292",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4401,
+          "light": 4402,
+          "darkStill": 4178,
+          "lightStill": 4179
+        },
+        {
+          "variant": "inner",
+          "dark": 4263,
+          "light": 4263,
+          "darkStill": 3887,
+          "lightStill": 3888
+        },
+        {
+          "variant": "both",
+          "dark": 5726,
+          "light": 5726,
+          "darkStill": 5193,
+          "lightStill": 5194
+        }
+      ]
+    },
+    {
+      "name": "backslash",
+      "component": "Backslash",
+      "title": "Backslash",
+      "keywords": [
+        "back",
+        "slash",
+        "escape",
+        "path",
+        "separator",
+        "code"
+      ],
+      "bytes": 2147,
+      "gradients": 1,
+      "sha256": "5d6d866e57ff16ecbd45fd98d5469b58b655c8fb92cd17439868015139b3c3b6",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 3784,
+          "light": 3785,
+          "darkStill": 3561,
+          "lightStill": 3562
+        },
+        {
+          "variant": "inner",
+          "dark": 3646,
+          "light": 3646,
+          "darkStill": 3270,
+          "lightStill": 3271
+        },
+        {
+          "variant": "both",
+          "dark": 5136,
+          "light": 5136,
+          "darkStill": 4603,
+          "lightStill": 4604
+        }
+      ]
+    },
+    {
       "name": "balloon",
       "component": "Balloon",
       "title": "Balloon",
@@ -708,6 +903,86 @@
           "light": 7254,
           "darkStill": 6721,
           "lightStill": 6722
+        }
+      ]
+    },
+    {
+      "name": "bank",
+      "component": "Bank",
+      "title": "Bank",
+      "keywords": [
+        "bank",
+        "payments",
+        "transfer",
+        "financial",
+        "institution",
+        "government",
+        "building"
+      ],
+      "bytes": 3513,
+      "gradients": 1,
+      "sha256": "c70fe10bb803f3c66900e4f7c87a643a911523cf76e6ed47437e33a1dff82f6b",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5095,
+          "light": 5096,
+          "darkStill": 4872,
+          "lightStill": 4873
+        },
+        {
+          "variant": "inner",
+          "dark": 4957,
+          "light": 4957,
+          "darkStill": 4581,
+          "lightStill": 4582
+        },
+        {
+          "variant": "both",
+          "dark": 6402,
+          "light": 6402,
+          "darkStill": 5869,
+          "lightStill": 5870
+        }
+      ]
+    },
+    {
+      "name": "barcode",
+      "component": "Barcode",
+      "title": "Barcode",
+      "keywords": [
+        "barcode",
+        "UPC",
+        "SKU",
+        "inventory",
+        "retail",
+        "product",
+        "lines"
+      ],
+      "bytes": 3179,
+      "gradients": 1,
+      "sha256": "317e81eb1bfb242d419e5d36660eea11b29cf4b4508b39365e569b94d224dfb6",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4794,
+          "light": 4795,
+          "darkStill": 4571,
+          "lightStill": 4572
+        },
+        {
+          "variant": "inner",
+          "dark": 4656,
+          "light": 4656,
+          "darkStill": 4280,
+          "lightStill": 4281
+        },
+        {
+          "variant": "both",
+          "dark": 6128,
+          "light": 6128,
+          "darkStill": 5595,
+          "lightStill": 5596
         }
       ]
     },
@@ -856,6 +1131,87 @@
       ]
     },
     {
+      "name": "binary",
+      "component": "Binary",
+      "title": "Binary",
+      "keywords": [
+        "binary",
+        "base",
+        "two",
+        "bit",
+        "zero",
+        "one",
+        "machine",
+        "code"
+      ],
+      "bytes": 2929,
+      "gradients": 1,
+      "sha256": "0dcba7c3ac5cbcd4831208306ba8a499d2e6d0aa5bde1d82c7b0e147b21bdfae",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4533,
+          "light": 4534,
+          "darkStill": 4310,
+          "lightStill": 4311
+        },
+        {
+          "variant": "inner",
+          "dark": 4395,
+          "light": 4395,
+          "darkStill": 4019,
+          "lightStill": 4020
+        },
+        {
+          "variant": "both",
+          "dark": 5858,
+          "light": 5858,
+          "darkStill": 5325,
+          "lightStill": 5326
+        }
+      ]
+    },
+    {
+      "name": "blockquote",
+      "component": "Blockquote",
+      "title": "Blockquote",
+      "keywords": [
+        "blockquote",
+        "quotation",
+        "quote",
+        "citation",
+        "pull",
+        "quote",
+        "editor"
+      ],
+      "bytes": 2395,
+      "gradients": 1,
+      "sha256": "7d40b2ce93fd9315ee7670e1190e4c1abe13e9b1decd6ac8d2a76d2240e9949c",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4043,
+          "light": 4044,
+          "darkStill": 3820,
+          "lightStill": 3821
+        },
+        {
+          "variant": "inner",
+          "dark": 3905,
+          "light": 3905,
+          "darkStill": 3529,
+          "lightStill": 3530
+        },
+        {
+          "variant": "both",
+          "dark": 5404,
+          "light": 5404,
+          "darkStill": 4871,
+          "lightStill": 4872
+        }
+      ]
+    },
+    {
       "name": "bold",
       "component": "Bold",
       "title": "Bold",
@@ -962,6 +1318,46 @@
           "light": 7164,
           "darkStill": 6631,
           "lightStill": 6632
+        }
+      ]
+    },
+    {
+      "name": "book-open",
+      "component": "BookOpen",
+      "title": "Book Open",
+      "keywords": [
+        "reading",
+        "docs",
+        "manual",
+        "guide",
+        "open",
+        "book",
+        "documentation"
+      ],
+      "bytes": 3320,
+      "gradients": 2,
+      "sha256": "2301c3fc05f6abb2bf1d1c6f9b0c78a9cb178cab483145de35ed575d652cebaf",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4951,
+          "light": 4952,
+          "darkStill": 4728,
+          "lightStill": 4729
+        },
+        {
+          "variant": "inner",
+          "dark": 4813,
+          "light": 4813,
+          "darkStill": 4437,
+          "lightStill": 4438
+        },
+        {
+          "variant": "both",
+          "dark": 6303,
+          "light": 6303,
+          "darkStill": 5770,
+          "lightStill": 5771
         }
       ]
     },
@@ -1114,6 +1510,44 @@
           "light": 5942,
           "darkStill": 5409,
           "lightStill": 5410
+        }
+      ]
+    },
+    {
+      "name": "breadcrumb",
+      "component": "Breadcrumb",
+      "title": "Breadcrumb",
+      "keywords": [
+        "breadcrumb",
+        "navigation",
+        "path",
+        "trail",
+        "hierarchy"
+      ],
+      "bytes": 2948,
+      "gradients": 2,
+      "sha256": "10945f4fd282f621e9eae6faf47ac2f151ad5da980025492cb2537d80e9ab2bc",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4590,
+          "light": 4591,
+          "darkStill": 4367,
+          "lightStill": 4368
+        },
+        {
+          "variant": "inner",
+          "dark": 4452,
+          "light": 4452,
+          "darkStill": 4076,
+          "lightStill": 4077
+        },
+        {
+          "variant": "both",
+          "dark": 5951,
+          "light": 5951,
+          "darkStill": 5418,
+          "lightStill": 5419
         }
       ]
     },
@@ -1373,6 +1807,84 @@
       ]
     },
     {
+      "name": "calendar-check",
+      "component": "CalendarCheck",
+      "title": "Calendar Check",
+      "keywords": [
+        "calendar",
+        "event",
+        "confirmed",
+        "booked",
+        "date",
+        "schedule"
+      ],
+      "bytes": 3669,
+      "gradients": 2,
+      "sha256": "d78fe0b279134bc0477fbcd6c7c9f913a33048a298ec5ba7a853abd958b341b5",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5355,
+          "light": 5356,
+          "darkStill": 5132,
+          "lightStill": 5133
+        },
+        {
+          "variant": "inner",
+          "dark": 5217,
+          "light": 5217,
+          "darkStill": 4841,
+          "lightStill": 4842
+        },
+        {
+          "variant": "both",
+          "dark": 6752,
+          "light": 6752,
+          "darkStill": 6219,
+          "lightStill": 6220
+        }
+      ]
+    },
+    {
+      "name": "calendar-range",
+      "component": "CalendarRange",
+      "title": "Calendar Range",
+      "keywords": [
+        "calendar",
+        "range",
+        "dates",
+        "schedule",
+        "period",
+        "picker"
+      ],
+      "bytes": 3898,
+      "gradients": 2,
+      "sha256": "fc0c055b8eb69b3fda0f8c865183ad15a144f3984ff60b5079193c79cb1500e4",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5584,
+          "light": 5585,
+          "darkStill": 5361,
+          "lightStill": 5362
+        },
+        {
+          "variant": "inner",
+          "dark": 5446,
+          "light": 5446,
+          "darkStill": 5070,
+          "lightStill": 5071
+        },
+        {
+          "variant": "both",
+          "dark": 6981,
+          "light": 6981,
+          "darkStill": 6448,
+          "lightStill": 6449
+        }
+      ]
+    },
+    {
       "name": "camera",
       "component": "Camera",
       "title": "Camera",
@@ -1445,6 +1957,45 @@
       ]
     },
     {
+      "name": "carousel",
+      "component": "Carousel",
+      "title": "Carousel",
+      "keywords": [
+        "carousel",
+        "slides",
+        "gallery",
+        "slideshow",
+        "swipe",
+        "pagination"
+      ],
+      "bytes": 3114,
+      "gradients": 2,
+      "sha256": "de12d1c0be9268d0e83edb13f85851077cbe21bdb3d5b0218d34e3fb88ff2ca3",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4734,
+          "light": 4735,
+          "darkStill": 4511,
+          "lightStill": 4512
+        },
+        {
+          "variant": "inner",
+          "dark": 4596,
+          "light": 4596,
+          "darkStill": 4220,
+          "lightStill": 4221
+        },
+        {
+          "variant": "both",
+          "dark": 6077,
+          "light": 6077,
+          "darkStill": 5544,
+          "lightStill": 5545
+        }
+      ]
+    },
+    {
       "name": "cart",
       "component": "Cart",
       "title": "Cart",
@@ -1477,6 +2028,245 @@
           "light": 7150,
           "darkStill": 6617,
           "lightStill": 6618
+        }
+      ]
+    },
+    {
+      "name": "chart-area",
+      "component": "ChartArea",
+      "title": "Chart Area",
+      "keywords": [
+        "area",
+        "chart",
+        "analytics",
+        "data",
+        "timeseries",
+        "region",
+        "graph"
+      ],
+      "bytes": 2654,
+      "gradients": 2,
+      "sha256": "ab19121f96ca441b36fdfd46a3bff58958e1901d05695acb86bc8af8bf011079",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4296,
+          "light": 4297,
+          "darkStill": 4073,
+          "lightStill": 4074
+        },
+        {
+          "variant": "inner",
+          "dark": 4158,
+          "light": 4158,
+          "darkStill": 3782,
+          "lightStill": 3783
+        },
+        {
+          "variant": "both",
+          "dark": 5657,
+          "light": 5657,
+          "darkStill": 5124,
+          "lightStill": 5125
+        }
+      ]
+    },
+    {
+      "name": "chart-bar",
+      "component": "ChartBar",
+      "title": "Chart Bar",
+      "keywords": [
+        "bar",
+        "chart",
+        "analytics",
+        "data",
+        "columns",
+        "metrics",
+        "reporting"
+      ],
+      "bytes": 2937,
+      "gradients": 2,
+      "sha256": "ae1a6ad22a1a05b72ea7d215f57d56ea2741051fce4aba33a176c2c80fc1a322",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4568,
+          "light": 4569,
+          "darkStill": 4345,
+          "lightStill": 4346
+        },
+        {
+          "variant": "inner",
+          "dark": 4430,
+          "light": 4430,
+          "darkStill": 4054,
+          "lightStill": 4055
+        },
+        {
+          "variant": "both",
+          "dark": 5920,
+          "light": 5920,
+          "darkStill": 5387,
+          "lightStill": 5388
+        }
+      ]
+    },
+    {
+      "name": "chart-donut",
+      "component": "ChartDonut",
+      "title": "Chart Donut",
+      "keywords": [
+        "donut",
+        "ring",
+        "chart",
+        "data",
+        "proportion",
+        "analytics",
+        "segments"
+      ],
+      "bytes": 3212,
+      "gradients": 2,
+      "sha256": "a832b8345a0077fc22f9c6c6b8232da150d33a81e1b50a53257b85c8ec099ca7",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4865,
+          "light": 4866,
+          "darkStill": 4642,
+          "lightStill": 4643
+        },
+        {
+          "variant": "inner",
+          "dark": 4727,
+          "light": 4727,
+          "darkStill": 4351,
+          "lightStill": 4352
+        },
+        {
+          "variant": "both",
+          "dark": 6235,
+          "light": 6235,
+          "darkStill": 5702,
+          "lightStill": 5703
+        }
+      ]
+    },
+    {
+      "name": "chart-line",
+      "component": "ChartLine",
+      "title": "Chart Line",
+      "keywords": [
+        "line",
+        "chart",
+        "metrics",
+        "analytics",
+        "trends",
+        "plot",
+        "reporting"
+      ],
+      "bytes": 2909,
+      "gradients": 2,
+      "sha256": "078061910166c4d67d748c08db64b1ed945316752038defff79d912c33505d65",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4551,
+          "light": 4552,
+          "darkStill": 4328,
+          "lightStill": 4329
+        },
+        {
+          "variant": "inner",
+          "dark": 4413,
+          "light": 4413,
+          "darkStill": 4037,
+          "lightStill": 4038
+        },
+        {
+          "variant": "both",
+          "dark": 5912,
+          "light": 5912,
+          "darkStill": 5379,
+          "lightStill": 5380
+        }
+      ]
+    },
+    {
+      "name": "chart-pie",
+      "component": "ChartPie",
+      "title": "Chart Pie",
+      "keywords": [
+        "pie",
+        "chart",
+        "shares",
+        "distribution",
+        "segments",
+        "analytics",
+        "parts"
+      ],
+      "bytes": 2343,
+      "gradients": 2,
+      "sha256": "fb5cccceb9381302e351c6429520043bceb8202767c72ff852eea9b0bbca789d",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 3974,
+          "light": 3975,
+          "darkStill": 3751,
+          "lightStill": 3752
+        },
+        {
+          "variant": "inner",
+          "dark": 3836,
+          "light": 3836,
+          "darkStill": 3460,
+          "lightStill": 3461
+        },
+        {
+          "variant": "both",
+          "dark": 5326,
+          "light": 5326,
+          "darkStill": 4793,
+          "lightStill": 4794
+        }
+      ]
+    },
+    {
+      "name": "chart-scatter",
+      "component": "ChartScatter",
+      "title": "Chart Scatter",
+      "keywords": [
+        "scatter",
+        "plot",
+        "points",
+        "correlation",
+        "distribution",
+        "analytics"
+      ],
+      "bytes": 3491,
+      "gradients": 2,
+      "sha256": "8bd1733b672de5ca7cacdbfe4c6b93e13a8a6e3abddbcb33b319a9536ff18da9",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5166,
+          "light": 5167,
+          "darkStill": 4943,
+          "lightStill": 4944
+        },
+        {
+          "variant": "inner",
+          "dark": 5028,
+          "light": 5028,
+          "darkStill": 4652,
+          "lightStill": 4653
+        },
+        {
+          "variant": "both",
+          "dark": 6554,
+          "light": 6554,
+          "darkStill": 6021,
+          "lightStill": 6022
         }
       ]
     },
@@ -1735,6 +2525,84 @@
       ]
     },
     {
+      "name": "chip",
+      "component": "Chip",
+      "title": "Chip",
+      "keywords": [
+        "processor",
+        "cpu",
+        "silicon",
+        "integrated",
+        "circuit",
+        "hardware"
+      ],
+      "bytes": 4755,
+      "gradients": 2,
+      "sha256": "003ee5744d95d5eabd2231d5bfb11b617037e503fa1db44874e8df5293f58a18",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6328,
+          "light": 6329,
+          "darkStill": 6105,
+          "lightStill": 6106
+        },
+        {
+          "variant": "inner",
+          "dark": 6190,
+          "light": 6190,
+          "darkStill": 5814,
+          "lightStill": 5815
+        },
+        {
+          "variant": "both",
+          "dark": 7635,
+          "light": 7635,
+          "darkStill": 7102,
+          "lightStill": 7103
+        }
+      ]
+    },
+    {
+      "name": "circuit-board",
+      "component": "CircuitBoard",
+      "title": "Circuit Board",
+      "keywords": [
+        "electronics",
+        "circuitry",
+        "trace",
+        "PCB",
+        "hardware",
+        "transistor"
+      ],
+      "bytes": 4583,
+      "gradients": 1,
+      "sha256": "da829948463e952ca646168b6b6175bfc82d15af5201c3f4eaefff60fb32976a",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6264,
+          "light": 6265,
+          "darkStill": 6041,
+          "lightStill": 6042
+        },
+        {
+          "variant": "inner",
+          "dark": 6126,
+          "light": 6126,
+          "darkStill": 5750,
+          "lightStill": 5751
+        },
+        {
+          "variant": "both",
+          "dark": 7652,
+          "light": 7652,
+          "darkStill": 7119,
+          "lightStill": 7120
+        }
+      ]
+    },
+    {
       "name": "clipboard",
       "component": "Clipboard",
       "title": "Clipboard",
@@ -1958,6 +2826,125 @@
       ]
     },
     {
+      "name": "code-block",
+      "component": "CodeBlock",
+      "title": "Code Block",
+      "keywords": [
+        "code",
+        "block",
+        "snippet",
+        "source",
+        "fenced",
+        "preformatted"
+      ],
+      "bytes": 3358,
+      "gradients": 2,
+      "sha256": "84b22889de002522ac1bc28edd10f3d78321b4658ab2b001dd91a9b9fac3c988",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5000,
+          "light": 5001,
+          "darkStill": 4777,
+          "lightStill": 4778
+        },
+        {
+          "variant": "inner",
+          "dark": 4862,
+          "light": 4862,
+          "darkStill": 4486,
+          "lightStill": 4487
+        },
+        {
+          "variant": "both",
+          "dark": 6361,
+          "light": 6361,
+          "darkStill": 5828,
+          "lightStill": 5829
+        }
+      ]
+    },
+    {
+      "name": "code-inline",
+      "component": "CodeInline",
+      "title": "Code Inline",
+      "keywords": [
+        "inline",
+        "code",
+        "tag",
+        "monospace",
+        "text",
+        "editor",
+        "snippet"
+      ],
+      "bytes": 3504,
+      "gradients": 2,
+      "sha256": "a8fdcb503eb13d6e931077d40f14b1bbbabbc7bc003a6bfceaf0b6e7454a65a1",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5157,
+          "light": 5158,
+          "darkStill": 4934,
+          "lightStill": 4935
+        },
+        {
+          "variant": "inner",
+          "dark": 5019,
+          "light": 5019,
+          "darkStill": 4643,
+          "lightStill": 4644
+        },
+        {
+          "variant": "both",
+          "dark": 6527,
+          "light": 6527,
+          "darkStill": 5994,
+          "lightStill": 5995
+        }
+      ]
+    },
+    {
+      "name": "coins",
+      "component": "Coins",
+      "title": "Coins",
+      "keywords": [
+        "money",
+        "coins",
+        "currency",
+        "payment",
+        "credit",
+        "token",
+        "value"
+      ],
+      "bytes": 3929,
+      "gradients": 3,
+      "sha256": "6c86bfa01a6b78a49e9f2d48b32caedbecb0292e300b16a2054b36a68e30c747",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5510,
+          "light": 5511,
+          "darkStill": 5287,
+          "lightStill": 5288
+        },
+        {
+          "variant": "inner",
+          "dark": 5372,
+          "light": 5372,
+          "darkStill": 4996,
+          "lightStill": 4997
+        },
+        {
+          "variant": "both",
+          "dark": 6826,
+          "light": 6826,
+          "darkStill": 6293,
+          "lightStill": 6294
+        }
+      ]
+    },
+    {
       "name": "columns",
       "component": "Columns",
       "title": "Columns",
@@ -2112,6 +3099,86 @@
       ]
     },
     {
+      "name": "console-log",
+      "component": "ConsoleLog",
+      "title": "Console Log",
+      "keywords": [
+        "console",
+        "log",
+        "stdout",
+        "stderr",
+        "terminal",
+        "output",
+        "logs"
+      ],
+      "bytes": 3217,
+      "gradients": 2,
+      "sha256": "fa54843672ac57b509c06fc161339433b82c69aa53f0182495042733b4d87f69",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4870,
+          "light": 4871,
+          "darkStill": 4647,
+          "lightStill": 4648
+        },
+        {
+          "variant": "inner",
+          "dark": 4732,
+          "light": 4732,
+          "darkStill": 4356,
+          "lightStill": 4357
+        },
+        {
+          "variant": "both",
+          "dark": 6240,
+          "light": 6240,
+          "darkStill": 5707,
+          "lightStill": 5708
+        }
+      ]
+    },
+    {
+      "name": "contact-card",
+      "component": "ContactCard",
+      "title": "Contact Card",
+      "keywords": [
+        "contact",
+        "info",
+        "address",
+        "book",
+        "identity",
+        "badge",
+        "profile"
+      ],
+      "bytes": 3138,
+      "gradients": 2,
+      "sha256": "18d733993b9c638cd985201baacc5533d145f26c7f5510dd5f2c61e3a94e9357",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4802,
+          "light": 4803,
+          "darkStill": 4579,
+          "lightStill": 4580
+        },
+        {
+          "variant": "inner",
+          "dark": 4664,
+          "light": 4664,
+          "darkStill": 4288,
+          "lightStill": 4289
+        },
+        {
+          "variant": "both",
+          "dark": 6181,
+          "light": 6181,
+          "darkStill": 5648,
+          "lightStill": 5649
+        }
+      ]
+    },
+    {
       "name": "container",
       "component": "Container",
       "title": "Container",
@@ -2259,6 +3326,46 @@
       ]
     },
     {
+      "name": "cursor-move",
+      "component": "CursorMove",
+      "title": "Cursor Move",
+      "keywords": [
+        "move",
+        "position",
+        "pan",
+        "drag",
+        "four",
+        "arrows",
+        "cursor"
+      ],
+      "bytes": 4215,
+      "gradients": 1,
+      "sha256": "a055d7b567a22e97ead92f8ec1d171f37722eb4b471a3e274940b760f4638498",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5874,
+          "light": 5875,
+          "darkStill": 5651,
+          "lightStill": 5652
+        },
+        {
+          "variant": "inner",
+          "dark": 5736,
+          "light": 5736,
+          "darkStill": 5360,
+          "lightStill": 5361
+        },
+        {
+          "variant": "both",
+          "dark": 7244,
+          "light": 7244,
+          "darkStill": 6711,
+          "lightStill": 6712
+        }
+      ]
+    },
+    {
       "name": "cursor-text",
       "component": "CursorText",
       "title": "Cursor Text",
@@ -2369,6 +3476,122 @@
           "light": 5935,
           "darkStill": 5402,
           "lightStill": 5403
+        }
+      ]
+    },
+    {
+      "name": "database-check",
+      "component": "DatabaseCheck",
+      "title": "Database Check",
+      "keywords": [
+        "database",
+        "backup",
+        "verified",
+        "healthy",
+        "sync"
+      ],
+      "bytes": 3787,
+      "gradients": 2,
+      "sha256": "2d609cc88a9a4a6fd1aaaf3a62e4cdb72eebac2495ec761a5ae3c5c1d20e0428",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5473,
+          "light": 5474,
+          "darkStill": 5250,
+          "lightStill": 5251
+        },
+        {
+          "variant": "inner",
+          "dark": 5335,
+          "light": 5335,
+          "darkStill": 4959,
+          "lightStill": 4960
+        },
+        {
+          "variant": "both",
+          "dark": 6870,
+          "light": 6870,
+          "darkStill": 6337,
+          "lightStill": 6338
+        }
+      ]
+    },
+    {
+      "name": "database-lock",
+      "component": "DatabaseLock",
+      "title": "Database Lock",
+      "keywords": [
+        "database",
+        "protected",
+        "private",
+        "encrypted",
+        "secure"
+      ],
+      "bytes": 3804,
+      "gradients": 2,
+      "sha256": "eb1d552e1cd04a9312c05cee39c42a4c0d3b7859dfad3ca17d4a012930d30210",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5479,
+          "light": 5480,
+          "darkStill": 5256,
+          "lightStill": 5257
+        },
+        {
+          "variant": "inner",
+          "dark": 5341,
+          "light": 5341,
+          "darkStill": 4965,
+          "lightStill": 4966
+        },
+        {
+          "variant": "both",
+          "dark": 6867,
+          "light": 6867,
+          "darkStill": 6334,
+          "lightStill": 6335
+        }
+      ]
+    },
+    {
+      "name": "decrease-indent",
+      "component": "DecreaseIndent",
+      "title": "Decrease Indent",
+      "keywords": [
+        "decrease",
+        "indent",
+        "outdent",
+        "unnest",
+        "tab",
+        "rich",
+        "text"
+      ],
+      "bytes": 4088,
+      "gradients": 2,
+      "sha256": "3d1f4f6e5350bbbbbbfbd0bdb98f41e56f7f35f80f484264b2b53ad65aa2149c",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5785,
+          "light": 5786,
+          "darkStill": 5562,
+          "lightStill": 5563
+        },
+        {
+          "variant": "inner",
+          "dark": 5647,
+          "light": 5647,
+          "darkStill": 5271,
+          "lightStill": 5272
+        },
+        {
+          "variant": "both",
+          "dark": 7191,
+          "light": 7191,
+          "darkStill": 6658,
+          "lightStill": 6659
         }
       ]
     },
@@ -3290,6 +4513,44 @@
       ]
     },
     {
+      "name": "file-check",
+      "component": "FileCheck",
+      "title": "File Check",
+      "keywords": [
+        "document",
+        "approved",
+        "verified",
+        "validated",
+        "contract"
+      ],
+      "bytes": 2771,
+      "gradients": 2,
+      "sha256": "4676c6dec188de3fbb5755d84dbbf2fef4f049f15b88734d92ffd1496b581326",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4413,
+          "light": 4414,
+          "darkStill": 4190,
+          "lightStill": 4191
+        },
+        {
+          "variant": "inner",
+          "dark": 4275,
+          "light": 4275,
+          "darkStill": 3899,
+          "lightStill": 3900
+        },
+        {
+          "variant": "both",
+          "dark": 5774,
+          "light": 5774,
+          "darkStill": 5241,
+          "lightStill": 5242
+        }
+      ]
+    },
+    {
       "name": "file-code",
       "component": "FileCode",
       "title": "File Code",
@@ -3323,6 +4584,199 @@
           "light": 7332,
           "darkStill": 6799,
           "lightStill": 6800
+        }
+      ]
+    },
+    {
+      "name": "file-download",
+      "component": "FileDownload",
+      "title": "File Download",
+      "keywords": [
+        "file",
+        "download",
+        "document",
+        "transfer",
+        "attachment"
+      ],
+      "bytes": 2605,
+      "gradients": 2,
+      "sha256": "7e18f88ad91e6fe17dd3ab2100a6928d24a0e009d0f1840eb6aa761effbb3e82",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4280,
+          "light": 4281,
+          "darkStill": 4057,
+          "lightStill": 4058
+        },
+        {
+          "variant": "inner",
+          "dark": 4142,
+          "light": 4142,
+          "darkStill": 3766,
+          "lightStill": 3767
+        },
+        {
+          "variant": "both",
+          "dark": 5668,
+          "light": 5668,
+          "darkStill": 5135,
+          "lightStill": 5136
+        }
+      ]
+    },
+    {
+      "name": "file-image",
+      "component": "FileImage",
+      "title": "File Image",
+      "keywords": [
+        "image",
+        "file",
+        "document",
+        "photo",
+        "picture",
+        "media"
+      ],
+      "bytes": 2852,
+      "gradients": 2,
+      "sha256": "1755b8fd3cb6bea58f9a0a7ea7e8f86acf5d3b529c00351640b8d0afcce5c9a6",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4494,
+          "light": 4495,
+          "darkStill": 4271,
+          "lightStill": 4272
+        },
+        {
+          "variant": "inner",
+          "dark": 4356,
+          "light": 4356,
+          "darkStill": 3980,
+          "lightStill": 3981
+        },
+        {
+          "variant": "both",
+          "dark": 5855,
+          "light": 5855,
+          "darkStill": 5322,
+          "lightStill": 5323
+        }
+      ]
+    },
+    {
+      "name": "file-json",
+      "component": "FileJson",
+      "title": "File Json",
+      "keywords": [
+        "JSON",
+        "configuration",
+        "data",
+        "file",
+        "braces",
+        "schema"
+      ],
+      "bytes": 3451,
+      "gradients": 2,
+      "sha256": "13a6ae60a8a87df8770c41d531364f76938a7aaa6871f2c8e42d4b1d97e69dba",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5082,
+          "light": 5083,
+          "darkStill": 4859,
+          "lightStill": 4860
+        },
+        {
+          "variant": "inner",
+          "dark": 4944,
+          "light": 4944,
+          "darkStill": 4568,
+          "lightStill": 4569
+        },
+        {
+          "variant": "both",
+          "dark": 6434,
+          "light": 6434,
+          "darkStill": 5901,
+          "lightStill": 5902
+        }
+      ]
+    },
+    {
+      "name": "file-lock",
+      "component": "FileLock",
+      "title": "File Lock",
+      "keywords": [
+        "document",
+        "private",
+        "protected",
+        "encrypted",
+        "permission"
+      ],
+      "bytes": 2705,
+      "gradients": 2,
+      "sha256": "3d18bd93cd2a78f86933704fbda0f14b3549ea4a8c72d9e683746cf660f3ddab",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4336,
+          "light": 4337,
+          "darkStill": 4113,
+          "lightStill": 4114
+        },
+        {
+          "variant": "inner",
+          "dark": 4198,
+          "light": 4198,
+          "darkStill": 3822,
+          "lightStill": 3823
+        },
+        {
+          "variant": "both",
+          "dark": 5688,
+          "light": 5688,
+          "darkStill": 5155,
+          "lightStill": 5156
+        }
+      ]
+    },
+    {
+      "name": "file-pdf",
+      "component": "FilePdf",
+      "title": "File Pdf",
+      "keywords": [
+        "PDF",
+        "portable",
+        "document",
+        "Acrobat",
+        "export",
+        "print"
+      ],
+      "bytes": 3109,
+      "gradients": 2,
+      "sha256": "4b0af55254d393a678b88666ab5d74b818352457b1e9b7f7eea00facba08587a",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4729,
+          "light": 4730,
+          "darkStill": 4506,
+          "lightStill": 4507
+        },
+        {
+          "variant": "inner",
+          "dark": 4591,
+          "light": 4591,
+          "darkStill": 4215,
+          "lightStill": 4216
+        },
+        {
+          "variant": "both",
+          "dark": 6072,
+          "light": 6072,
+          "darkStill": 5539,
+          "lightStill": 5540
         }
       ]
     },
@@ -3364,6 +4818,122 @@
       ]
     },
     {
+      "name": "file-text",
+      "component": "FileText",
+      "title": "File Text",
+      "keywords": [
+        "note",
+        "text",
+        "page",
+        "document",
+        "plaintext",
+        "reading"
+      ],
+      "bytes": 3047,
+      "gradients": 2,
+      "sha256": "f6ce4ebda88a7605eff174883445e7f7114fd29d662284a2f49406547c468bfb",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4678,
+          "light": 4679,
+          "darkStill": 4455,
+          "lightStill": 4456
+        },
+        {
+          "variant": "inner",
+          "dark": 4540,
+          "light": 4540,
+          "darkStill": 4164,
+          "lightStill": 4165
+        },
+        {
+          "variant": "both",
+          "dark": 6030,
+          "light": 6030,
+          "darkStill": 5497,
+          "lightStill": 5498
+        }
+      ]
+    },
+    {
+      "name": "file-upload",
+      "component": "FileUpload",
+      "title": "File Upload",
+      "keywords": [
+        "file",
+        "upload",
+        "document",
+        "transfer",
+        "attachment"
+      ],
+      "bytes": 2615,
+      "gradients": 2,
+      "sha256": "78a673d04d884cb647e7ea9d54eeb9445f78af7370a052d1934e1d02d8cb9b77",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4268,
+          "light": 4269,
+          "darkStill": 4045,
+          "lightStill": 4046
+        },
+        {
+          "variant": "inner",
+          "dark": 4130,
+          "light": 4130,
+          "darkStill": 3754,
+          "lightStill": 3755
+        },
+        {
+          "variant": "both",
+          "dark": 5638,
+          "light": 5638,
+          "darkStill": 5105,
+          "lightStill": 5106
+        }
+      ]
+    },
+    {
+      "name": "file-video",
+      "component": "FileVideo",
+      "title": "File Video",
+      "keywords": [
+        "video",
+        "movie",
+        "clip",
+        "file",
+        "media",
+        "footage"
+      ],
+      "bytes": 2574,
+      "gradients": 2,
+      "sha256": "9565268c0dbe7e95200ad997d99c49ace1c2897f6348c3edcbeea7b83a72e3c7",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4216,
+          "light": 4217,
+          "darkStill": 3993,
+          "lightStill": 3994
+        },
+        {
+          "variant": "inner",
+          "dark": 4078,
+          "light": 4078,
+          "darkStill": 3702,
+          "lightStill": 3703
+        },
+        {
+          "variant": "both",
+          "dark": 5577,
+          "light": 5577,
+          "darkStill": 5044,
+          "lightStill": 5045
+        }
+      ]
+    },
+    {
       "name": "filter",
       "component": "Filter",
       "title": "Filter",
@@ -3396,6 +4966,44 @@
           "light": 5251,
           "darkStill": 4718,
           "lightStill": 4719
+        }
+      ]
+    },
+    {
+      "name": "fingerprint",
+      "component": "Fingerprint",
+      "title": "Fingerprint",
+      "keywords": [
+        "biometrics",
+        "fingerprint",
+        "touch",
+        "authentication",
+        "identity"
+      ],
+      "bytes": 4617,
+      "gradients": 1,
+      "sha256": "05ccfe2ec43eccf0bdda637c639a90c459c6b5f50084618c350592fadb6710ba",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6276,
+          "light": 6277,
+          "darkStill": 6053,
+          "lightStill": 6054
+        },
+        {
+          "variant": "inner",
+          "dark": 6138,
+          "light": 6138,
+          "darkStill": 5762,
+          "lightStill": 5763
+        },
+        {
+          "variant": "both",
+          "dark": 7646,
+          "light": 7646,
+          "darkStill": 7113,
+          "lightStill": 7114
         }
       ]
     },
@@ -3547,6 +5155,45 @@
       ]
     },
     {
+      "name": "focus",
+      "component": "Focus",
+      "title": "Focus",
+      "keywords": [
+        "focus",
+        "attention",
+        "center",
+        "tracking",
+        "crosshair",
+        "autofocus"
+      ],
+      "bytes": 4438,
+      "gradients": 2,
+      "sha256": "ee94c9b462d605d5c7a43f6d398d39e172634240899ed517acff5137175dba0e",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6025,
+          "light": 6026,
+          "darkStill": 5802,
+          "lightStill": 5803
+        },
+        {
+          "variant": "inner",
+          "dark": 5887,
+          "light": 5887,
+          "darkStill": 5511,
+          "lightStill": 5512
+        },
+        {
+          "variant": "both",
+          "dark": 7341,
+          "light": 7341,
+          "darkStill": 6808,
+          "lightStill": 6809
+        }
+      ]
+    },
+    {
       "name": "folder",
       "component": "Folder",
       "title": "Folder",
@@ -3621,6 +5268,84 @@
       ]
     },
     {
+      "name": "folder-check",
+      "component": "FolderCheck",
+      "title": "Folder Check",
+      "keywords": [
+        "directory",
+        "folder",
+        "verified",
+        "approved",
+        "sync",
+        "storage"
+      ],
+      "bytes": 3007,
+      "gradients": 2,
+      "sha256": "62756ecd42fb4a2bcd9da4bae508d52f3c715cf877f5436b901b3c22cf76912b",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4671,
+          "light": 4672,
+          "darkStill": 4448,
+          "lightStill": 4449
+        },
+        {
+          "variant": "inner",
+          "dark": 4533,
+          "light": 4533,
+          "darkStill": 4157,
+          "lightStill": 4158
+        },
+        {
+          "variant": "both",
+          "dark": 6050,
+          "light": 6050,
+          "darkStill": 5517,
+          "lightStill": 5518
+        }
+      ]
+    },
+    {
+      "name": "folder-lock",
+      "component": "FolderLock",
+      "title": "Folder Lock",
+      "keywords": [
+        "private",
+        "directory",
+        "folder",
+        "encryption",
+        "protected",
+        "secure"
+      ],
+      "bytes": 2937,
+      "gradients": 2,
+      "sha256": "1fcfeb513d170aa5a43295ee67ae4534a565fd62d0ab8206d4577ece663c9917",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4590,
+          "light": 4591,
+          "darkStill": 4367,
+          "lightStill": 4368
+        },
+        {
+          "variant": "inner",
+          "dark": 4452,
+          "light": 4452,
+          "darkStill": 4076,
+          "lightStill": 4077
+        },
+        {
+          "variant": "both",
+          "dark": 5960,
+          "light": 5960,
+          "darkStill": 5427,
+          "lightStill": 5428
+        }
+      ]
+    },
+    {
       "name": "folder-open",
       "component": "FolderOpen",
       "title": "Folder Open",
@@ -3654,6 +5379,46 @@
           "light": 6094,
           "darkStill": 5561,
           "lightStill": 5562
+        }
+      ]
+    },
+    {
+      "name": "folder-tree",
+      "component": "FolderTree",
+      "title": "Folder Tree",
+      "keywords": [
+        "file",
+        "explorer",
+        "hierarchy",
+        "folder",
+        "tree",
+        "directory",
+        "outline"
+      ],
+      "bytes": 3148,
+      "gradients": 2,
+      "sha256": "35c08a45c3b73cd658879bd830f3e84d3b29e49d8e1168b26b578c795e69507f",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4801,
+          "light": 4802,
+          "darkStill": 4578,
+          "lightStill": 4579
+        },
+        {
+          "variant": "inner",
+          "dark": 4663,
+          "light": 4663,
+          "darkStill": 4287,
+          "lightStill": 4288
+        },
+        {
+          "variant": "both",
+          "dark": 6171,
+          "light": 6171,
+          "darkStill": 5638,
+          "lightStill": 5639
         }
       ]
     },
@@ -3763,6 +5528,45 @@
           "light": 6415,
           "darkStill": 5882,
           "lightStill": 5883
+        }
+      ]
+    },
+    {
+      "name": "function",
+      "component": "Function",
+      "title": "Function",
+      "keywords": [
+        "function",
+        "fx",
+        "formula",
+        "method",
+        "code",
+        "callable"
+      ],
+      "bytes": 3919,
+      "gradients": 1,
+      "sha256": "6dcea45dde03c9285404bed64c5b2ef599893261c35d50db5bef33952698e353",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5545,
+          "light": 5546,
+          "darkStill": 5322,
+          "lightStill": 5323
+        },
+        {
+          "variant": "inner",
+          "dark": 5407,
+          "light": 5407,
+          "darkStill": 5031,
+          "lightStill": 5032
+        },
+        {
+          "variant": "both",
+          "dark": 6888,
+          "light": 6888,
+          "darkStill": 6355,
+          "lightStill": 6356
         }
       ]
     },
@@ -4178,6 +5982,86 @@
       ]
     },
     {
+      "name": "grip-horizontal",
+      "component": "GripHorizontal",
+      "title": "Grip Horizontal",
+      "keywords": [
+        "grip",
+        "drag",
+        "handle",
+        "dots",
+        "reorder",
+        "move",
+        "horizontal"
+      ],
+      "bytes": 3479,
+      "gradients": 1,
+      "sha256": "81a997d1bd5e113aee3aa48ee902bb7725a944f7a4f618fd66dfb967565fa6a8",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5182,
+          "light": 5183,
+          "darkStill": 4959,
+          "lightStill": 4960
+        },
+        {
+          "variant": "inner",
+          "dark": 5044,
+          "light": 5044,
+          "darkStill": 4668,
+          "lightStill": 4669
+        },
+        {
+          "variant": "both",
+          "dark": 6588,
+          "light": 6588,
+          "darkStill": 6055,
+          "lightStill": 6056
+        }
+      ]
+    },
+    {
+      "name": "grip-vertical",
+      "component": "GripVertical",
+      "title": "Grip Vertical",
+      "keywords": [
+        "grip",
+        "drag",
+        "handle",
+        "dots",
+        "reorder",
+        "move",
+        "vertical"
+      ],
+      "bytes": 3492,
+      "gradients": 1,
+      "sha256": "e06eb9164779af601b406d9f269c6ed59bf82d87d553b79b700f856f35796003",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5173,
+          "light": 5174,
+          "darkStill": 4950,
+          "lightStill": 4951
+        },
+        {
+          "variant": "inner",
+          "dark": 5035,
+          "light": 5035,
+          "darkStill": 4659,
+          "lightStill": 4660
+        },
+        {
+          "variant": "both",
+          "dark": 6561,
+          "light": 6561,
+          "darkStill": 6028,
+          "lightStill": 6029
+        }
+      ]
+    },
+    {
       "name": "hamburger",
       "component": "Hamburger",
       "title": "Hamburger",
@@ -4283,6 +6167,85 @@
           "light": 7361,
           "darkStill": 6828,
           "lightStill": 6829
+        }
+      ]
+    },
+    {
+      "name": "hard-drive",
+      "component": "HardDrive",
+      "title": "Hard Drive",
+      "keywords": [
+        "disk",
+        "storage",
+        "SSD",
+        "HDD",
+        "device",
+        "disk",
+        "drive"
+      ],
+      "bytes": 3386,
+      "gradients": 2,
+      "sha256": "d7f3d48081a81ea14c1a2e790805a729e164882403502208738088779eae6042",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5028,
+          "light": 5029,
+          "darkStill": 4805,
+          "lightStill": 4806
+        },
+        {
+          "variant": "inner",
+          "dark": 4890,
+          "light": 4890,
+          "darkStill": 4514,
+          "lightStill": 4515
+        },
+        {
+          "variant": "both",
+          "dark": 6389,
+          "light": 6389,
+          "darkStill": 5856,
+          "lightStill": 5857
+        }
+      ]
+    },
+    {
+      "name": "hash",
+      "component": "Hash",
+      "title": "Hash",
+      "keywords": [
+        "hashtag",
+        "hash",
+        "number",
+        "checksum",
+        "identifier",
+        "anchor"
+      ],
+      "bytes": 3473,
+      "gradients": 1,
+      "sha256": "786a456986b11f70ab051c7d85e55237cebcb24e1b93e1c95d8970b4adce8409",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5055,
+          "light": 5056,
+          "darkStill": 4832,
+          "lightStill": 4833
+        },
+        {
+          "variant": "inner",
+          "dark": 4917,
+          "light": 4917,
+          "darkStill": 4541,
+          "lightStill": 4542
+        },
+        {
+          "variant": "both",
+          "dark": 6362,
+          "light": 6362,
+          "darkStill": 5829,
+          "lightStill": 5830
         }
       ]
     },
@@ -4506,6 +6469,46 @@
       ]
     },
     {
+      "name": "hourglass",
+      "component": "Hourglass",
+      "title": "Hourglass",
+      "keywords": [
+        "waiting",
+        "timer",
+        "expiry",
+        "time",
+        "hourglass",
+        "pending",
+        "sand"
+      ],
+      "bytes": 3997,
+      "gradients": 2,
+      "sha256": "a3f06903acbce24ac1ff5b08fe086359df237a5b919ad94e2006cabd2424c70e",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5628,
+          "light": 5629,
+          "darkStill": 5405,
+          "lightStill": 5406
+        },
+        {
+          "variant": "inner",
+          "dark": 5490,
+          "light": 5490,
+          "darkStill": 5114,
+          "lightStill": 5115
+        },
+        {
+          "variant": "both",
+          "dark": 6980,
+          "light": 6980,
+          "darkStill": 6447,
+          "lightStill": 6448
+        }
+      ]
+    },
+    {
       "name": "ice-cream",
       "component": "IceCream",
       "title": "Ice Cream",
@@ -4610,6 +6613,125 @@
           "light": 6856,
           "darkStill": 6323,
           "lightStill": 6324
+        }
+      ]
+    },
+    {
+      "name": "inbox-download",
+      "component": "InboxDownload",
+      "title": "Inbox Download",
+      "keywords": [
+        "inbox",
+        "download",
+        "inbox",
+        "tray",
+        "transfer",
+        "mail",
+        "imports"
+      ],
+      "bytes": 3826,
+      "gradients": 2,
+      "sha256": "c1186c0ca075d3ed5655cbefe659cf4d4f1c76bf07db465d3fe58adfe55d91d1",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5512,
+          "light": 5513,
+          "darkStill": 5289,
+          "lightStill": 5290
+        },
+        {
+          "variant": "inner",
+          "dark": 5374,
+          "light": 5374,
+          "darkStill": 4998,
+          "lightStill": 4999
+        },
+        {
+          "variant": "both",
+          "dark": 6909,
+          "light": 6909,
+          "darkStill": 6376,
+          "lightStill": 6377
+        }
+      ]
+    },
+    {
+      "name": "inbox-upload",
+      "component": "InboxUpload",
+      "title": "Inbox Upload",
+      "keywords": [
+        "inbox",
+        "upload",
+        "inbox",
+        "tray",
+        "transfer",
+        "mail",
+        "imports"
+      ],
+      "bytes": 3838,
+      "gradients": 2,
+      "sha256": "f73527334c0174fa631c9bd292b2fae63d1ef7275440e13edab5ce88e503d14d",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5502,
+          "light": 5503,
+          "darkStill": 5279,
+          "lightStill": 5280
+        },
+        {
+          "variant": "inner",
+          "dark": 5364,
+          "light": 5364,
+          "darkStill": 4988,
+          "lightStill": 4989
+        },
+        {
+          "variant": "both",
+          "dark": 6881,
+          "light": 6881,
+          "darkStill": 6348,
+          "lightStill": 6349
+        }
+      ]
+    },
+    {
+      "name": "indent",
+      "component": "Indent",
+      "title": "Indent",
+      "keywords": [
+        "increase",
+        "indent",
+        "nest",
+        "tab",
+        "rich",
+        "text"
+      ],
+      "bytes": 3976,
+      "gradients": 2,
+      "sha256": "13dfab2bafe9163c6ad187e4f5e98228e7de8393a13dabc0a429237a36c6b4f7",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5574,
+          "light": 5575,
+          "darkStill": 5351,
+          "lightStill": 5352
+        },
+        {
+          "variant": "inner",
+          "dark": 5436,
+          "light": 5436,
+          "darkStill": 5060,
+          "lightStill": 5061
+        },
+        {
+          "variant": "both",
+          "dark": 6899,
+          "light": 6899,
+          "darkStill": 6366,
+          "lightStill": 6367
         }
       ]
     },
@@ -4761,6 +6883,45 @@
       ]
     },
     {
+      "name": "lambda",
+      "component": "Lambda",
+      "title": "Lambda",
+      "keywords": [
+        "lambda",
+        "anonymous",
+        "function",
+        "runtime",
+        "cloud",
+        "compute"
+      ],
+      "bytes": 2657,
+      "gradients": 1,
+      "sha256": "34d0d64645efe9d8dcfa27a1de0b222b7e8b6991ad32cb3c05a8a65dd0a419d7",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4261,
+          "light": 4262,
+          "darkStill": 4038,
+          "lightStill": 4039
+        },
+        {
+          "variant": "inner",
+          "dark": 4123,
+          "light": 4123,
+          "darkStill": 3747,
+          "lightStill": 3748
+        },
+        {
+          "variant": "both",
+          "dark": 5586,
+          "light": 5586,
+          "darkStill": 5053,
+          "lightStill": 5054
+        }
+      ]
+    },
+    {
       "name": "laptop",
       "component": "Laptop",
       "title": "Laptop",
@@ -4866,6 +7027,46 @@
           "light": 5677,
           "darkStill": 5144,
           "lightStill": 5145
+        }
+      ]
+    },
+    {
+      "name": "layout-list",
+      "component": "LayoutList",
+      "title": "Layout List",
+      "keywords": [
+        "list",
+        "layout",
+        "rows",
+        "content",
+        "preview",
+        "view",
+        "mode"
+      ],
+      "bytes": 3222,
+      "gradients": 2,
+      "sha256": "1ac9e7aa65ae4f33f7d6790723b5206c7a1e6eb8c0e8bc9a9a44432591bc92a1",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4875,
+          "light": 4876,
+          "darkStill": 4652,
+          "lightStill": 4653
+        },
+        {
+          "variant": "inner",
+          "dark": 4737,
+          "light": 4737,
+          "darkStill": 4361,
+          "lightStill": 4362
+        },
+        {
+          "variant": "both",
+          "dark": 6245,
+          "light": 6245,
+          "darkStill": 5712,
+          "lightStill": 5713
         }
       ]
     },
@@ -5215,6 +7416,45 @@
       ]
     },
     {
+      "name": "lock-keyhole",
+      "component": "LockKeyhole",
+      "title": "Lock Keyhole",
+      "keywords": [
+        "keyhole",
+        "password",
+        "locked",
+        "account",
+        "security",
+        "authentication"
+      ],
+      "bytes": 3085,
+      "gradients": 2,
+      "sha256": "f2087c60396719366e0a7e93ce15a384d9612793f33987b27c40167fe70a42e5",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4749,
+          "light": 4750,
+          "darkStill": 4526,
+          "lightStill": 4527
+        },
+        {
+          "variant": "inner",
+          "dark": 4611,
+          "light": 4611,
+          "darkStill": 4235,
+          "lightStill": 4236
+        },
+        {
+          "variant": "both",
+          "dark": 6128,
+          "light": 6128,
+          "darkStill": 5595,
+          "lightStill": 5596
+        }
+      ]
+    },
+    {
       "name": "magnet",
       "component": "Magnet",
       "title": "Magnet",
@@ -5281,6 +7521,122 @@
           "light": 6951,
           "darkStill": 6418,
           "lightStill": 6419
+        }
+      ]
+    },
+    {
+      "name": "mail-check",
+      "component": "MailCheck",
+      "title": "Mail Check",
+      "keywords": [
+        "email",
+        "delivered",
+        "read",
+        "verified",
+        "envelope"
+      ],
+      "bytes": 3139,
+      "gradients": 2,
+      "sha256": "2301aba95d24e22b761fda68dee765f4efc12fdaabe50051d004b736db7cc97f",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4781,
+          "light": 4782,
+          "darkStill": 4558,
+          "lightStill": 4559
+        },
+        {
+          "variant": "inner",
+          "dark": 4643,
+          "light": 4643,
+          "darkStill": 4267,
+          "lightStill": 4268
+        },
+        {
+          "variant": "both",
+          "dark": 6142,
+          "light": 6142,
+          "darkStill": 5609,
+          "lightStill": 5610
+        }
+      ]
+    },
+    {
+      "name": "mail-open",
+      "component": "MailOpen",
+      "title": "Mail Open",
+      "keywords": [
+        "email",
+        "envelope",
+        "open",
+        "read",
+        "message",
+        "inbox"
+      ],
+      "bytes": 2883,
+      "gradients": 3,
+      "sha256": "fea1971fbb2a1afd65684d8189a00bf606685aa23476f6afabeaccfa34a6f3bb",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4508,
+          "light": 4509,
+          "darkStill": 4285,
+          "lightStill": 4286
+        },
+        {
+          "variant": "inner",
+          "dark": 4370,
+          "light": 4370,
+          "darkStill": 3994,
+          "lightStill": 3995
+        },
+        {
+          "variant": "both",
+          "dark": 5860,
+          "light": 5860,
+          "darkStill": 5327,
+          "lightStill": 5328
+        }
+      ]
+    },
+    {
+      "name": "mail-plus",
+      "component": "MailPlus",
+      "title": "Mail Plus",
+      "keywords": [
+        "email",
+        "compose",
+        "add",
+        "new",
+        "message",
+        "envelope"
+      ],
+      "bytes": 3259,
+      "gradients": 2,
+      "sha256": "4f8254f27ddf7a2463ebdc338c2eec23a340f7b8e58536313f5895000b70b533",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4890,
+          "light": 4891,
+          "darkStill": 4667,
+          "lightStill": 4668
+        },
+        {
+          "variant": "inner",
+          "dark": 4752,
+          "light": 4752,
+          "darkStill": 4376,
+          "lightStill": 4377
+        },
+        {
+          "variant": "both",
+          "dark": 6242,
+          "light": 6242,
+          "darkStill": 5709,
+          "lightStill": 5710
         }
       ]
     },
@@ -5395,6 +7751,45 @@
       ]
     },
     {
+      "name": "memory",
+      "component": "Memory",
+      "title": "Memory",
+      "keywords": [
+        "ram",
+        "dimm",
+        "computer",
+        "stick",
+        "cache",
+        "hardware"
+      ],
+      "bytes": 3852,
+      "gradients": 2,
+      "sha256": "a53cc1fbc985f5e7d7c6dcac989ce5aeee4b053faf594bc8724ac53de0e20969",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5450,
+          "light": 5451,
+          "darkStill": 5227,
+          "lightStill": 5228
+        },
+        {
+          "variant": "inner",
+          "dark": 5312,
+          "light": 5312,
+          "darkStill": 4936,
+          "lightStill": 4937
+        },
+        {
+          "variant": "both",
+          "dark": 6775,
+          "light": 6775,
+          "darkStill": 6242,
+          "lightStill": 6243
+        }
+      ]
+    },
+    {
       "name": "message",
       "component": "Message",
       "title": "Message",
@@ -5427,6 +7822,124 @@
           "light": 7126,
           "darkStill": 6593,
           "lightStill": 6594
+        }
+      ]
+    },
+    {
+      "name": "message-dots",
+      "component": "MessageDots",
+      "title": "Message Dots",
+      "keywords": [
+        "message",
+        "chat",
+        "typing",
+        "comment",
+        "chat",
+        "bubble",
+        "ellipsis"
+      ],
+      "bytes": 3018,
+      "gradients": 2,
+      "sha256": "a4815d24eb6850e946848906557811fa9447711ff7e5af3587b11e09e63a8b3b",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4682,
+          "light": 4683,
+          "darkStill": 4459,
+          "lightStill": 4460
+        },
+        {
+          "variant": "inner",
+          "dark": 4544,
+          "light": 4544,
+          "darkStill": 4168,
+          "lightStill": 4169
+        },
+        {
+          "variant": "both",
+          "dark": 6061,
+          "light": 6061,
+          "darkStill": 5528,
+          "lightStill": 5529
+        }
+      ]
+    },
+    {
+      "name": "message-square",
+      "component": "MessageSquare",
+      "title": "Message Square",
+      "keywords": [
+        "comment",
+        "feedback",
+        "support",
+        "square",
+        "chat",
+        "bubble"
+      ],
+      "bytes": 2285,
+      "gradients": 1,
+      "sha256": "36ae6032a014f4e3d89d96c4176461f3f2dd5cecd02dadb6008175e567cce94f",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 3977,
+          "light": 3978,
+          "darkStill": 3754,
+          "lightStill": 3755
+        },
+        {
+          "variant": "inner",
+          "dark": 3839,
+          "light": 3839,
+          "darkStill": 3463,
+          "lightStill": 3464
+        },
+        {
+          "variant": "both",
+          "dark": 5374,
+          "light": 5374,
+          "darkStill": 4841,
+          "lightStill": 4842
+        }
+      ]
+    },
+    {
+      "name": "messages",
+      "component": "Messages",
+      "title": "Messages",
+      "keywords": [
+        "messages",
+        "conversation",
+        "replies",
+        "chat",
+        "bubbles",
+        "discussion"
+      ],
+      "bytes": 3011,
+      "gradients": 2,
+      "sha256": "7c20664ac0ce4b2094e1ebc5ec39b0b98f5d201011149658f165c26ba32676d8",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4631,
+          "light": 4632,
+          "darkStill": 4408,
+          "lightStill": 4409
+        },
+        {
+          "variant": "inner",
+          "dark": 4493,
+          "light": 4493,
+          "darkStill": 4117,
+          "lightStill": 4118
+        },
+        {
+          "variant": "both",
+          "dark": 5974,
+          "light": 5974,
+          "darkStill": 5441,
+          "lightStill": 5442
         }
       ]
     },
@@ -5691,6 +8204,84 @@
       ]
     },
     {
+      "name": "notebook",
+      "component": "Notebook",
+      "title": "Notebook",
+      "keywords": [
+        "journal",
+        "notes",
+        "binder",
+        "personal",
+        "document",
+        "notepad"
+      ],
+      "bytes": 3452,
+      "gradients": 2,
+      "sha256": "904690cb4a5027bfe581fdb51e98985dae23187a6c9018a5296387d88e895928",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5072,
+          "light": 5073,
+          "darkStill": 4849,
+          "lightStill": 4850
+        },
+        {
+          "variant": "inner",
+          "dark": 4934,
+          "light": 4934,
+          "darkStill": 4558,
+          "lightStill": 4559
+        },
+        {
+          "variant": "both",
+          "dark": 6415,
+          "light": 6415,
+          "darkStill": 5882,
+          "lightStill": 5883
+        }
+      ]
+    },
+    {
+      "name": "notification-dot",
+      "component": "NotificationDot",
+      "title": "Notification Dot",
+      "keywords": [
+        "notification",
+        "unread",
+        "alert",
+        "badge",
+        "activity",
+        "bell"
+      ],
+      "bytes": 3033,
+      "gradients": 2,
+      "sha256": "18f2da4ec8a60d556966943f02315f013fc3109edecf22dfb7e665afe5ede570",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4741,
+          "light": 4742,
+          "darkStill": 4518,
+          "lightStill": 4519
+        },
+        {
+          "variant": "inner",
+          "dark": 4603,
+          "light": 4603,
+          "darkStill": 4227,
+          "lightStill": 4228
+        },
+        {
+          "variant": "both",
+          "dark": 6156,
+          "light": 6156,
+          "darkStill": 5623,
+          "lightStill": 5624
+        }
+      ]
+    },
+    {
       "name": "numbered-list",
       "component": "NumberedList",
       "title": "Numbered List",
@@ -5840,6 +8431,45 @@
       ]
     },
     {
+      "name": "package-check",
+      "component": "PackageCheck",
+      "title": "Package Check",
+      "keywords": [
+        "package",
+        "dependency",
+        "installed",
+        "verified",
+        "artifact",
+        "bundle"
+      ],
+      "bytes": 3237,
+      "gradients": 3,
+      "sha256": "9827778a8223f01d639529bd0cf9bd6b99f6ee7d755df98c0af7a615d73739ee",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4906,
+          "light": 4907,
+          "darkStill": 4683,
+          "lightStill": 4684
+        },
+        {
+          "variant": "inner",
+          "dark": 4768,
+          "light": 4768,
+          "darkStill": 4392,
+          "lightStill": 4393
+        },
+        {
+          "variant": "both",
+          "dark": 6294,
+          "light": 6294,
+          "darkStill": 5761,
+          "lightStill": 5762
+        }
+      ]
+    },
+    {
       "name": "package-open",
       "component": "PackageOpen",
       "title": "Package Open",
@@ -5954,6 +8584,46 @@
       ]
     },
     {
+      "name": "panel-top",
+      "component": "PanelTop",
+      "title": "Panel Top",
+      "keywords": [
+        "top",
+        "panel",
+        "toolbar",
+        "header",
+        "top",
+        "pane",
+        "layout"
+      ],
+      "bytes": 2589,
+      "gradients": 2,
+      "sha256": "16ae2a032f05eafb8243a209e7d1630313fe0d1bfb643a1e03d959d76e53881c",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4220,
+          "light": 4221,
+          "darkStill": 3997,
+          "lightStill": 3998
+        },
+        {
+          "variant": "inner",
+          "dark": 4082,
+          "light": 4082,
+          "darkStill": 3706,
+          "lightStill": 3707
+        },
+        {
+          "variant": "both",
+          "dark": 5572,
+          "light": 5572,
+          "darkStill": 5039,
+          "lightStill": 5040
+        }
+      ]
+    },
+    {
       "name": "paperclip",
       "component": "Paperclip",
       "title": "Paperclip",
@@ -6022,6 +8692,84 @@
           "light": 7440,
           "darkStill": 6907,
           "lightStill": 6908
+        }
+      ]
+    },
+    {
+      "name": "paragraph",
+      "component": "Paragraph",
+      "title": "Paragraph",
+      "keywords": [
+        "paragraph",
+        "pilcrow",
+        "formatting",
+        "text",
+        "typesetting",
+        "editor"
+      ],
+      "bytes": 2653,
+      "gradients": 1,
+      "sha256": "b6c9642f4d109030faa5d59705dd5b00c5f16e766dd410c1a1b88b2085ee4c9f",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4290,
+          "light": 4291,
+          "darkStill": 4067,
+          "lightStill": 4068
+        },
+        {
+          "variant": "inner",
+          "dark": 4152,
+          "light": 4152,
+          "darkStill": 3776,
+          "lightStill": 3777
+        },
+        {
+          "variant": "both",
+          "dark": 5642,
+          "light": 5642,
+          "darkStill": 5109,
+          "lightStill": 5110
+        }
+      ]
+    },
+    {
+      "name": "passkey",
+      "component": "Passkey",
+      "title": "Passkey",
+      "keywords": [
+        "passkey",
+        "WebAuthn",
+        "FIDO",
+        "passwordless",
+        "login",
+        "credential"
+      ],
+      "bytes": 3768,
+      "gradients": 2,
+      "sha256": "d8d1fc2a194c2343c7f28a3f2c603a9334cff82a1818e4cc1640a7a8edefda25",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5377,
+          "light": 5378,
+          "darkStill": 5154,
+          "lightStill": 5155
+        },
+        {
+          "variant": "inner",
+          "dark": 5239,
+          "light": 5239,
+          "darkStill": 4863,
+          "lightStill": 4864
+        },
+        {
+          "variant": "both",
+          "dark": 6711,
+          "light": 6711,
+          "darkStill": 6178,
+          "lightStill": 6179
         }
       ]
     },
@@ -6130,6 +8878,46 @@
           "light": 6812,
           "darkStill": 6279,
           "lightStill": 6280
+        }
+      ]
+    },
+    {
+      "name": "percent",
+      "component": "Percent",
+      "title": "Percent",
+      "keywords": [
+        "percent",
+        "percentage",
+        "discount",
+        "rate",
+        "math",
+        "coupon",
+        "ratio"
+      ],
+      "bytes": 3291,
+      "gradients": 1,
+      "sha256": "dd4c96cfaf53b3131c4519e74b17e7f7b56e778f92783daa2fd1e22dff2cb7b2",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4906,
+          "light": 4907,
+          "darkStill": 4683,
+          "lightStill": 4684
+        },
+        {
+          "variant": "inner",
+          "dark": 4768,
+          "light": 4768,
+          "darkStill": 4392,
+          "lightStill": 4393
+        },
+        {
+          "variant": "both",
+          "dark": 6240,
+          "light": 6240,
+          "darkStill": 5707,
+          "lightStill": 5708
         }
       ]
     },
@@ -6387,6 +9175,45 @@
           "light": 7288,
           "darkStill": 6755,
           "lightStill": 6756
+        }
+      ]
+    },
+    {
+      "name": "pointer-click",
+      "component": "PointerClick",
+      "title": "Pointer Click",
+      "keywords": [
+        "pointer",
+        "mouse",
+        "click",
+        "tap",
+        "cursor",
+        "interaction"
+      ],
+      "bytes": 3078,
+      "gradients": 2,
+      "sha256": "c0d3b8e88e8873a707b854eedf511e98436bfab640d05d0421899b7734945bcd",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4753,
+          "light": 4754,
+          "darkStill": 4530,
+          "lightStill": 4531
+        },
+        {
+          "variant": "inner",
+          "dark": 4615,
+          "light": 4615,
+          "darkStill": 4239,
+          "lightStill": 4240
+        },
+        {
+          "variant": "both",
+          "dark": 6141,
+          "light": 6141,
+          "darkStill": 5608,
+          "lightStill": 5609
         }
       ]
     },
@@ -6686,6 +9513,45 @@
       ]
     },
     {
+      "name": "radio-tower",
+      "component": "RadioTower",
+      "title": "Radio Tower",
+      "keywords": [
+        "antenna",
+        "broadcast",
+        "radio",
+        "cellular",
+        "signal",
+        "transmission"
+      ],
+      "bytes": 4541,
+      "gradients": 2,
+      "sha256": "767897172fd22d9c0da33ed87a13145947f34e7586850fc1b1a6762951f60031",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6194,
+          "light": 6195,
+          "darkStill": 5971,
+          "lightStill": 5972
+        },
+        {
+          "variant": "inner",
+          "dark": 6056,
+          "light": 6056,
+          "darkStill": 5680,
+          "lightStill": 5681
+        },
+        {
+          "variant": "both",
+          "dark": 7564,
+          "light": 7564,
+          "darkStill": 7031,
+          "lightStill": 7032
+        }
+      ]
+    },
+    {
       "name": "rating",
       "component": "Rating",
       "title": "Rating",
@@ -6866,6 +9732,45 @@
           "light": 5817,
           "darkStill": 5284,
           "lightStill": 5285
+        }
+      ]
+    },
+    {
+      "name": "resize-corner",
+      "component": "ResizeCorner",
+      "title": "Resize Corner",
+      "keywords": [
+        "resize",
+        "handle",
+        "diagonal",
+        "corner",
+        "stretch",
+        "adjust"
+      ],
+      "bytes": 3047,
+      "gradients": 1,
+      "sha256": "a793ee92ead03c413ccc2367c331439320b5fe5a322e96f2f6d1114cc6b560b9",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4728,
+          "light": 4729,
+          "darkStill": 4505,
+          "lightStill": 4506
+        },
+        {
+          "variant": "inner",
+          "dark": 4590,
+          "light": 4590,
+          "darkStill": 4214,
+          "lightStill": 4215
+        },
+        {
+          "variant": "both",
+          "dark": 6116,
+          "light": 6116,
+          "darkStill": 5583,
+          "lightStill": 5584
         }
       ]
     },
@@ -7053,6 +9958,45 @@
       ]
     },
     {
+      "name": "rows",
+      "component": "Rows",
+      "title": "Rows",
+      "keywords": [
+        "rows",
+        "rows",
+        "layout",
+        "horizontal",
+        "bands",
+        "table"
+      ],
+      "bytes": 3137,
+      "gradients": 1,
+      "sha256": "531f23b2b6839072fbbe06440af156d04929c5553d86833d80627879cd63a2f8",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4719,
+          "light": 4720,
+          "darkStill": 4496,
+          "lightStill": 4497
+        },
+        {
+          "variant": "inner",
+          "dark": 4581,
+          "light": 4581,
+          "darkStill": 4205,
+          "lightStill": 4206
+        },
+        {
+          "variant": "both",
+          "dark": 6026,
+          "light": 6026,
+          "darkStill": 5493,
+          "lightStill": 5494
+        }
+      ]
+    },
+    {
       "name": "rss",
       "component": "Rss",
       "title": "Rss",
@@ -7198,6 +10142,84 @@
       ]
     },
     {
+      "name": "scan",
+      "component": "Scan",
+      "title": "Scan",
+      "keywords": [
+        "scanner",
+        "capture",
+        "scanning",
+        "frame",
+        "document",
+        "area"
+      ],
+      "bytes": 4225,
+      "gradients": 2,
+      "sha256": "12389ec6946d72421910bc5a581125cf6f055f8bbb8e5dd510a808c1ad16c379",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5801,
+          "light": 5802,
+          "darkStill": 5578,
+          "lightStill": 5579
+        },
+        {
+          "variant": "inner",
+          "dark": 5663,
+          "light": 5663,
+          "darkStill": 5287,
+          "lightStill": 5288
+        },
+        {
+          "variant": "both",
+          "dark": 7108,
+          "light": 7108,
+          "darkStill": 6575,
+          "lightStill": 6576
+        }
+      ]
+    },
+    {
+      "name": "scan-barcode",
+      "component": "ScanBarcode",
+      "title": "Scan Barcode",
+      "keywords": [
+        "barcode",
+        "scanner",
+        "reader",
+        "inventory",
+        "retail",
+        "capture"
+      ],
+      "bytes": 4606,
+      "gradients": 2,
+      "sha256": "6e46368aba2b5f340f4c860c4f1a67ba5af335cafcd30beb161aa8078ce8fa6c",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6270,
+          "light": 6271,
+          "darkStill": 6047,
+          "lightStill": 6048
+        },
+        {
+          "variant": "inner",
+          "dark": 6132,
+          "light": 6132,
+          "darkStill": 5756,
+          "lightStill": 5757
+        },
+        {
+          "variant": "both",
+          "dark": 7649,
+          "light": 7649,
+          "darkStill": 7116,
+          "lightStill": 7117
+        }
+      ]
+    },
+    {
       "name": "scissors",
       "component": "Scissors",
       "title": "Scissors",
@@ -7308,6 +10330,45 @@
       ]
     },
     {
+      "name": "select",
+      "component": "Select",
+      "title": "Select",
+      "keywords": [
+        "select",
+        "dropdown",
+        "field",
+        "menu",
+        "form",
+        "combobox"
+      ],
+      "bytes": 2987,
+      "gradients": 2,
+      "sha256": "18a179efdbe6d348a20c83a457d678a42cfcf907fcd81bbf886cbfc835744127",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4585,
+          "light": 4586,
+          "darkStill": 4362,
+          "lightStill": 4363
+        },
+        {
+          "variant": "inner",
+          "dark": 4447,
+          "light": 4447,
+          "darkStill": 4071,
+          "lightStill": 4072
+        },
+        {
+          "variant": "both",
+          "dark": 5910,
+          "light": 5910,
+          "darkStill": 5377,
+          "lightStill": 5378
+        }
+      ]
+    },
+    {
       "name": "send",
       "component": "Send",
       "title": "Send",
@@ -7379,6 +10440,45 @@
           "light": 5902,
           "darkStill": 5369,
           "lightStill": 5370
+        }
+      ]
+    },
+    {
+      "name": "server-stack",
+      "component": "ServerStack",
+      "title": "Server Stack",
+      "keywords": [
+        "rack",
+        "servers",
+        "backend",
+        "hosting",
+        "compute",
+        "cluster"
+      ],
+      "bytes": 4697,
+      "gradients": 1,
+      "sha256": "c3560a62161de5c4ca1f864fffe20b5e1d280614473525bcf45cfdc9e6e93187",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6367,
+          "light": 6368,
+          "darkStill": 6144,
+          "lightStill": 6145
+        },
+        {
+          "variant": "inner",
+          "dark": 6229,
+          "light": 6229,
+          "darkStill": 5853,
+          "lightStill": 5854
+        },
+        {
+          "variant": "both",
+          "dark": 7746,
+          "light": 7746,
+          "darkStill": 7213,
+          "lightStill": 7214
         }
       ]
     },
@@ -7455,6 +10555,44 @@
       ]
     },
     {
+      "name": "shield",
+      "component": "Shield",
+      "title": "Shield",
+      "keywords": [
+        "security",
+        "privacy",
+        "safety",
+        "protection",
+        "perimeter"
+      ],
+      "bytes": 2241,
+      "gradients": 1,
+      "sha256": "4165c619a504b50a15c7aca3f0f096e7220f78d31a7113629ae7a05d99ca3135",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 3845,
+          "light": 3846,
+          "darkStill": 3622,
+          "lightStill": 3623
+        },
+        {
+          "variant": "inner",
+          "dark": 3707,
+          "light": 3707,
+          "darkStill": 3331,
+          "lightStill": 3332
+        },
+        {
+          "variant": "both",
+          "dark": 5170,
+          "light": 5170,
+          "darkStill": 4637,
+          "lightStill": 4638
+        }
+      ]
+    },
+    {
       "name": "shield-alert",
       "component": "ShieldAlert",
       "title": "Shield Alert",
@@ -7525,6 +10663,123 @@
           "light": 7433,
           "darkStill": 6900,
           "lightStill": 6901
+        }
+      ]
+    },
+    {
+      "name": "shield-lock",
+      "component": "ShieldLock",
+      "title": "Shield Lock",
+      "keywords": [
+        "protected",
+        "security",
+        "encryption",
+        "shield",
+        "secure",
+        "compliance"
+      ],
+      "bytes": 2877,
+      "gradients": 2,
+      "sha256": "ad1c5159b2e6b4a113947f47a3c844e37679710f2394a32baa818d17bfe86268",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4530,
+          "light": 4531,
+          "darkStill": 4307,
+          "lightStill": 4308
+        },
+        {
+          "variant": "inner",
+          "dark": 4392,
+          "light": 4392,
+          "darkStill": 4016,
+          "lightStill": 4017
+        },
+        {
+          "variant": "both",
+          "dark": 5900,
+          "light": 5900,
+          "darkStill": 5367,
+          "lightStill": 5368
+        }
+      ]
+    },
+    {
+      "name": "shield-off",
+      "component": "ShieldOff",
+      "title": "Shield Off",
+      "keywords": [
+        "protection",
+        "disabled",
+        "unprotected",
+        "security",
+        "shield"
+      ],
+      "bytes": 3048,
+      "gradients": 2,
+      "sha256": "0f8cbd3f8b93fade5b23c9145ec9d42d7eb2d77a705c76a314281df9cc0f7f37",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4690,
+          "light": 4691,
+          "darkStill": 4467,
+          "lightStill": 4468
+        },
+        {
+          "variant": "inner",
+          "dark": 4552,
+          "light": 4552,
+          "darkStill": 4176,
+          "lightStill": 4177
+        },
+        {
+          "variant": "both",
+          "dark": 6051,
+          "light": 6051,
+          "darkStill": 5518,
+          "lightStill": 5519
+        }
+      ]
+    },
+    {
+      "name": "shopping-bag",
+      "component": "ShoppingBag",
+      "title": "Shopping Bag",
+      "keywords": [
+        "shopping",
+        "bag",
+        "checkout",
+        "order",
+        "commerce",
+        "retail",
+        "parcel"
+      ],
+      "bytes": 3238,
+      "gradients": 2,
+      "sha256": "e15df67265b324e2274da9dd434ff512e32c912959a0b7c55ad5ab1877299d73",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4902,
+          "light": 4903,
+          "darkStill": 4679,
+          "lightStill": 4680
+        },
+        {
+          "variant": "inner",
+          "dark": 4764,
+          "light": 4764,
+          "darkStill": 4388,
+          "lightStill": 4389
+        },
+        {
+          "variant": "both",
+          "dark": 6281,
+          "light": 6281,
+          "darkStill": 5748,
+          "lightStill": 5749
         }
       ]
     },
@@ -7682,6 +10937,124 @@
       ]
     },
     {
+      "name": "sitemap",
+      "component": "Sitemap",
+      "title": "Sitemap",
+      "keywords": [
+        "site",
+        "map",
+        "directory",
+        "hierarchy",
+        "information",
+        "architecture",
+        "XML"
+      ],
+      "bytes": 3521,
+      "gradients": 2,
+      "sha256": "64b7b325e63f8f0f45695ac00787efa335b6602fdaab50b4376f3ac09c3259af",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5130,
+          "light": 5131,
+          "darkStill": 4907,
+          "lightStill": 4908
+        },
+        {
+          "variant": "inner",
+          "dark": 4992,
+          "light": 4992,
+          "darkStill": 4616,
+          "lightStill": 4617
+        },
+        {
+          "variant": "both",
+          "dark": 6464,
+          "light": 6464,
+          "darkStill": 5931,
+          "lightStill": 5932
+        }
+      ]
+    },
+    {
+      "name": "slash",
+      "component": "Slash",
+      "title": "Slash",
+      "keywords": [
+        "forward",
+        "slash",
+        "path",
+        "separator",
+        "cli",
+        "command"
+      ],
+      "bytes": 2121,
+      "gradients": 1,
+      "sha256": "b9c5376585530bacf72ea80981cfb30523a30edfa85a9925174314a5fe52ef4b",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 3714,
+          "light": 3715,
+          "darkStill": 3491,
+          "lightStill": 3492
+        },
+        {
+          "variant": "inner",
+          "dark": 3576,
+          "light": 3576,
+          "darkStill": 3200,
+          "lightStill": 3201
+        },
+        {
+          "variant": "both",
+          "dark": 5030,
+          "light": 5030,
+          "darkStill": 4497,
+          "lightStill": 4498
+        }
+      ]
+    },
+    {
+      "name": "slider",
+      "component": "Slider",
+      "title": "Slider",
+      "keywords": [
+        "range",
+        "slider",
+        "value",
+        "control",
+        "scrub",
+        "preference"
+      ],
+      "bytes": 2767,
+      "gradients": 2,
+      "sha256": "d6ce5b03b084e947922674373a1acf93bc5d198297f2abb2c77e6d21934325f6",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4365,
+          "light": 4366,
+          "darkStill": 4142,
+          "lightStill": 4143
+        },
+        {
+          "variant": "inner",
+          "dark": 4227,
+          "light": 4227,
+          "darkStill": 3851,
+          "lightStill": 3852
+        },
+        {
+          "variant": "both",
+          "dark": 5690,
+          "light": 5690,
+          "darkStill": 5157,
+          "lightStill": 5158
+        }
+      ]
+    },
+    {
       "name": "sort",
       "component": "Sort",
       "title": "Sort",
@@ -7713,6 +11086,125 @@
           "light": 6054,
           "darkStill": 5521,
           "lightStill": 5522
+        }
+      ]
+    },
+    {
+      "name": "speedometer",
+      "component": "Speedometer",
+      "title": "Speedometer",
+      "keywords": [
+        "speed",
+        "gauge",
+        "performance",
+        "benchmark",
+        "latency",
+        "metrics"
+      ],
+      "bytes": 4455,
+      "gradients": 2,
+      "sha256": "acab0b82c512fe1cd1a78d2b3091dd9cb50c4886d76d42139086f4f2e6772dd0",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 6108,
+          "light": 6109,
+          "darkStill": 5885,
+          "lightStill": 5886
+        },
+        {
+          "variant": "inner",
+          "dark": 5970,
+          "light": 5970,
+          "darkStill": 5594,
+          "lightStill": 5595
+        },
+        {
+          "variant": "both",
+          "dark": 7478,
+          "light": 7478,
+          "darkStill": 6945,
+          "lightStill": 6946
+        }
+      ]
+    },
+    {
+      "name": "split-horizontal",
+      "component": "SplitHorizontal",
+      "title": "Split Horizontal",
+      "keywords": [
+        "horizontal",
+        "split",
+        "top",
+        "bottom",
+        "pane",
+        "view",
+        "editor"
+      ],
+      "bytes": 2696,
+      "gradients": 2,
+      "sha256": "5ef68e025dcb5588f4ef99c7196e23de801de0df15857762a6e8523a1accaddf",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4404,
+          "light": 4405,
+          "darkStill": 4181,
+          "lightStill": 4182
+        },
+        {
+          "variant": "inner",
+          "dark": 4266,
+          "light": 4266,
+          "darkStill": 3890,
+          "lightStill": 3891
+        },
+        {
+          "variant": "both",
+          "dark": 5819,
+          "light": 5819,
+          "darkStill": 5286,
+          "lightStill": 5287
+        }
+      ]
+    },
+    {
+      "name": "split-vertical",
+      "component": "SplitVertical",
+      "title": "Split Vertical",
+      "keywords": [
+        "vertical",
+        "split",
+        "left",
+        "right",
+        "columns",
+        "view",
+        "editor"
+      ],
+      "bytes": 2705,
+      "gradients": 2,
+      "sha256": "f6b5565e9a1a371adba4d3282a7731553fb7ffe1e29117e88bd8b24917eb54b0",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4391,
+          "light": 4392,
+          "darkStill": 4168,
+          "lightStill": 4169
+        },
+        {
+          "variant": "inner",
+          "dark": 4253,
+          "light": 4253,
+          "darkStill": 3877,
+          "lightStill": 3878
+        },
+        {
+          "variant": "both",
+          "dark": 5788,
+          "light": 5788,
+          "darkStill": 5255,
+          "lightStill": 5256
         }
       ]
     },
@@ -7977,6 +11469,45 @@
       ]
     },
     {
+      "name": "target",
+      "component": "Target",
+      "title": "Target",
+      "keywords": [
+        "bullseye",
+        "goal",
+        "target",
+        "aim",
+        "objective",
+        "marketing"
+      ],
+      "bytes": 3235,
+      "gradients": 3,
+      "sha256": "3e70c14c9b38b4528d4e809b4aefcfccc4d6c4b318a2f6ebf0b92b4bde349fd2",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4827,
+          "light": 4828,
+          "darkStill": 4604,
+          "lightStill": 4605
+        },
+        {
+          "variant": "inner",
+          "dark": 4689,
+          "light": 4689,
+          "darkStill": 4313,
+          "lightStill": 4314
+        },
+        {
+          "variant": "both",
+          "dark": 6152,
+          "light": 6152,
+          "darkStill": 5619,
+          "lightStill": 5620
+        }
+      ]
+    },
+    {
       "name": "terminal",
       "component": "Terminal",
       "title": "Terminal",
@@ -8056,6 +11587,85 @@
       ]
     },
     {
+      "name": "text-wrap",
+      "component": "TextWrap",
+      "title": "Text Wrap",
+      "keywords": [
+        "word",
+        "wrap",
+        "text",
+        "line",
+        "break",
+        "newline",
+        "format"
+      ],
+      "bytes": 3433,
+      "gradients": 1,
+      "sha256": "9cf6c7a3ad5e0beb38cf77b55cd0868828b824d3e1be5b82d20930c7122b0c14",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5070,
+          "light": 5071,
+          "darkStill": 4847,
+          "lightStill": 4848
+        },
+        {
+          "variant": "inner",
+          "dark": 4932,
+          "light": 4932,
+          "darkStill": 4556,
+          "lightStill": 4557
+        },
+        {
+          "variant": "both",
+          "dark": 6422,
+          "light": 6422,
+          "darkStill": 5889,
+          "lightStill": 5890
+        }
+      ]
+    },
+    {
+      "name": "timer",
+      "component": "Timer",
+      "title": "Timer",
+      "keywords": [
+        "stopwatch",
+        "elapsed",
+        "duration",
+        "countdown",
+        "time",
+        "chronometer"
+      ],
+      "bytes": 3756,
+      "gradients": 2,
+      "sha256": "c0429dca1c7eb6cfe5b236be66615e9ba130126d7ecd9a6449e35e67d9b1daaa",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5343,
+          "light": 5344,
+          "darkStill": 5120,
+          "lightStill": 5121
+        },
+        {
+          "variant": "inner",
+          "dark": 5205,
+          "light": 5205,
+          "darkStill": 4829,
+          "lightStill": 4830
+        },
+        {
+          "variant": "both",
+          "dark": 6659,
+          "light": 6659,
+          "darkStill": 6126,
+          "lightStill": 6127
+        }
+      ]
+    },
+    {
       "name": "toggle-left",
       "component": "ToggleLeft",
       "title": "Toggle Left",
@@ -8130,6 +11740,86 @@
           "light": 5673,
           "darkStill": 5140,
           "lightStill": 5141
+        }
+      ]
+    },
+    {
+      "name": "trend-down",
+      "component": "TrendDown",
+      "title": "Trend Down",
+      "keywords": [
+        "trend",
+        "decline",
+        "decrease",
+        "fall",
+        "chart",
+        "indicator",
+        "metric"
+      ],
+      "bytes": 2851,
+      "gradients": 1,
+      "sha256": "241a3798e96bd1a6f20864cdff5cbf778c34fadf454f2f3f48290086d32aa882",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4499,
+          "light": 4500,
+          "darkStill": 4276,
+          "lightStill": 4277
+        },
+        {
+          "variant": "inner",
+          "dark": 4361,
+          "light": 4361,
+          "darkStill": 3985,
+          "lightStill": 3986
+        },
+        {
+          "variant": "both",
+          "dark": 5860,
+          "light": 5860,
+          "darkStill": 5327,
+          "lightStill": 5328
+        }
+      ]
+    },
+    {
+      "name": "trend-up",
+      "component": "TrendUp",
+      "title": "Trend Up",
+      "keywords": [
+        "trend",
+        "growth",
+        "increase",
+        "rise",
+        "chart",
+        "indicator",
+        "metric"
+      ],
+      "bytes": 2821,
+      "gradients": 1,
+      "sha256": "c228c97392bb3ad4584636ebe28a999b7a985fdfc080b622e7c65af616fbd120",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4447,
+          "light": 4448,
+          "darkStill": 4224,
+          "lightStill": 4225
+        },
+        {
+          "variant": "inner",
+          "dark": 4309,
+          "light": 4309,
+          "darkStill": 3933,
+          "lightStill": 3934
+        },
+        {
+          "variant": "both",
+          "dark": 5790,
+          "light": 5790,
+          "darkStill": 5257,
+          "lightStill": 5258
         }
       ]
     },
@@ -8316,6 +12006,46 @@
       ]
     },
     {
+      "name": "usb",
+      "component": "Usb",
+      "title": "USB",
+      "keywords": [
+        "USB",
+        "connector",
+        "universal",
+        "serial",
+        "bus",
+        "port",
+        "hardware"
+      ],
+      "bytes": 2881,
+      "gradients": 1,
+      "sha256": "2179c53ca92e6957c72e2eef157007b176bca91c13c42df08a2b77816cc2b848",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4452,
+          "light": 4453,
+          "darkStill": 4229,
+          "lightStill": 4230
+        },
+        {
+          "variant": "inner",
+          "dark": 4314,
+          "light": 4314,
+          "darkStill": 3938,
+          "lightStill": 3939
+        },
+        {
+          "variant": "both",
+          "dark": 5750,
+          "light": 5750,
+          "darkStill": 5217,
+          "lightStill": 5218
+        }
+      ]
+    },
+    {
       "name": "user-add",
       "component": "UserAdd",
       "title": "User Add",
@@ -8351,6 +12081,82 @@
           "light": 6375,
           "darkStill": 5842,
           "lightStill": 5843
+        }
+      ]
+    },
+    {
+      "name": "user-check",
+      "component": "UserCheck",
+      "title": "User Check",
+      "keywords": [
+        "user",
+        "verified",
+        "approved",
+        "member",
+        "profile"
+      ],
+      "bytes": 3126,
+      "gradients": 2,
+      "sha256": "1d0f0d1a0c778146b5f7623c592cad5bcc9a83a58359a6993671c808d925989e",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4768,
+          "light": 4769,
+          "darkStill": 4545,
+          "lightStill": 4546
+        },
+        {
+          "variant": "inner",
+          "dark": 4630,
+          "light": 4630,
+          "darkStill": 4254,
+          "lightStill": 4255
+        },
+        {
+          "variant": "both",
+          "dark": 6129,
+          "light": 6129,
+          "darkStill": 5596,
+          "lightStill": 5597
+        }
+      ]
+    },
+    {
+      "name": "user-lock",
+      "component": "UserLock",
+      "title": "User Lock",
+      "keywords": [
+        "locked",
+        "user",
+        "restricted",
+        "account",
+        "member"
+      ],
+      "bytes": 3055,
+      "gradients": 2,
+      "sha256": "7661cc6f7ba5c96cac4c0b2d2a66235d1cc65bb3f7e306f9f52ef9ed72e457c0",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4686,
+          "light": 4687,
+          "darkStill": 4463,
+          "lightStill": 4464
+        },
+        {
+          "variant": "inner",
+          "dark": 4548,
+          "light": 4548,
+          "darkStill": 4172,
+          "lightStill": 4173
+        },
+        {
+          "variant": "both",
+          "dark": 6038,
+          "light": 6038,
+          "darkStill": 5505,
+          "lightStill": 5506
         }
       ]
     },
@@ -8503,6 +12309,46 @@
           "light": 5824,
           "darkStill": 5291,
           "lightStill": 5292
+        }
+      ]
+    },
+    {
+      "name": "wallet",
+      "component": "Wallet",
+      "title": "Wallet",
+      "keywords": [
+        "wallet",
+        "balance",
+        "payment",
+        "finance",
+        "funds",
+        "leather",
+        "pocket"
+      ],
+      "bytes": 3137,
+      "gradients": 2,
+      "sha256": "25b635ce4acab6a61dc7a0544e93d5b98ec0d2f197edf66b79e39e4cfa67b2ca",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4735,
+          "light": 4736,
+          "darkStill": 4512,
+          "lightStill": 4513
+        },
+        {
+          "variant": "inner",
+          "dark": 4597,
+          "light": 4597,
+          "darkStill": 4221,
+          "lightStill": 4222
+        },
+        {
+          "variant": "both",
+          "dark": 6060,
+          "light": 6060,
+          "darkStill": 5527,
+          "lightStill": 5528
         }
       ]
     },
@@ -8771,6 +12617,86 @@
       ]
     },
     {
+      "name": "window-popout",
+      "component": "WindowPopout",
+      "title": "Window Popout",
+      "keywords": [
+        "detached",
+        "window",
+        "popup",
+        "open",
+        "new",
+        "tab",
+        "external",
+        "overlay"
+      ],
+      "bytes": 3291,
+      "gradients": 2,
+      "sha256": "552797b859127f729e3c9b1ade68a9bd7f67883580c8f8362b5631c01ac7e626",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4966,
+          "light": 4967,
+          "darkStill": 4743,
+          "lightStill": 4744
+        },
+        {
+          "variant": "inner",
+          "dark": 4828,
+          "light": 4828,
+          "darkStill": 4452,
+          "lightStill": 4453
+        },
+        {
+          "variant": "both",
+          "dark": 6354,
+          "light": 6354,
+          "darkStill": 5821,
+          "lightStill": 5822
+        }
+      ]
+    },
+    {
+      "name": "window-stack",
+      "component": "WindowStack",
+      "title": "Window Stack",
+      "keywords": [
+        "stacked",
+        "windows",
+        "multitasking",
+        "tabs",
+        "overlapping",
+        "layers"
+      ],
+      "bytes": 2704,
+      "gradients": 2,
+      "sha256": "ce52e53844e949cfa691891bdb244e1bde1e736b937573239732e6120d7b99a8",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4368,
+          "light": 4369,
+          "darkStill": 4145,
+          "lightStill": 4146
+        },
+        {
+          "variant": "inner",
+          "dark": 4230,
+          "light": 4230,
+          "darkStill": 3854,
+          "lightStill": 3855
+        },
+        {
+          "variant": "both",
+          "dark": 5747,
+          "light": 5747,
+          "darkStill": 5214,
+          "lightStill": 5215
+        }
+      ]
+    },
+    {
       "name": "zoom-in",
       "component": "ZoomIn",
       "title": "Zoom In",
@@ -8848,55 +12774,63 @@
   "facets": [
     {
       "term": "text",
+      "count": 16
+    },
+    {
+      "term": "document",
+      "count": 14
+    },
+    {
+      "term": "editor",
+      "count": 10
+    },
+    {
+      "term": "layout",
       "count": 10
     },
     {
       "term": "media",
+      "count": 10
+    },
+    {
+      "term": "transfer",
+      "count": 10
+    },
+    {
+      "term": "file",
       "count": 8
     },
     {
-      "term": "layout",
+      "term": "chart",
+      "count": 7
+    },
+    {
+      "term": "directory",
       "count": 7
     },
     {
       "term": "form",
-      "count": 6
+      "count": 7
     },
     {
       "term": "navigation",
-      "count": 6
-    },
-    {
-      "term": "audio",
-      "count": 5
-    },
-    {
-      "term": "control",
-      "count": 5
-    },
-    {
-      "term": "document",
-      "count": 5
-    },
-    {
-      "term": "editor",
-      "count": 5
-    },
-    {
-      "term": "playback",
-      "count": 5
-    },
-    {
-      "term": "processing",
-      "count": 5
+      "count": 7
     },
     {
       "term": "rich",
-      "count": 5
+      "count": 7
     }
   ],
   "releases": [],
   "history": [
+    {
+      "hash": "974c8b9697f5860316e28b7584a1d714351deb6b",
+      "short": "974c8b9",
+      "date": "2026-12-06T01:03:42+08:00",
+      "subject": "Add 100 original icons across development, UI, and data",
+      "author": "christianvirgiltorres",
+      "url": "https://github.com/christianvirgiltorres/knick-icons/commit/974c8b9697f5860316e28b7584a1d714351deb6b"
+    },
     {
       "hash": "c868cd98821aab455d49a7aef86e38dae2783a90",
       "short": "c868cd9",
@@ -9019,32 +12953,32 @@
     }
   ],
   "stats": {
-    "iconCount": 239,
-    "reactComponents": 239,
-    "keywordTerms": 656,
-    "totalBytes": 859617,
-    "medianBytes": 3440,
-    "withTitle": 239,
-    "onGrid24": 239,
-    "withLicense": 239,
+    "iconCount": 339,
+    "reactComponents": 339,
+    "keywordTerms": 954,
+    "totalBytes": 1186938,
+    "medianBytes": 3318,
+    "withTitle": 339,
+    "onGrid24": 339,
+    "withLicense": 339,
     "unsafe": 0,
-    "commitCount": 15,
+    "commitCount": 16,
     "contributors": 2,
     "firstCommit": "2026-12-01T11:18:56+08:00",
     "glowVariants": 3,
-    "glowFiles": 2868,
-    "glowTotalBytes": 15488984,
+    "glowFiles": 4068,
+    "glowTotalBytes": 21645744,
     "glowMedianBytes": {
-      "outer": 5049,
-      "inner": 4911,
-      "both": 6415
+      "outer": 4966,
+      "inner": 4828,
+      "both": 6306
     }
   },
   "github": {
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "fetchedAt": "2026-12-05T16:34:08.351Z"
+    "fetchedAt": "2026-12-05T17:03:51.685Z"
   },
-  "generatedAt": "2026-12-05T16:34:08.352Z"
+  "generatedAt": "2026-12-05T17:03:51.686Z"
 }

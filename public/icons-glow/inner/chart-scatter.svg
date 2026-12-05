@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-chart-scatter-title">
+  <title id="kg-chart-scatter-title">Chart Scatter (glow inner, dark surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-chart-scatter-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <linearGradient id="kg-chart-scatter-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-chart-scatter-window" d="M4.07 3.65V19.48H20.8Q21.16 19.48 21.42 19.73Q21.67 19.99 21.67 20.35Q21.67 20.71 21.42 20.97Q21.16 21.22 20.8 21.23H3.2Q2.84 21.22 2.58 20.97Q2.32 20.71 2.33 20.35V3.65Q2.32 3.29 2.58 3.03Q2.84 2.78 3.2 2.78Q3.56 2.78 3.82 3.03Q4.07 3.29 4.07 3.65Z"/>
+    <g id="kg-chart-scatter-rear">
+      <path d="M4.07 3.65V19.48H20.8Q21.16 19.48 21.42 19.73Q21.67 19.99 21.67 20.35Q21.67 20.71 21.42 20.97Q21.16 21.22 20.8 21.23H3.2Q2.84 21.22 2.58 20.97Q2.32 20.71 2.33 20.35V3.65Q2.32 3.29 2.58 3.03Q2.84 2.78 3.2 2.78Q3.56 2.78 3.82 3.03Q4.07 3.29 4.07 3.65Z" fill="url(#kg-chart-scatter-smoke)"/>
+      <path d="M12.31 7.72C12.31 6.98 12.91 6.38 13.65 6.38C14.39 6.38 14.99 6.98 14.99 7.72C14.99 8.46 14.39 9.06 13.65 9.06C12.91 9.06 12.31 8.46 12.31 7.72ZM17.82 5.9C17.82 5.2 18.38 4.64 19.08 4.64C19.78 4.64 20.34 5.2 20.34 5.9C20.34 6.6 19.78 7.16 19.08 7.16C18.38 7.16 17.82 6.6 17.82 5.9ZM8.9 11.45C8.9 10.76 9.46 10.2 10.15 10.2C10.84 10.2 11.4 10.76 11.4 11.45C11.4 12.14 10.84 12.7 10.15 12.7C9.46 12.7 8.9 12.14 8.9 11.45ZM10.86 15.9C10.86 15.25 11.38 14.73 12.03 14.73C12.68 14.73 13.2 15.25 13.2 15.9C13.2 16.55 12.68 17.07 12.03 17.07C11.38 17.07 10.86 16.55 10.86 15.9ZM15.67 10.07C15.67 9.43 16.18 8.92 16.82 8.92C17.46 8.92 17.97 9.43 17.97 10.07C17.97 10.71 17.46 11.22 16.82 11.22C16.18 11.22 15.67 10.71 15.67 10.07ZM5.91 14.55C5.91 13.92 6.42 13.41 7.05 13.41C7.68 13.41 8.19 13.92 8.19 14.55C8.19 15.18 7.68 15.69 7.05 15.69C6.42 15.69 5.91 15.18 5.91 14.55Z" fill="url(#kg-chart-scatter-metal)"/>
+    </g>
+    <g id="kg-chart-scatter-art"><use href="#kg-chart-scatter-rear"/></g>
+    <clipPath id="kg-chart-scatter-glass"><use href="#kg-chart-scatter-window"/></clipPath><filter id="kg-chart-scatter-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-chart-scatter-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-chart-scatter-art"/>
+  <g clip-path="url(#kg-chart-scatter-glass)"><g class="kg-rim"><use href="#kg-chart-scatter-window" filter="url(#kg-chart-scatter-rim)"/></g><g class="kg-core"><use href="#kg-chart-scatter-window" filter="url(#kg-chart-scatter-core)"/></g></g>
+</svg>

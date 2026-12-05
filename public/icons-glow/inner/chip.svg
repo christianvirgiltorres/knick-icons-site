@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-chip-title">
+  <title id="kg-chip-title">Chip (glow inner, dark surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-chip-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <linearGradient id="kg-chip-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-chip-window" d="M7.75 5.55H16.25Q18.45 5.55 18.45 7.75V16.25Q18.45 18.45 16.25 18.45H7.75Q5.55 18.45 5.55 16.25V7.75Q5.55 5.55 7.75 5.55Z"/>
+    <g id="kg-chip-rear">
+      <path d="M16.73 2.7V6.3Q16.72 6.6 16.51 6.81Q16.3 7.02 16 7.02Q15.7 7.02 15.49 6.81Q15.27 6.6 15.27 6.3V2.7Q15.27 2.4 15.49 2.19Q15.7 1.98 16 1.98Q16.3 1.98 16.51 2.19Q16.72 2.4 16.73 2.7ZM12.73 2.7V6.3Q12.72 6.6 12.51 6.81Q12.3 7.02 12 7.02Q11.7 7.02 11.49 6.81Q11.27 6.6 11.27 6.3V2.7Q11.27 2.4 11.49 2.19Q11.7 1.98 12 1.98Q12.3 1.98 12.51 2.19Q12.72 2.4 12.73 2.7ZM8.73 2.7V6.3Q8.73 6.6 8.51 6.81Q8.3 7.02 8 7.02Q7.7 7.02 7.49 6.81Q7.27 6.6 7.28 6.3V2.7Q7.27 2.4 7.49 2.19Q7.7 1.98 8 1.98Q8.3 1.98 8.51 2.19Q8.73 2.4 8.73 2.7ZM17.7 11.27H21.3Q21.6 11.27 21.81 11.49Q22.02 11.7 22.02 12Q22.02 12.3 21.81 12.51Q21.6 12.72 21.3 12.73H17.7Q17.4 12.72 17.19 12.51Q16.97 12.3 16.97 12Q16.97 11.7 17.19 11.49Q17.4 11.27 17.7 11.27ZM17.7 15.27H21.3Q21.6 15.27 21.81 15.49Q22.02 15.7 22.02 16Q22.02 16.3 21.81 16.51Q21.6 16.72 21.3 16.73H17.7Q17.4 16.72 17.19 16.51Q16.97 16.3 16.97 16Q16.97 15.7 17.19 15.49Q17.4 15.27 17.7 15.27ZM2.7 7.28H6.3Q6.6 7.28 6.81 7.49Q7.02 7.7 7.02 8Q7.02 8.3 6.81 8.51Q6.6 8.73 6.3 8.73H2.7Q2.4 8.73 2.19 8.51Q1.97 8.3 1.97 8Q1.97 7.7 2.19 7.49Q2.4 7.28 2.7 7.28ZM2.7 15.27H6.3Q6.6 15.27 6.81 15.49Q7.02 15.7 7.02 16Q7.02 16.3 6.81 16.51Q6.6 16.72 6.3 16.73H2.7Q2.4 16.72 2.19 16.51Q1.97 16.3 1.97 16Q1.97 15.7 2.19 15.49Q2.4 15.27 2.7 15.27ZM12.73 17.7V21.3Q12.72 21.6 12.51 21.81Q12.3 22.02 12 22.02Q11.7 22.02 11.49 21.81Q11.27 21.6 11.27 21.3V17.7Q11.27 17.4 11.49 17.19Q11.7 16.98 12 16.98Q12.3 16.98 12.51 17.19Q12.72 17.4 12.73 17.7ZM16.73 17.7V21.3Q16.72 21.6 16.51 21.81Q16.3 22.02 16 22.02Q15.7 22.02 15.49 21.81Q15.27 21.6 15.27 21.3V17.7Q15.27 17.4 15.49 17.19Q15.7 16.98 16 16.98Q16.3 16.98 16.51 17.19Q16.72 17.4 16.73 17.7ZM2.7 11.27H6.3Q6.6 11.27 6.81 11.49Q7.02 11.7 7.02 12Q7.02 12.3 6.81 12.51Q6.6 12.72 6.3 12.73H2.7Q2.4 12.72 2.19 12.51Q1.97 12.3 1.97 12Q1.97 11.7 2.19 11.49Q2.4 11.27 2.7 11.27ZM17.7 7.28H21.3Q21.6 7.28 21.81 7.49Q22.02 7.7 22.02 8Q22.02 8.3 21.81 8.51Q21.6 8.73 21.3 8.73H17.7Q17.4 8.73 17.19 8.51Q16.97 8.3 16.97 8Q16.97 7.7 17.19 7.49Q17.4 7.28 17.7 7.28ZM8.73 17.7V21.3Q8.73 21.6 8.51 21.81Q8.3 22.02 8 22.02Q7.7 22.02 7.49 21.81Q7.27 21.6 7.28 21.3V17.7Q7.27 17.4 7.49 17.19Q7.7 16.98 8 16.98Q8.3 16.98 8.51 17.19Q8.73 17.4 8.73 17.7Z" fill="url(#kg-chip-smoke)"/>
+      <path d="M7.75 5.55H16.25Q18.45 5.55 18.45 7.75V16.25Q18.45 18.45 16.25 18.45H7.75Q5.55 18.45 5.55 16.25V7.75Q5.55 5.55 7.75 5.55ZM7.75 7.25Q7.25 7.25 7.25 7.75V16.25Q7.25 16.75 7.75 16.75H16.25Q16.75 16.75 16.75 16.25V7.75Q16.75 7.25 16.25 7.25Z" fill="url(#kg-chip-metal)"/>
+      <path d="M10.1 9.28H13.9Q14.72 9.28 14.72 10.1V13.9Q14.72 14.72 13.9 14.72H10.1Q9.28 14.72 9.28 13.9V10.1Q9.28 9.28 10.1 9.28Z" fill="url(#kg-chip-metal)"/>
+    </g>
+    <g id="kg-chip-art"><use href="#kg-chip-rear"/></g>
+    <clipPath id="kg-chip-glass"><use href="#kg-chip-window"/></clipPath><filter id="kg-chip-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-chip-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-chip-art"/>
+  <g clip-path="url(#kg-chip-glass)"><g class="kg-rim"><use href="#kg-chip-window" filter="url(#kg-chip-rim)"/></g><g class="kg-core"><use href="#kg-chip-window" filter="url(#kg-chip-core)"/></g></g>
+</svg>

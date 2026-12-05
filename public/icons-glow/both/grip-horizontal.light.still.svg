@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-grip-horizontal-title">
+  <title id="kg-grip-horizontal-title">Grip Horizontal (glow both, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-grip-horizontal-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-grip-horizontal-window" d="M10.35 14.8C10.35 13.89 11.09 13.15 12 13.15C12.91 13.15 13.65 13.89 13.65 14.8C13.65 15.71 12.91 16.45 12 16.45C11.09 16.45 10.35 15.71 10.35 14.8ZM10.35 9.2C10.35 8.29 11.09 7.55 12 7.55C12.91 7.55 13.65 8.29 13.65 9.2C13.65 10.11 12.91 10.85 12 10.85C11.09 10.85 10.35 10.11 10.35 9.2ZM16.1 14.8C16.1 13.89 16.84 13.15 17.75 13.15C18.66 13.15 19.4 13.89 19.4 14.8C19.4 15.71 18.66 16.45 17.75 16.45C16.84 16.45 16.1 15.71 16.1 14.8ZM4.6 14.8C4.6 13.89 5.34 13.15 6.25 13.15C7.16 13.15 7.9 13.89 7.9 14.8C7.9 15.71 7.16 16.45 6.25 16.45C5.34 16.45 4.6 15.71 4.6 14.8ZM16.1 9.2C16.1 8.29 16.84 7.55 17.75 7.55C18.66 7.55 19.4 8.29 19.4 9.2C19.4 10.11 18.66 10.85 17.75 10.85C16.84 10.85 16.1 10.11 16.1 9.2ZM4.6 9.2C4.6 8.29 5.34 7.55 6.25 7.55C7.16 7.55 7.9 8.29 7.9 9.2C7.9 10.11 7.16 10.85 6.25 10.85C5.34 10.85 4.6 10.11 4.6 9.2Z"/>
+    <g id="kg-grip-horizontal-rear">
+      <path d="M10.35 14.8C10.35 13.89 11.09 13.15 12 13.15C12.91 13.15 13.65 13.89 13.65 14.8C13.65 15.71 12.91 16.45 12 16.45C11.09 16.45 10.35 15.71 10.35 14.8ZM10.35 9.2C10.35 8.29 11.09 7.55 12 7.55C12.91 7.55 13.65 8.29 13.65 9.2C13.65 10.11 12.91 10.85 12 10.85C11.09 10.85 10.35 10.11 10.35 9.2ZM16.1 14.8C16.1 13.89 16.84 13.15 17.75 13.15C18.66 13.15 19.4 13.89 19.4 14.8C19.4 15.71 18.66 16.45 17.75 16.45C16.84 16.45 16.1 15.71 16.1 14.8ZM4.6 14.8C4.6 13.89 5.34 13.15 6.25 13.15C7.16 13.15 7.9 13.89 7.9 14.8C7.9 15.71 7.16 16.45 6.25 16.45C5.34 16.45 4.6 15.71 4.6 14.8ZM16.1 9.2C16.1 8.29 16.84 7.55 17.75 7.55C18.66 7.55 19.4 8.29 19.4 9.2C19.4 10.11 18.66 10.85 17.75 10.85C16.84 10.85 16.1 10.11 16.1 9.2ZM4.6 9.2C4.6 8.29 5.34 7.55 6.25 7.55C7.16 7.55 7.9 8.29 7.9 9.2C7.9 10.11 7.16 10.85 6.25 10.85C5.34 10.85 4.6 10.11 4.6 9.2Z" fill="url(#kg-grip-horizontal-metal)"/>
+    </g>
+    <g id="kg-grip-horizontal-art"><use href="#kg-grip-horizontal-rear"/></g>
+    <filter id="kg-grip-horizontal-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-grip-horizontal-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-grip-horizontal-art" filter="url(#kg-grip-horizontal-halo)"/></mask><radialGradient id="kg-grip-horizontal-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-grip-horizontal-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-grip-horizontal-glass"><use href="#kg-grip-horizontal-window"/></clipPath><filter id="kg-grip-horizontal-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-grip-horizontal-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-grip-horizontal-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-grip-horizontal-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-grip-horizontal-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-grip-horizontal-art"/>
+  <g clip-path="url(#kg-grip-horizontal-glass)"><g class="kg-rim"><use href="#kg-grip-horizontal-window" filter="url(#kg-grip-horizontal-rim)"/></g><g class="kg-core"><use href="#kg-grip-horizontal-window" filter="url(#kg-grip-horizontal-core)"/></g></g>
+</svg>

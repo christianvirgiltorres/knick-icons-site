@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-mail-plus-title">
+  <title id="kg-mail-plus-title">Mail Plus (glow inner, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-mail-plus-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <linearGradient id="kg-mail-plus-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-mail-plus-window" d="M4.92 5H19.08Q21.5 5 21.5 7.42V13.67C21.05 13.08 20.47 12.61 19.8 12.28V7.78Q19.78 7.79 19.76 7.81L12.48 13.08Q12 13.43 11.52 13.08L4.24 7.81Q4.22 7.79 4.2 7.78V16.58Q4.2 17.3 4.92 17.3H12.82C12.9 17.91 13.1 18.48 13.38 19H4.92Q2.5 19 2.5 16.58V7.42Q2.5 5 4.92 5ZM18.51 6.7H5.49L12 11.41Z"/>
+    <g id="kg-mail-plus-rear">
+      <path d="M4.92 5H19.08Q21.5 5 21.5 7.42V13.67C21.05 13.08 20.47 12.61 19.8 12.28V7.78Q19.78 7.79 19.76 7.81L12.48 13.08Q12 13.43 11.52 13.08L4.24 7.81Q4.22 7.79 4.2 7.78V16.58Q4.2 17.3 4.92 17.3H12.82C12.9 17.91 13.1 18.48 13.38 19H4.92Q2.5 19 2.5 16.58V7.42Q2.5 5 4.92 5ZM18.51 6.7H5.49L12 11.41Z" fill="url(#kg-mail-plus-smoke)"/>
+      <path d="M13.85 16.65C13.85 14.55 15.55 12.85 17.65 12.85C19.75 12.85 21.45 14.55 21.45 16.65C21.45 18.75 19.75 20.45 17.65 20.45C15.55 20.45 13.85 18.75 13.85 16.65ZM15.35 15.97Q15.07 15.97 14.87 16.17Q14.67 16.37 14.67 16.65Q14.67 16.93 14.87 17.13Q15.07 17.32 15.35 17.32H16.98V18.95Q16.97 19.23 17.17 19.43Q17.37 19.62 17.65 19.62Q17.93 19.62 18.13 19.43Q18.32 19.23 18.32 18.95V17.32H19.95Q20.23 17.32 20.43 17.13Q20.62 16.93 20.62 16.65Q20.62 16.37 20.43 16.17Q20.23 15.97 19.95 15.97H18.32V14.35Q18.32 14.07 18.13 13.87Q17.93 13.68 17.65 13.68Q17.37 13.68 17.17 13.87Q16.97 14.07 16.98 14.35V15.97Z" fill="url(#kg-mail-plus-metal)"/>
+    </g>
+    <g id="kg-mail-plus-art"><use href="#kg-mail-plus-rear"/></g>
+    <clipPath id="kg-mail-plus-glass"><use href="#kg-mail-plus-window"/></clipPath><filter id="kg-mail-plus-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-mail-plus-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-mail-plus-art"/>
+  <g clip-path="url(#kg-mail-plus-glass)"><g class="kg-rim"><use href="#kg-mail-plus-window" filter="url(#kg-mail-plus-rim)"/></g><g class="kg-core"><use href="#kg-mail-plus-window" filter="url(#kg-mail-plus-core)"/></g></g>
+</svg>

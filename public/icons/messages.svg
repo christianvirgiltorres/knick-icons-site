@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="knick-messages-title">
+  <title id="knick-messages-title">Messages</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="knick-messages-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <linearGradient id="knick-messages-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="knick-messages-window" d="M7.9 3.65H18.2Q21.9 3.65 21.9 7.35V14.5Q21.9 14.85 21.65 15.1Q21.4 15.35 21.05 15.35Q20.83 15.35 20.63 15.24L17.84 13.66Q17.53 13.49 17.44 13.15Q17.35 12.81 17.52 12.5Q17.69 12.19 18.03 12.1Q18.37 12.01 18.68 12.18L20.2 13.04V7.35Q20.2 5.35 18.2 5.35H7.9Q7.55 5.35 7.3 5.1Q7.05 4.85 7.05 4.5Q7.05 4.15 7.3 3.9Q7.55 3.65 7.9 3.65Z"/>
+    <g id="knick-messages-rear">
+      <path d="M7.9 3.65H18.2Q21.9 3.65 21.9 7.35V14.5Q21.9 14.85 21.65 15.1Q21.4 15.35 21.05 15.35Q20.83 15.35 20.63 15.24L17.84 13.66Q17.53 13.49 17.44 13.15Q17.35 12.81 17.52 12.5Q17.69 12.19 18.03 12.1Q18.37 12.01 18.68 12.18L20.2 13.04V7.35Q20.2 5.35 18.2 5.35H7.9Q7.55 5.35 7.3 5.1Q7.05 4.85 7.05 4.5Q7.05 4.15 7.3 3.9Q7.55 3.65 7.9 3.65Z" fill="url(#knick-messages-smoke)"/>
+      <path d="M5.25 7.05H14.77Q17.26 7.05 17.26 9.55V15.4Q17.26 17.86 14.77 17.86H8.88L5.33 20.2V17.86H5.25Q2.76 17.86 2.76 15.4V9.55Q2.76 7.05 5.25 7.05ZM5.25 8.46Q4.16 8.46 4.16 9.55V15.4Q4.16 16.45 5.25 16.45H6.73V17.62L8.45 16.45H14.77Q15.86 16.45 15.86 15.4V9.55Q15.86 8.46 14.77 8.46Z" fill="url(#knick-messages-metal)"/>
+    </g>
+  </defs>
+  <use href="#knick-messages-rear"/>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-shield-off-title">
+  <title id="kg-shield-off-title">Shield Off (glow outer, dark surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="kg-shield-off-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <linearGradient id="kg-shield-off-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-shield-off-window" d="M12 2.6C14.8 4.1 17.6 5.2 20.3 5.7V11C20.3 12.99 19.8 14.75 18.86 16.27L17.58 14.96C18.22 13.78 18.55 12.45 18.55 11V7.12C16.4 6.65 14.2 5.68 12 4.55C10.94 5.09 9.89 5.6 8.84 6.03L7.48 4.65C8.98 4.1 10.49 3.41 12 2.6ZM3.7 6.22 5.45 8V11C5.45 14.9 7.85 17.9 12 19.55C13.17 19.08 14.2 18.51 15.08 17.84L16.29 19.08C15.1 20 13.66 20.77 12 21.4C6.7 19.4 3.7 15.9 3.7 11V6.22Z"/>
+    <g id="kg-shield-off-rear">
+      <path d="M12 2.6C14.8 4.1 17.6 5.2 20.3 5.7V11C20.3 12.99 19.8 14.75 18.86 16.27L17.58 14.96C18.22 13.78 18.55 12.45 18.55 11V7.12C16.4 6.65 14.2 5.68 12 4.55C10.94 5.09 9.89 5.6 8.84 6.03L7.48 4.65C8.98 4.1 10.49 3.41 12 2.6ZM3.7 6.22 5.45 8V11C5.45 14.9 7.85 17.9 12 19.55C13.17 19.08 14.2 18.51 15.08 17.84L16.29 19.08C15.1 20 13.66 20.77 12 21.4C6.7 19.4 3.7 15.9 3.7 11V6.22Z" fill="url(#kg-shield-off-smoke)"/>
+      <path d="M4.83 3.27 20.69 19.47Q20.97 19.76 20.97 20.16Q20.97 20.56 20.68 20.84Q20.39 21.12 19.99 21.12Q19.59 21.12 19.31 20.83L3.45 4.63Q3.17 4.34 3.17 3.94Q3.17 3.54 3.46 3.26Q3.75 2.98 4.15 2.98Q4.55 2.98 4.83 3.27Z" fill="url(#kg-shield-off-metal)"/>
+    </g>
+    <g id="kg-shield-off-art"><use href="#kg-shield-off-rear"/></g>
+    <filter id="kg-shield-off-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-shield-off-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-shield-off-art" filter="url(#kg-shield-off-halo)"/></mask><radialGradient id="kg-shield-off-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-shield-off-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-shield-off-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-shield-off-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-shield-off-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-shield-off-art"/>
+</svg>

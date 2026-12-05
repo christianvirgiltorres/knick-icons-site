@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-usb-title">
+  <title id="kg-usb-title">USB (glow both, dark surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-usb-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-usb-window" d="M10.05 20C10.05 19.25 10.48 18.59 11.1 18.27V16.86Q11.1 16.81 11.1 16.76V13.87L5.74 10.14Q5.35 9.87 5.35 9.4V7.82C4.78 7.5 4.4 6.9 4.4 6.2C4.4 5.18 5.23 4.35 6.25 4.35C7.27 4.35 8.1 5.18 8.1 6.2C8.1 6.9 7.72 7.5 7.15 7.82V8.93L11.1 11.68V6.32H8.95L12 2.4L15.05 6.32H12.9V13.36Q12.9 13.41 12.9 13.46V15.06L16.75 12.33V11.95H16.42Q15.8 11.95 15.8 11.33V8.87Q15.8 8.25 16.42 8.25H18.88Q19.5 8.25 19.5 8.87V11.33Q19.5 11.95 18.88 11.95H18.55V12.8Q18.55 13.27 18.17 13.53L12.9 17.27V18.27C13.52 18.59 13.95 19.25 13.95 20C13.95 21.08 13.08 21.95 12 21.95C10.92 21.95 10.05 21.08 10.05 20Z"/>
+    <g id="kg-usb-rear">
+      <path d="M10.05 20C10.05 19.25 10.48 18.59 11.1 18.27V16.86Q11.1 16.81 11.1 16.76V13.87L5.74 10.14Q5.35 9.87 5.35 9.4V7.82C4.78 7.5 4.4 6.9 4.4 6.2C4.4 5.18 5.23 4.35 6.25 4.35C7.27 4.35 8.1 5.18 8.1 6.2C8.1 6.9 7.72 7.5 7.15 7.82V8.93L11.1 11.68V6.32H8.95L12 2.4L15.05 6.32H12.9V13.36Q12.9 13.41 12.9 13.46V15.06L16.75 12.33V11.95H16.42Q15.8 11.95 15.8 11.33V8.87Q15.8 8.25 16.42 8.25H18.88Q19.5 8.25 19.5 8.87V11.33Q19.5 11.95 18.88 11.95H18.55V12.8Q18.55 13.27 18.17 13.53L12.9 17.27V18.27C13.52 18.59 13.95 19.25 13.95 20C13.95 21.08 13.08 21.95 12 21.95C10.92 21.95 10.05 21.08 10.05 20Z" fill="url(#kg-usb-metal)"/>
+    </g>
+    <g id="kg-usb-art"><use href="#kg-usb-rear"/></g>
+    <filter id="kg-usb-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-usb-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-usb-art" filter="url(#kg-usb-halo)"/></mask><radialGradient id="kg-usb-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-usb-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-usb-glass"><use href="#kg-usb-window"/></clipPath><filter id="kg-usb-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-usb-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-usb-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-usb-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-usb-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-usb-art"/>
+  <g clip-path="url(#kg-usb-glass)"><g class="kg-rim"><use href="#kg-usb-window" filter="url(#kg-usb-rim)"/></g><g class="kg-core"><use href="#kg-usb-window" filter="url(#kg-usb-core)"/></g></g>
+</svg>

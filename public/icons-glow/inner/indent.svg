@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-indent-title">
+  <title id="kg-indent-title">Indent (glow inner, dark surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-indent-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <linearGradient id="kg-indent-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#e1e1e7"/>
+      <stop offset=".5" stop-color="#adaeb8"/>
+      <stop offset="1" stop-color="#757683"/>
+    </linearGradient>
+    <path id="kg-indent-window" d="M3.2 17.91H20.8Q21.13 17.91 21.36 18.14Q21.59 18.37 21.59 18.7Q21.59 19.03 21.36 19.26Q21.13 19.49 20.8 19.5H3.2Q2.87 19.49 2.64 19.26Q2.4 19.03 2.4 18.7Q2.4 18.37 2.64 18.14Q2.87 17.91 3.2 17.91ZM3.2 4.51H20.8Q21.13 4.51 21.36 4.74Q21.59 4.97 21.59 5.3Q21.59 5.63 21.36 5.86Q21.13 6.1 20.8 6.1H3.2Q2.87 6.1 2.64 5.86Q2.4 5.63 2.4 5.3Q2.4 4.97 2.64 4.74Q2.87 4.51 3.2 4.51ZM10.35 8.95H20.8Q21.13 8.95 21.36 9.19Q21.59 9.42 21.59 9.75Q21.59 10.08 21.36 10.31Q21.13 10.55 20.8 10.55H10.35Q10.02 10.55 9.79 10.31Q9.56 10.08 9.56 9.75Q9.56 9.42 9.79 9.19Q10.02 8.95 10.35 8.95ZM10.35 13.45H20.8Q21.13 13.45 21.36 13.69Q21.59 13.92 21.59 14.25Q21.59 14.58 21.36 14.81Q21.13 15.04 20.8 15.05H10.35Q10.02 15.04 9.79 14.81Q9.56 14.58 9.56 14.25Q9.56 13.92 9.79 13.69Q10.02 13.45 10.35 13.45Z"/>
+    <g id="kg-indent-rear">
+      <path d="M3.2 17.91H20.8Q21.13 17.91 21.36 18.14Q21.59 18.37 21.59 18.7Q21.59 19.03 21.36 19.26Q21.13 19.49 20.8 19.5H3.2Q2.87 19.49 2.64 19.26Q2.4 19.03 2.4 18.7Q2.4 18.37 2.64 18.14Q2.87 17.91 3.2 17.91ZM3.2 4.51H20.8Q21.13 4.51 21.36 4.74Q21.59 4.97 21.59 5.3Q21.59 5.63 21.36 5.86Q21.13 6.1 20.8 6.1H3.2Q2.87 6.1 2.64 5.86Q2.4 5.63 2.4 5.3Q2.4 4.97 2.64 4.74Q2.87 4.51 3.2 4.51ZM10.35 8.95H20.8Q21.13 8.95 21.36 9.19Q21.59 9.42 21.59 9.75Q21.59 10.08 21.36 10.31Q21.13 10.55 20.8 10.55H10.35Q10.02 10.55 9.79 10.31Q9.56 10.08 9.56 9.75Q9.56 9.42 9.79 9.19Q10.02 8.95 10.35 8.95ZM10.35 13.45H20.8Q21.13 13.45 21.36 13.69Q21.59 13.92 21.59 14.25Q21.59 14.58 21.36 14.81Q21.13 15.04 20.8 15.05H10.35Q10.02 15.04 9.79 14.81Q9.56 14.58 9.56 14.25Q9.56 13.92 9.79 13.69Q10.02 13.45 10.35 13.45Z" fill="url(#kg-indent-metal)"/>
+      <path d="M2.95 11.27H5.89L5.53 10.92Q5.32 10.7 5.32 10.4Q5.32 10.1 5.53 9.88Q5.75 9.67 6.05 9.67Q6.35 9.67 6.57 9.88L8.17 11.48Q8.38 11.7 8.38 12Q8.38 12.3 8.17 12.52L6.57 14.12Q6.35 14.33 6.05 14.33Q5.75 14.33 5.53 14.12Q5.32 13.9 5.32 13.6Q5.32 13.3 5.53 13.08L5.89 12.73H2.95Q2.65 12.73 2.43 12.52Q2.22 12.3 2.22 12Q2.22 11.7 2.43 11.48Q2.65 11.27 2.95 11.27Z" fill="url(#kg-indent-frost)"/>
+    </g>
+    <g id="kg-indent-art"><use href="#kg-indent-rear"/></g>
+    <clipPath id="kg-indent-glass"><use href="#kg-indent-window"/></clipPath><filter id="kg-indent-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-indent-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-indent-art"/>
+  <g clip-path="url(#kg-indent-glass)"><g class="kg-rim"><use href="#kg-indent-window" filter="url(#kg-indent-rim)"/></g><g class="kg-core"><use href="#kg-indent-window" filter="url(#kg-indent-core)"/></g></g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-text-wrap-title">
+  <title id="kg-text-wrap-title">Text Wrap (glow outer, dark surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="kg-text-wrap-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-text-wrap-window" d="M3.4 10.55H16.75Q21.45 10.55 21.45 15.15Q21.45 19.75 16.75 19.75H15.1L16.1 20.75Q16.35 21 16.35 21.35Q16.35 21.7 16.1 21.95Q15.85 22.2 15.5 22.2Q15.15 22.2 14.9 21.95L12.45 19.5Q12.2 19.25 12.2 18.9Q12.2 18.55 12.45 18.3L12.45 18.3L14.9 15.85Q15.15 15.6 15.5 15.6Q15.85 15.6 16.1 15.85Q16.35 16.1 16.35 16.45Q16.35 16.8 16.1 17.05L15.1 18.05H16.75Q19.75 18.05 19.75 15.15Q19.75 12.25 16.75 12.25H3.4Q3.05 12.25 2.8 12Q2.55 11.75 2.55 11.4Q2.55 11.05 2.8 10.8Q3.05 10.55 3.4 10.55ZM3.4 4.35H20.6Q20.95 4.35 21.2 4.6Q21.45 4.85 21.45 5.2Q21.45 5.55 21.2 5.8Q20.95 6.05 20.6 6.05H3.4Q3.05 6.05 2.8 5.8Q2.55 5.55 2.55 5.2Q2.55 4.85 2.8 4.6Q3.05 4.35 3.4 4.35ZM3.4 16.75H9.4Q9.75 16.75 10 17Q10.25 17.25 10.25 17.6Q10.25 17.95 10 18.2Q9.75 18.45 9.4 18.45H3.4Q3.05 18.45 2.8 18.2Q2.55 17.95 2.55 17.6Q2.55 17.25 2.8 17Q3.05 16.75 3.4 16.75Z"/>
+    <g id="kg-text-wrap-rear">
+      <path d="M3.4 10.55H16.75Q21.45 10.55 21.45 15.15Q21.45 19.75 16.75 19.75H15.1L16.1 20.75Q16.35 21 16.35 21.35Q16.35 21.7 16.1 21.95Q15.85 22.2 15.5 22.2Q15.15 22.2 14.9 21.95L12.45 19.5Q12.2 19.25 12.2 18.9Q12.2 18.55 12.45 18.3L12.45 18.3L14.9 15.85Q15.15 15.6 15.5 15.6Q15.85 15.6 16.1 15.85Q16.35 16.1 16.35 16.45Q16.35 16.8 16.1 17.05L15.1 18.05H16.75Q19.75 18.05 19.75 15.15Q19.75 12.25 16.75 12.25H3.4Q3.05 12.25 2.8 12Q2.55 11.75 2.55 11.4Q2.55 11.05 2.8 10.8Q3.05 10.55 3.4 10.55ZM3.4 4.35H20.6Q20.95 4.35 21.2 4.6Q21.45 4.85 21.45 5.2Q21.45 5.55 21.2 5.8Q20.95 6.05 20.6 6.05H3.4Q3.05 6.05 2.8 5.8Q2.55 5.55 2.55 5.2Q2.55 4.85 2.8 4.6Q3.05 4.35 3.4 4.35ZM3.4 16.75H9.4Q9.75 16.75 10 17Q10.25 17.25 10.25 17.6Q10.25 17.95 10 18.2Q9.75 18.45 9.4 18.45H3.4Q3.05 18.45 2.8 18.2Q2.55 17.95 2.55 17.6Q2.55 17.25 2.8 17Q3.05 16.75 3.4 16.75Z" fill="url(#kg-text-wrap-metal)"/>
+    </g>
+    <g id="kg-text-wrap-art"><use href="#kg-text-wrap-rear"/></g>
+    <filter id="kg-text-wrap-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-text-wrap-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-text-wrap-art" filter="url(#kg-text-wrap-halo)"/></mask><radialGradient id="kg-text-wrap-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-text-wrap-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-text-wrap-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-text-wrap-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-text-wrap-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-text-wrap-art"/>
+</svg>

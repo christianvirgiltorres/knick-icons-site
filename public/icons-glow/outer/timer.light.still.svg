@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-timer-title">
+  <title id="kg-timer-title">Timer (glow outer, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="kg-timer-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <linearGradient id="kg-timer-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#e1e1e7"/>
+      <stop offset=".5" stop-color="#adaeb8"/>
+      <stop offset="1" stop-color="#757683"/>
+    </linearGradient>
+    <path id="kg-timer-window" d="M4.55 13.62C4.55 9.8 7.42 6.66 11.12 6.22Q11.12 6.21 11.12 6.2V3.68H9.65Q9.29 3.68 9.03 3.42Q8.77 3.16 8.77 2.8Q8.77 2.44 9.03 2.18Q9.29 1.92 9.65 1.92H14.35Q14.71 1.92 14.97 2.18Q15.23 2.44 15.23 2.8Q15.23 3.16 14.97 3.42Q14.71 3.68 14.35 3.68H12.88V6.2Q12.88 6.21 12.88 6.22C14.39 6.4 15.77 7.03 16.86 7.97Q16.82 7.85 16.82 7.7Q16.82 7.34 17.08 7.08L18.78 5.38Q19.04 5.12 19.4 5.12Q19.76 5.12 20.02 5.38Q20.28 5.64 20.28 6Q20.28 6.36 20.02 6.62L18.32 8.32Q18.06 8.58 17.7 8.58Q17.57 8.58 17.46 8.55C18.69 9.88 19.45 11.66 19.45 13.62C19.45 17.73 16.11 21.07 12 21.07C7.89 21.07 4.55 17.73 4.55 13.62ZM6.2 13.62C6.2 16.82 8.8 19.42 12 19.42C15.2 19.42 17.8 16.82 17.8 13.62C17.8 10.42 15.2 7.82 12 7.82C8.8 7.82 6.2 10.42 6.2 13.62Z"/>
+    <g id="kg-timer-rear">
+      <path d="M4.55 13.62C4.55 9.8 7.42 6.66 11.12 6.22Q11.12 6.21 11.12 6.2V3.68H9.65Q9.29 3.68 9.03 3.42Q8.77 3.16 8.77 2.8Q8.77 2.44 9.03 2.18Q9.29 1.92 9.65 1.92H14.35Q14.71 1.92 14.97 2.18Q15.23 2.44 15.23 2.8Q15.23 3.16 14.97 3.42Q14.71 3.68 14.35 3.68H12.88V6.2Q12.88 6.21 12.88 6.22C14.39 6.4 15.77 7.03 16.86 7.97Q16.82 7.85 16.82 7.7Q16.82 7.34 17.08 7.08L18.78 5.38Q19.04 5.12 19.4 5.12Q19.76 5.12 20.02 5.38Q20.28 5.64 20.28 6Q20.28 6.36 20.02 6.62L18.32 8.32Q18.06 8.58 17.7 8.58Q17.57 8.58 17.46 8.55C18.69 9.88 19.45 11.66 19.45 13.62C19.45 17.73 16.11 21.07 12 21.07C7.89 21.07 4.55 17.73 4.55 13.62ZM6.2 13.62C6.2 16.82 8.8 19.42 12 19.42C15.2 19.42 17.8 16.82 17.8 13.62C17.8 10.42 15.2 7.82 12 7.82C8.8 7.82 6.2 10.42 6.2 13.62Z" fill="url(#kg-timer-metal)"/>
+      <path d="M12.77 9.4V13.25L14.76 14.36Q15.04 14.52 15.13 14.83Q15.21 15.14 15.06 15.42Q14.9 15.7 14.59 15.79Q14.28 15.87 14 15.72L11.62 14.38Q11.23 14.15 11.23 13.7V9.4Q11.23 9.08 11.45 8.85Q11.68 8.62 12 8.62Q12.32 8.62 12.55 8.85Q12.77 9.08 12.77 9.4Z" fill="url(#kg-timer-frost)"/>
+    </g>
+    <g id="kg-timer-art"><use href="#kg-timer-rear"/></g>
+    <filter id="kg-timer-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-timer-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-timer-art" filter="url(#kg-timer-halo)"/></mask><radialGradient id="kg-timer-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-timer-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-timer-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-timer-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-timer-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-timer-art"/>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-at-sign-title">
+  <title id="kg-at-sign-title">At Sign (glow inner, dark surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-at-sign-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-at-sign-window" d="M16.98 8.1V14.2Q16.98 14.94 17.16 15.08Q17.3 15.19 17.91 14.98Q19.82 14.25 19.82 11.52Q19.5 6.07 14.25 4.53Q8.98 2.99 5.76 7.44Q2.55 11.88 5.66 16.4Q8.77 20.92 14.07 19.5Q14.42 19.41 14.74 19.59Q15.05 19.77 15.15 20.12Q15.24 20.47 15.06 20.79Q14.88 21.1 14.53 21.2Q8.03 22.93 4.22 17.4Q0.41 11.86 4.35 6.41Q8.29 0.97 14.74 2.85Q21.19 4.74 21.57 11.45Q21.58 11.47 21.58 11.5Q21.58 15.45 18.49 16.62Q17 17.16 16.09 16.47Q15.59 16.09 15.38 15.39Q14.05 16.55 12.16 16.52Q7.38 16.46 7.38 11.75Q7.38 6.73 12.12 6.45Q13.97 6.33 15.36 7.28Q15.46 7.34 15.56 7.41Q15.79 7.23 16.1 7.23Q16.46 7.23 16.72 7.48Q16.97 7.74 16.98 8.1ZM15.23 10.2Q15.23 9.3 14.38 8.73Q13.48 8.12 12.23 8.19Q9.12 8.38 9.12 11.75Q9.12 14.74 12.19 14.78Q13.44 14.79 14.28 14.03Q15.23 13.17 15.23 11.6V10.2Z"/>
+    <g id="kg-at-sign-rear">
+      <path d="M16.98 8.1V14.2Q16.98 14.94 17.16 15.08Q17.3 15.19 17.91 14.98Q19.82 14.25 19.82 11.52Q19.5 6.07 14.25 4.53Q8.98 2.99 5.76 7.44Q2.55 11.88 5.66 16.4Q8.77 20.92 14.07 19.5Q14.42 19.41 14.74 19.59Q15.05 19.77 15.15 20.12Q15.24 20.47 15.06 20.79Q14.88 21.1 14.53 21.2Q8.03 22.93 4.22 17.4Q0.41 11.86 4.35 6.41Q8.29 0.97 14.74 2.85Q21.19 4.74 21.57 11.45Q21.58 11.47 21.58 11.5Q21.58 15.45 18.49 16.62Q17 17.16 16.09 16.47Q15.59 16.09 15.38 15.39Q14.05 16.55 12.16 16.52Q7.38 16.46 7.38 11.75Q7.38 6.73 12.12 6.45Q13.97 6.33 15.36 7.28Q15.46 7.34 15.56 7.41Q15.79 7.23 16.1 7.23Q16.46 7.23 16.72 7.48Q16.97 7.74 16.98 8.1ZM15.23 10.2Q15.23 9.3 14.38 8.73Q13.48 8.12 12.23 8.19Q9.12 8.38 9.12 11.75Q9.12 14.74 12.19 14.78Q13.44 14.79 14.28 14.03Q15.23 13.17 15.23 11.6V10.2Z" fill="url(#kg-at-sign-metal)"/>
+    </g>
+    <g id="kg-at-sign-art"><use href="#kg-at-sign-rear"/></g>
+    <clipPath id="kg-at-sign-glass"><use href="#kg-at-sign-window"/></clipPath><filter id="kg-at-sign-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-at-sign-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-at-sign-art"/>
+  <g clip-path="url(#kg-at-sign-glass)"><g class="kg-rim"><use href="#kg-at-sign-window" filter="url(#kg-at-sign-rim)"/></g><g class="kg-core"><use href="#kg-at-sign-window" filter="url(#kg-at-sign-core)"/></g></g>
+</svg>

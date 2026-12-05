@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="knick-panel-top-title">
+  <title id="knick-panel-top-title">Panel Top</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="knick-panel-top-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <linearGradient id="knick-panel-top-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#e1e1e7"/>
+      <stop offset=".5" stop-color="#adaeb8"/>
+      <stop offset="1" stop-color="#757683"/>
+    </linearGradient>
+    <path id="knick-panel-top-window" d="M5.2 4H18.8Q21.4 4 21.4 6.6V17.4Q21.4 20 18.8 20H5.2Q2.6 20 2.6 17.4V6.6Q2.6 4 5.2 4ZM5.2 5.75Q4.35 5.75 4.35 6.6V17.4Q4.35 18.25 5.2 18.25H18.8Q19.65 18.25 19.65 17.4V6.6Q19.65 5.75 18.8 5.75Z"/>
+    <g id="knick-panel-top-rear">
+      <path d="M5.2 4H18.8Q21.4 4 21.4 6.6V17.4Q21.4 20 18.8 20H5.2Q2.6 20 2.6 17.4V6.6Q2.6 4 5.2 4ZM5.2 5.75Q4.35 5.75 4.35 6.6V17.4Q4.35 18.25 5.2 18.25H18.8Q19.65 18.25 19.65 17.4V6.6Q19.65 5.75 18.8 5.75Z" fill="url(#knick-panel-top-metal)"/>
+      <path d="M4.99 5.75H19.01Q19.65 5.75 19.65 6.39V8.67Q19.65 9.31 19.01 9.31H4.99Q4.35 9.31 4.35 8.67V6.39Q4.35 5.75 4.99 5.75Z" fill="url(#knick-panel-top-frost)"/>
+    </g>
+  </defs>
+  <use href="#knick-panel-top-rear"/>
+</svg>

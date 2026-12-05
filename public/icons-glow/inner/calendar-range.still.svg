@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-calendar-range-title">
+  <title id="kg-calendar-range-title">Calendar Range (glow inner, dark surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-calendar-range-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <linearGradient id="kg-calendar-range-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-calendar-range-window" d="M5.2 5.5H7.18V3.25Q7.18 2.91 7.42 2.67Q7.66 2.43 8 2.43Q8.34 2.43 8.58 2.67Q8.81 2.91 8.81 3.25V5.5H15.19V3.25Q15.18 2.91 15.42 2.67Q15.66 2.43 16 2.43Q16.34 2.43 16.58 2.67Q16.81 2.91 16.82 3.25V5.5H18.8Q21.25 5.5 21.25 7.95V18.95Q21.25 21.4 18.8 21.4H5.2Q2.75 21.4 2.75 18.95V7.95Q2.75 5.5 5.2 5.5ZM4.41 10.96V18.95Q4.41 19.74 5.2 19.74H18.8Q19.59 19.74 19.59 18.95V10.96H4.41ZM5.2 7.16Q4.41 7.16 4.41 7.95V9.34H19.59V7.95Q19.59 7.16 18.8 7.16H16.8Q16.76 7.4 16.58 7.58Q16.34 7.81 16 7.81Q15.66 7.81 15.42 7.58Q15.24 7.4 15.2 7.16H8.8Q8.76 7.4 8.58 7.58Q8.34 7.81 8 7.81Q7.66 7.81 7.42 7.58Q7.24 7.4 7.2 7.16Z"/>
+    <g id="kg-calendar-range-rear">
+      <path d="M5.2 5.5H7.18V3.25Q7.18 2.91 7.42 2.67Q7.66 2.43 8 2.43Q8.34 2.43 8.58 2.67Q8.81 2.91 8.81 3.25V5.5H15.19V3.25Q15.18 2.91 15.42 2.67Q15.66 2.43 16 2.43Q16.34 2.43 16.58 2.67Q16.81 2.91 16.82 3.25V5.5H18.8Q21.25 5.5 21.25 7.95V18.95Q21.25 21.4 18.8 21.4H5.2Q2.75 21.4 2.75 18.95V7.95Q2.75 5.5 5.2 5.5ZM4.41 10.96V18.95Q4.41 19.74 5.2 19.74H18.8Q19.59 19.74 19.59 18.95V10.96H4.41ZM5.2 7.16Q4.41 7.16 4.41 7.95V9.34H19.59V7.95Q19.59 7.16 18.8 7.16H16.8Q16.76 7.4 16.58 7.58Q16.34 7.81 16 7.81Q15.66 7.81 15.42 7.58Q15.24 7.4 15.2 7.16H8.8Q8.76 7.4 8.58 7.58Q8.34 7.81 8 7.81Q7.66 7.81 7.42 7.58Q7.24 7.4 7.2 7.16Z" fill="url(#kg-calendar-range-smoke)"/>
+      <path d="M5.06 15.4C5.06 14.33 5.93 13.46 7 13.46C7.79 13.46 8.46 13.93 8.77 14.6H15.23C15.54 13.93 16.21 13.46 17 13.46C18.07 13.46 18.94 14.33 18.94 15.4C18.94 16.47 18.07 17.34 17 17.34C16.21 17.34 15.54 16.87 15.23 16.2H8.77C8.46 16.87 7.79 17.34 7 17.34C5.93 17.34 5.06 16.47 5.06 15.4ZM16.3 15.4C16.3 15.79 16.61 16.1 17 16.1C17.39 16.1 17.7 15.79 17.7 15.4C17.7 15.01 17.39 14.7 17 14.7C16.61 14.7 16.3 15.01 16.3 15.4ZM6.3 15.4C6.3 15.79 6.61 16.1 7 16.1C7.39 16.1 7.7 15.79 7.7 15.4C7.7 15.01 7.39 14.7 7 14.7C6.61 14.7 6.3 15.01 6.3 15.4Z" fill="url(#kg-calendar-range-metal)"/>
+    </g>
+    <g id="kg-calendar-range-art"><use href="#kg-calendar-range-rear"/></g>
+    <clipPath id="kg-calendar-range-glass"><use href="#kg-calendar-range-window"/></clipPath><filter id="kg-calendar-range-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-calendar-range-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-calendar-range-art"/>
+  <g clip-path="url(#kg-calendar-range-glass)"><g class="kg-rim"><use href="#kg-calendar-range-window" filter="url(#kg-calendar-range-rim)"/></g><g class="kg-core"><use href="#kg-calendar-range-window" filter="url(#kg-calendar-range-core)"/></g></g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-trend-up-title">
+  <title id="kg-trend-up-title">Trend Up (glow both, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-trend-up-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-trend-up-window" d="M2.85 16.3 8.25 11.3Q8.51 11.06 8.87 11.05Q9.22 11.04 9.49 11.26L12.14 13.37L17.89 8.55H15.2Q14.81 8.55 14.53 8.27Q14.25 7.99 14.25 7.6Q14.25 7.21 14.53 6.93Q14.81 6.65 15.2 6.65H20.46Q20.5 6.65 20.54 6.65Q20.74 6.66 20.9 6.74Q21.07 6.81 21.2 6.96Q21.33 7.1 21.4 7.27Q21.46 7.44 21.45 7.62V13Q21.45 13.39 21.17 13.67Q20.89 13.95 20.5 13.95Q20.11 13.95 19.83 13.67Q19.55 13.39 19.55 13V9.64L12.76 15.33Q12.16 15.83 11.56 15.34L8.95 13.25L4.15 17.7Q3.86 17.96 3.46 17.95Q3.07 17.93 2.8 17.65Q2.54 17.36 2.55 16.96Q2.57 16.57 2.85 16.3Z"/>
+    <g id="kg-trend-up-rear">
+      <path d="M2.85 16.3 8.25 11.3Q8.51 11.06 8.87 11.05Q9.22 11.04 9.49 11.26L12.14 13.37L17.89 8.55H15.2Q14.81 8.55 14.53 8.27Q14.25 7.99 14.25 7.6Q14.25 7.21 14.53 6.93Q14.81 6.65 15.2 6.65H20.46Q20.5 6.65 20.54 6.65Q20.74 6.66 20.9 6.74Q21.07 6.81 21.2 6.96Q21.33 7.1 21.4 7.27Q21.46 7.44 21.45 7.62V13Q21.45 13.39 21.17 13.67Q20.89 13.95 20.5 13.95Q20.11 13.95 19.83 13.67Q19.55 13.39 19.55 13V9.64L12.76 15.33Q12.16 15.83 11.56 15.34L8.95 13.25L4.15 17.7Q3.86 17.96 3.46 17.95Q3.07 17.93 2.8 17.65Q2.54 17.36 2.55 16.96Q2.57 16.57 2.85 16.3Z" fill="url(#kg-trend-up-metal)"/>
+    </g>
+    <g id="kg-trend-up-art"><use href="#kg-trend-up-rear"/></g>
+    <filter id="kg-trend-up-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-trend-up-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-trend-up-art" filter="url(#kg-trend-up-halo)"/></mask><radialGradient id="kg-trend-up-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-trend-up-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-trend-up-glass"><use href="#kg-trend-up-window"/></clipPath><filter id="kg-trend-up-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-trend-up-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-trend-up-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-trend-up-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-trend-up-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-trend-up-art"/>
+  <g clip-path="url(#kg-trend-up-glass)"><g class="kg-rim"><use href="#kg-trend-up-window" filter="url(#kg-trend-up-rim)"/></g><g class="kg-core"><use href="#kg-trend-up-window" filter="url(#kg-trend-up-core)"/></g></g>
+</svg>

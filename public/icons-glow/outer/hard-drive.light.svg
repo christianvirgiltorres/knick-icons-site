@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-hard-drive-title">
+  <title id="kg-hard-drive-title">Hard Drive (glow outer, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
+  <defs>
+    <linearGradient id="kg-hard-drive-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <linearGradient id="kg-hard-drive-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-hard-drive-window" d="M6.75 2.8H17.25Q20 2.8 20 5.55V18.45Q20 21.2 17.25 21.2H6.75Q4 21.2 4 18.45V5.55Q4 2.8 6.75 2.8ZM6.75 4.45Q5.65 4.45 5.65 5.55V18.45Q5.65 19.55 6.75 19.55H17.25Q18.35 19.55 18.35 18.45V5.55Q18.35 4.45 17.25 4.45Z"/>
+    <g id="kg-hard-drive-rear">
+      <path d="M6.75 2.8H17.25Q20 2.8 20 5.55V18.45Q20 21.2 17.25 21.2H6.75Q4 21.2 4 18.45V5.55Q4 2.8 6.75 2.8ZM6.75 4.45Q5.65 4.45 5.65 5.55V18.45Q5.65 19.55 6.75 19.55H17.25Q18.35 19.55 18.35 18.45V5.55Q18.35 4.45 17.25 4.45Z" fill="url(#kg-hard-drive-smoke)"/>
+      <path d="M6.7 10.65C6.7 8.19 8.69 6.2 11.15 6.2C13.61 6.2 15.6 8.19 15.6 10.65C15.6 11.97 15.02 13.16 14.11 13.97L16.53 16.36Q16.77 16.6 16.77 16.94Q16.78 17.29 16.54 17.53Q16.3 17.77 15.96 17.77Q15.61 17.78 15.37 17.54L12.64 14.84C12.18 15.01 11.67 15.1 11.15 15.1C8.69 15.1 6.7 13.11 6.7 10.65ZM8.35 10.65C8.35 12.2 9.6 13.45 11.15 13.45C11.19 13.45 11.23 13.45 11.27 13.45Q11.18 13.27 11.18 13.06Q11.17 12.71 11.41 12.47Q11.65 12.23 11.99 12.23Q12.34 12.22 12.58 12.46L12.93 12.81C13.55 12.3 13.95 11.52 13.95 10.65C13.95 9.1 12.7 7.85 11.15 7.85C9.6 7.85 8.35 9.1 8.35 10.65ZM10.31 10.65C10.31 10.19 10.69 9.81 11.15 9.81C11.61 9.81 11.99 10.19 11.99 10.65C11.99 11.11 11.61 11.49 11.15 11.49C10.69 11.49 10.31 11.11 10.31 10.65ZM6.49 18.1C6.49 17.74 6.79 17.44 7.15 17.44C7.51 17.44 7.81 17.74 7.81 18.1C7.81 18.46 7.51 18.76 7.15 18.76C6.79 18.76 6.49 18.46 6.49 18.1Z" fill="url(#kg-hard-drive-metal)"/>
+    </g>
+    <g id="kg-hard-drive-art"><use href="#kg-hard-drive-rear"/></g>
+    <filter id="kg-hard-drive-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-hard-drive-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-hard-drive-art" filter="url(#kg-hard-drive-halo)"/></mask><radialGradient id="kg-hard-drive-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-hard-drive-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-hard-drive-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-hard-drive-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-hard-drive-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-hard-drive-art"/>
+</svg>

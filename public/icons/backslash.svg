@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="knick-backslash-title">
+  <title id="knick-backslash-title">Backslash</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="knick-backslash-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="knick-backslash-window" d="M7 3.43 18.8 19.23Q19.08 19.6 19.01 20.06Q18.95 20.52 18.57 20.8Q18.2 21.08 17.74 21.01Q17.28 20.95 17 20.57L5.2 4.77Q4.92 4.4 4.99 3.94Q5.05 3.48 5.43 3.2Q5.8 2.92 6.26 2.99Q6.72 3.05 7 3.43Z"/>
+    <g id="knick-backslash-rear">
+      <path d="M7 3.43 18.8 19.23Q19.08 19.6 19.01 20.06Q18.95 20.52 18.57 20.8Q18.2 21.08 17.74 21.01Q17.28 20.95 17 20.57L5.2 4.77Q4.92 4.4 4.99 3.94Q5.05 3.48 5.43 3.2Q5.8 2.92 6.26 2.99Q6.72 3.05 7 3.43Z" fill="url(#knick-backslash-metal)"/>
+    </g>
+  </defs>
+  <use href="#knick-backslash-rear"/>
+</svg>

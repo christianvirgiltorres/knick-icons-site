@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-memory-title">
+  <title id="kg-memory-title">Memory (glow both, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-memory-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <linearGradient id="kg-memory-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#e1e1e7"/>
+      <stop offset=".5" stop-color="#adaeb8"/>
+      <stop offset="1" stop-color="#757683"/>
+    </linearGradient>
+    <path id="kg-memory-window" d="M4 6.05H20Q21.6 6.05 21.6 7.65V15.9Q21.6 17.5 20 17.5H12.6V16.25Q12.6 16 12.35 16H11.65Q11.4 16 11.4 16.25V17.5H4Q2.4 17.5 2.4 15.9V7.65Q2.4 6.05 4 6.05ZM14.34 8.1Q13.9 8.1 13.9 8.54V12.21Q13.9 12.65 14.34 12.65H16.56Q17 12.65 17 12.21V8.54Q17 8.1 16.56 8.1ZM5.14 8.1Q4.7 8.1 4.7 8.54V12.21Q4.7 12.65 5.14 12.65H7.36Q7.8 12.65 7.8 12.21V8.54Q7.8 8.1 7.36 8.1ZM9.74 8.1Q9.3 8.1 9.3 8.54V12.21Q9.3 12.65 9.74 12.65H11.96Q12.4 12.65 12.4 12.21V8.54Q12.4 8.1 11.96 8.1ZM18.75 8.1Q18.4 8.1 18.4 8.45V12.3Q18.4 12.65 18.75 12.65H18.93Q19.28 12.65 19.28 12.3V8.45Q19.28 8.1 18.93 8.1Z"/>
+    <g id="kg-memory-rear">
+      <path d="M4 6.05H20Q21.6 6.05 21.6 7.65V15.9Q21.6 17.5 20 17.5H12.6V16.25Q12.6 16 12.35 16H11.65Q11.4 16 11.4 16.25V17.5H4Q2.4 17.5 2.4 15.9V7.65Q2.4 6.05 4 6.05ZM14.34 8.1Q13.9 8.1 13.9 8.54V12.21Q13.9 12.65 14.34 12.65H16.56Q17 12.65 17 12.21V8.54Q17 8.1 16.56 8.1ZM5.14 8.1Q4.7 8.1 4.7 8.54V12.21Q4.7 12.65 5.14 12.65H7.36Q7.8 12.65 7.8 12.21V8.54Q7.8 8.1 7.36 8.1ZM9.74 8.1Q9.3 8.1 9.3 8.54V12.21Q9.3 12.65 9.74 12.65H11.96Q12.4 12.65 12.4 12.21V8.54Q12.4 8.1 11.96 8.1ZM18.75 8.1Q18.4 8.1 18.4 8.45V12.3Q18.4 12.65 18.75 12.65H18.93Q19.28 12.65 19.28 12.3V8.45Q19.28 8.1 18.93 8.1Z" fill="url(#kg-memory-metal)"/>
+      <path d="M9.48 17.2V19.3Q9.48 19.77 9 19.77Q8.52 19.77 8.52 19.3V17.2Q8.52 16.73 9 16.73Q9.48 16.73 9.48 17.2ZM15.48 17.2V19.3Q15.48 19.77 15 19.77Q14.52 19.77 14.52 19.3V17.2Q14.52 16.73 15 16.73Q15.48 16.73 15.48 17.2ZM17.98 17.2V19.3Q17.98 19.77 17.5 19.77Q17.02 19.77 17.02 19.3V17.2Q17.02 16.73 17.5 16.73Q17.98 16.73 17.98 17.2ZM20.48 17.2V19.3Q20.48 19.77 20 19.77Q19.52 19.77 19.52 19.3V17.2Q19.52 16.73 20 16.73Q20.48 16.73 20.48 17.2ZM4.47 17.2V19.3Q4.47 19.77 4 19.77Q3.53 19.77 3.53 19.3V17.2Q3.53 16.73 4 16.73Q4.47 16.73 4.47 17.2ZM6.97 17.2V19.3Q6.97 19.77 6.5 19.77Q6.03 19.77 6.03 19.3V17.2Q6.03 16.73 6.5 16.73Q6.97 16.73 6.97 17.2Z" fill="url(#kg-memory-frost)"/>
+    </g>
+    <g id="kg-memory-art"><use href="#kg-memory-rear"/></g>
+    <filter id="kg-memory-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-memory-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-memory-art" filter="url(#kg-memory-halo)"/></mask><radialGradient id="kg-memory-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-memory-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-memory-glass"><use href="#kg-memory-window"/></clipPath><filter id="kg-memory-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-memory-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-memory-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-memory-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-memory-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-memory-art"/>
+  <g clip-path="url(#kg-memory-glass)"><g class="kg-rim"><use href="#kg-memory-window" filter="url(#kg-memory-rim)"/></g><g class="kg-core"><use href="#kg-memory-window" filter="url(#kg-memory-core)"/></g></g>
+</svg>

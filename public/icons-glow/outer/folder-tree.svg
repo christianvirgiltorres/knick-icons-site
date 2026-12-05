@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-folder-tree-title">
+  <title id="kg-folder-tree-title">Folder Tree (glow outer, dark surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
+  <defs>
+    <linearGradient id="kg-folder-tree-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <linearGradient id="kg-folder-tree-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-folder-tree-window" d="M5.94 7.6V12.71H9.35Q9.7 12.71 9.94 12.96Q10.19 13.2 10.19 13.55Q10.19 13.9 9.94 14.14Q9.7 14.39 9.35 14.39H5.94V18.71H9.35Q9.7 18.71 9.94 18.96Q10.19 19.2 10.19 19.55Q10.19 19.9 9.94 20.14Q9.7 20.39 9.35 20.39H5.1Q4.75 20.39 4.51 20.14Q4.26 19.9 4.26 19.55V7.6Q4.26 7.25 4.51 7.01Q4.75 6.76 5.1 6.76Q5.45 6.76 5.69 7.01Q5.94 7.25 5.94 7.6Z"/>
+    <g id="kg-folder-tree-rear">
+      <path d="M5.94 7.6V12.71H9.35Q9.7 12.71 9.94 12.96Q10.19 13.2 10.19 13.55Q10.19 13.9 9.94 14.14Q9.7 14.39 9.35 14.39H5.94V18.71H9.35Q9.7 18.71 9.94 18.96Q10.19 19.2 10.19 19.55Q10.19 19.9 9.94 20.14Q9.7 20.39 9.35 20.39H5.1Q4.75 20.39 4.51 20.14Q4.26 19.9 4.26 19.55V7.6Q4.26 7.25 4.51 7.01Q4.75 6.76 5.1 6.76Q5.45 6.76 5.69 7.01Q5.94 7.25 5.94 7.6Z" fill="url(#kg-folder-tree-smoke)"/>
+      <path d="M9.97 11.17H20.23Q21.1 11.17 21.1 12.04V14.35Q21.1 15.22 20.23 15.22H9.97Q9.1 15.22 9.1 14.35V12.04Q9.1 11.17 9.97 11.17ZM2.65 4.7Q2.65 3.9 3.45 3.9H6.35L7.65 5.15H10.65Q11.3 5.15 11.3 5.9V8.82Q11.3 9.47 10.55 9.47H3.38Q2.65 9.47 2.65 8.65ZM9.97 17.55H17.08Q17.95 17.55 17.95 18.42V20.73Q17.95 21.6 17.08 21.6H9.97Q9.1 21.6 9.1 20.73V18.42Q9.1 17.55 9.97 17.55Z" fill="url(#kg-folder-tree-metal)"/>
+    </g>
+    <g id="kg-folder-tree-art"><use href="#kg-folder-tree-rear"/></g>
+    <filter id="kg-folder-tree-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-folder-tree-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-folder-tree-art" filter="url(#kg-folder-tree-halo)"/></mask><radialGradient id="kg-folder-tree-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-folder-tree-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-folder-tree-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-folder-tree-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-folder-tree-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-folder-tree-art"/>
+</svg>

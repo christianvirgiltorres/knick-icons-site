@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-radio-tower-title">
+  <title id="kg-radio-tower-title">Radio Tower (glow both, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-radio-tower-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <linearGradient id="kg-radio-tower-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <path id="kg-radio-tower-window" d="M18.62 4.52Q21.05 7.09 21.05 10.62Q21.05 14.16 18.62 16.73Q18.38 16.99 18.02 17Q17.67 17.01 17.42 16.77Q17.16 16.53 17.15 16.17Q17.14 15.82 17.38 15.57Q19.35 13.49 19.35 10.62Q19.35 7.76 17.38 5.68Q17.14 5.43 17.15 5.08Q17.16 4.72 17.42 4.48Q17.67 4.24 18.02 4.25Q18.38 4.26 18.62 4.52ZM6.62 5.68Q4.65 7.76 4.65 10.62Q4.65 13.49 6.62 15.57Q6.86 15.82 6.85 16.17Q6.84 16.53 6.58 16.77Q6.33 17.01 5.98 17Q5.62 16.99 5.38 16.73Q2.95 14.16 2.95 10.62Q2.95 7.09 5.38 4.52Q5.62 4.26 5.98 4.25Q6.33 4.24 6.58 4.48Q6.84 4.72 6.85 5.08Q6.86 5.43 6.62 5.68ZM16.43 6.98Q17.85 8.52 17.85 10.62Q17.85 12.73 16.43 14.27Q16.19 14.53 15.84 14.55Q15.49 14.56 15.23 14.33Q14.97 14.09 14.95 13.74Q14.94 13.39 15.17 13.13Q17.47 10.62 15.17 8.12Q14.94 7.86 14.95 7.51Q14.97 7.16 15.23 6.92Q15.49 6.69 15.84 6.7Q16.19 6.72 16.43 6.98ZM8.83 8.12Q6.53 10.62 8.83 13.13Q9.06 13.39 9.05 13.74Q9.03 14.09 8.77 14.33Q8.51 14.56 8.16 14.55Q7.81 14.53 7.57 14.27Q6.15 12.73 6.15 10.62Q6.15 8.52 7.57 6.98Q7.81 6.72 8.16 6.7Q8.51 6.69 8.77 6.92Q9.03 7.16 9.05 7.51Q9.06 7.86 8.83 8.12Z"/>
+    <g id="kg-radio-tower-rear">
+      <path d="M18.62 4.52Q21.05 7.09 21.05 10.62Q21.05 14.16 18.62 16.73Q18.38 16.99 18.02 17Q17.67 17.01 17.42 16.77Q17.16 16.53 17.15 16.17Q17.14 15.82 17.38 15.57Q19.35 13.49 19.35 10.62Q19.35 7.76 17.38 5.68Q17.14 5.43 17.15 5.08Q17.16 4.72 17.42 4.48Q17.67 4.24 18.02 4.25Q18.38 4.26 18.62 4.52ZM6.62 5.68Q4.65 7.76 4.65 10.62Q4.65 13.49 6.62 15.57Q6.86 15.82 6.85 16.17Q6.84 16.53 6.58 16.77Q6.33 17.01 5.98 17Q5.62 16.99 5.38 16.73Q2.95 14.16 2.95 10.62Q2.95 7.09 5.38 4.52Q5.62 4.26 5.98 4.25Q6.33 4.24 6.58 4.48Q6.84 4.72 6.85 5.08Q6.86 5.43 6.62 5.68ZM16.43 6.98Q17.85 8.52 17.85 10.62Q17.85 12.73 16.43 14.27Q16.19 14.53 15.84 14.55Q15.49 14.56 15.23 14.33Q14.97 14.09 14.95 13.74Q14.94 13.39 15.17 13.13Q17.47 10.62 15.17 8.12Q14.94 7.86 14.95 7.51Q14.97 7.16 15.23 6.92Q15.49 6.69 15.84 6.7Q16.19 6.72 16.43 6.98ZM8.83 8.12Q6.53 10.62 8.83 13.13Q9.06 13.39 9.05 13.74Q9.03 14.09 8.77 14.33Q8.51 14.56 8.16 14.55Q7.81 14.53 7.57 14.27Q6.15 12.73 6.15 10.62Q6.15 8.52 7.57 6.98Q7.81 6.72 8.16 6.7Q8.51 6.69 8.77 6.92Q9.03 7.16 9.05 7.51Q9.06 7.86 8.83 8.12Z" fill="url(#kg-radio-tower-metal)"/>
+      <path d="M10.35 10.65C10.35 9.74 11.09 9 12 9C12.91 9 13.65 9.74 13.65 10.65C13.65 11.1 13.47 11.51 13.17 11.81L16.18 20.12Q16.23 20.26 16.23 20.4Q16.23 20.74 15.98 20.98Q15.74 21.22 15.4 21.23H8.6Q8.46 21.23 8.32 21.18Q8 21.06 7.85 20.75Q7.71 20.44 7.82 20.12L10.83 11.81C10.53 11.51 10.35 11.1 10.35 10.65ZM9.78 19.57H14.22L12 13.43Z" fill="url(#kg-radio-tower-smoke)"/>
+    </g>
+    <g id="kg-radio-tower-art"><use href="#kg-radio-tower-rear"/></g>
+    <filter id="kg-radio-tower-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-radio-tower-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-radio-tower-art" filter="url(#kg-radio-tower-halo)"/></mask><radialGradient id="kg-radio-tower-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-radio-tower-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-radio-tower-glass"><use href="#kg-radio-tower-window"/></clipPath><filter id="kg-radio-tower-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-radio-tower-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-radio-tower-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-radio-tower-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-radio-tower-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-radio-tower-art"/>
+  <g clip-path="url(#kg-radio-tower-glass)"><g class="kg-rim"><use href="#kg-radio-tower-window" filter="url(#kg-radio-tower-rim)"/></g><g class="kg-core"><use href="#kg-radio-tower-window" filter="url(#kg-radio-tower-core)"/></g></g>
+</svg>

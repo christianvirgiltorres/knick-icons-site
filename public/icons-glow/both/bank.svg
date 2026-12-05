@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-bank-title">
+  <title id="kg-bank-title">Bank (glow both, dark surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-bank-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-bank-window" d="M2.55 8.05 11.4 2.92Q12 2.57 12.6 2.92L21.45 8.05Q21.94 8.41 21.89 8.67Q21.84 8.94 21.22 9.1H2.8Q2.16 8.94 2.11 8.66Q2.07 8.41 2.55 8.05ZM3.45 18.5H20.55Q21.4 18.5 21.4 19.35V20.15Q21.4 21 20.55 21H3.45Q2.6 21 2.6 20.15V19.35Q2.6 18.5 3.45 18.5ZM9.45 10.55H10.65Q11.05 10.55 11.05 10.95V16.95Q11.05 17.35 10.65 17.35H9.45Q9.05 17.35 9.05 16.95V10.95Q9.05 10.55 9.45 10.55ZM13.35 10.55H14.55Q14.95 10.55 14.95 10.95V16.95Q14.95 17.35 14.55 17.35H13.35Q12.95 17.35 12.95 16.95V10.95Q12.95 10.55 13.35 10.55ZM5.55 10.55H6.75Q7.15 10.55 7.15 10.95V16.95Q7.15 17.35 6.75 17.35H5.55Q5.15 17.35 5.15 16.95V10.95Q5.15 10.55 5.55 10.55ZM17.25 10.55H18.45Q18.85 10.55 18.85 10.95V16.95Q18.85 17.35 18.45 17.35H17.25Q16.85 17.35 16.85 16.95V10.95Q16.85 10.55 17.25 10.55ZM11.12 6.52C11.12 7.01 11.51 7.4 12 7.4C12.49 7.4 12.88 7.01 12.88 6.52C12.88 6.03 12.49 5.64 12 5.64C11.51 5.64 11.12 6.03 11.12 6.52Z"/>
+    <g id="kg-bank-rear">
+      <path d="M2.55 8.05 11.4 2.92Q12 2.57 12.6 2.92L21.45 8.05Q21.94 8.41 21.89 8.67Q21.84 8.94 21.22 9.1H2.8Q2.16 8.94 2.11 8.66Q2.07 8.41 2.55 8.05ZM3.45 18.5H20.55Q21.4 18.5 21.4 19.35V20.15Q21.4 21 20.55 21H3.45Q2.6 21 2.6 20.15V19.35Q2.6 18.5 3.45 18.5ZM9.45 10.55H10.65Q11.05 10.55 11.05 10.95V16.95Q11.05 17.35 10.65 17.35H9.45Q9.05 17.35 9.05 16.95V10.95Q9.05 10.55 9.45 10.55ZM13.35 10.55H14.55Q14.95 10.55 14.95 10.95V16.95Q14.95 17.35 14.55 17.35H13.35Q12.95 17.35 12.95 16.95V10.95Q12.95 10.55 13.35 10.55ZM5.55 10.55H6.75Q7.15 10.55 7.15 10.95V16.95Q7.15 17.35 6.75 17.35H5.55Q5.15 17.35 5.15 16.95V10.95Q5.15 10.55 5.55 10.55ZM17.25 10.55H18.45Q18.85 10.55 18.85 10.95V16.95Q18.85 17.35 18.45 17.35H17.25Q16.85 17.35 16.85 16.95V10.95Q16.85 10.55 17.25 10.55ZM11.12 6.52C11.12 7.01 11.51 7.4 12 7.4C12.49 7.4 12.88 7.01 12.88 6.52C12.88 6.03 12.49 5.64 12 5.64C11.51 5.64 11.12 6.03 11.12 6.52Z" fill="url(#kg-bank-metal)"/>
+    </g>
+    <g id="kg-bank-art"><use href="#kg-bank-rear"/></g>
+    <filter id="kg-bank-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-bank-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-bank-art" filter="url(#kg-bank-halo)"/></mask><radialGradient id="kg-bank-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-bank-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-bank-glass"><use href="#kg-bank-window"/></clipPath><filter id="kg-bank-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-bank-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-bank-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-bank-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-bank-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-bank-art"/>
+  <g clip-path="url(#kg-bank-glass)"><g class="kg-rim"><use href="#kg-bank-window" filter="url(#kg-bank-rim)"/></g><g class="kg-core"><use href="#kg-bank-window" filter="url(#kg-bank-core)"/></g></g>
+</svg>

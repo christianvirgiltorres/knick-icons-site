@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-contact-card-title">
+  <title id="kg-contact-card-title">Contact Card (glow both, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-contact-card-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <linearGradient id="kg-contact-card-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-contact-card-window" d="M4.6 5.25H19.4Q21.75 5.25 21.75 7.6V16.4Q21.75 18.75 19.4 18.75H4.6Q2.25 18.75 2.25 16.4V7.6Q2.25 5.25 4.6 5.25ZM4.6 6.95Q3.95 6.95 3.95 7.6V16.4Q3.95 17.05 4.6 17.05H19.4Q20.05 17.05 20.05 16.4V7.6Q20.05 6.95 19.4 6.95Z"/>
+    <g id="kg-contact-card-rear">
+      <path d="M4.6 5.25H19.4Q21.75 5.25 21.75 7.6V16.4Q21.75 18.75 19.4 18.75H4.6Q2.25 18.75 2.25 16.4V7.6Q2.25 5.25 4.6 5.25ZM4.6 6.95Q3.95 6.95 3.95 7.6V16.4Q3.95 17.05 4.6 17.05H19.4Q20.05 17.05 20.05 16.4V7.6Q20.05 6.95 19.4 6.95Z" fill="url(#kg-contact-card-smoke)"/>
+      <path d="M4.98 15.2Q5.2 12.6 8.05 12.6Q10.9 12.6 11.12 15.2ZM6.25 10.4C6.25 9.41 7.06 8.6 8.05 8.6C9.04 8.6 9.85 9.41 9.85 10.4C9.85 11.39 9.04 12.2 8.05 12.2C7.06 12.2 6.25 11.39 6.25 10.4ZM13.2 9.53H18Q18.28 9.53 18.47 9.73Q18.66 9.92 18.66 10.2Q18.66 10.48 18.47 10.67Q18.28 10.86 18 10.86H13.2Q12.92 10.86 12.73 10.67Q12.53 10.48 12.53 10.2Q12.53 9.92 12.73 9.73Q12.92 9.53 13.2 9.53ZM13.2 13.34H17Q17.28 13.34 17.47 13.53Q17.67 13.72 17.67 14Q17.67 14.28 17.47 14.47Q17.28 14.66 17 14.66H13.2Q12.92 14.66 12.73 14.47Q12.53 14.28 12.53 14Q12.53 13.72 12.73 13.53Q12.92 13.34 13.2 13.34Z" fill="url(#kg-contact-card-metal)"/>
+    </g>
+    <g id="kg-contact-card-art"><use href="#kg-contact-card-rear"/></g>
+    <filter id="kg-contact-card-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-contact-card-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-contact-card-art" filter="url(#kg-contact-card-halo)"/></mask><radialGradient id="kg-contact-card-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-contact-card-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-contact-card-glass"><use href="#kg-contact-card-window"/></clipPath><filter id="kg-contact-card-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-contact-card-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-contact-card-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-contact-card-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-contact-card-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-contact-card-art"/>
+  <g clip-path="url(#kg-contact-card-glass)"><g class="kg-rim"><use href="#kg-contact-card-window" filter="url(#kg-contact-card-rim)"/></g><g class="kg-core"><use href="#kg-contact-card-window" filter="url(#kg-contact-card-core)"/></g></g>
+</svg>

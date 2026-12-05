@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-passkey-title">
+  <title id="kg-passkey-title">Passkey (glow both, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-passkey-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <linearGradient id="kg-passkey-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#e1e1e7"/>
+      <stop offset=".5" stop-color="#adaeb8"/>
+      <stop offset="1" stop-color="#757683"/>
+    </linearGradient>
+    <path id="kg-passkey-window" d="M3.75 8.1C3.75 5.53 5.83 3.45 8.4 3.45C10.97 3.45 13.05 5.53 13.05 8.1C13.05 9.04 12.77 9.91 12.3 10.63L15.69 14.03L17.29 12.42Q17.59 12.13 18 12.13Q18.41 12.13 18.71 12.42Q19 12.72 19 13.13Q19 13.54 18.71 13.84L17.1 15.44L18.35 16.69L19.71 15.32Q20.01 15.03 20.42 15.03Q20.83 15.03 21.13 15.32Q21.42 15.62 21.42 16.03Q21.42 16.44 21.13 16.74L19.76 18.1L20.51 18.84Q20.8 19.14 20.8 19.55Q20.8 19.96 20.51 20.26Q20.21 20.55 19.8 20.55Q19.39 20.55 19.09 20.26L17.91 19.07Q17.74 19 17.59 18.86Q17.45 18.71 17.38 18.54L15.22 16.39Q15.07 16.32 14.94 16.19Q14.81 16.06 14.74 15.91L10.87 12.04C10.16 12.49 9.31 12.75 8.4 12.75C5.83 12.75 3.75 10.67 3.75 8.1ZM6.06 8.1C6.06 9.39 7.11 10.44 8.4 10.44C9.69 10.44 10.74 9.39 10.74 8.1C10.74 6.81 9.69 5.76 8.4 5.76C7.11 5.76 6.06 6.81 6.06 8.1Z"/>
+    <g id="kg-passkey-rear">
+      <path d="M3.75 8.1C3.75 5.53 5.83 3.45 8.4 3.45C10.97 3.45 13.05 5.53 13.05 8.1C13.05 9.04 12.77 9.91 12.3 10.63L15.69 14.03L17.29 12.42Q17.59 12.13 18 12.13Q18.41 12.13 18.71 12.42Q19 12.72 19 13.13Q19 13.54 18.71 13.84L17.1 15.44L18.35 16.69L19.71 15.32Q20.01 15.03 20.42 15.03Q20.83 15.03 21.13 15.32Q21.42 15.62 21.42 16.03Q21.42 16.44 21.13 16.74L19.76 18.1L20.51 18.84Q20.8 19.14 20.8 19.55Q20.8 19.96 20.51 20.26Q20.21 20.55 19.8 20.55Q19.39 20.55 19.09 20.26L17.91 19.07Q17.74 19 17.59 18.86Q17.45 18.71 17.38 18.54L15.22 16.39Q15.07 16.32 14.94 16.19Q14.81 16.06 14.74 15.91L10.87 12.04C10.16 12.49 9.31 12.75 8.4 12.75C5.83 12.75 3.75 10.67 3.75 8.1ZM6.06 8.1C6.06 9.39 7.11 10.44 8.4 10.44C9.69 10.44 10.74 9.39 10.74 8.1C10.74 6.81 9.69 5.76 8.4 5.76C7.11 5.76 6.06 6.81 6.06 8.1Z" fill="url(#kg-passkey-metal)"/>
+      <path d="M17.2 5.25C17.2 5.97 17.78 6.55 18.5 6.55C19.22 6.55 19.8 5.97 19.8 5.25C19.8 4.53 19.22 3.95 18.5 3.95C17.78 3.95 17.2 4.53 17.2 5.25Z" fill="url(#kg-passkey-frost)"/>
+    </g>
+    <g id="kg-passkey-art"><use href="#kg-passkey-rear"/></g>
+    <filter id="kg-passkey-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-passkey-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-passkey-art" filter="url(#kg-passkey-halo)"/></mask><radialGradient id="kg-passkey-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-passkey-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-passkey-glass"><use href="#kg-passkey-window"/></clipPath><filter id="kg-passkey-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-passkey-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-passkey-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-passkey-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-passkey-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-passkey-art"/>
+  <g clip-path="url(#kg-passkey-glass)"><g class="kg-rim"><use href="#kg-passkey-window" filter="url(#kg-passkey-rim)"/></g><g class="kg-core"><use href="#kg-passkey-window" filter="url(#kg-passkey-core)"/></g></g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-binary-title">
+  <title id="kg-binary-title">Binary (glow inner, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-binary-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-binary-window" d="M6.85 5.1Q10.45 5.1 10.45 8.7V15.3Q10.45 18.9 6.85 18.9Q3.25 18.9 3.25 15.3V8.7Q3.25 5.1 6.85 5.1ZM13.15 7.9 16.32 4.85Q16.62 4.57 17.02 4.58Q17.42 4.58 17.7 4.87Q17.98 5.16 17.98 5.55V17.48H19.7Q20.1 17.48 20.39 17.76Q20.67 18.05 20.67 18.45Q20.67 18.85 20.39 19.14Q20.1 19.42 19.7 19.43H14.25Q13.85 19.42 13.56 19.14Q13.27 18.85 13.27 18.45Q13.27 18.05 13.56 17.76Q13.85 17.48 14.25 17.48H16.02V7.84L14.51 9.3Q14.21 9.58 13.81 9.57Q13.41 9.57 13.13 9.28Q12.85 8.98 12.86 8.58Q12.86 8.18 13.15 7.9ZM6.85 6.95Q5.1 6.95 5.1 8.7V15.3Q5.1 17.05 6.85 17.05Q8.6 17.05 8.6 15.3V8.7Q8.6 6.95 6.85 6.95Z"/>
+    <g id="kg-binary-rear">
+      <path d="M6.85 5.1Q10.45 5.1 10.45 8.7V15.3Q10.45 18.9 6.85 18.9Q3.25 18.9 3.25 15.3V8.7Q3.25 5.1 6.85 5.1ZM13.15 7.9 16.32 4.85Q16.62 4.57 17.02 4.58Q17.42 4.58 17.7 4.87Q17.98 5.16 17.98 5.55V17.48H19.7Q20.1 17.48 20.39 17.76Q20.67 18.05 20.67 18.45Q20.67 18.85 20.39 19.14Q20.1 19.42 19.7 19.43H14.25Q13.85 19.42 13.56 19.14Q13.27 18.85 13.27 18.45Q13.27 18.05 13.56 17.76Q13.85 17.48 14.25 17.48H16.02V7.84L14.51 9.3Q14.21 9.58 13.81 9.57Q13.41 9.57 13.13 9.28Q12.85 8.98 12.86 8.58Q12.86 8.18 13.15 7.9ZM6.85 6.95Q5.1 6.95 5.1 8.7V15.3Q5.1 17.05 6.85 17.05Q8.6 17.05 8.6 15.3V8.7Q8.6 6.95 6.85 6.95Z" fill="url(#kg-binary-metal)"/>
+    </g>
+    <g id="kg-binary-art"><use href="#kg-binary-rear"/></g>
+    <clipPath id="kg-binary-glass"><use href="#kg-binary-window"/></clipPath><filter id="kg-binary-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-binary-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-binary-art"/>
+  <g clip-path="url(#kg-binary-glass)"><g class="kg-rim"><use href="#kg-binary-window" filter="url(#kg-binary-rim)"/></g><g class="kg-core"><use href="#kg-binary-window" filter="url(#kg-binary-core)"/></g></g>
+</svg>

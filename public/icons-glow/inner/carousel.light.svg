@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-carousel-title">
+  <title id="kg-carousel-title">Carousel (glow inner, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-carousel-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <linearGradient id="kg-carousel-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-carousel-window" d="M3.35 6H4.3Q5.3 6 5.3 7V15.05Q5.3 16.05 4.3 16.05H3.35Q2.35 16.05 2.35 15.05V7Q2.35 6 3.35 6ZM19.7 6H20.65Q21.65 6 21.65 7V15.05Q21.65 16.05 20.65 16.05H19.7Q18.7 16.05 18.7 15.05V7Q18.7 6 19.7 6Z"/>
+    <g id="kg-carousel-rear">
+      <path d="M3.35 6H4.3Q5.3 6 5.3 7V15.05Q5.3 16.05 4.3 16.05H3.35Q2.35 16.05 2.35 15.05V7Q2.35 6 3.35 6ZM19.7 6H20.65Q21.65 6 21.65 7V15.05Q21.65 16.05 20.65 16.05H19.7Q18.7 16.05 18.7 15.05V7Q18.7 6 19.7 6Z" fill="url(#kg-carousel-smoke)"/>
+      <path d="M8.38 4.45H15.62Q17.5 4.45 17.5 6.33V15.62Q17.5 17.5 15.62 17.5H8.38Q6.5 17.5 6.5 15.62V6.33Q6.5 4.45 8.38 4.45ZM8.38 6.1Q8.15 6.1 8.15 6.33V15.62Q8.15 15.85 8.38 15.85H15.62Q15.85 15.85 15.85 15.62V6.33Q15.85 6.1 15.62 6.1ZM11.03 20C11.03 19.46 11.46 19.03 12 19.03C12.54 19.03 12.97 19.46 12.97 20C12.97 20.54 12.54 20.97 12 20.97C11.46 20.97 11.03 20.54 11.03 20ZM7.87 20C7.87 19.54 8.24 19.17 8.7 19.17C9.16 19.17 9.53 19.54 9.53 20C9.53 20.46 9.16 20.83 8.7 20.83C8.24 20.83 7.87 20.46 7.87 20ZM14.47 20C14.47 19.54 14.84 19.17 15.3 19.17C15.76 19.17 16.13 19.54 16.13 20C16.13 20.46 15.76 20.83 15.3 20.83C14.84 20.83 14.47 20.46 14.47 20Z" fill="url(#kg-carousel-metal)"/>
+    </g>
+    <g id="kg-carousel-art"><use href="#kg-carousel-rear"/></g>
+    <clipPath id="kg-carousel-glass"><use href="#kg-carousel-window"/></clipPath><filter id="kg-carousel-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-carousel-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-carousel-art"/>
+  <g clip-path="url(#kg-carousel-glass)"><g class="kg-rim"><use href="#kg-carousel-window" filter="url(#kg-carousel-rim)"/></g><g class="kg-core"><use href="#kg-carousel-window" filter="url(#kg-carousel-core)"/></g></g>
+</svg>
