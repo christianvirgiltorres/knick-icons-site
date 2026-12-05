@@ -9,6 +9,8 @@ export const statePairs: readonly StatePair[] = [
   { label: "Playback", states: [{ name: "play", label: "Play" }, { name: "pause", label: "Pause" }] },
   { label: "Checkbox", states: [{ name: "checkbox", label: "Unchecked" }, { name: "checkbox-checked", label: "Checked" }] },
   { label: "Volume", collapse: { layer: 1, x: 18.75, y: 12 }, states: [{ name: "volume-on", label: "Sound on" }, { name: "volume-off", label: "Muted" }] },
+  { label: "Package state", states: [{ name: "package", label: "Closed" }, { name: "package-open", label: "Open" }] },
+  { label: "Toggle state", states: [{ name: "toggle-left", label: "Off" }, { name: "toggle-right", label: "On" }] },
 ];
 
 export type { StatePair };

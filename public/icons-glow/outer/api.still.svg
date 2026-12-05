@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-api-title">
+  <title id="kg-api-title">API (glow outer, dark surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="kg-api-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-api-window" d="M6 7.2H8V4.4Q8 3.4 9 3.4Q10 3.4 10 4.4V7.2H14V4.4Q14 3.4 15 3.4Q16 3.4 16 4.4V7.2H18Q19 7.2 19 8.2V8.3Q19 9.3 18 9.3H17.73Q17.75 9.49 17.75 9.7V12.95Q17.75 15.45 15.25 15.45H13.1V17.1Q13.1 21.7 8.7 21.7H6.5Q6.04 21.7 5.72 21.38Q5.4 21.06 5.4 20.6Q5.4 20.14 5.72 19.82Q6.04 19.5 6.5 19.5H8.7Q10.9 19.5 10.9 17.1V15.45H8.75Q6.25 15.45 6.25 12.95V9.7Q6.25 9.49 6.27 9.3H6Q5 9.3 5 8.3V8.2Q5 7.2 6 7.2ZM9.15 10.1Q8.6 10.1 8.6 10.65V11.1Q8.6 11.65 9.15 11.65H14.85Q15.4 11.65 15.4 11.1V10.65Q15.4 10.1 14.85 10.1Z"/>
+    <g id="kg-api-rear">
+      <path d="M6 7.2H8V4.4Q8 3.4 9 3.4Q10 3.4 10 4.4V7.2H14V4.4Q14 3.4 15 3.4Q16 3.4 16 4.4V7.2H18Q19 7.2 19 8.2V8.3Q19 9.3 18 9.3H17.73Q17.75 9.49 17.75 9.7V12.95Q17.75 15.45 15.25 15.45H13.1V17.1Q13.1 21.7 8.7 21.7H6.5Q6.04 21.7 5.72 21.38Q5.4 21.06 5.4 20.6Q5.4 20.14 5.72 19.82Q6.04 19.5 6.5 19.5H8.7Q10.9 19.5 10.9 17.1V15.45H8.75Q6.25 15.45 6.25 12.95V9.7Q6.25 9.49 6.27 9.3H6Q5 9.3 5 8.3V8.2Q5 7.2 6 7.2ZM9.15 10.1Q8.6 10.1 8.6 10.65V11.1Q8.6 11.65 9.15 11.65H14.85Q15.4 11.65 15.4 11.1V10.65Q15.4 10.1 14.85 10.1Z" fill="url(#kg-api-metal)"/>
+    </g>
+    <g id="kg-api-art"><use href="#kg-api-rear"/></g>
+    <filter id="kg-api-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-api-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-api-art" filter="url(#kg-api-halo)"/></mask><radialGradient id="kg-api-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-api-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-api-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-api-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-api-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-api-art"/>
+</svg>

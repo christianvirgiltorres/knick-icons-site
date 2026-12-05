@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-deployment-title">
+  <title id="kg-deployment-title">Deployment (glow inner, dark surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-deployment-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <linearGradient id="kg-deployment-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-deployment-window" d="M4.05 17.1H19.95L21.75 19.75Q21.98 20.19 21.86 20.49Q21.72 20.84 21.12 21H2.88Q2.28 20.84 2.14 20.49Q2.02 20.19 2.25 19.75ZM6.52 13.35H17.48Q18.2 13.35 18.2 14.07V14.63Q18.2 15.35 17.48 15.35H6.52Q5.8 15.35 5.8 14.63V14.07Q5.8 13.35 6.52 13.35Z"/>
+    <g id="kg-deployment-rear">
+      <path d="M4.05 17.1H19.95L21.75 19.75Q21.98 20.19 21.86 20.49Q21.72 20.84 21.12 21H2.88Q2.28 20.84 2.14 20.49Q2.02 20.19 2.25 19.75ZM6.52 13.35H17.48Q18.2 13.35 18.2 14.07V14.63Q18.2 15.35 17.48 15.35H6.52Q5.8 15.35 5.8 14.63V14.07Q5.8 13.35 6.52 13.35Z" fill="url(#kg-deployment-smoke)"/>
+      <path d="M10.94 11.4V5.84L9.51 7.29Q9.2 7.61 8.76 7.61Q8.32 7.61 8.01 7.31Q7.69 7 7.69 6.56Q7.69 6.12 7.99 5.81L11.24 2.51Q11.25 2.5 11.25 2.5Q11.4 2.35 11.59 2.27Q11.77 2.19 11.99 2.19L12 2.19Q12.22 2.19 12.4 2.27Q12.59 2.34 12.74 2.49Q12.75 2.5 12.75 2.5Q12.75 2.5 12.76 2.51L12.76 2.51L16.01 5.81Q16.31 6.12 16.31 6.56Q16.31 7 15.99 7.31Q15.68 7.61 15.24 7.61Q14.8 7.61 14.49 7.29L13.06 5.84V11.4Q13.06 11.84 12.75 12.15Q12.44 12.46 12 12.46Q11.56 12.46 11.25 12.15Q10.94 11.84 10.94 11.4Z" fill="url(#kg-deployment-metal)"/>
+    </g>
+    <g id="kg-deployment-art"><use href="#kg-deployment-rear"/></g>
+    <clipPath id="kg-deployment-glass"><use href="#kg-deployment-window"/></clipPath><filter id="kg-deployment-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-deployment-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-deployment-art"/>
+  <g clip-path="url(#kg-deployment-glass)"><g class="kg-rim"><use href="#kg-deployment-window" filter="url(#kg-deployment-rim)"/></g><g class="kg-core"><use href="#kg-deployment-window" filter="url(#kg-deployment-core)"/></g></g>
+</svg>

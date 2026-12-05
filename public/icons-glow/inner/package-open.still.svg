@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-package-open-title">
+  <title id="kg-package-open-title">Package Open (glow inner, dark surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-package-open-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <linearGradient id="kg-package-open-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
+    </linearGradient>
+    <linearGradient id="kg-package-open-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#e1e1e7"/>
+      <stop offset=".5" stop-color="#adaeb8"/>
+      <stop offset="1" stop-color="#757683"/>
+    </linearGradient>
+    <path id="kg-package-open-window" d="M3.1 9.25 12 12.45 20.9 9.25V17.55Q20.9 18.45 20.15 18.8L12 22L3.85 18.8Q3.1 18.45 3.1 17.55V9.25Z"/>
+    <g id="kg-package-open-rear">
+      <path d="M3.1 9.25 12 12.45 20.9 9.25V17.55Q20.9 18.45 20.15 18.8L12 22L3.85 18.8Q3.1 18.45 3.1 17.55V9.25Z" fill="url(#kg-package-open-metal)"/>
+      <path d="M12 12.45 20.9 9.25V17.55Q20.9 18.45 20.15 18.8L12 22V12.45Z" fill="url(#kg-package-open-smoke)"/>
+      <path d="M3.1 9.2L12 4.95L20.9 9.2L12 8.6Z" fill="url(#kg-package-open-frost)"/>
+      <path d="M3.1 9.2L7.6 10.87L12 12.5L8 15.95L1 13.4L0.85 12.84ZM12 12.5L16.4 10.87L20.9 9.2L23.15 12.84L23 13.4L16 15.95Z" fill="url(#kg-package-open-frost)"/>
+      <path d="M15.25 16.94L18.52 15.75Q18.93 15.6 18.93 16.03V17.08Q18.93 17.42 18.62 17.54L15.4 18.72Q15 18.87 15 18.46V17.38Q15 17.03 15.25 16.94Z" fill="url(#kg-package-open-frost)"/>
+    </g>
+    <g id="kg-package-open-art"><use href="#kg-package-open-rear"/></g>
+    <clipPath id="kg-package-open-glass"><use href="#kg-package-open-window"/></clipPath><filter id="kg-package-open-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-package-open-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-package-open-art"/>
+  <g clip-path="url(#kg-package-open-glass)"><g class="kg-rim"><use href="#kg-package-open-window" filter="url(#kg-package-open-rim)"/></g><g class="kg-core"><use href="#kg-package-open-window" filter="url(#kg-package-open-core)"/></g></g>
+</svg>

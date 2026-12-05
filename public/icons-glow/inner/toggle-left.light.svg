@@ -23,48 +23,22 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-toggle-left-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-toggle-left-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#a9a9b4"/>
+      <stop offset=".5" stop-color="#777784"/>
+      <stop offset="1" stop-color="#4e4e58"/>
     </linearGradient>
-    <linearGradient id="kg-toggle-left-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-toggle-left-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#e1e1e7"/>
+      <stop offset=".5" stop-color="#adaeb8"/>
+      <stop offset="1" stop-color="#757683"/>
     </linearGradient>
-    <linearGradient id="kg-toggle-left-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
-    <path id="kg-toggle-left-window" d="M2.47 12a5.6 5.6 0 1 0 11.2 0a5.6 5.6 0 1 0 -11.2 0Z" fill-rule="nonzero" clip-rule="nonzero"/>
-    <clipPath id="kg-toggle-left-inside">
-      <use href="#kg-toggle-left-window"/>
-    </clipPath>
-    <mask id="kg-toggle-left-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
-      <rect width="24" height="24" fill="white"/>
-      <use href="#kg-toggle-left-window" fill="black"/>
-    </mask>
-    <filter id="kg-toggle-left-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1.17"/>
-    </filter>
+    <path id="kg-toggle-left-window" d="M7.8 6.5H16.2Q21.7 6.5 21.7 12Q21.7 17.5 16.2 17.5H7.8Q2.3 17.5 2.3 12Q2.3 6.5 7.8 6.5ZM7.8 8.25Q4.05 8.25 4.05 12Q4.05 15.75 7.8 15.75H16.2Q19.95 15.75 19.95 12Q19.95 8.25 16.2 8.25Z"/>
     <g id="kg-toggle-left-rear">
-      <path d="M8.01 5.94h7.98a6.06 6.06 0 0 1 6.06 6.06v0a6.06 6.06 0 0 1 -6.06 6.06h-7.98a6.06 6.06 0 0 1 -6.06 -6.06v-0a6.06 6.06 0 0 1 6.06 -6.06Z" fill="url(#kg-toggle-left-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+      <path d="M7.8 6.5H16.2Q21.7 6.5 21.7 12Q21.7 17.5 16.2 17.5H7.8Q2.3 17.5 2.3 12Q2.3 6.5 7.8 6.5ZM7.8 8.25Q4.05 8.25 4.05 12Q4.05 15.75 7.8 15.75H16.2Q19.95 15.75 19.95 12Q19.95 8.25 16.2 8.25Z" fill="url(#kg-toggle-left-smoke)"/>
+      <path d="M7.92 8.77C9.71 8.77 11.15 10.21 11.15 12C11.15 13.79 9.71 15.23 7.92 15.23C6.13 15.23 4.69 13.79 4.69 12C4.69 10.21 6.13 8.77 7.92 8.77Z" fill="url(#kg-toggle-left-frost)"/>
     </g>
-    <g id="kg-toggle-left-art"><g mask="url(#kg-toggle-left-outside)">
-    <use href="#kg-toggle-left-rear"/>
-  </g>
-  <g clip-path="url(#kg-toggle-left-inside)">
-    <g filter="url(#kg-toggle-left-diffuse)" transform="translate(.12 .36)">
-      <use href="#kg-toggle-left-rear"/>
-    </g>
-    <use href="#kg-toggle-left-window" fill="url(#kg-toggle-left-frost)"/>
-    <use href="#kg-toggle-left-window" fill="none" stroke="url(#kg-toggle-left-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="M4.68 10.94Q5.19 8.47 7.32 8.05" fill="none" stroke="url(#kg-toggle-left-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="kg-toggle-left-art"><use href="#kg-toggle-left-rear"/></g>
     <clipPath id="kg-toggle-left-glass"><use href="#kg-toggle-left-window"/></clipPath><filter id="kg-toggle-left-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-toggle-left-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-toggle-left-art"/>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-command-title">
+  <title id="kg-command-title">Command (glow inner, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-command-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-command-window" d="M9.98 7.25V8.73H14.02V7.25Q14.02 5.64 14.83 4.83Q15.64 4.03 17.25 4.03Q18.59 4.03 19.53 4.97Q20.48 5.91 20.48 7.25Q20.48 10.48 17.25 10.48H15.77V13.52H17.25Q20.48 13.52 20.48 16.75Q20.48 19.98 17.25 19.98Q14.02 19.98 14.02 16.75V15.27H9.98V16.75Q9.98 19.98 6.75 19.98Q3.53 19.98 3.53 16.75Q3.53 13.52 6.75 13.52H8.23V10.48H6.75Q3.53 10.48 3.53 7.25Q3.53 5.64 4.33 4.83Q5.14 4.03 6.75 4.03Q8.09 4.03 9.03 4.97Q9.98 5.91 9.98 7.25ZM9.98 10.48V13.52H14.02V10.48H9.98ZM15.77 15.27V16.75Q15.77 18.23 17.25 18.23Q18.73 18.23 18.73 16.75Q18.73 15.27 17.25 15.27H15.77ZM8.23 15.27H6.75Q5.28 15.27 5.28 16.75Q5.28 18.23 6.75 18.23Q8.23 18.23 8.23 16.75V15.27ZM15.77 8.73H17.25Q18.73 8.73 18.73 7.25Q18.73 6.64 18.29 6.21Q17.86 5.78 17.25 5.78Q16.51 5.78 16.14 6.14Q15.77 6.51 15.77 7.25V8.73ZM8.23 7.25Q8.23 6.64 7.79 6.21Q7.36 5.78 6.75 5.78Q6.01 5.78 5.64 6.14Q5.28 6.51 5.28 7.25Q5.28 8.73 6.75 8.73H8.23Z"/>
+    <g id="kg-command-rear">
+      <path d="M9.98 7.25V8.73H14.02V7.25Q14.02 5.64 14.83 4.83Q15.64 4.03 17.25 4.03Q18.59 4.03 19.53 4.97Q20.48 5.91 20.48 7.25Q20.48 10.48 17.25 10.48H15.77V13.52H17.25Q20.48 13.52 20.48 16.75Q20.48 19.98 17.25 19.98Q14.02 19.98 14.02 16.75V15.27H9.98V16.75Q9.98 19.98 6.75 19.98Q3.53 19.98 3.53 16.75Q3.53 13.52 6.75 13.52H8.23V10.48H6.75Q3.53 10.48 3.53 7.25Q3.53 5.64 4.33 4.83Q5.14 4.03 6.75 4.03Q8.09 4.03 9.03 4.97Q9.98 5.91 9.98 7.25ZM9.98 10.48V13.52H14.02V10.48H9.98ZM15.77 15.27V16.75Q15.77 18.23 17.25 18.23Q18.73 18.23 18.73 16.75Q18.73 15.27 17.25 15.27H15.77ZM8.23 15.27H6.75Q5.28 15.27 5.28 16.75Q5.28 18.23 6.75 18.23Q8.23 18.23 8.23 16.75V15.27ZM15.77 8.73H17.25Q18.73 8.73 18.73 7.25Q18.73 6.64 18.29 6.21Q17.86 5.78 17.25 5.78Q16.51 5.78 16.14 6.14Q15.77 6.51 15.77 7.25V8.73ZM8.23 7.25Q8.23 6.64 7.79 6.21Q7.36 5.78 6.75 5.78Q6.01 5.78 5.64 6.14Q5.28 6.51 5.28 7.25Q5.28 8.73 6.75 8.73H8.23Z" fill="url(#kg-command-metal)"/>
+    </g>
+    <g id="kg-command-art"><use href="#kg-command-rear"/></g>
+    <clipPath id="kg-command-glass"><use href="#kg-command-window"/></clipPath><filter id="kg-command-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-command-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-command-art"/>
+  <g clip-path="url(#kg-command-glass)"><g class="kg-rim"><use href="#kg-command-window" filter="url(#kg-command-rim)"/></g><g class="kg-core"><use href="#kg-command-window" filter="url(#kg-command-core)"/></g></g>
+</svg>

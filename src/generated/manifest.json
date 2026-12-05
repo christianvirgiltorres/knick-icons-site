@@ -4,8 +4,8 @@
     "repo": "christianvirgiltorres/knick-icons",
     "url": "https://github.com/christianvirgiltorres/knick-icons",
     "galleryUrl": "https://christianvirgiltorres.github.io/knick-icons/",
-    "commit": "1e65b8da28f98491ba01ad69741b1f85e76f5d84",
-    "commitDate": "2026-12-06T00:23:29+08:00"
+    "commit": "c868cd98821aab455d49a7aef86e38dae2783a90",
+    "commitDate": "2026-12-06T00:34:01+08:00"
   },
   "package": {
     "name": "knick-icons",
@@ -19,7 +19,7 @@
     "version": "0.3.0",
     "tagged": false,
     "releaseUrl": null,
-    "date": "2026-12-06T00:23:29+08:00"
+    "date": "2026-12-06T00:34:01+08:00"
   },
   "icons": [
     {
@@ -279,6 +279,44 @@
           "light": 7032,
           "darkStill": 6499,
           "lightStill": 6500
+        }
+      ]
+    },
+    {
+      "name": "api",
+      "component": "Api",
+      "title": "API",
+      "keywords": [
+        "plug",
+        "connector",
+        "integration",
+        "endpoint",
+        "service"
+      ],
+      "bytes": 2729,
+      "gradients": 1,
+      "sha256": "4de93f437596d4cf5957bcceee2e6f20293ccdbd139660aecc5ddc1a5567c62a",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4300,
+          "light": 4301,
+          "darkStill": 4077,
+          "lightStill": 4078
+        },
+        {
+          "variant": "inner",
+          "dark": 4162,
+          "light": 4162,
+          "darkStill": 3786,
+          "lightStill": 3787
+        },
+        {
+          "variant": "both",
+          "dark": 5598,
+          "light": 5598,
+          "darkStill": 5065,
+          "lightStill": 5066
         }
       ]
     },
@@ -1036,6 +1074,85 @@
           "light": 5928,
           "darkStill": 5395,
           "lightStill": 5396
+        }
+      ]
+    },
+    {
+      "name": "brackets",
+      "component": "Brackets",
+      "title": "Brackets",
+      "keywords": [
+        "square",
+        "brackets",
+        "code",
+        "array",
+        "list",
+        "index",
+        "syntax"
+      ],
+      "bytes": 2973,
+      "gradients": 1,
+      "sha256": "01405e23d69d2b34886e929f1c7dd4cbef7eb084ea335ce5948d379c4ed55df7",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4599,
+          "light": 4600,
+          "darkStill": 4376,
+          "lightStill": 4377
+        },
+        {
+          "variant": "inner",
+          "dark": 4461,
+          "light": 4461,
+          "darkStill": 4085,
+          "lightStill": 4086
+        },
+        {
+          "variant": "both",
+          "dark": 5942,
+          "light": 5942,
+          "darkStill": 5409,
+          "lightStill": 5410
+        }
+      ]
+    },
+    {
+      "name": "breakpoint",
+      "component": "Breakpoint",
+      "title": "Breakpoint",
+      "keywords": [
+        "debug",
+        "debugger",
+        "pause",
+        "execution",
+        "marker",
+        "gutter"
+      ],
+      "bytes": 2933,
+      "gradients": 2,
+      "sha256": "43d702da4728d3b7c4c9e80fd6e9646ce3fea3a5d189d1e22bea0073e78c338d",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4575,
+          "light": 4576,
+          "darkStill": 4352,
+          "lightStill": 4353
+        },
+        {
+          "variant": "inner",
+          "dark": 4437,
+          "light": 4437,
+          "darkStill": 4061,
+          "lightStill": 4062
+        },
+        {
+          "variant": "both",
+          "dark": 5936,
+          "light": 5936,
+          "darkStill": 5403,
+          "lightStill": 5404
         }
       ]
     },
@@ -1879,6 +1996,86 @@
       ]
     },
     {
+      "name": "command",
+      "component": "Command",
+      "title": "Command",
+      "keywords": [
+        "keyboard",
+        "mac",
+        "shortcut",
+        "modifier",
+        "hotkey",
+        "command",
+        "key"
+      ],
+      "bytes": 3545,
+      "gradients": 1,
+      "sha256": "ce05627885acbbc07d81118b8ba46d33645685e21e91aa1c2ed1508a3010719d",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5160,
+          "light": 5161,
+          "darkStill": 4937,
+          "lightStill": 4938
+        },
+        {
+          "variant": "inner",
+          "dark": 5022,
+          "light": 5022,
+          "darkStill": 4646,
+          "lightStill": 4647
+        },
+        {
+          "variant": "both",
+          "dark": 6494,
+          "light": 6494,
+          "darkStill": 5961,
+          "lightStill": 5962
+        }
+      ]
+    },
+    {
+      "name": "component",
+      "component": "Component",
+      "title": "Component",
+      "keywords": [
+        "component",
+        "design",
+        "system",
+        "modules",
+        "blocks",
+        "library",
+        "ui"
+      ],
+      "bytes": 2067,
+      "gradients": 1,
+      "sha256": "890a9c63c323054a9c773bd1b6fa20bed80cb77a982cfbb193ea535a451e60af",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 3704,
+          "light": 3705,
+          "darkStill": 3481,
+          "lightStill": 3482
+        },
+        {
+          "variant": "inner",
+          "dark": 3566,
+          "light": 3566,
+          "darkStill": 3190,
+          "lightStill": 3191
+        },
+        {
+          "variant": "both",
+          "dark": 5056,
+          "light": 5056,
+          "darkStill": 4523,
+          "lightStill": 4524
+        }
+      ]
+    },
+    {
       "name": "confetti",
       "component": "Confetti",
       "title": "Confetti",
@@ -1911,6 +2108,46 @@
           "light": 7573,
           "darkStill": 7040,
           "lightStill": 7041
+        }
+      ]
+    },
+    {
+      "name": "container",
+      "component": "Container",
+      "title": "Container",
+      "keywords": [
+        "container",
+        "docker",
+        "workload",
+        "runtime",
+        "shipping",
+        "box",
+        "image"
+      ],
+      "bytes": 2893,
+      "gradients": 1,
+      "sha256": "079a29de183e1eaccc0f8c23ef7b23494d7f6ab87215603b39b615f1141a3c88",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4530,
+          "light": 4531,
+          "darkStill": 4307,
+          "lightStill": 4308
+        },
+        {
+          "variant": "inner",
+          "dark": 4392,
+          "light": 4392,
+          "darkStill": 4016,
+          "lightStill": 4017
+        },
+        {
+          "variant": "both",
+          "dark": 5882,
+          "light": 5882,
+          "darkStill": 5349,
+          "lightStill": 5350
         }
       ]
     },
@@ -2018,6 +2255,46 @@
           "light": 7048,
           "darkStill": 6515,
           "lightStill": 6516
+        }
+      ]
+    },
+    {
+      "name": "cursor-text",
+      "component": "CursorText",
+      "title": "Cursor Text",
+      "keywords": [
+        "text",
+        "caret",
+        "i",
+        "beam",
+        "insertion",
+        "selection",
+        "editing"
+      ],
+      "bytes": 3329,
+      "gradients": 1,
+      "sha256": "4a3088956d1d6bbba9b3758a0b91e43049a26fefcb57b700e67ad93e2cadb50c",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4988,
+          "light": 4989,
+          "darkStill": 4765,
+          "lightStill": 4766
+        },
+        {
+          "variant": "inner",
+          "dark": 4850,
+          "light": 4850,
+          "darkStill": 4474,
+          "lightStill": 4475
+        },
+        {
+          "variant": "both",
+          "dark": 6358,
+          "light": 6358,
+          "darkStill": 5825,
+          "lightStill": 5826
         }
       ]
     },
@@ -2132,6 +2409,45 @@
       ]
     },
     {
+      "name": "deployment",
+      "component": "Deployment",
+      "title": "Deployment",
+      "keywords": [
+        "release",
+        "deploy",
+        "publish",
+        "build",
+        "production",
+        "ship"
+      ],
+      "bytes": 3068,
+      "gradients": 2,
+      "sha256": "6946de2c8a5c14c5c20b0bb2c654afbddf829143ca535bcbc034024267d16974",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4710,
+          "light": 4711,
+          "darkStill": 4487,
+          "lightStill": 4488
+        },
+        {
+          "variant": "inner",
+          "dark": 4572,
+          "light": 4572,
+          "darkStill": 4196,
+          "lightStill": 4197
+        },
+        {
+          "variant": "both",
+          "dark": 6071,
+          "light": 6071,
+          "darkStill": 5538,
+          "lightStill": 5539
+        }
+      ]
+    },
+    {
       "name": "diamond",
       "component": "Diamond",
       "title": "Diamond",
@@ -2164,6 +2480,46 @@
           "light": 7108,
           "darkStill": 6575,
           "lightStill": 6576
+        }
+      ]
+    },
+    {
+      "name": "diff",
+      "component": "Diff",
+      "title": "Diff",
+      "keywords": [
+        "diff",
+        "comparison",
+        "change",
+        "added",
+        "removed",
+        "patch",
+        "git"
+      ],
+      "bytes": 3320,
+      "gradients": 2,
+      "sha256": "70890108c885d174d5072b38f587b28956b9e70f5cd949e15e48b014256058d9",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4896,
+          "light": 4897,
+          "darkStill": 4673,
+          "lightStill": 4674
+        },
+        {
+          "variant": "inner",
+          "dark": 4758,
+          "light": 4758,
+          "darkStill": 4382,
+          "lightStill": 4383
+        },
+        {
+          "variant": "both",
+          "dark": 6203,
+          "light": 6203,
+          "darkStill": 5670,
+          "lightStill": 5671
         }
       ]
     },
@@ -3152,6 +3508,45 @@
       ]
     },
     {
+      "name": "flask",
+      "component": "Flask",
+      "title": "Flask",
+      "keywords": [
+        "lab",
+        "experiment",
+        "chemistry",
+        "science",
+        "prototype",
+        "test"
+      ],
+      "bytes": 2870,
+      "gradients": 2,
+      "sha256": "1b3d94ab5c6e040e4de1329513b7075eab823b493cd48c9397006acd4ba2fa2c",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4457,
+          "light": 4458,
+          "darkStill": 4234,
+          "lightStill": 4235
+        },
+        {
+          "variant": "inner",
+          "dark": 4319,
+          "light": 4319,
+          "darkStill": 3943,
+          "lightStill": 3944
+        },
+        {
+          "variant": "both",
+          "dark": 5773,
+          "light": 5773,
+          "darkStill": 5240,
+          "lightStill": 5241
+        }
+      ]
+    },
+    {
       "name": "folder",
       "component": "Folder",
       "title": "Folder",
@@ -3553,6 +3948,46 @@
           "light": 5973,
           "darkStill": 5440,
           "lightStill": 5441
+        }
+      ]
+    },
+    {
+      "name": "git-fork",
+      "component": "GitFork",
+      "title": "Git Fork",
+      "keywords": [
+        "git",
+        "version",
+        "control",
+        "fork",
+        "repository",
+        "branching",
+        "split"
+      ],
+      "bytes": 3905,
+      "gradients": 1,
+      "sha256": "c0fa20d2a297bd4074bd90deb1d668b1ec36056cd8c65499b5652a8c9258a869",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5531,
+          "light": 5532,
+          "darkStill": 5308,
+          "lightStill": 5309
+        },
+        {
+          "variant": "inner",
+          "dark": 5393,
+          "light": 5393,
+          "darkStill": 5017,
+          "lightStill": 5018
+        },
+        {
+          "variant": "both",
+          "dark": 6874,
+          "light": 6874,
+          "darkStill": 6341,
+          "lightStill": 6342
         }
       ]
     },
@@ -4886,6 +5321,44 @@
       ]
     },
     {
+      "name": "markdown",
+      "component": "Markdown",
+      "title": "Markdown",
+      "keywords": [
+        "markdown",
+        "markup",
+        "readme",
+        "documentation",
+        "format"
+      ],
+      "bytes": 3281,
+      "gradients": 2,
+      "sha256": "727e59d8fdc21d38b8ba56d50385af74702557cba920fe1b9addb3aeb38c3efe",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4901,
+          "light": 4902,
+          "darkStill": 4678,
+          "lightStill": 4679
+        },
+        {
+          "variant": "inner",
+          "dark": 4763,
+          "light": 4763,
+          "darkStill": 4387,
+          "lightStill": 4388
+        },
+        {
+          "variant": "both",
+          "dark": 6244,
+          "light": 6244,
+          "darkStill": 5711,
+          "lightStill": 5712
+        }
+      ]
+    },
+    {
       "name": "megaphone",
       "component": "Megaphone",
       "title": "Megaphone",
@@ -4990,6 +5463,45 @@
           "light": 6283,
           "darkStill": 5750,
           "lightStill": 5751
+        }
+      ]
+    },
+    {
+      "name": "monitor",
+      "component": "Monitor",
+      "title": "Monitor",
+      "keywords": [
+        "screen",
+        "desktop",
+        "display",
+        "device",
+        "responsive",
+        "viewport"
+      ],
+      "bytes": 2819,
+      "gradients": 2,
+      "sha256": "2e0e3be56593f21e552b7c1a26414de26e00ab81ef9736c639a68cb01fc13233",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4428,
+          "light": 4429,
+          "darkStill": 4205,
+          "lightStill": 4206
+        },
+        {
+          "variant": "inner",
+          "dark": 4290,
+          "light": 4290,
+          "darkStill": 3914,
+          "lightStill": 3915
+        },
+        {
+          "variant": "both",
+          "dark": 5762,
+          "light": 5762,
+          "darkStill": 5229,
+          "lightStill": 5230
         }
       ]
     },
@@ -5140,6 +5652,45 @@
       ]
     },
     {
+      "name": "network",
+      "component": "Network",
+      "title": "Network",
+      "keywords": [
+        "topology",
+        "connected",
+        "nodes",
+        "infrastructure",
+        "network",
+        "graph"
+      ],
+      "bytes": 3440,
+      "gradients": 2,
+      "sha256": "2c77e34ace3c4d1dd0eae9465bea46cd1ee00013655441b56382445358d09983",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5049,
+          "light": 5050,
+          "darkStill": 4826,
+          "lightStill": 4827
+        },
+        {
+          "variant": "inner",
+          "dark": 4911,
+          "light": 4911,
+          "darkStill": 4535,
+          "lightStill": 4536
+        },
+        {
+          "variant": "both",
+          "dark": 6383,
+          "light": 6383,
+          "darkStill": 5850,
+          "lightStill": 5851
+        }
+      ]
+    },
+    {
       "name": "numbered-list",
       "component": "NumberedList",
       "title": "Numbered List",
@@ -5246,6 +5797,84 @@
           "light": 6993,
           "darkStill": 6460,
           "lightStill": 6461
+        }
+      ]
+    },
+    {
+      "name": "package",
+      "component": "Package",
+      "title": "Package",
+      "keywords": [
+        "package",
+        "dependency",
+        "parcel",
+        "artifact",
+        "install",
+        "bundle"
+      ],
+      "bytes": 3014,
+      "gradients": 3,
+      "sha256": "169935c65234f0299d2f6aad9813fcd5620365ef8c607122d350370a2ae165ee",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4611,
+          "light": 4612,
+          "darkStill": 4388,
+          "lightStill": 4389
+        },
+        {
+          "variant": "inner",
+          "dark": 4473,
+          "light": 4473,
+          "darkStill": 4097,
+          "lightStill": 4098
+        },
+        {
+          "variant": "both",
+          "dark": 5945,
+          "light": 5945,
+          "darkStill": 5412,
+          "lightStill": 5413
+        }
+      ]
+    },
+    {
+      "name": "package-open",
+      "component": "PackageOpen",
+      "title": "Package Open",
+      "keywords": [
+        "unpack",
+        "package",
+        "extract",
+        "package",
+        "dependency",
+        "archive"
+      ],
+      "bytes": 3095,
+      "gradients": 3,
+      "sha256": "d9ae672dd2a834085ecae889437faa886b0711e86766f97397686372bad03db7",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4747,
+          "light": 4748,
+          "darkStill": 4524,
+          "lightStill": 4525
+        },
+        {
+          "variant": "inner",
+          "dark": 4609,
+          "light": 4609,
+          "darkStill": 4233,
+          "lightStill": 4234
+        },
+        {
+          "variant": "both",
+          "dark": 6126,
+          "light": 6126,
+          "darkStill": 5593,
+          "lightStill": 5594
         }
       ]
     },
@@ -5649,6 +6278,46 @@
       ]
     },
     {
+      "name": "pipeline",
+      "component": "Pipeline",
+      "title": "Pipeline",
+      "keywords": [
+        "continuous",
+        "integration",
+        "ci",
+        "cd",
+        "jobs",
+        "stages",
+        "workflow"
+      ],
+      "bytes": 3354,
+      "gradients": 2,
+      "sha256": "bae8629ef86383c67eeb9a49bdbd551eae1d5d95049a6881abea83b48fce5ecc",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4974,
+          "light": 4975,
+          "darkStill": 4751,
+          "lightStill": 4752
+        },
+        {
+          "variant": "inner",
+          "dark": 4836,
+          "light": 4836,
+          "darkStill": 4460,
+          "lightStill": 4461
+        },
+        {
+          "variant": "both",
+          "dark": 6317,
+          "light": 6317,
+          "darkStill": 5784,
+          "lightStill": 5785
+        }
+      ]
+    },
+    {
       "name": "play",
       "component": "Play",
       "title": "Play",
@@ -5904,6 +6573,45 @@
       ]
     },
     {
+      "name": "queue",
+      "component": "Queue",
+      "title": "Queue",
+      "keywords": [
+        "jobs",
+        "backlog",
+        "ordered",
+        "tasks",
+        "broker",
+        "processing"
+      ],
+      "bytes": 3081,
+      "gradients": 2,
+      "sha256": "fec3a5915d61299f9db2985e0ca78943d02cabbca22fac6a88fa794127728bad",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4668,
+          "light": 4669,
+          "darkStill": 4445,
+          "lightStill": 4446
+        },
+        {
+          "variant": "inner",
+          "dark": 4530,
+          "light": 4530,
+          "darkStill": 4154,
+          "lightStill": 4155
+        },
+        {
+          "variant": "both",
+          "dark": 5984,
+          "light": 5984,
+          "darkStill": 5451,
+          "lightStill": 5452
+        }
+      ]
+    },
+    {
       "name": "radio-button",
       "component": "RadioButton",
       "title": "Radio Button",
@@ -6087,6 +6795,45 @@
       ]
     },
     {
+      "name": "regex",
+      "component": "Regex",
+      "title": "Regex",
+      "keywords": [
+        "regular",
+        "expression",
+        "pattern",
+        "match",
+        "wildcard",
+        "search"
+      ],
+      "bytes": 3449,
+      "gradients": 2,
+      "sha256": "f31fad420aae6d22a55afe831cd45ef738472cb18701ccb9d562eb051f2ee2ad",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5036,
+          "light": 5037,
+          "darkStill": 4813,
+          "lightStill": 4814
+        },
+        {
+          "variant": "inner",
+          "dark": 4898,
+          "light": 4898,
+          "darkStill": 4522,
+          "lightStill": 4523
+        },
+        {
+          "variant": "both",
+          "dark": 6352,
+          "light": 6352,
+          "darkStill": 5819,
+          "lightStill": 5820
+        }
+      ]
+    },
+    {
       "name": "replay",
       "component": "Replay",
       "title": "Replay",
@@ -6263,6 +7010,45 @@
           "light": 7107,
           "darkStill": 6574,
           "lightStill": 6575
+        }
+      ]
+    },
+    {
+      "name": "route",
+      "component": "Route",
+      "title": "Route",
+      "keywords": [
+        "routing",
+        "path",
+        "navigation",
+        "mapping",
+        "redirects",
+        "directions"
+      ],
+      "bytes": 3313,
+      "gradients": 1,
+      "sha256": "cace651ef55f41308e4f71ee4ee6ccf04e2c4a3e37cb17a9cc9739b2d458593f",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4906,
+          "light": 4907,
+          "darkStill": 4683,
+          "lightStill": 4684
+        },
+        {
+          "variant": "inner",
+          "dark": 4768,
+          "light": 4768,
+          "darkStill": 4392,
+          "lightStill": 4393
+        },
+        {
+          "variant": "both",
+          "dark": 6222,
+          "light": 6222,
+          "darkStill": 5689,
+          "lightStill": 5690
         }
       ]
     },
@@ -7230,38 +8016,120 @@
       ]
     },
     {
+      "name": "test-tube",
+      "component": "TestTube",
+      "title": "Test Tube",
+      "keywords": [
+        "testing",
+        "sample",
+        "lab",
+        "experiment",
+        "specimen",
+        "unit",
+        "test"
+      ],
+      "bytes": 2915,
+      "gradients": 2,
+      "sha256": "5be49b428b78fd449fc285dfa0d607127b08ed7f5eff733bbd284e118013cd3c",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4546,
+          "light": 4547,
+          "darkStill": 4323,
+          "lightStill": 4324
+        },
+        {
+          "variant": "inner",
+          "dark": 4408,
+          "light": 4408,
+          "darkStill": 4032,
+          "lightStill": 4033
+        },
+        {
+          "variant": "both",
+          "dark": 5898,
+          "light": 5898,
+          "darkStill": 5365,
+          "lightStill": 5366
+        }
+      ]
+    },
+    {
       "name": "toggle-left",
       "component": "ToggleLeft",
       "title": "Toggle Left",
       "keywords": [
         "switch",
+        "toggle",
+        "left",
         "off",
-        "disabled"
+        "disabled",
+        "preference"
       ],
-      "bytes": 4087,
-      "gradients": 3,
-      "sha256": "fcb58e8fff65795c0fadb60cbfe29490e02a907859cff4ed74d71f055f81b3b6",
+      "bytes": 2610,
+      "gradients": 2,
+      "sha256": "de714a96a8ee98091acf491708b08294c3638130add68bb63ef30b4489892964",
       "variants": [
         {
           "variant": "outer",
-          "dark": 5698,
-          "light": 5699,
-          "darkStill": 5475,
-          "lightStill": 5476
+          "dark": 4263,
+          "light": 4264,
+          "darkStill": 4040,
+          "lightStill": 4041
         },
         {
           "variant": "inner",
-          "dark": 5560,
-          "light": 5560,
-          "darkStill": 5184,
-          "lightStill": 5185
+          "dark": 4125,
+          "light": 4125,
+          "darkStill": 3749,
+          "lightStill": 3750
         },
         {
           "variant": "both",
-          "dark": 7068,
-          "light": 7068,
-          "darkStill": 6535,
-          "lightStill": 6536
+          "dark": 5633,
+          "light": 5633,
+          "darkStill": 5100,
+          "lightStill": 5101
+        }
+      ]
+    },
+    {
+      "name": "toggle-right",
+      "component": "ToggleRight",
+      "title": "Toggle Right",
+      "keywords": [
+        "switch",
+        "toggle",
+        "right",
+        "on",
+        "enabled",
+        "preference"
+      ],
+      "bytes": 2630,
+      "gradients": 2,
+      "sha256": "d43750f4bcc1595baea92b24a64a72a0b8c9faa2509ac37150026943319a9517",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4294,
+          "light": 4295,
+          "darkStill": 4071,
+          "lightStill": 4072
+        },
+        {
+          "variant": "inner",
+          "dark": 4156,
+          "light": 4156,
+          "darkStill": 3780,
+          "lightStill": 3781
+        },
+        {
+          "variant": "both",
+          "dark": 5673,
+          "light": 5673,
+          "darkStill": 5140,
+          "lightStill": 5141
         }
       ]
     },
@@ -7522,6 +8390,45 @@
           "light": 6465,
           "darkStill": 5932,
           "lightStill": 5933
+        }
+      ]
+    },
+    {
+      "name": "variable",
+      "component": "Variable",
+      "title": "Variable",
+      "keywords": [
+        "variable",
+        "math",
+        "parameter",
+        "expression",
+        "function",
+        "identifier"
+      ],
+      "bytes": 3439,
+      "gradients": 2,
+      "sha256": "1c3eb0f1f4aa80cb696df9067fb03788c0c07040ed8a3f86ad1bf7829fb356d5",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5059,
+          "light": 5060,
+          "darkStill": 4836,
+          "lightStill": 4837
+        },
+        {
+          "variant": "inner",
+          "dark": 4921,
+          "light": 4921,
+          "darkStill": 4545,
+          "lightStill": 4546
+        },
+        {
+          "variant": "both",
+          "dark": 6402,
+          "light": 6402,
+          "darkStill": 5869,
+          "lightStill": 5870
         }
       ]
     },
@@ -7824,6 +8731,46 @@
       ]
     },
     {
+      "name": "window-browser",
+      "component": "WindowBrowser",
+      "title": "Window Browser",
+      "keywords": [
+        "browser",
+        "web",
+        "page",
+        "window",
+        "tab",
+        "website",
+        "viewport"
+      ],
+      "bytes": 2971,
+      "gradients": 1,
+      "sha256": "95eec8a134c3a12e7a058056f838d93c6f0967c5af58525c944d90e0399109ff",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 4663,
+          "light": 4664,
+          "darkStill": 4440,
+          "lightStill": 4441
+        },
+        {
+          "variant": "inner",
+          "dark": 4525,
+          "light": 4525,
+          "darkStill": 4149,
+          "lightStill": 4150
+        },
+        {
+          "variant": "both",
+          "dark": 6060,
+          "light": 6060,
+          "darkStill": 5527,
+          "lightStill": 5528
+        }
+      ]
+    },
+    {
       "name": "zoom-in",
       "component": "ZoomIn",
       "title": "Zoom In",
@@ -7901,7 +8848,7 @@
   "facets": [
     {
       "term": "text",
-      "count": 9
+      "count": 10
     },
     {
       "term": "media",
@@ -7916,7 +8863,15 @@
       "count": 6
     },
     {
+      "term": "navigation",
+      "count": 6
+    },
+    {
       "term": "audio",
+      "count": 5
+    },
+    {
+      "term": "control",
       "count": 5
     },
     {
@@ -7928,28 +8883,28 @@
       "count": 5
     },
     {
-      "term": "navigation",
+      "term": "playback",
       "count": 5
     },
     {
-      "term": "playback",
+      "term": "processing",
       "count": 5
     },
     {
       "term": "rich",
       "count": 5
-    },
-    {
-      "term": "storage",
-      "count": 5
-    },
-    {
-      "term": "transfer",
-      "count": 5
     }
   ],
   "releases": [],
   "history": [
+    {
+      "hash": "c868cd98821aab455d49a7aef86e38dae2783a90",
+      "short": "c868cd9",
+      "date": "2026-12-06T00:34:01+08:00",
+      "subject": "Add 24 developer icons and match the toggle states",
+      "author": "christianvirgiltorres",
+      "url": "https://github.com/christianvirgiltorres/knick-icons/commit/c868cd98821aab455d49a7aef86e38dae2783a90"
+    },
     {
       "hash": "1e65b8da28f98491ba01ad69741b1f85e76f5d84",
       "short": "1e65b8d",
@@ -8064,32 +9019,32 @@
     }
   ],
   "stats": {
-    "iconCount": 215,
-    "reactComponents": 215,
-    "keywordTerms": 548,
-    "totalBytes": 786661,
-    "medianBytes": 3923,
-    "withTitle": 215,
-    "onGrid24": 215,
-    "withLicense": 215,
+    "iconCount": 239,
+    "reactComponents": 239,
+    "keywordTerms": 656,
+    "totalBytes": 859617,
+    "medianBytes": 3440,
+    "withTitle": 239,
+    "onGrid24": 239,
+    "withLicense": 239,
     "unsafe": 0,
-    "commitCount": 14,
+    "commitCount": 15,
     "contributors": 2,
     "firstCommit": "2026-12-01T11:18:56+08:00",
     "glowVariants": 3,
-    "glowFiles": 2580,
-    "glowTotalBytes": 14084816,
+    "glowFiles": 2868,
+    "glowTotalBytes": 15488984,
     "glowMedianBytes": {
-      "outer": 5457,
-      "inner": 5319,
-      "both": 6778
+      "outer": 5049,
+      "inner": 4911,
+      "both": 6415
     }
   },
   "github": {
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "fetchedAt": "2026-12-05T16:23:36.911Z"
+    "fetchedAt": "2026-12-05T16:34:08.351Z"
   },
-  "generatedAt": "2026-12-05T16:23:36.912Z"
+  "generatedAt": "2026-12-05T16:34:08.352Z"
 }

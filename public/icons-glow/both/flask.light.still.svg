@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-flask-title">
+  <title id="kg-flask-title">Flask (glow both, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-flask-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <linearGradient id="kg-flask-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#e1e1e7"/>
+      <stop offset=".5" stop-color="#adaeb8"/>
+      <stop offset="1" stop-color="#757683"/>
+    </linearGradient>
+    <path id="kg-flask-window" d="M8.25 2.6H15.75Q16.6 2.6 16.6 3.45Q16.6 4.3 15.75 4.3H14.9V9.35L19.9 17.05Q20.84 18.81 20.33 19.85Q19.84 20.86 18 21.2H6Q4.16 20.86 3.67 19.85Q3.16 18.81 4.1 17.05L9.1 9.35V4.3H8.25Q7.4 4.3 7.4 3.45Q7.4 2.6 8.25 2.6ZM10.8 4.3V9.85L5.7 17.95Q5.26 18.75 5.5 19.14Q5.69 19.46 6.35 19.5H17.65Q18.31 19.46 18.5 19.14Q18.74 18.75 18.3 17.95L13.2 9.85V4.3Z"/>
+    <g id="kg-flask-rear">
+      <path d="M8.25 2.6H15.75Q16.6 2.6 16.6 3.45Q16.6 4.3 15.75 4.3H14.9V9.35L19.9 17.05Q20.84 18.81 20.33 19.85Q19.84 20.86 18 21.2H6Q4.16 20.86 3.67 19.85Q3.16 18.81 4.1 17.05L9.1 9.35V4.3H8.25Q7.4 4.3 7.4 3.45Q7.4 2.6 8.25 2.6ZM10.8 4.3V9.85L5.7 17.95Q5.26 18.75 5.5 19.14Q5.69 19.46 6.35 19.5H17.65Q18.31 19.46 18.5 19.14Q18.74 18.75 18.3 17.95L13.2 9.85V4.3Z" fill="url(#kg-flask-metal)"/>
+      <path d="M7.1 13.65Q9.25 12.6 11.6 13.77Q13.95 14.94 16.9 13.65L19.25 17.5Q20.21 19.14 17.97 19.53H6.03Q3.8 19.14 4.75 17.5L7.1 13.65Z" fill="url(#kg-flask-frost)"/>
+    </g>
+    <g id="kg-flask-art"><use href="#kg-flask-rear"/></g>
+    <filter id="kg-flask-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-flask-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-flask-art" filter="url(#kg-flask-halo)"/></mask><radialGradient id="kg-flask-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-flask-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-flask-glass"><use href="#kg-flask-window"/></clipPath><filter id="kg-flask-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-flask-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-flask-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-flask-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-flask-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-flask-art"/>
+  <g clip-path="url(#kg-flask-glass)"><g class="kg-rim"><use href="#kg-flask-window" filter="url(#kg-flask-rim)"/></g><g class="kg-core"><use href="#kg-flask-window" filter="url(#kg-flask-core)"/></g></g>
+</svg>

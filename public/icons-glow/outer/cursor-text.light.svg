@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-cursor-text-title">
+  <title id="kg-cursor-text-title">Cursor Text (glow outer, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
+  <defs>
+    <linearGradient id="kg-cursor-text-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
+      <stop offset="0" stop-color="#c4c4cb"/>
+      <stop offset=".5" stop-color="#8f8f9a"/>
+      <stop offset="1" stop-color="#585863"/>
+    </linearGradient>
+    <path id="kg-cursor-text-window" d="M8.15 2.45H9.2Q11.04 2.45 12 3.33Q12.96 2.45 14.8 2.45H15.85Q16.28 2.45 16.59 2.76Q16.9 3.07 16.9 3.5Q16.9 3.93 16.59 4.24Q16.28 4.55 15.85 4.55H14.8Q13.05 4.55 13.05 6.3V10.95H14.5Q14.93 10.95 15.24 11.26Q15.55 11.57 15.55 12Q15.55 12.43 15.24 12.74Q14.93 13.05 14.5 13.05H13.05V17.7Q13.05 19.45 14.8 19.45H15.85Q16.28 19.45 16.59 19.76Q16.9 20.07 16.9 20.5Q16.9 20.93 16.59 21.24Q16.28 21.55 15.85 21.55H14.8Q12.96 21.55 12 20.67Q11.04 21.55 9.2 21.55H8.15Q7.72 21.55 7.41 21.24Q7.1 20.93 7.1 20.5Q7.1 20.07 7.41 19.76Q7.72 19.45 8.15 19.45H9.2Q10.95 19.45 10.95 17.7V13.05H9.5Q9.07 13.05 8.76 12.74Q8.45 12.43 8.45 12Q8.45 11.57 8.76 11.26Q9.07 10.95 9.5 10.95H10.95V6.3Q10.95 4.55 9.2 4.55H8.15Q7.72 4.55 7.41 4.24Q7.1 3.93 7.1 3.5Q7.1 3.07 7.41 2.76Q7.72 2.45 8.15 2.45Z"/>
+    <g id="kg-cursor-text-rear">
+      <path d="M8.15 2.45H9.2Q11.04 2.45 12 3.33Q12.96 2.45 14.8 2.45H15.85Q16.28 2.45 16.59 2.76Q16.9 3.07 16.9 3.5Q16.9 3.93 16.59 4.24Q16.28 4.55 15.85 4.55H14.8Q13.05 4.55 13.05 6.3V10.95H14.5Q14.93 10.95 15.24 11.26Q15.55 11.57 15.55 12Q15.55 12.43 15.24 12.74Q14.93 13.05 14.5 13.05H13.05V17.7Q13.05 19.45 14.8 19.45H15.85Q16.28 19.45 16.59 19.76Q16.9 20.07 16.9 20.5Q16.9 20.93 16.59 21.24Q16.28 21.55 15.85 21.55H14.8Q12.96 21.55 12 20.67Q11.04 21.55 9.2 21.55H8.15Q7.72 21.55 7.41 21.24Q7.1 20.93 7.1 20.5Q7.1 20.07 7.41 19.76Q7.72 19.45 8.15 19.45H9.2Q10.95 19.45 10.95 17.7V13.05H9.5Q9.07 13.05 8.76 12.74Q8.45 12.43 8.45 12Q8.45 11.57 8.76 11.26Q9.07 10.95 9.5 10.95H10.95V6.3Q10.95 4.55 9.2 4.55H8.15Q7.72 4.55 7.41 4.24Q7.1 3.93 7.1 3.5Q7.1 3.07 7.41 2.76Q7.72 2.45 8.15 2.45Z" fill="url(#kg-cursor-text-metal)"/>
+    </g>
+    <g id="kg-cursor-text-art"><use href="#kg-cursor-text-rear"/></g>
+    <filter id="kg-cursor-text-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-cursor-text-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-cursor-text-art" filter="url(#kg-cursor-text-halo)"/></mask><radialGradient id="kg-cursor-text-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-cursor-text-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-cursor-text-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-cursor-text-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-cursor-text-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-cursor-text-art"/>
+</svg>
