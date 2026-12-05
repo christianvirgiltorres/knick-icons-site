@@ -22,54 +22,19 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-list-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    <path id="knick-list-window" d="M9.6 16.85H19.6Q20.16 16.85 20.55 17.25Q20.95 17.64 20.95 18.2Q20.95 18.76 20.55 19.15Q20.16 19.55 19.6 19.55H9.6Q9.04 19.55 8.65 19.15Q8.25 18.76 8.25 18.2Q8.25 17.64 8.65 17.25Q9.04 16.85 9.6 16.85ZM9.6 10.65H19.6Q20.16 10.65 20.55 11.05Q20.95 11.44 20.95 12Q20.95 12.56 20.55 12.95Q20.16 13.35 19.6 13.35H9.6Q9.04 13.35 8.65 12.95Q8.25 12.56 8.25 12Q8.25 11.44 8.65 11.05Q9.04 10.65 9.6 10.65ZM9.6 4.45H19.6Q20.16 4.45 20.55 4.85Q20.95 5.24 20.95 5.8Q20.95 6.36 20.55 6.75Q20.16 7.15 19.6 7.15H9.6Q9.04 7.15 8.65 6.75Q8.25 6.36 8.25 5.8Q8.25 5.24 8.65 4.85Q9.04 4.45 9.6 4.45ZM2.8 12C2.8 11.17 3.47 10.5 4.3 10.5C5.13 10.5 5.8 11.17 5.8 12C5.8 12.83 5.13 13.5 4.3 13.5C3.47 13.5 2.8 12.83 2.8 12ZM2.8 5.8C2.8 4.97 3.47 4.3 4.3 4.3C5.13 4.3 5.8 4.97 5.8 5.8C5.8 6.63 5.13 7.3 4.3 7.3C3.47 7.3 2.8 6.63 2.8 5.8ZM2.8 18.2C2.8 17.37 3.47 16.7 4.3 16.7C5.13 16.7 5.8 17.37 5.8 18.2C5.8 19.03 5.13 19.7 4.3 19.7C3.47 19.7 2.8 19.03 2.8 18.2Z"/>
+    <linearGradient id="knick-list-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
+      <stop stop-color="#b4b4bb"/>
+      <stop offset=".34" stop-color="#909097"/>
+      <stop offset=".66" stop-color="#74747c"/>
+      <stop offset="1" stop-color="#626269"/>
     </linearGradient>
-    <linearGradient id="knick-list-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="knick-list-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
+      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
+      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
     </linearGradient>
-    <linearGradient id="knick-list-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
-    <path id="knick-list-window" d="M9.6 4.25h10.1a1.55 1.55 0 0 1 1.55 1.55v0a1.55 1.55 0 0 1 -1.55 1.55h-10.1a1.55 1.55 0 0 1 -1.55 -1.55v-0a1.55 1.55 0 0 1 1.55 -1.55Z M9.6 10.45h9a1.55 1.55 0 0 1 1.55 1.55v0a1.55 1.55 0 0 1 -1.55 1.55h-9a1.55 1.55 0 0 1 -1.55 -1.55v-0a1.55 1.55 0 0 1 1.55 -1.55Z M9.6 16.65h6.9a1.55 1.55 0 0 1 1.55 1.55v0a1.55 1.55 0 0 1 -1.55 1.55h-6.9a1.55 1.55 0 0 1 -1.55 -1.55v-0a1.55 1.55 0 0 1 1.55 -1.55Z" fill-rule="nonzero" clip-rule="nonzero"/>
-    <clipPath id="knick-list-inside">
-      <use href="#knick-list-window"/>
-    </clipPath>
-    <mask id="knick-list-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
-      <rect width="24" height="24" fill="white"/>
-      <use href="#knick-list-window" fill="black"/>
-    </mask>
-    <filter id="knick-list-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="0.64"/>
-    </filter>
-    <g id="knick-list-rear">
-      <circle cx="4.42" cy="5.8" r="1.49" fill="url(#knick-list-graphite)"/>
-      <path d="M9 5.8h9.4" fill="none" stroke="#929297" stroke-width="1.69" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M9 5.8h9.4" fill="none" stroke="url(#knick-list-graphite)" stroke-width="1.48" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="4.42" cy="12" r="1.49" fill="url(#knick-list-graphite)"/>
-      <path d="M9 12h8.1" fill="none" stroke="#929297" stroke-width="1.69" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M9 12h8.1" fill="none" stroke="url(#knick-list-graphite)" stroke-width="1.48" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="4.42" cy="18.2" r="1.49" fill="url(#knick-list-graphite)"/>
-      <path d="M9 18.2h6.2" fill="none" stroke="#929297" stroke-width="1.69" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M9 18.2h6.2" fill="none" stroke="url(#knick-list-graphite)" stroke-width="1.48" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
   </defs>
-  <g mask="url(#knick-list-outside)">
-    <use href="#knick-list-rear"/>
-  </g>
-  <g clip-path="url(#knick-list-inside)">
-    <g filter="url(#knick-list-diffuse)" transform="translate(.12 .36)">
-      <use href="#knick-list-rear"/>
-    </g>
-    <use href="#knick-list-window" fill="url(#knick-list-frost)"/>
-    <use href="#knick-list-window" fill="none" stroke="url(#knick-list-edge)" stroke-width="0.95"/>
-  </g>
+  <use id="knick-list-rear" href="#knick-list-window" transform="translate(0 .65)" fill="#494950"/>
+  <use href="#knick-list-window" fill="url(#knick-list-face)" stroke="url(#knick-list-rim)" stroke-width=".34"/>
 </svg>

@@ -24,9 +24,9 @@ SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
     <linearGradient id="kg-pin-globe-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-pin-globe-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -56,7 +56,6 @@ SOFTWARE.</metadata>
         <circle cx="10.19" cy="10.63" r="8.22" fill="url(#kg-pin-globe-graphite)"/>
       </g>
     </g>
-  
     <g id="kg-pin-globe-art"><g mask="url(#kg-pin-globe-outside)">
     <use href="#kg-pin-globe-rear"/>
   </g>

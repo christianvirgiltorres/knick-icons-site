@@ -24,9 +24,9 @@ SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
     <linearGradient id="kg-eye-off-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-eye-off-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -54,7 +54,6 @@ SOFTWARE.</metadata>
     <g id="kg-eye-off-rear">
       <circle cx="12.1" cy="12.05" r="4.7" fill="url(#kg-eye-off-graphite)"/>
     </g>
-  
     <g id="kg-eye-off-art"><g mask="url(#kg-eye-off-outside)">
     <use href="#kg-eye-off-rear"/>
   </g>

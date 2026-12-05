@@ -23,9 +23,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <linearGradient id="kg-record-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-record-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -53,7 +53,6 @@ SOFTWARE.</metadata>
     <g id="kg-record-rear">
       <circle cx="12" cy="12.6" r="8.65" fill="url(#kg-record-graphite)"/>
     </g>
-  
     <g id="kg-record-art"><g mask="url(#kg-record-outside)">
     <use href="#kg-record-rear"/>
   </g>

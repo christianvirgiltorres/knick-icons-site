@@ -141,7 +141,7 @@ export function IconDetail({ icon, repo, onClose, onStep }: Props) {
               </>
             ) : (
               <>
-                <pre className="code"><code>{`// GlowIcon is not in the knick-icons package yet. Copy it from Install.\n${glowUsage(icon, variant, surface)}`}</code></pre>
+                <pre className="code"><code>{`import { GlowIcon } from "knick-icons/glow";\n${glowUsage(icon, variant, surface)}`}</code></pre>
                 <pre className="code"><code>{imgTag(icon, 24, src)}</code></pre>
               </>
             )}

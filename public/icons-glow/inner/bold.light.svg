@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-bold-title">
+  <title id="kg-bold-title">Bold (glow inner, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <path id="kg-bold-window" d="M7 2.9H12.6Q15.24 2.9 16.89 4.42Q18.48 5.88 18.48 8Q18.48 9.89 17.22 11.25Q17.41 11.39 17.58 11.54Q19.45 13.14 19.45 15.5Q19.45 17.86 17.58 19.46Q15.67 21.1 12.6 21.1H7Q6.34 21.1 5.87 20.63Q5.4 20.16 5.4 19.5V4.5Q5.4 3.84 5.87 3.37Q6.34 2.9 7 2.9ZM8.6 13.1V17.9H12.6Q16.25 17.9 16.25 15.5Q16.25 13.1 12.6 13.1H8.6ZM12.6 9.9Q15.27 9.9 15.27 8Q15.27 6.1 12.6 6.1H8.6V9.9H12.6Z"/>
+    <linearGradient id="kg-bold-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
+      <stop stop-color="#b4b4bb"/>
+      <stop offset=".34" stop-color="#909097"/>
+      <stop offset=".66" stop-color="#74747c"/>
+      <stop offset="1" stop-color="#626269"/>
+    </linearGradient>
+    <linearGradient id="kg-bold-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
+      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
+      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    </linearGradient>
+    <g id="kg-bold-art"><use id="kg-bold-rear" href="#kg-bold-window" transform="translate(0 .65)" fill="#494950"/>
+  <use href="#kg-bold-window" fill="url(#kg-bold-face)" stroke="url(#kg-bold-rim)" stroke-width=".34"/></g>
+    <clipPath id="kg-bold-glass"><use href="#kg-bold-window"/></clipPath><filter id="kg-bold-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-bold-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-bold-art"/>
+  <g clip-path="url(#kg-bold-glass)"><g class="kg-rim"><use href="#kg-bold-window" filter="url(#kg-bold-rim)"/></g><g class="kg-core"><use href="#kg-bold-window" filter="url(#kg-bold-core)"/></g></g>
+</svg>

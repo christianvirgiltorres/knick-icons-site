@@ -23,51 +23,20 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-arrow-clockwise-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    <path id="kg-arrow-clockwise-window" d="M21.25 3.6V9.4Q21.25 10 20.83 10.43Q20.4 10.85 19.8 10.85H14.1Q13.5 10.85 13.07 10.43Q12.65 10 12.65 9.4Q12.65 8.8 13.07 8.37Q13.5 7.95 14.1 7.95H17.34Q15.05 4.78 10.73 5.81Q5.53 7.05 5.7 12.39Q5.87 17.73 11.14 18.64Q16.4 19.55 18.35 14.57Q18.57 14.01 19.12 13.77Q19.67 13.53 20.23 13.75Q20.79 13.97 21.03 14.52Q21.27 15.07 21.05 15.63Q19.82 18.76 16.89 20.41Q13.96 22.07 10.65 21.5Q7.33 20.92 5.12 18.39Q2.91 15.85 2.81 12.48Q2.7 9.12 4.74 6.45Q6.78 3.77 10.06 2.99Q13.33 2.21 16.36 3.67Q17.46 4.21 18.35 4.95V3.6Q18.35 3 18.77 2.57Q19.2 2.15 19.8 2.15Q20.4 2.15 20.83 2.57Q21.25 3 21.25 3.6Z"/>
+    <linearGradient id="kg-arrow-clockwise-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
+      <stop stop-color="#b4b4bb"/>
+      <stop offset=".34" stop-color="#909097"/>
+      <stop offset=".66" stop-color="#74747c"/>
+      <stop offset="1" stop-color="#626269"/>
     </linearGradient>
-    <linearGradient id="kg-arrow-clockwise-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-arrow-clockwise-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
+      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
+      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
     </linearGradient>
-    <linearGradient id="kg-arrow-clockwise-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
-    <path id="kg-arrow-clockwise-window" d="M3.65 12.4a8.45 8.45 0 0 0 16.55 2.25l-3.05-.92a5.25 5.25 0 0 1-10.39-1.33Z" fill-rule="nonzero" clip-rule="nonzero"/>
-    <clipPath id="kg-arrow-clockwise-inside">
-      <use href="#kg-arrow-clockwise-window"/>
-    </clipPath>
-    <mask id="kg-arrow-clockwise-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
-      <rect width="24" height="24" fill="white"/>
-      <use href="#kg-arrow-clockwise-window" fill="black"/>
-    </mask>
-    <filter id="kg-arrow-clockwise-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1.17"/>
-    </filter>
-    <g id="kg-arrow-clockwise-rear">
-      <path d="M19.04 8.24A7.75 7.75 0 1 0 19.44 15" fill="none" stroke="#929297" stroke-width="2.81" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M19.04 8.24A7.75 7.75 0 1 0 19.44 15" fill="none" stroke="url(#kg-arrow-clockwise-graphite)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-  
-    <g id="kg-arrow-clockwise-art"><g mask="url(#kg-arrow-clockwise-outside)">
-    <use href="#kg-arrow-clockwise-rear"/>
-  </g>
-  <g clip-path="url(#kg-arrow-clockwise-inside)">
-    <g filter="url(#kg-arrow-clockwise-diffuse)" transform="translate(.12 .36)">
-      <use href="#kg-arrow-clockwise-rear"/>
-    </g>
-    <use href="#kg-arrow-clockwise-window" fill="url(#kg-arrow-clockwise-frost)"/>
-    <use href="#kg-arrow-clockwise-window" fill="none" stroke="url(#kg-arrow-clockwise-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="M19.7 3.3v5.9h-5.75" fill="none" stroke="#929297" stroke-width="2.51" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M19.7 3.3v5.9h-5.75" fill="none" stroke="url(#kg-arrow-clockwise-graphite)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="kg-arrow-clockwise-art"><use id="kg-arrow-clockwise-rear" href="#kg-arrow-clockwise-window" transform="translate(0 .65)" fill="#494950"/>
+  <use href="#kg-arrow-clockwise-window" fill="url(#kg-arrow-clockwise-face)" stroke="url(#kg-arrow-clockwise-rim)" stroke-width=".34"/></g>
     <clipPath id="kg-arrow-clockwise-glass"><use href="#kg-arrow-clockwise-window"/></clipPath><filter id="kg-arrow-clockwise-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-arrow-clockwise-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-arrow-clockwise-art"/>

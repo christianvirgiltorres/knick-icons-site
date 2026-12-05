@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-ethernet-title">
+  <title id="kg-ethernet-title">Ethernet (glow inner, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <linearGradient id="kg-ethernet-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-ethernet-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
+      <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
+      <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
+      <stop offset="1" stop-color="#56565c" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-ethernet-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <path id="kg-ethernet-window" d="M4.8 4h14.4q2.8 0 2.8 2.8v10.4q0 2.8 -2.8 2.8h-14.4q-2.8 0 -2.8 -2.8v-10.4q0 -2.8 2.8 -2.8Z"/>
+    <g id="kg-ethernet-rear">
+      <rect x="2" y="4" width="20" height="16" rx="2.8" fill="url(#kg-ethernet-steel)"/>
+    </g>
+    <g id="kg-ethernet-art"><use href="#kg-ethernet-rear"/>
+  <path d="M5 7h14v7h-3v3H8v-3H5Z" fill="url(#kg-ethernet-graphite)"/>
+  <path d="M8 7v3m4-3v3m4-3v3" fill="none" stroke="url(#kg-ethernet-frost)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <clipPath id="kg-ethernet-glass"><use href="#kg-ethernet-window"/></clipPath><filter id="kg-ethernet-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-ethernet-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-ethernet-art"/>
+  <g clip-path="url(#kg-ethernet-glass)"><g class="kg-rim"><use href="#kg-ethernet-window" filter="url(#kg-ethernet-rim)"/></g><g class="kg-core"><use href="#kg-ethernet-window" filter="url(#kg-ethernet-core)"/></g></g>
+</svg>

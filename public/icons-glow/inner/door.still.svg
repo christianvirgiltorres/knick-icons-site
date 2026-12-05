@@ -24,9 +24,9 @@ SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
     <linearGradient id="kg-door-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-door-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -54,7 +54,6 @@ SOFTWARE.</metadata>
     <g id="kg-door-rear">
       <path d="M5.63 2.61h12.74a1.24 1.24 0 0 1 1.24 1.24v16.25a1.24 1.24 0 0 1 -1.24 1.24h-12.74a1.24 1.24 0 0 1 -1.24 -1.24v-16.25a1.24 1.24 0 0 1 1.24 -1.24Z" fill="url(#kg-door-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
     </g>
-  
     <g id="kg-door-art"><g mask="url(#kg-door-outside)">
     <use href="#kg-door-rear"/>
   </g>

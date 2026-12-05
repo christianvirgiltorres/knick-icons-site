@@ -60,7 +60,7 @@ export function generateGlow(name: string, source: string, variant: GlowVariant,
 
   const title = source.match(/<title\b[^>]*>([^<]*)<\/title>/)?.[1]?.trim() ?? name;
   const license = source.match(/<metadata>[\s\S]*?<\/metadata>/)?.[0] ?? "";
-  const defs = body.match(/<defs>([\s\S]*?)<\/defs>/)?.[1] ?? "";
+  const defs = body.match(/<defs>([\s\S]*?)<\/defs>/)?.[1]?.trimEnd() ?? "";
   // The visible drawing: everything after </defs>, minus title/metadata.
   const drawing = body.slice(body.indexOf("</defs>") + "</defs>".length).trim();
 

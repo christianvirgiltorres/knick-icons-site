@@ -23,9 +23,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <linearGradient id="kg-anchor-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-anchor-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -55,7 +55,6 @@ SOFTWARE.</metadata>
       <path d="M12 7v12.4m-4.19-8.71h8.38" fill="none" stroke="url(#kg-anchor-graphite)" stroke-width="2.12" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M9.02 5.25a2.98 2.98 0 1 0 5.96 0a2.98 2.98 0 1 0 -5.96 0Z M10.65 5.25a1.35 1.35 0 1 0 2.7 0a1.35 1.35 0 1 0 -2.7 0Z" fill="url(#kg-anchor-graphite)" fill-rule="evenodd"/>
     </g>
-  
     <g id="kg-anchor-art"><g mask="url(#kg-anchor-outside)">
     <use href="#kg-anchor-rear"/>
   </g>

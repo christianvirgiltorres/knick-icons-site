@@ -23,14 +23,14 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <linearGradient id="kg-gift-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-gift-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
       <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
       <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
-      <stop offset="1" stop-color="#434348" stop-opacity="1"/>
+      <stop offset="1" stop-color="#56565c" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-gift-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -60,7 +60,6 @@ SOFTWARE.</metadata>
       <path d="M12 8.2C5.19 8.16 5.51 2.09 8.55 3.01 10.28 3.53 12 8.2 12 8.2s1.83-4.69 3.55-5.19c3.17-.9 3.29 5.08-3.55 5.19Z" fill="none" stroke="#929297" stroke-width="1.81" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M12 8.2C5.19 8.16 5.51 2.09 8.55 3.01 10.28 3.53 12 8.2 12 8.2s1.83-4.69 3.55-5.19c3.17-.9 3.29 5.08-3.55 5.19Z" fill="none" stroke="url(#kg-gift-graphite)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-  
     <g id="kg-gift-art"><g mask="url(#kg-gift-outside)">
     <use href="#kg-gift-rear"/>
   </g>

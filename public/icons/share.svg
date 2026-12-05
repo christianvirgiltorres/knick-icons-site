@@ -22,50 +22,19 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-share-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    <path id="knick-share-window" d="M14.8 5.7C14.8 4.04 16.14 2.7 17.8 2.7C19.46 2.7 20.8 4.04 20.8 5.7C20.8 7.36 19.46 8.7 17.8 8.7C17.05 8.7 16.37 8.43 15.85 7.98L8.5 11.84C8.5 11.89 8.5 11.94 8.5 12C8.5 12.06 8.5 12.11 8.5 12.16L15.85 16.02C16.37 15.57 17.05 15.3 17.8 15.3C19.46 15.3 20.8 16.64 20.8 18.3C20.8 19.96 19.46 21.3 17.8 21.3C16.14 21.3 14.8 19.96 14.8 18.3C14.8 18.26 14.8 18.22 14.8 18.19L7.42 14.31C6.9 14.74 6.23 15 5.5 15C3.84 15 2.5 13.66 2.5 12C2.5 10.34 3.84 9 5.5 9C6.23 9 6.9 9.26 7.42 9.69L14.8 5.81C14.8 5.78 14.8 5.74 14.8 5.7Z"/>
+    <linearGradient id="knick-share-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
+      <stop stop-color="#b4b4bb"/>
+      <stop offset=".34" stop-color="#909097"/>
+      <stop offset=".66" stop-color="#74747c"/>
+      <stop offset="1" stop-color="#626269"/>
     </linearGradient>
-    <linearGradient id="knick-share-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="knick-share-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
+      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
+      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
     </linearGradient>
-    <linearGradient id="knick-share-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
-    <path id="knick-share-window" d="M14.8 5.36a3.07 3.07 0 1 0 6.14 0a3.07 3.07 0 1 0 -6.14 0ZM14.8 18.62a3.07 3.07 0 1 0 6.14 0a3.07 3.07 0 1 0 -6.14 0Z" fill-rule="nonzero" clip-rule="nonzero"/>
-    <clipPath id="knick-share-inside">
-      <use href="#knick-share-window"/>
-    </clipPath>
-    <mask id="knick-share-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
-      <rect width="24" height="24" fill="white"/>
-      <use href="#knick-share-window" fill="black"/>
-    </mask>
-    <filter id="knick-share-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1.17"/>
-    </filter>
-    <g id="knick-share-rear">
-      <path d="m16.7 6.12-11.1 5.88 11.1 5.83" fill="none" stroke="#929297" stroke-width="2.2399999999999998" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="m16.7 6.12-11.1 5.88 11.1 5.83" fill="none" stroke="url(#knick-share-graphite)" stroke-width="2.03" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="5.55" cy="12" r="3.35" fill="url(#knick-share-graphite)"/>
-      <circle cx="17.85" cy="5.65" r="2.31" fill="url(#knick-share-graphite)"/>
-      <circle cx="17.85" cy="18.9" r="2.31" fill="url(#knick-share-graphite)"/>
-    </g>
   </defs>
-  <g mask="url(#knick-share-outside)">
-    <use href="#knick-share-rear"/>
-  </g>
-  <g clip-path="url(#knick-share-inside)">
-    <g filter="url(#knick-share-diffuse)" transform="translate(.12 .36)">
-      <use href="#knick-share-rear"/>
-    </g>
-    <use href="#knick-share-window" fill="url(#knick-share-frost)"/>
-    <use href="#knick-share-window" fill="none" stroke="url(#knick-share-edge)" stroke-width="0.95"/>
-  </g>
+  <use id="knick-share-rear" href="#knick-share-window" transform="translate(0 .65)" fill="#494950"/>
+  <use href="#knick-share-window" fill="url(#knick-share-face)" stroke="url(#knick-share-rim)" stroke-width=".34"/>
 </svg>

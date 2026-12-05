@@ -22,55 +22,20 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="kg-key-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    <path id="kg-key-window" d="M2.4 8.1C2.4 5.01 4.91 2.5 8 2.5C11.09 2.5 13.6 5.01 13.6 8.1C13.6 9.11 13.33 10.06 12.86 10.88L15.12 13.14L16.21 12.06Q16.64 11.62 17.25 11.62Q17.86 11.62 18.29 12.06Q18.72 12.49 18.72 13.1Q18.72 13.71 18.29 14.14L17.21 15.23L18.79 16.8L20.2 15.37Q20.62 14.93 21.24 14.93Q21.85 14.92 22.28 15.35Q22.72 15.77 22.72 16.39Q22.73 17 22.3 17.43L20.88 18.89Q21.27 19.31 21.27 19.9Q21.27 20.51 20.84 20.94Q20.41 21.37 19.8 21.37Q19.19 21.37 18.76 20.94L17.75 19.94L14.48 16.67Q14.22 16.56 14.01 16.34Q13.79 16.13 13.68 15.87L10.78 12.96C9.96 13.43 9.01 13.7 8 13.7C4.91 13.7 2.4 11.19 2.4 8.1ZM5.45 8C5.45 9.3 6.5 10.35 7.8 10.35C9.1 10.35 10.15 9.3 10.15 8C10.15 6.7 9.1 5.65 7.8 5.65C6.5 5.65 5.45 6.7 5.45 8Z"/>
+    <linearGradient id="kg-key-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
+      <stop stop-color="#b4b4bb"/>
+      <stop offset=".34" stop-color="#909097"/>
+      <stop offset=".66" stop-color="#74747c"/>
+      <stop offset="1" stop-color="#626269"/>
     </linearGradient>
-    <linearGradient id="kg-key-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
-      <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
-      <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
-      <stop offset="1" stop-color="#434348" stop-opacity="1"/>
+    <linearGradient id="kg-key-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
+      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
+      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
     </linearGradient>
-    <linearGradient id="kg-key-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-key-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
-    <path id="kg-key-window" d="M2.43 8.35a5.65 5.65 0 1 0 11.3 0a5.65 5.65 0 1 0 -11.3 0Z M5.95 8.35a2.13 2.13 0 1 0 4.26 0a2.13 2.13 0 1 0 -4.26 0Z" fill-rule="evenodd" clip-rule="evenodd"/>
-    <clipPath id="kg-key-inside">
-      <use href="#kg-key-window"/>
-    </clipPath>
-    <mask id="kg-key-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
-      <rect width="24" height="24" fill="white"/>
-      <use href="#kg-key-window" fill="black"/>
-    </mask>
-    <filter id="kg-key-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1.17"/>
-    </filter>
-    <g id="kg-key-rear">
-      <path d="m10.68 10.93 9.16 9.08m-1.04-1.14 2.5-2.5m-5.32.1 2.03-2.03" fill="none" stroke="#929297" stroke-width="2.83" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="m10.68 10.93 9.16 9.08m-1.04-1.14 2.5-2.5m-5.32.1 2.03-2.03" fill="none" stroke="url(#kg-key-graphite)" stroke-width="2.62" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M2.7 8.65a5.4 5.4 0 1 0 10.8 0a5.4 5.4 0 1 0 -10.8 0Z M5.65 8.65a2.45 2.45 0 1 0 4.9 0a2.45 2.45 0 1 0 -4.9 0Z" fill="url(#kg-key-steel)" fill-rule="evenodd"/>
-    </g>
-  
-    <g id="kg-key-art"><g mask="url(#kg-key-outside)">
-    <use href="#kg-key-rear"/>
-  </g>
-  <g clip-path="url(#kg-key-inside)">
-    <g filter="url(#kg-key-diffuse)" transform="translate(.12 .36)">
-      <use href="#kg-key-rear"/>
-    </g>
-    <use href="#kg-key-window" fill="url(#kg-key-frost)"/>
-    <use href="#kg-key-window" fill="none" stroke="url(#kg-key-edge)" stroke-width="0.95"/>
-  </g></g>
+    <g id="kg-key-art"><use id="kg-key-rear" href="#kg-key-window" transform="translate(0 .65)" fill="#494950"/>
+  <use href="#kg-key-window" fill="url(#kg-key-face)" stroke="url(#kg-key-rim)" stroke-width=".34"/></g>
     <filter id="kg-key-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-key-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-key-art" filter="url(#kg-key-halo)"/></mask><radialGradient id="kg-key-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-key-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-key-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-key-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-key-shade)" opacity="0.6"/></g></g>

@@ -23,50 +23,20 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-full-screen-maximize-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    <path id="kg-full-screen-maximize-window" d="M15 2.4H20.2Q20.78 2.4 21.19 2.81Q21.6 3.22 21.6 3.8V9Q21.6 9.58 21.19 9.99Q20.78 10.4 20.2 10.4Q19.62 10.4 19.21 9.99Q18.8 9.58 18.8 9V5.2H15Q14.42 5.2 14.01 4.79Q13.6 4.38 13.6 3.8Q13.6 3.22 14.01 2.81Q14.42 2.4 15 2.4ZM2.4 9V3.8Q2.4 3.22 2.81 2.81Q3.22 2.4 3.8 2.4H9Q9.58 2.4 9.99 2.81Q10.4 3.22 10.4 3.8Q10.4 4.38 9.99 4.79Q9.58 5.2 9 5.2H5.2V9Q5.2 9.58 4.79 9.99Q4.38 10.4 3.8 10.4Q3.22 10.4 2.81 9.99Q2.4 9.58 2.4 9ZM21.6 15V20.2Q21.6 20.78 21.19 21.19Q20.78 21.6 20.2 21.6H15Q14.42 21.6 14.01 21.19Q13.6 20.78 13.6 20.2Q13.6 19.62 14.01 19.21Q14.42 18.8 15 18.8H18.8V15Q18.8 14.42 19.21 14.01Q19.62 13.6 20.2 13.6Q20.78 13.6 21.19 14.01Q21.6 14.42 21.6 15ZM9 21.6H3.8Q3.22 21.6 2.81 21.19Q2.4 20.78 2.4 20.2V15Q2.4 14.42 2.81 14.01Q3.22 13.6 3.8 13.6Q4.38 13.6 4.79 14.01Q5.2 14.42 5.2 15V18.8H9Q9.58 18.8 9.99 19.21Q10.4 19.62 10.4 20.2Q10.4 20.78 9.99 21.19Q9.58 21.6 9 21.6Z"/>
+    <linearGradient id="kg-full-screen-maximize-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
+      <stop stop-color="#b4b4bb"/>
+      <stop offset=".34" stop-color="#909097"/>
+      <stop offset=".66" stop-color="#74747c"/>
+      <stop offset="1" stop-color="#626269"/>
     </linearGradient>
-    <linearGradient id="kg-full-screen-maximize-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-full-screen-maximize-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
+      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
+      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
     </linearGradient>
-    <linearGradient id="kg-full-screen-maximize-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
-    <path id="kg-full-screen-maximize-window" d="M8.45 5.75h7.1a2.7 2.7 0 0 1 2.7 2.7v7.1a2.7 2.7 0 0 1 -2.7 2.7h-7.1a2.7 2.7 0 0 1 -2.7 -2.7v-7.1a2.7 2.7 0 0 1 2.7 -2.7Z" fill-rule="nonzero" clip-rule="nonzero"/>
-    <clipPath id="kg-full-screen-maximize-inside">
-      <use href="#kg-full-screen-maximize-window"/>
-    </clipPath>
-    <mask id="kg-full-screen-maximize-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
-      <rect width="24" height="24" fill="white"/>
-      <use href="#kg-full-screen-maximize-window" fill="black"/>
-    </mask>
-    <filter id="kg-full-screen-maximize-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1.17"/>
-    </filter>
-    <g id="kg-full-screen-maximize-rear">
-      <path d="M9.25 8.1h5.5a1.9 1.9 0 0 1 1.9 1.9v5.8a1.9 1.9 0 0 1 -1.9 1.9h-5.5a1.9 1.9 0 0 1 -1.9 -1.9v-5.8a1.9 1.9 0 0 1 1.9 -1.9Z" fill="url(#kg-full-screen-maximize-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
-    </g>
-  
-    <g id="kg-full-screen-maximize-art"><g mask="url(#kg-full-screen-maximize-outside)">
-    <use href="#kg-full-screen-maximize-rear"/>
-  </g>
-  <g clip-path="url(#kg-full-screen-maximize-inside)">
-    <g filter="url(#kg-full-screen-maximize-diffuse)" transform="translate(.12 .36)">
-      <use href="#kg-full-screen-maximize-rear"/>
-    </g>
-    <use href="#kg-full-screen-maximize-window" fill="url(#kg-full-screen-maximize-frost)"/>
-    <use href="#kg-full-screen-maximize-window" fill="none" stroke="url(#kg-full-screen-maximize-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="M3.7 9V4.1h5m6.6 0h5v4.9m0 6v4.9h-5m-6.6 0h-5V15" fill="none" stroke="#929297" stroke-width="2.14" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M3.7 9V4.1h5m6.6 0h5v4.9m0 6v4.9h-5m-6.6 0h-5V15" fill="none" stroke="url(#kg-full-screen-maximize-graphite)" stroke-width="1.93" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="kg-full-screen-maximize-art"><use id="kg-full-screen-maximize-rear" href="#kg-full-screen-maximize-window" transform="translate(0 .65)" fill="#494950"/>
+  <use href="#kg-full-screen-maximize-window" fill="url(#kg-full-screen-maximize-face)" stroke="url(#kg-full-screen-maximize-rim)" stroke-width=".34"/></g>
     <filter id="kg-full-screen-maximize-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-full-screen-maximize-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-full-screen-maximize-art" filter="url(#kg-full-screen-maximize-halo)"/></mask><radialGradient id="kg-full-screen-maximize-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-full-screen-maximize-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-full-screen-maximize-glass"><use href="#kg-full-screen-maximize-window"/></clipPath><filter id="kg-full-screen-maximize-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-full-screen-maximize-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>

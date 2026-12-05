@@ -24,14 +24,14 @@ SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
     <linearGradient id="kg-stop-circle-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-stop-circle-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
       <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
       <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
-      <stop offset="1" stop-color="#434348" stop-opacity="1"/>
+      <stop offset="1" stop-color="#56565c" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-stop-circle-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -59,7 +59,6 @@ SOFTWARE.</metadata>
     <g id="kg-stop-circle-rear">
       <path d="M3.1 14.3q3 6.2 8.95 6.2t8.85-6.2q-.65 7.52-8.85 7.52T3.1 14.3Z" fill="url(#kg-stop-circle-steel)"/>
     </g>
-  
     <g id="kg-stop-circle-art"><g mask="url(#kg-stop-circle-outside)">
     <use href="#kg-stop-circle-rear"/>
   </g>

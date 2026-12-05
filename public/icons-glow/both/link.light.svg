@@ -23,51 +23,20 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-link-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    <path id="kg-link-window" d="M8.9 7.13Q8.99 6.93 9.16 6.76L12.16 3.76Q13.87 2.05 16.28 2.05Q18.69 2.05 20.4 3.76Q22.11 5.47 22.11 7.88Q22.11 10.29 20.4 12L15.9 16.5Q15.57 16.84 15.1 16.87Q15.01 17.07 14.84 17.24L11.84 20.24Q10.13 21.95 7.72 21.95Q5.31 21.95 3.6 20.24Q1.89 18.53 1.89 16.12Q1.89 13.71 3.6 12L8.1 7.5Q8.43 7.16 8.9 7.13ZM9.9 9.3 5.4 13.8Q3.08 16.12 5.4 18.44Q7.72 20.76 10.04 18.44L13.04 15.44Q13.37 15.1 13.84 15.07Q13.93 14.87 14.1 14.7L18.6 10.2Q20.92 7.88 18.6 5.56Q16.28 3.24 13.96 5.56L10.96 8.56Q10.63 8.9 10.16 8.93Q10.07 9.13 9.9 9.3ZM8.25 14.15 14.15 8.25Q14.48 7.92 14.95 7.92Q15.42 7.92 15.75 8.25Q16.07 8.58 16.07 9.05Q16.07 9.52 15.75 9.85L9.85 15.75Q9.52 16.07 9.05 16.07Q8.58 16.07 8.25 15.75Q7.92 15.42 7.92 14.95Q7.92 14.48 8.25 14.15Z"/>
+    <linearGradient id="kg-link-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
+      <stop stop-color="#b4b4bb"/>
+      <stop offset=".34" stop-color="#909097"/>
+      <stop offset=".66" stop-color="#74747c"/>
+      <stop offset="1" stop-color="#626269"/>
     </linearGradient>
-    <linearGradient id="kg-link-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-link-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
+      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
+      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
     </linearGradient>
-    <linearGradient id="kg-link-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
-    <path id="kg-link-window" d="M11.5 6.25l2.37-2.37a4.72 4.72 0 0 1 6.67 6.67l-4.1 4.1a4.4 4.4 0 0 1-6.13.05l1.67-1.84q1.52 1.18 2.77-.09l4.03-4.03a2.25 2.25 0 0 0-3.18-3.18l-2.39 2.39Z" fill-rule="nonzero" clip-rule="nonzero"/>
-    <clipPath id="kg-link-inside">
-      <use href="#kg-link-window"/>
-    </clipPath>
-    <mask id="kg-link-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
-      <rect width="24" height="24" fill="white"/>
-      <use href="#kg-link-window" fill="black"/>
-    </mask>
-    <filter id="kg-link-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1.17"/>
-    </filter>
-    <g id="kg-link-rear">
-      <path d="m10.3 8.98-5.83 5.83a3.36 3.36 0 0 0 4.75 4.75l4.62-4.62" fill="none" stroke="#929297" stroke-width="3.01" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="m10.3 8.98-5.83 5.83a3.36 3.36 0 0 0 4.75 4.75l4.62-4.62" fill="none" stroke="url(#kg-link-graphite)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-  
-    <g id="kg-link-art"><g mask="url(#kg-link-outside)">
-    <use href="#kg-link-rear"/>
-  </g>
-  <g clip-path="url(#kg-link-inside)">
-    <g filter="url(#kg-link-diffuse)" transform="translate(.12 .36)">
-      <use href="#kg-link-rear"/>
-    </g>
-    <use href="#kg-link-window" fill="url(#kg-link-frost)"/>
-    <use href="#kg-link-window" fill="none" stroke="url(#kg-link-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="m9.1 14.9 5.8-5.8" fill="none" stroke="#929297" stroke-width="1.8599999999999999" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="m9.1 14.9 5.8-5.8" fill="none" stroke="url(#kg-link-graphite)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="kg-link-art"><use id="kg-link-rear" href="#kg-link-window" transform="translate(0 .65)" fill="#494950"/>
+  <use href="#kg-link-window" fill="url(#kg-link-face)" stroke="url(#kg-link-rim)" stroke-width=".34"/></g>
     <filter id="kg-link-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-link-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-link-art" filter="url(#kg-link-halo)"/></mask><radialGradient id="kg-link-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-link-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-link-glass"><use href="#kg-link-window"/></clipPath><filter id="kg-link-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-link-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>

@@ -24,9 +24,9 @@ SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
   <defs>
     <linearGradient id="kg-headset-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-headset-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -54,10 +54,9 @@ SOFTWARE.</metadata>
     <g id="kg-headset-rear">
       <path d="M3.79 14.23V11.6a8.21 8.21 0 1 1 16.42 0v2.63" fill="none" stroke="#929297" stroke-width="2.36" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M3.79 14.23V11.6a8.21 8.21 0 1 1 16.42 0v2.63" fill="none" stroke="url(#kg-headset-graphite)" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M19.28 16.37v1.11q0 4.01-5.83 4.01" fill="none" stroke="#929297" stroke-width="1.69" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M19.28 16.37v1.11q0 4.01-5.83 4.01" fill="none" stroke="url(#kg-headset-graphite)" stroke-width="1.48" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M19.28 16.37v1.11q0 4.01-7 3.7" fill="none" stroke="#929297" stroke-width="1.69" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M19.28 16.37v1.11q0 4.01-7 3.7" fill="none" stroke="url(#kg-headset-graphite)" stroke-width="1.48" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-  
     <g id="kg-headset-art"><g mask="url(#kg-headset-outside)">
     <use href="#kg-headset-rear"/>
   </g>
@@ -68,7 +67,8 @@ SOFTWARE.</metadata>
     <use href="#kg-headset-window" fill="url(#kg-headset-frost)"/>
     <use href="#kg-headset-window" fill="none" stroke="url(#kg-headset-edge)" stroke-width="0.95"/>
   </g>
-  <path d="M12.06 20.1h2.24a1.14 1.14 0 0 1 1.14 1.14v0.02a1.14 1.14 0 0 1 -1.14 1.14h-2.24a1.14 1.14 0 0 1 -1.14 -1.14v-0.02a1.14 1.14 0 0 1 1.14 -1.14Z" fill="url(#kg-headset-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/></g>
+  <path d="M10.86 19.8h2.24a1.14 1.14 0 0 1 1.14 1.14v0.02a1.14 1.14 0 0 1 -1.14 1.14h-2.24a1.14 1.14 0 0 1 -1.14 -1.14v-0.02a1.14 1.14 0 0 1 1.14 -1.14Z" fill="url(#kg-headset-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+  <path d="M11.2 20.65h2.2" stroke="#d5d5da" stroke-width=".9" stroke-linecap="round"/></g>
     <filter id="kg-headset-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-headset-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-headset-art" filter="url(#kg-headset-halo)"/></mask><radialGradient id="kg-headset-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-headset-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-headset-glass"><use href="#kg-headset-window"/></clipPath><filter id="kg-headset-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-headset-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>

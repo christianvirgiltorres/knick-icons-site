@@ -34,6 +34,12 @@ export class ManifestError extends Error {
 export const componentName = (name: string) =>
   name.split("-").map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join("");
 
+/** Count the generated per-icon exports. The package entry point also exports glow helpers. */
+export function countIconExports(index: string, icons: { name: string }[]): number {
+  const exports = new Set(index.split(/\r?\n/).map((line) => line.trim()));
+  return icons.filter(({ name }) => exports.has(`export { ${componentName(name)} } from "./${name}.js";`)).length;
+}
+
 const median = (xs: number[]) => {
   const s = [...xs].sort((a, b) => a - b);
   const mid = Math.floor(s.length / 2);

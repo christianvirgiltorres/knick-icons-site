@@ -24,14 +24,14 @@ SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
   <defs>
     <linearGradient id="kg-flashlight-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-flashlight-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
       <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
       <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
-      <stop offset="1" stop-color="#434348" stop-opacity="1"/>
+      <stop offset="1" stop-color="#56565c" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-flashlight-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -59,7 +59,6 @@ SOFTWARE.</metadata>
     <g id="kg-flashlight-rear">
       <path d="m11.31 7.65 5.34 5.34-7.77 7.76q-1.4 1.4-2.8 0l-2.53-2.53q-1.4-1.4 0-2.8Z" fill="url(#kg-flashlight-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
     </g>
-  
     <g id="kg-flashlight-art"><g mask="url(#kg-flashlight-outside)">
     <use href="#kg-flashlight-rear"/>
   </g>

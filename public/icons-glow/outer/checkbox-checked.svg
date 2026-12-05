@@ -24,9 +24,9 @@ SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
   <defs>
     <linearGradient id="kg-checkbox-checked-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-checkbox-checked-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -54,7 +54,6 @@ SOFTWARE.</metadata>
     <g id="kg-checkbox-checked-rear">
       <path d="M8.14 3.92h7.72a4.62 4.62 0 0 1 4.62 4.62v8.41a4.62 4.62 0 0 1 -4.62 4.62h-7.72a4.62 4.62 0 0 1 -4.62 -4.62v-8.41a4.62 4.62 0 0 1 4.62 -4.62Z" fill="url(#kg-checkbox-checked-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
     </g>
-  
     <g id="kg-checkbox-checked-art"><g mask="url(#kg-checkbox-checked-outside)">
     <use href="#kg-checkbox-checked-rear"/>
   </g>

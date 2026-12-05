@@ -3,28 +3,11 @@ import { CopyButton } from "@/components/CopyButton";
 import { GITHUB_INSTALL } from "@/lib/snippets";
 import { formatKB, formatPeerRange } from "@/lib/format";
 
-const SITE_REPO = "https://github.com/christianvirgiltorres/knick-icons-site";
-
-/** Standalone copy of the GlowIcon wrapper, for apps that serve the glow files from /icons-glow. */
-export const GLOW_COMPONENT = `// components/GlowIcon.tsx
-type Variant = "outer" | "inner" | "both";
-
-export function GlowIcon({ name, variant, surface = "dark", size = 24 }: {
-  name: string; variant: Variant; surface?: "dark" | "light"; size?: number;
-}) {
-  const file = \`/icons-glow/\${variant}/\${name}\${surface === "light" ? ".light" : ""}\`;
-  const drawn = (size * 32) / 24; // glow files have 4px of room on each side
-  return (
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcSet={\`\${file}.still.svg\`} />
-      <img src={\`\${file}.svg\`} width={drawn} height={drawn} alt=""
-        style={{ margin: (size - drawn) / 2, maxWidth: "none" }} />
-    </picture>
-  );
-}`;
 import styles from "./install.module.css";
 
 export function Install({ m }: { m: Manifest }) {
+  const glowFiles = `cp -R node_modules/${m.package.name}/glow public/icons-glow`;
+  const glowExample = `import { GlowIcon } from "${m.package.name}/glow";\n\n<GlowIcon name="heart" variant="outer" />`;
   const install = GITHUB_INSTALL(m.source.repo);
   const react = `import { Archive, ShieldCheck } from "${m.package.name}";
 
@@ -88,16 +71,16 @@ export function Toolbar() {
               <strong>inner</strong> (radiance breathing inside the glass) and <strong>both</strong>. Each has a dark-surface and a light-surface
               file, plus a still frame for reduced motion: {m.stats.glowFiles.toLocaleString("en-US")} files, {formatKB(m.stats.glowMedianBytes.outer)} median for outer.
               Pick one in any icon&apos;s detail panel, or take them all from{" "}
-              <a href={`${SITE_REPO}/tree/main/public/icons-glow`} target="_blank" rel="noreferrer">public/icons-glow/</a>.
+              <a href={`${m.source.url}/tree/main/glow`} target="_blank" rel="noreferrer">glow/</a>.
             </p>
             <p className={styles.p}>
-              They are not in the <code>{m.package.name}</code> package yet. Copy the files into your <code>public/</code> folder and use this wrapper,
-              which swaps to the still frame when the visitor prefers reduced motion:
+              The package includes the SVGs and a React component that respects reduced motion. Copy the glow folder into your app, then import the component.
             </p>
             <div className={styles.cmd}>
-              <pre className="code"><code>{GLOW_COMPONENT}</code></pre>
-              <CopyButton label="Copy" value={GLOW_COMPONENT} className={`btn ${styles.copy}`} />
+              <pre className="code"><code>{glowFiles}</code></pre>
+              <CopyButton label="Copy" value={glowFiles} className={`btn ${styles.copy}`} />
             </div>
+            <pre className="code"><code>{glowExample}</code></pre>
             <p className={styles.note}>
               Each moving glow repaints its image every frame, so use it for one focal icon (a hovered item, an empty state), not a whole toolbar.
               Below 32px the glow is hard to see. Inner and both look smoky on white; outer is the one for light surfaces.

@@ -24,9 +24,9 @@ SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
     <linearGradient id="kg-unlock-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-unlock-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -55,7 +55,6 @@ SOFTWARE.</metadata>
       <path d="M8.1 13.9V7.45c0-2.8 1.62-4.62 4.31-4.62 2.39 0 4.17 1.6 4.17 3.92" fill="none" stroke="#929297" stroke-width="2.23" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M8.1 13.9V7.45c0-2.8 1.62-4.62 4.31-4.62 2.39 0 4.17 1.6 4.17 3.92" fill="none" stroke="url(#kg-unlock-graphite)" stroke-width="2.02" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-  
     <g id="kg-unlock-art"><g mask="url(#kg-unlock-outside)">
     <use href="#kg-unlock-rear"/>
   </g>

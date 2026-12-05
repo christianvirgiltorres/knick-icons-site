@@ -24,9 +24,9 @@ SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
     <linearGradient id="kg-bed-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-bed-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -57,7 +57,6 @@ SOFTWARE.</metadata>
       <path d="M5.9 8.5h1.96a1.55 1.55 0 0 1 1.55 1.55v0.78a1.55 1.55 0 0 1 -1.55 1.55h-1.96a1.55 1.55 0 0 1 -1.55 -1.55v-0.78a1.55 1.55 0 0 1 1.55 -1.55Z" fill="url(#kg-bed-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
       <path d="M10.24 9.76h7.26q3.68 0 3.68 4.1H10.24Z" fill="url(#kg-bed-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
     </g>
-  
     <g id="kg-bed-art"><g mask="url(#kg-bed-outside)">
     <use href="#kg-bed-rear"/>
   </g>

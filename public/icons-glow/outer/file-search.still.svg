@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-file-search-title">
+  <title id="kg-file-search-title">File Search (glow outer, dark surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <linearGradient id="kg-file-search-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-file-search-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-file-search-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-file-search-window" d="M7.1 2.8h6.65c.92 0 1.38.24 2 .93l3.7 4q.99 1.06.99 2.5V18.5q0 3.2-3.15 3.2H7.1q-3.3 0-3.3-3.2V6.2q0-3.4 3.3-3.4Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-file-search-inside">
+      <use href="#kg-file-search-window"/>
+    </clipPath>
+    <mask id="kg-file-search-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-file-search-window" fill="black"/>
+    </mask>
+    <filter id="kg-file-search-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-file-search-rear">
+      <path d="M13.15 2.95q3.4.8 6.65 5.85l-1.4 3.55-6-2Z" fill="url(#kg-file-search-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+    </g>
+    <g id="kg-file-search-art"><g mask="url(#kg-file-search-outside)">
+    <use href="#kg-file-search-rear"/>
+  </g>
+  <g clip-path="url(#kg-file-search-inside)">
+    <g filter="url(#kg-file-search-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-file-search-rear"/>
+    </g>
+    <use href="#kg-file-search-window" fill="url(#kg-file-search-frost)"/>
+    <use href="#kg-file-search-window" fill="none" stroke="url(#kg-file-search-edge)" stroke-width="0.95"/>
+    <path d="M4.7 8V6.3q0-2.6 2.8-2.6h4.1" fill="none" stroke="url(#kg-file-search-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M13.55 3q1 .2 1.86 1.12l4.02 4.3q.43.48.57 1.02l-4.03-.48q-2.14-.22-2.2-2.27Z" fill="url(#kg-file-search-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+  <circle cx="10.8" cy="13.3" r="3.5" fill="url(#kg-file-search-graphite)"/>
+  <circle cx="10.8" cy="13.3" r="1.9" fill="url(#kg-file-search-frost)" stroke="url(#kg-file-search-edge)" stroke-width=".65"/>
+  <path d="m13 16 3.1 3.1" fill="none" stroke="url(#kg-file-search-graphite)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <filter id="kg-file-search-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-file-search-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-file-search-art" filter="url(#kg-file-search-halo)"/></mask><radialGradient id="kg-file-search-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-file-search-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-file-search-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-file-search-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-file-search-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-file-search-art"/>
+</svg>

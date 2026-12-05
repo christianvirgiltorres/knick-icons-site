@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-strikethrough-title">
+  <title id="kg-strikethrough-title">Strikethrough (glow outer, dark surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
+  <defs>
+    <path id="kg-strikethrough-window" d="M16.43 6.94Q15.04 4.63 11.07 5.01Q9.41 5.16 8.45 5.86Q7.67 6.43 7.74 7.18Q7.75 7.19 7.75 7.21Q7.84 8.46 12.28 10.35Q12.52 10.45 12.75 10.55H21Q21.52 10.55 21.88 10.92Q22.25 11.28 22.25 11.8Q22.25 12.32 21.88 12.68Q21.52 13.05 21 13.05H17Q18.42 14.25 18.72 15.51Q18.72 15.53 18.72 15.55Q19.22 17.97 17.48 19.7Q16.03 21.13 13.55 21.56Q7.93 22.52 4.56 18.62Q4.22 18.23 4.25 17.71Q4.29 17.19 4.68 16.86Q5.07 16.52 5.59 16.55Q6.11 16.59 6.44 16.98Q8.9 19.81 13.13 19.09Q14.83 18.8 15.71 17.93Q16.49 17.15 16.28 16.07Q15.94 14.76 12.21 13.05H3Q2.48 13.05 2.12 12.68Q1.75 12.32 1.75 11.8Q1.75 11.28 2.12 10.92Q2.48 10.55 3 10.55H7.44Q5.39 9.03 5.25 7.41Q5.05 5.24 6.98 3.84Q8.49 2.74 10.83 2.52Q16.37 1.99 18.57 5.66Q18.84 6.1 18.71 6.6Q18.59 7.11 18.14 7.37Q17.7 7.64 17.2 7.51Q16.69 7.39 16.43 6.94Z"/>
+    <linearGradient id="kg-strikethrough-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
+      <stop stop-color="#b4b4bb"/>
+      <stop offset=".34" stop-color="#909097"/>
+      <stop offset=".66" stop-color="#74747c"/>
+      <stop offset="1" stop-color="#626269"/>
+    </linearGradient>
+    <linearGradient id="kg-strikethrough-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
+      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
+      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    </linearGradient>
+    <g id="kg-strikethrough-art"><use id="kg-strikethrough-rear" href="#kg-strikethrough-window" transform="translate(0 .65)" fill="#494950"/>
+  <use href="#kg-strikethrough-window" fill="url(#kg-strikethrough-face)" stroke="url(#kg-strikethrough-rim)" stroke-width=".34"/></g>
+    <filter id="kg-strikethrough-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-strikethrough-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-strikethrough-art" filter="url(#kg-strikethrough-halo)"/></mask><radialGradient id="kg-strikethrough-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-strikethrough-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-strikethrough-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-strikethrough-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-strikethrough-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-strikethrough-art"/>
+</svg>

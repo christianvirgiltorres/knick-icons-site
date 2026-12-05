@@ -23,9 +23,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <linearGradient id="kg-warning-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-warning-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -54,7 +54,6 @@ SOFTWARE.</metadata>
       <path d="m4.12 18.77 7.84-13.95 3.44 6.18" fill="none" stroke="#929297" stroke-width="2.46" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="m4.12 18.77 7.84-13.95 3.44 6.18" fill="none" stroke="url(#kg-warning-graphite)" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-  
     <g id="kg-warning-art"><g mask="url(#kg-warning-outside)">
     <use href="#kg-warning-rear"/>
   </g>

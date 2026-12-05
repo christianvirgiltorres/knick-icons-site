@@ -23,14 +23,14 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <linearGradient id="kg-checkbox-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-checkbox-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
       <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
       <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
-      <stop offset="1" stop-color="#434348" stop-opacity="1"/>
+      <stop offset="1" stop-color="#56565c" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-checkbox-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -58,7 +58,6 @@ SOFTWARE.</metadata>
     <g id="kg-checkbox-rear">
       <path d="M3.65 14.75q.78 4.25 4.65 4.25h7.42q3.69 0 4.65-4.25v1.85q0 4.9-4.67 4.9H8.3q-4.65 0-4.65-4.9Z" fill="url(#kg-checkbox-steel)"/>
     </g>
-  
     <g id="kg-checkbox-art"><g mask="url(#kg-checkbox-outside)">
     <use href="#kg-checkbox-rear"/>
   </g>

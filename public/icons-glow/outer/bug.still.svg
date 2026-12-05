@@ -23,9 +23,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <linearGradient id="kg-bug-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-bug-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -55,7 +55,6 @@ SOFTWARE.</metadata>
       <path d="m8.86 5.46-1.9-2.52m8.18 2.52 1.9-2.52M3.18 9.16l3.43 1.57m-3.91 3.1h3.41m-2.33 5.36 2.91-2.25m14.13-7.78-3.43 1.57m3.91 3.1h-3.41m2.33 5.36-2.91-2.25" fill="none" stroke="#929297" stroke-width="1.66" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="m8.86 5.46-1.9-2.52m8.18 2.52 1.9-2.52M3.18 9.16l3.43 1.57m-3.91 3.1h3.41m-2.33 5.36 2.91-2.25m14.13-7.78-3.43 1.57m3.91 3.1h-3.41m2.33 5.36-2.91-2.25" fill="none" stroke="url(#kg-bug-graphite)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-  
     <g id="kg-bug-art"><g mask="url(#kg-bug-outside)">
     <use href="#kg-bug-rear"/>
   </g>

@@ -23,14 +23,14 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <linearGradient id="kg-help-circle-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-help-circle-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
       <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
       <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
-      <stop offset="1" stop-color="#434348" stop-opacity="1"/>
+      <stop offset="1" stop-color="#56565c" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-help-circle-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -58,7 +58,6 @@ SOFTWARE.</metadata>
     <g id="kg-help-circle-rear">
       <path d="M3.57 14.4c1.36 3.19 4.2 5.84 8.48 5.84s7.27-2.54 8.58-5.82c-.63 4.42-4.08 7.2-8.58 7.2s-7.91-2.81-8.48-7.22Z" fill="url(#kg-help-circle-steel)"/>
     </g>
-  
     <g id="kg-help-circle-art"><g mask="url(#kg-help-circle-outside)">
     <use href="#kg-help-circle-rear"/>
   </g>

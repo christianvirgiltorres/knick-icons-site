@@ -22,47 +22,19 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-filter-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    <path id="knick-filter-window" d="M3.3 3.8h17.4q1.42 0 .55 1.25l-6.42 8.4q-.6.72-.6 1.7v3.35q0 .68-.58 1.12l-3.18 2.02q-.82.5-.82-.56v-6.1q0-.9-.6-1.61L2.73 5.06q-.85-1.26.57-1.26Z"/>
+    <linearGradient id="knick-filter-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
+      <stop stop-color="#b4b4bb"/>
+      <stop offset=".34" stop-color="#909097"/>
+      <stop offset=".66" stop-color="#74747c"/>
+      <stop offset="1" stop-color="#626269"/>
     </linearGradient>
-    <linearGradient id="knick-filter-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="knick-filter-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
+      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
+      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
     </linearGradient>
-    <linearGradient id="knick-filter-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
-    <path id="knick-filter-window" d="M2.82 4.2h18.36q1.07 0 .31 1.06l-7.46 8.91-4.06.9L2.52 5.26q-.7-1.06.3-1.06Z" fill-rule="nonzero" clip-rule="nonzero"/>
-    <clipPath id="knick-filter-inside">
-      <use href="#knick-filter-window"/>
-    </clipPath>
-    <mask id="knick-filter-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
-      <rect width="24" height="24" fill="white"/>
-      <use href="#knick-filter-window" fill="black"/>
-    </mask>
-    <filter id="knick-filter-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1.17"/>
-    </filter>
-    <g id="knick-filter-rear">
-      <path d="M9.59 11.7h4.83v6.82l-3.82 2.87q-.89.46-.89-.65Z" fill="url(#knick-filter-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
-    </g>
   </defs>
-  <g mask="url(#knick-filter-outside)">
-    <use href="#knick-filter-rear"/>
-  </g>
-  <g clip-path="url(#knick-filter-inside)">
-    <g filter="url(#knick-filter-diffuse)" transform="translate(.12 .36)">
-      <use href="#knick-filter-rear"/>
-    </g>
-    <use href="#knick-filter-window" fill="url(#knick-filter-frost)"/>
-    <use href="#knick-filter-window" fill="none" stroke="url(#knick-filter-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="M5.62 5.53h10.03" fill="none" stroke="url(#knick-filter-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
+  <use id="knick-filter-rear" href="#knick-filter-window" transform="translate(0 .65)" fill="#494950"/>
+  <use href="#knick-filter-window" fill="url(#knick-filter-face)" stroke="url(#knick-filter-rim)" stroke-width=".34"/>
 </svg>

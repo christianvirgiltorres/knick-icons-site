@@ -24,9 +24,9 @@ SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
   <defs>
     <linearGradient id="kg-download-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-download-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -55,7 +55,6 @@ SOFTWARE.</metadata>
       <path d="M4.23 16.07v2.27q0 1.4 1.5 1.4h12.54q1.5 0 1.5-1.4v-2.27" fill="none" stroke="#929297" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M4.23 16.07v2.27q0 1.4 1.5 1.4h12.54q1.5 0 1.5-1.4v-2.27" fill="none" stroke="url(#kg-download-graphite)" stroke-width="1.77" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-  
     <g id="kg-download-art"><g mask="url(#kg-download-outside)">
     <use href="#kg-download-rear"/>
   </g>

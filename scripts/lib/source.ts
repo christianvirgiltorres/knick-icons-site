@@ -6,7 +6,7 @@
 import { execFileSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
-import type { SourceSnapshot } from "../../src/lib/manifest/build";
+import { countIconExports, type SourceSnapshot } from "../../src/lib/manifest/build";
 import type { Manifest, Release } from "../../src/lib/manifest/schema";
 
 export const LIBRARY_REPO = "christianvirgiltorres/knick-icons";
@@ -88,7 +88,7 @@ export async function readSource(dir: string, opts: { offline: boolean; previous
   const keywordsPath = join(dir, "keywords.json");
   const keywords = existsSync(keywordsPath) ? JSON.parse(readFileSync(keywordsPath, "utf8")) : {};
   const distIndex = join(dir, "dist", "index.js");
-  const reactComponents = existsSync(distIndex) ? (readFileSync(distIndex, "utf8").match(/^export \{/gm) ?? []).length : 0;
+  const reactComponents = existsSync(distIndex) ? countIconExports(readFileSync(distIndex, "utf8"), svgs) : 0;
   const commits = readCommits(dir);
   const tags = readGitTags(dir);
 

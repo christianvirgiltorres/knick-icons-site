@@ -52,7 +52,9 @@ test("search: ranks by name and keywords, and shows an empty state", async ({ pa
   await box.fill("arrow");
   const names = await page.getByTestId("icon-grid").locator("[data-icon]").evaluateAll((els) => els.map((e) => e.getAttribute("data-icon")));
   expect(names.length).toBeGreaterThan(3);
-  expect(names.every((n) => n!.includes("arrow"))).toBe(true);
+  const namedArrows = manifest.icons.filter((icon) => icon.name.split("-").includes("arrow"));
+  expect(names.slice(0, namedArrows.length)).toEqual(namedArrows.map((icon) => icon.name));
+  expect(names.slice(namedArrows.length)).toContain("mouse-pointer");
   await box.fill("zzqxv");
   await expect(page.getByText(/No icon matches/)).toBeVisible();
   await page.getByRole("button", { name: "Clear search" }).click();

@@ -23,50 +23,20 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-music-note-2-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    <path id="kg-music-note-2-window" d="M8.15 5.35 19.79 2.86V4.39Q20 4.65 20 5V14.5Q20 14.65 19.96 14.79C19.63 18.05 17.21 19.55 14.7 18.9C12.3 18.3 12.1 15.6 14 14.2C15.05 13.43 16.48 13.2 18 13.44V8.38L10 10.15V16.8Q10 17.16 9.78 17.42C9.25 20.31 6.97 21.61 4.6 21C2.2 20.4 2 17.7 3.9 16.3C4.97 15.52 6.44 15.29 8 15.55V7.2Q8 6.9 8.15 6.67Z"/>
+    <linearGradient id="kg-music-note-2-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
+      <stop stop-color="#b4b4bb"/>
+      <stop offset=".34" stop-color="#909097"/>
+      <stop offset=".66" stop-color="#74747c"/>
+      <stop offset="1" stop-color="#626269"/>
     </linearGradient>
-    <linearGradient id="kg-music-note-2-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-music-note-2-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
+      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
+      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
     </linearGradient>
-    <linearGradient id="kg-music-note-2-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
-    <path id="kg-music-note-2-window" d="M8.15 5.35 19.79 2.86v5.12L8.15 10.56Z" fill-rule="nonzero" clip-rule="nonzero"/>
-    <clipPath id="kg-music-note-2-inside">
-      <use href="#kg-music-note-2-window"/>
-    </clipPath>
-    <mask id="kg-music-note-2-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
-      <rect width="24" height="24" fill="white"/>
-      <use href="#kg-music-note-2-window" fill="black"/>
-    </mask>
-    <filter id="kg-music-note-2-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1.17"/>
-    </filter>
-    <g id="kg-music-note-2-rear">
-      <path d="M8.9 7.27v9.22m10.1-11.45v9.22" fill="none" stroke="#929297" stroke-width="1.99" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M8.9 7.27v9.22m10.1-11.45v9.22" fill="none" stroke="url(#kg-music-note-2-graphite)" stroke-width="1.78" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M9.8 16.3c0 3.52-2.34 5.11-4.94 4.64-2.55-.47-2.73-3.18-.84-4.63 1.35-1.06 3.25-1.18 5.78-.01ZM19.9 13.98c0 3.5-2.33 5.1-4.93 4.63-2.55-.47-2.73-3.18-.85-4.63 1.36-1.05 3.27-1.19 5.78 0Z" fill="url(#kg-music-note-2-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
-    </g>
-  
-    <g id="kg-music-note-2-art"><g mask="url(#kg-music-note-2-outside)">
-    <use href="#kg-music-note-2-rear"/>
-  </g>
-  <g clip-path="url(#kg-music-note-2-inside)">
-    <g filter="url(#kg-music-note-2-diffuse)" transform="translate(.12 .36)">
-      <use href="#kg-music-note-2-rear"/>
-    </g>
-    <use href="#kg-music-note-2-window" fill="url(#kg-music-note-2-frost)"/>
-    <use href="#kg-music-note-2-window" fill="none" stroke="url(#kg-music-note-2-edge)" stroke-width="0.95"/>
-  </g></g>
+    <g id="kg-music-note-2-art"><use id="kg-music-note-2-rear" href="#kg-music-note-2-window" transform="translate(0 .65)" fill="#494950"/>
+  <use href="#kg-music-note-2-window" fill="url(#kg-music-note-2-face)" stroke="url(#kg-music-note-2-rim)" stroke-width=".34"/></g>
     <clipPath id="kg-music-note-2-glass"><use href="#kg-music-note-2-window"/></clipPath><filter id="kg-music-note-2-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-music-note-2-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-music-note-2-art"/>

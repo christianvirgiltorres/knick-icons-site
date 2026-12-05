@@ -24,9 +24,9 @@ SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
   <defs>
     <linearGradient id="kg-inbox-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-inbox-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -55,7 +55,6 @@ SOFTWARE.</metadata>
       <path d="M5.77 5.8q.69-1.92 2.62-1.92h7.21q1.95 0 2.62 1.92l3.48 9.74v1.9H2.3v-1.9Z" fill="url(#kg-inbox-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
       <path d="M8.05 7.55h7.9" fill="none" stroke="#88888d" stroke-width="0.78" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-  
     <g id="kg-inbox-art"><g mask="url(#kg-inbox-outside)">
     <use href="#kg-inbox-rear"/>
   </g>

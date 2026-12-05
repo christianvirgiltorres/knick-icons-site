@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-cloud-download-title">
+  <title id="kg-cloud-download-title">Cloud Download (glow outer, light surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
+  <defs>
+    <linearGradient id="kg-cloud-download-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-cloud-download-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-cloud-download-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-cloud-download-window" d="M2.8 14q2.1-3.2 6.4-1.4 2.4-4.3 6.6-2.5 2.6 1 5.1.2 3.4 8.3-3.7 8.6H7q-4.2 0-4.2-4.9Z"/>
+    <g id="kg-cloud-download-rear">
+      <path d="M6.4 18.8a5 5 0 0 1-.8-9.9 6.5 6.5 0 0 1 12.5-.5 5.3 5.3 0 0 1-.1 10.5Z" fill="url(#kg-cloud-download-graphite)"/>
+    </g>
+    <g id="kg-cloud-download-art"><use href="#kg-cloud-download-rear"/><path d="M2.8 14q2.1-3.2 6.4-1.4 2.4-4.3 6.6-2.5 2.6 1 5.1.2 3.4 8.3-3.7 8.6H7q-4.2 0-4.2-4.9Z" fill="url(#kg-cloud-download-frost)" stroke="url(#kg-cloud-download-edge)" stroke-width=".65"/>
+  <path d="M12 9.2v7.2m-3.2-3.1 3.2 3.2 3.2-3.2" fill="none" stroke="#ececee" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 9.2v7.2m-3.2-3.1 3.2 3.2 3.2-3.2" fill="none" stroke="url(#kg-cloud-download-graphite)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <filter id="kg-cloud-download-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-cloud-download-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-cloud-download-art" filter="url(#kg-cloud-download-halo)"/></mask><radialGradient id="kg-cloud-download-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-cloud-download-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g mask="url(#kg-cloud-download-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-cloud-download-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-cloud-download-shade)" opacity="0.9"/></g></g>
+  <use href="#kg-cloud-download-art"/>
+</svg>

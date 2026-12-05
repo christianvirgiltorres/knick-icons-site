@@ -1,3 +1,4 @@
+import { countIconExports } from "@/lib/manifest/build";
 import { describe, expect, it } from "vitest";
 import { buildSiteData, diffManifests, ManifestError } from "@/lib/manifest/build";
 import { glowPath } from "@/lib/glow/generate";
@@ -105,4 +106,9 @@ describe("glow variants in the site data", () => {
       expect(issue?.fix).toBeTruthy();
     }
   });
+});
+
+it("counts icon modules alongside package helper exports", () => {
+  const index = 'export { GitMerge } from "./git-merge.js";\nexport { GlowIcon, glowSrc } from "./glow.js";';
+  expect(countIconExports(index, [{ name: "git-merge" }, { name: "add" }])).toBe(1);
 });

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-file-code-title">
+  <title id="kg-file-code-title">File Code (glow inner, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
+  <defs>
+    <linearGradient id="kg-file-code-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-file-code-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
+      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
+      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
+      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    </linearGradient>
+    <linearGradient id="kg-file-code-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    </linearGradient>
+    <path id="kg-file-code-window" d="M7.1 2.8h6.65c.92 0 1.38.24 2 .93l3.7 4q.99 1.06.99 2.5V18.5q0 3.2-3.15 3.2H7.1q-3.3 0-3.3-3.2V6.2q0-3.4 3.3-3.4Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <clipPath id="kg-file-code-inside">
+      <use href="#kg-file-code-window"/>
+    </clipPath>
+    <mask id="kg-file-code-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <use href="#kg-file-code-window" fill="black"/>
+    </mask>
+    <filter id="kg-file-code-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.17"/>
+    </filter>
+    <g id="kg-file-code-rear">
+      <path d="M13.15 2.95q3.4.8 6.65 5.85l-1.4 3.55-6-2Z" fill="url(#kg-file-code-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+    </g>
+    <g id="kg-file-code-art"><g mask="url(#kg-file-code-outside)">
+    <use href="#kg-file-code-rear"/>
+  </g>
+  <g clip-path="url(#kg-file-code-inside)">
+    <g filter="url(#kg-file-code-diffuse)" transform="translate(.12 .36)">
+      <use href="#kg-file-code-rear"/>
+    </g>
+    <use href="#kg-file-code-window" fill="url(#kg-file-code-frost)"/>
+    <use href="#kg-file-code-window" fill="none" stroke="url(#kg-file-code-edge)" stroke-width="0.95"/>
+    <path d="M4.7 8V6.3q0-2.6 2.8-2.6h4.1" fill="none" stroke="url(#kg-file-code-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M13.55 3q1 .2 1.86 1.12l4.02 4.3q.43.48.57 1.02l-4.03-.48q-2.14-.22-2.2-2.27Z" fill="url(#kg-file-code-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+  <path d="m9.4 12.8-2.6 2.5 2.6 2.5m4.5-5 2.6 2.5-2.6 2.5" fill="none" stroke="url(#kg-file-code-graphite)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <clipPath id="kg-file-code-glass"><use href="#kg-file-code-window"/></clipPath><filter id="kg-file-code-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-file-code-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-file-code-art"/>
+  <g clip-path="url(#kg-file-code-glass)"><g class="kg-rim"><use href="#kg-file-code-window" filter="url(#kg-file-code-rim)"/></g><g class="kg-core"><use href="#kg-file-code-window" filter="url(#kg-file-code-core)"/></g></g>
+</svg>

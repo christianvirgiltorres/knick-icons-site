@@ -24,9 +24,9 @@ SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
     <linearGradient id="kg-palette-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-palette-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -56,7 +56,6 @@ SOFTWARE.</metadata>
         <path d="M12.08 2.8c5.79-.15 9.91 3.59 9.41 7.57-.43 3.37-3.6 3.52-5.67 3.42-2.19-.11-2.61 1.29-1.59 2.85 1.54 2.9-.56 4.75-3.3 4.52-5.69-.39-9.1-4.63-8.32-9.93.68-4.53 4.36-8.3 9.47-8.43Z" fill="url(#kg-palette-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
       </g>
     </g>
-  
     <g id="kg-palette-art"><g mask="url(#kg-palette-outside)">
     <use href="#kg-palette-rear"/>
   </g>

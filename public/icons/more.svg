@@ -22,48 +22,19 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-more-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    <path id="knick-more-window" d="M17.4 12C17.4 10.78 18.38 9.8 19.6 9.8C20.82 9.8 21.8 10.78 21.8 12C21.8 13.22 20.82 14.2 19.6 14.2C18.38 14.2 17.4 13.22 17.4 12ZM2.2 12C2.2 10.78 3.18 9.8 4.4 9.8C5.62 9.8 6.6 10.78 6.6 12C6.6 13.22 5.62 14.2 4.4 14.2C3.18 14.2 2.2 13.22 2.2 12ZM9.8 12C9.8 10.78 10.78 9.8 12 9.8C13.22 9.8 14.2 10.78 14.2 12C14.2 13.22 13.22 14.2 12 14.2C10.78 14.2 9.8 13.22 9.8 12Z"/>
+    <linearGradient id="knick-more-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
+      <stop stop-color="#b4b4bb"/>
+      <stop offset=".34" stop-color="#909097"/>
+      <stop offset=".66" stop-color="#74747c"/>
+      <stop offset="1" stop-color="#626269"/>
     </linearGradient>
-    <linearGradient id="knick-more-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="knick-more-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
+      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
+      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
     </linearGradient>
-    <linearGradient id="knick-more-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
-    <path id="knick-more-window" d="M9.6 12a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z" fill-rule="nonzero" clip-rule="nonzero"/>
-    <clipPath id="knick-more-inside">
-      <use href="#knick-more-window"/>
-    </clipPath>
-    <mask id="knick-more-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
-      <rect width="24" height="24" fill="white"/>
-      <use href="#knick-more-window" fill="black"/>
-    </mask>
-    <filter id="knick-more-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1.17"/>
-    </filter>
-    <g id="knick-more-rear">
-      <circle cx="4.1" cy="12" r="2.28" fill="url(#knick-more-graphite)"/>
-      <circle cx="19.9" cy="12" r="2.28" fill="url(#knick-more-graphite)"/>
-      <circle cx="12" cy="12.5" r="1.9" fill="url(#knick-more-graphite)"/>
-    </g>
   </defs>
-  <g mask="url(#knick-more-outside)">
-    <use href="#knick-more-rear"/>
-  </g>
-  <g clip-path="url(#knick-more-inside)">
-    <g filter="url(#knick-more-diffuse)" transform="translate(.12 .36)">
-      <use href="#knick-more-rear"/>
-    </g>
-    <use href="#knick-more-window" fill="url(#knick-more-frost)"/>
-    <use href="#knick-more-window" fill="none" stroke="url(#knick-more-edge)" stroke-width="0.95"/>
-  </g>
+  <use id="knick-more-rear" href="#knick-more-window" transform="translate(0 .65)" fill="#494950"/>
+  <use href="#knick-more-window" fill="url(#knick-more-face)" stroke="url(#knick-more-rim)" stroke-width=".34"/>
 </svg>

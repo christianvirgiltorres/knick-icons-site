@@ -23,9 +23,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <linearGradient id="knick-headset-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="knick-headset-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -53,8 +53,8 @@ SOFTWARE.</metadata>
     <g id="knick-headset-rear">
       <path d="M3.79 14.23V11.6a8.21 8.21 0 1 1 16.42 0v2.63" fill="none" stroke="#929297" stroke-width="2.36" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M3.79 14.23V11.6a8.21 8.21 0 1 1 16.42 0v2.63" fill="none" stroke="url(#knick-headset-graphite)" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M19.28 16.37v1.11q0 4.01-5.83 4.01" fill="none" stroke="#929297" stroke-width="1.69" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M19.28 16.37v1.11q0 4.01-5.83 4.01" fill="none" stroke="url(#knick-headset-graphite)" stroke-width="1.48" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M19.28 16.37v1.11q0 4.01-7 3.7" fill="none" stroke="#929297" stroke-width="1.69" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M19.28 16.37v1.11q0 4.01-7 3.7" fill="none" stroke="url(#knick-headset-graphite)" stroke-width="1.48" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
   </defs>
   <g mask="url(#knick-headset-outside)">
@@ -67,5 +67,6 @@ SOFTWARE.</metadata>
     <use href="#knick-headset-window" fill="url(#knick-headset-frost)"/>
     <use href="#knick-headset-window" fill="none" stroke="url(#knick-headset-edge)" stroke-width="0.95"/>
   </g>
-  <path d="M12.06 20.1h2.24a1.14 1.14 0 0 1 1.14 1.14v0.02a1.14 1.14 0 0 1 -1.14 1.14h-2.24a1.14 1.14 0 0 1 -1.14 -1.14v-0.02a1.14 1.14 0 0 1 1.14 -1.14Z" fill="url(#knick-headset-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+  <path d="M10.86 19.8h2.24a1.14 1.14 0 0 1 1.14 1.14v0.02a1.14 1.14 0 0 1 -1.14 1.14h-2.24a1.14 1.14 0 0 1 -1.14 -1.14v-0.02a1.14 1.14 0 0 1 1.14 -1.14Z" fill="url(#knick-headset-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
+  <path d="M11.2 20.65h2.2" stroke="#d5d5da" stroke-width=".9" stroke-linecap="round"/>
 </svg>

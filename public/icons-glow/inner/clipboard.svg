@@ -24,9 +24,9 @@ SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
   <defs>
     <linearGradient id="kg-clipboard-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-clipboard-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -55,7 +55,6 @@ SOFTWARE.</metadata>
       <path d="M9.77 2.7h4.46a2.12 2.12 0 0 1 2.12 2.12v1.51a2.12 2.12 0 0 1 -2.12 2.12h-4.46a2.12 2.12 0 0 1 -2.12 -2.12v-1.51a2.12 2.12 0 0 1 2.12 -2.12Z" fill="url(#kg-clipboard-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
       <path d="M7.7 5.3h8.6a1.4 1.4 0 0 1 1.4 1.4v0.15a1.4 1.4 0 0 1 -1.4 1.4h-8.6a1.4 1.4 0 0 1 -1.4 -1.4v-0.15a1.4 1.4 0 0 1 1.4 -1.4Z" fill="url(#kg-clipboard-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
     </g>
-  
     <g id="kg-clipboard-art"><g mask="url(#kg-clipboard-outside)">
     <use href="#kg-clipboard-rear"/>
   </g>
@@ -66,8 +65,8 @@ SOFTWARE.</metadata>
     <use href="#kg-clipboard-window" fill="url(#kg-clipboard-frost)"/>
     <use href="#kg-clipboard-window" fill="none" stroke="url(#kg-clipboard-edge)" stroke-width="0.95"/>
   </g>
-  <path d="M10.15 3.05h3.7a1.55 1.55 0 0 1 1.55 1.55v0.45a1.55 1.55 0 0 1 -1.55 1.55h-3.7a1.55 1.55 0 0 1 -1.55 -1.55v-0.45a1.55 1.55 0 0 1 1.55 -1.55Z" fill="url(#kg-clipboard-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
-  <path d="M10.55 4.3h2.9" fill="none" stroke="#ffffff" stroke-width="0.49" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8.4 3.9h1.9q.25-1.55 1.7-1.55t1.7 1.55h1.9q1.05 0 1.05 1.05v1.7q0 .9-.95.9H8.3q-.95 0-.95-.9v-1.7q0-1.05 1.05-1.05Z" fill="url(#kg-clipboard-graphite)"/>
+  <path d="M11.6 3.6h.8" fill="none" stroke="#ffffff" stroke-width="0.49" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M8 11.35h8m-8 3.15h8m-8 3.15h4.8" fill="none" stroke="#929297" stroke-width="1.53" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M8 11.35h8m-8 3.15h8m-8 3.15h4.8" fill="none" stroke="url(#kg-clipboard-graphite)" stroke-width="1.32" stroke-linecap="round" stroke-linejoin="round"/></g>
     <clipPath id="kg-clipboard-glass"><use href="#kg-clipboard-window"/></clipPath><filter id="kg-clipboard-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-clipboard-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>

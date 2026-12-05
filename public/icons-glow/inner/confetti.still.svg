@@ -24,9 +24,9 @@ SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
     <linearGradient id="kg-confetti-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-confetti-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -59,7 +59,6 @@ SOFTWARE.</metadata>
       <circle cx="20.88" cy="13.13" r="0.91" fill="url(#kg-confetti-graphite)"/>
       <circle cx="8.82" cy="3.7" r="0.91" fill="url(#kg-confetti-graphite)"/>
     </g>
-  
     <g id="kg-confetti-art"><g mask="url(#kg-confetti-outside)">
     <use href="#kg-confetti-rear"/>
   </g>

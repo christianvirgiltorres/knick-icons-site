@@ -23,9 +23,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <linearGradient id="kg-options-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-options-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -54,7 +54,6 @@ SOFTWARE.</metadata>
       <path d="M3.15 7.25h17.7M3.15 16.65h17.7" fill="none" stroke="#929297" stroke-width="2.33" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M3.15 7.25h17.7M3.15 16.65h17.7" fill="none" stroke="url(#kg-options-graphite)" stroke-width="2.12" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-  
     <g id="kg-options-art"><g mask="url(#kg-options-outside)">
     <use href="#kg-options-rear"/>
   </g>

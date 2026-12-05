@@ -23,51 +23,21 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-saved-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    <path id="kg-saved-window" d="M5.59 4.92q0-2.16 2.22-2.16h8.38q2.22 0 2.22 2.16v15.31q0 1.38-1.22.57L12 17.28 6.81 20.8q-1.22.81-1.22-.57Z"/>
+    <linearGradient id="kg-saved-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
+      <stop stop-color="#b4b4bb"/>
+      <stop offset=".34" stop-color="#909097"/>
+      <stop offset=".66" stop-color="#74747c"/>
+      <stop offset="1" stop-color="#626269"/>
     </linearGradient>
-    <linearGradient id="kg-saved-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-saved-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
+      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
+      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
     </linearGradient>
-    <linearGradient id="kg-saved-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
-    <path id="kg-saved-window" d="M6 5.7h9.44a3.18 3.18 0 0 1 3.18 3.18v9.19a3.18 3.18 0 0 1 -3.18 3.18h-9.44a3.18 3.18 0 0 1 -3.18 -3.18v-9.19a3.18 3.18 0 0 1 3.18 -3.18Z" fill-rule="nonzero" clip-rule="nonzero"/>
-    <clipPath id="kg-saved-inside">
-      <use href="#kg-saved-window"/>
-    </clipPath>
-    <mask id="kg-saved-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
-      <rect width="24" height="24" fill="white"/>
-      <use href="#kg-saved-window" fill="black"/>
-    </mask>
-    <filter id="kg-saved-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1.17"/>
-    </filter>
-    <g id="kg-saved-rear">
-      <path d="M9.18 2.74h8.97a3.1 3.1 0 0 1 3.1 3.1v9.34a3.1 3.1 0 0 1 -3.1 3.1h-8.97a3.1 3.1 0 0 1 -3.1 -3.1v-9.34a3.1 3.1 0 0 1 3.1 -3.1Z" fill="url(#kg-saved-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
-    </g>
-  
-    <g id="kg-saved-art"><g mask="url(#kg-saved-outside)">
-    <use href="#kg-saved-rear"/>
-  </g>
-  <g clip-path="url(#kg-saved-inside)">
-    <g filter="url(#kg-saved-diffuse)" transform="translate(.12 .36)">
-      <use href="#kg-saved-rear"/>
-    </g>
-    <use href="#kg-saved-window" fill="url(#kg-saved-frost)"/>
-    <use href="#kg-saved-window" fill="none" stroke="url(#kg-saved-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="m6.51 13.48 2.5 2.54 5.45-5.59" fill="none" stroke="#ffffff" stroke-width="2.48" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="m6.51 13.48 2.5 2.54 5.45-5.59" fill="none" stroke="#929297" stroke-width="2.11" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="m6.51 13.48 2.5 2.54 5.45-5.59" fill="none" stroke="url(#kg-saved-graphite)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="kg-saved-art"><use id="kg-saved-rear" href="#kg-saved-window" transform="translate(0 .65)" fill="#494950"/>
+  <use href="#kg-saved-window" fill="url(#kg-saved-face)" stroke="url(#kg-saved-rim)" stroke-width=".34"/>
+  <path d="m8.1 10.6 2.65 2.7 5.1-5.3" fill="none" stroke="#fafafa" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/></g>
     <filter id="kg-saved-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-saved-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-saved-art" filter="url(#kg-saved-halo)"/></mask><radialGradient id="kg-saved-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-saved-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-saved-glass"><use href="#kg-saved-window"/></clipPath><filter id="kg-saved-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-saved-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>

@@ -24,9 +24,9 @@ SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
     <linearGradient id="kg-laptop-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-laptop-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -55,7 +55,6 @@ SOFTWARE.</metadata>
       <path d="M5.72 2.84h12.56a2.4 2.4 0 0 1 2.4 2.4v9.95a2.4 2.4 0 0 1 -2.4 2.4h-12.56a2.4 2.4 0 0 1 -2.4 -2.4v-9.95a2.4 2.4 0 0 1 2.4 -2.4Z" fill="url(#kg-laptop-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
       <path d="M3.54 16.31h16.92l2.04 3.19q.54 1.22-1.04 1.22H2.54q-1.58 0-1.04-1.22Z" fill="url(#kg-laptop-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
     </g>
-  
     <g id="kg-laptop-art"><g mask="url(#kg-laptop-outside)">
     <use href="#kg-laptop-rear"/>
   </g>

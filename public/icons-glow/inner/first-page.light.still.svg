@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-first-page-title">
+  <title id="kg-first-page-title">First Page (glow inner, light surface, still)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
+  <defs>
+    <path id="kg-first-page-window" d="M18.68 6.71 13.23 12 18.68 17.29Q19.14 17.73 19.15 18.38Q19.16 19.02 18.71 19.48Q18.27 19.94 17.62 19.95Q16.98 19.96 16.52 19.51L9.92 13.11Q9.9 13.1 9.89 13.08Q9.44 12.62 9.45 11.98Q9.46 11.33 9.92 10.89L16.52 4.49Q16.98 4.04 17.62 4.05Q18.27 4.06 18.71 4.52Q19.16 4.98 19.15 5.62Q19.14 6.27 18.68 6.71ZM7.55 5.5V18.5Q7.55 19.14 7.1 19.6Q6.64 20.05 6 20.05Q5.36 20.05 4.9 19.6Q4.45 19.14 4.45 18.5V5.5Q4.45 4.86 4.9 4.4Q5.36 3.95 6 3.95Q6.64 3.95 7.1 4.4Q7.55 4.86 7.55 5.5Z"/>
+    <linearGradient id="kg-first-page-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
+      <stop stop-color="#b4b4bb"/>
+      <stop offset=".34" stop-color="#909097"/>
+      <stop offset=".66" stop-color="#74747c"/>
+      <stop offset="1" stop-color="#626269"/>
+    </linearGradient>
+    <linearGradient id="kg-first-page-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
+      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
+      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    </linearGradient>
+    <g id="kg-first-page-art"><use id="kg-first-page-rear" href="#kg-first-page-window" transform="translate(0 .65)" fill="#494950"/>
+  <use href="#kg-first-page-window" fill="url(#kg-first-page-face)" stroke="url(#kg-first-page-rim)" stroke-width=".34"/></g>
+    <clipPath id="kg-first-page-glass"><use href="#kg-first-page-window"/></clipPath><filter id="kg-first-page-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-first-page-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-first-page-art"/>
+  <g clip-path="url(#kg-first-page-glass)"><g class="kg-rim"><use href="#kg-first-page-window" filter="url(#kg-first-page-rim)"/></g><g class="kg-core"><use href="#kg-first-page-window" filter="url(#kg-first-page-core)"/></g></g>
+</svg>

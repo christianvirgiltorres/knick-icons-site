@@ -23,9 +23,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <linearGradient id="kg-headphones-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-headphones-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -56,7 +56,6 @@ SOFTWARE.</metadata>
       <path d="M4.65 12.3h0.5a1.55 1.55 0 0 1 1.55 1.55v3.7a1.55 1.55 0 0 1 -1.55 1.55h-0.5a1.55 1.55 0 0 1 -1.55 -1.55v-3.7a1.55 1.55 0 0 1 1.55 -1.55Z" fill="url(#kg-headphones-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
       <path d="M18.9 12.3h0.5a1.55 1.55 0 0 1 1.55 1.55v3.7a1.55 1.55 0 0 1 -1.55 1.55h-0.5a1.55 1.55 0 0 1 -1.55 -1.55v-3.7a1.55 1.55 0 0 1 1.55 -1.55Z" fill="url(#kg-headphones-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
     </g>
-  
     <g id="kg-headphones-art"><g mask="url(#kg-headphones-outside)">
     <use href="#kg-headphones-rear"/>
   </g>

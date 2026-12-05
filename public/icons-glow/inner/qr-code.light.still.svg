@@ -24,9 +24,9 @@ SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
     <linearGradient id="kg-qr-code-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-qr-code-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -56,7 +56,6 @@ SOFTWARE.</metadata>
       <path d="M15.1 2.7h4.6a1.25 1.25 0 0 1 1.25 1.25v4.6a1.25 1.25 0 0 1 -1.25 1.25h-4.6a1.25 1.25 0 0 1 -1.25 -1.25v-4.6a1.25 1.25 0 0 1 1.25 -1.25Z M15.85 4.15h3.1a0.55 0.55 0 0 1 0.55 0.55v3.1a0.55 0.55 0 0 1 -0.55 0.55h-3.1a0.55 0.55 0 0 1 -0.55 -0.55v-3.1a0.55 0.55 0 0 1 0.55 -0.55Z" fill="url(#kg-qr-code-graphite)" fill-rule="evenodd"/>
       <path d="M3.95 13.85h4.6a1.25 1.25 0 0 1 1.25 1.25v4.6a1.25 1.25 0 0 1 -1.25 1.25h-4.6a1.25 1.25 0 0 1 -1.25 -1.25v-4.6a1.25 1.25 0 0 1 1.25 -1.25Z M4.7 15.3h3.1a0.55 0.55 0 0 1 0.55 0.55v3.1a0.55 0.55 0 0 1 -0.55 0.55h-3.1a0.55 0.55 0 0 1 -0.55 -0.55v-3.1a0.55 0.55 0 0 1 0.55 -0.55Z" fill="url(#kg-qr-code-graphite)" fill-rule="evenodd"/>
     </g>
-  
     <g id="kg-qr-code-art"><g mask="url(#kg-qr-code-outside)">
     <use href="#kg-qr-code-rear"/>
   </g>

@@ -23,9 +23,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <linearGradient id="kg-campfire-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
+      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="kg-campfire-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
       <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
@@ -54,7 +54,6 @@ SOFTWARE.</metadata>
       <path d="m4.4 17.74 14.17 3.37M4.79 21.1l14.65-3.61" fill="none" stroke="#929297" stroke-width="2.23" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="m4.4 17.74 14.17 3.37M4.79 21.1l14.65-3.61" fill="none" stroke="url(#kg-campfire-graphite)" stroke-width="2.02" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-  
     <g id="kg-campfire-art"><g mask="url(#kg-campfire-outside)">
     <use href="#kg-campfire-rear"/>
   </g>

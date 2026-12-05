@@ -22,49 +22,20 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="kg-replay-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#757579" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#46464a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#171719" stop-opacity="1"/>
+    <path id="kg-replay-window" d="M4.6 4.5V6.35Q6.09 4.61 8.33 3.73Q11.44 2.51 14.63 3.5Q17.83 4.48 19.71 7.24Q21.59 10.01 21.34 13.34Q21.09 16.67 18.82 19.12Q16.54 21.57 13.24 22.07Q9.93 22.56 7.04 20.89Q4.14 19.21 2.93 16.1Q2.76 15.68 2.94 15.26Q3.13 14.84 3.55 14.68Q3.97 14.51 4.39 14.69Q4.81 14.88 4.97 15.3Q7.11 20.76 12.91 19.89Q18.71 19.02 19.15 13.17Q19.59 7.33 13.99 5.6Q8.88 4.02 6 8.1H8.2Q8.66 8.1 8.98 8.42Q9.05 8.49 9.1 8.56V8.3Q9.1 7.77 9.33 7.64Q9.58 7.49 10.1 7.8L15.35 11.2Q15.95 11.6 15.95 12Q15.95 12.4 15.35 12.8L10.1 16.2Q9.58 16.51 9.33 16.36Q9.1 16.23 9.1 15.7V9.84Q9.05 9.91 8.98 9.98Q8.66 10.3 8.2 10.3H3.5Q3.04 10.3 2.72 9.98Q2.4 9.66 2.4 9.2V4.5Q2.4 4.04 2.72 3.72Q3.04 3.4 3.5 3.4Q3.96 3.4 4.28 3.72Q4.6 4.04 4.6 4.5Z"/>
+    <linearGradient id="kg-replay-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
+      <stop stop-color="#b4b4bb"/>
+      <stop offset=".34" stop-color="#909097"/>
+      <stop offset=".66" stop-color="#74747c"/>
+      <stop offset="1" stop-color="#626269"/>
     </linearGradient>
-    <linearGradient id="kg-replay-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-replay-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
+      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
+      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
     </linearGradient>
-    <linearGradient id="kg-replay-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
-    <path id="kg-replay-window" d="M8.05 7.88q0-1.22 1.08-.58l6.41 4.03q1.17.68 0 1.39l-6.41 4.03q-1.08.67-1.08-.6Z" fill-rule="nonzero" clip-rule="nonzero"/>
-    <clipPath id="kg-replay-inside">
-      <use href="#kg-replay-window"/>
-    </clipPath>
-    <mask id="kg-replay-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
-      <rect width="24" height="24" fill="white"/>
-      <use href="#kg-replay-window" fill="black"/>
-    </mask>
-    <filter id="kg-replay-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1.17"/>
-    </filter>
-    <g id="kg-replay-rear">
-      <path d="M5 7.23a8.43 8.43 0 1 1-1.25 7.2m-.59-9.55v4.15l4.13.08" fill="none" stroke="#929297" stroke-width="2.11" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M5 7.23a8.43 8.43 0 1 1-1.25 7.2m-.59-9.55v4.15l4.13.08" fill="none" stroke="url(#kg-replay-graphite)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-  
-    <g id="kg-replay-art"><g mask="url(#kg-replay-outside)">
-    <use href="#kg-replay-rear"/>
-  </g>
-  <g clip-path="url(#kg-replay-inside)">
-    <g filter="url(#kg-replay-diffuse)" transform="translate(.12 .36)">
-      <use href="#kg-replay-rear"/>
-    </g>
-    <use href="#kg-replay-window" fill="url(#kg-replay-frost)"/>
-    <use href="#kg-replay-window" fill="none" stroke="url(#kg-replay-edge)" stroke-width="0.95"/>
-  </g></g>
+    <g id="kg-replay-art"><use id="kg-replay-rear" href="#kg-replay-window" transform="translate(0 .65)" fill="#494950"/>
+  <use href="#kg-replay-window" fill="url(#kg-replay-face)" stroke="url(#kg-replay-rim)" stroke-width=".34"/></g>
     <filter id="kg-replay-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-replay-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-replay-art" filter="url(#kg-replay-halo)"/></mask><radialGradient id="kg-replay-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-replay-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-replay-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-replay-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-replay-shade)" opacity="0.6"/></g></g>
