@@ -23,30 +23,43 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-folder-open-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-folder-open-face" x1=".18" y1="0" x2=".73" y2="1">
+      <stop offset="0" stop-color="#d8d8df"/>
+      <stop offset=".28" stop-color="#c6c6cf"/>
+      <stop offset=".73" stop-color="#a8a9b3"/>
+      <stop offset="1" stop-color="#91929e"/>
     </linearGradient>
-    <linearGradient id="kg-folder-open-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-folder-open-graphite" x1=".18" y1="0" x2=".73" y2="1">
+      <stop offset="0" stop-color="#9899a4"/>
+      <stop offset=".36" stop-color="#747480"/>
+      <stop offset="1" stop-color="#4e4f5a"/>
     </linearGradient>
-    <linearGradient id="kg-folder-open-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    <linearGradient id="kg-folder-open-edge" x1=".18" y1="0" x2=".73" y2="1">
+      <stop offset="0" stop-color="#f3f3f7"/>
+      <stop offset=".38" stop-color="#d3d3db"/>
+      <stop offset="1" stop-color="#767782"/>
     </linearGradient>
-    <path id="kg-folder-open-window" d="M2.7 19 5.9 10q.4-1.3 2.1-1.3h12.5q2 0 1.3 2L19 19q-.5 1.4-2 1.4H4q-1.6 0-1.3-1.4Z"/>
+    <path id="kg-folder-open-window" d="M2.62 18.73 7.34 13.51q.62-.74 1.63-.83l12.28-1.8q1.32-.09.68 1.18l-3.56 6.86q-.51.98-1.61 1.04l-12.92.57q-2.25.1-1.22-1.80Z"/>
     <g id="kg-folder-open-rear">
-      <path d="M2.3 18V6q0-2 2.4-2h5l2.3 2.5h6q2 0 2 2V18Z" fill="url(#kg-folder-open-graphite)"/>
+      <path d="M2.15 17.92V6.93q0-2.26 2.31-2.26h4.46l2.13 2.05h6.52q2.01 0 2.01 2v6.93l-2.7 3.4-12.4.81q-2.33.11-2.33-1.94Z" fill="url(#kg-folder-open-graphite)" stroke="url(#kg-folder-open-edge)" stroke-width=".25"/>
+      <path d="m3.12 18.2 1.82-7.62q.23-.91 1.37-.97l12.89-.84q.95-.04.68.93l-1.42 5.47Z" fill="#cccdd4" stroke="#e7e7ed" stroke-width=".18"/>
     </g>
-    <g id="kg-folder-open-art"><use href="#kg-folder-open-rear"/>
-  <path d="M2.7 19 5.9 10q.4-1.3 2.1-1.3h12.5q2 0 1.3 2L19 19q-.5 1.4-2 1.4H4q-1.6 0-1.3-1.4Z" fill="url(#kg-folder-open-frost)" stroke="url(#kg-folder-open-edge)" stroke-width=".65"/>
-  <path d="M7.3 10h12" fill="none" stroke="white" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <filter id="kg-folder-open-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.21" dy="0.73"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-folder-open-art"><g filter="url(#kg-folder-open-cast)">
+    <use href="#kg-folder-open-rear"/>
+    <use href="#kg-folder-open-window" fill="#565762" transform="translate(0 .36)"/>
+    <use href="#kg-folder-open-window" fill="url(#kg-folder-open-face)" stroke="url(#kg-folder-open-edge)" stroke-width=".27" stroke-linejoin="round"/>
+  </g></g>
     <clipPath id="kg-folder-open-glass"><use href="#kg-folder-open-window"/></clipPath><filter id="kg-folder-open-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-folder-open-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-folder-open-art"/>

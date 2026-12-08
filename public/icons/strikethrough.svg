@@ -22,21 +22,43 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-strikethrough-metal" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
-      <stop stop-color="#b6b6bc"/>
-      <stop offset=".48" stop-color="#85858e"/>
-      <stop offset="1" stop-color="#56565e"/>
+    <linearGradient id="knick-strikethrough-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
-    <linearGradient id="knick-strikethrough-smoke" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
-      <stop stop-color="#95959e"/>
-      <stop offset=".48" stop-color="#707079"/>
-      <stop offset="1" stop-color="#484851"/>
+    <linearGradient id="knick-strikethrough-smoke" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#b5b5be"/>
+      <stop offset="0.27" stop-color="#898993"/>
+      <stop offset="0.66" stop-color="#64646f"/>
+      <stop offset="1" stop-color="#464650"/>
     </linearGradient>
     <path id="knick-strikethrough-window" d="M16.07 6.62Q14.67 4.29 11.08 4.46Q7.87 4.62 7.8 6.64Q7.8 6.67 7.8 6.69Q7.68 8.3 12.6 9.92Q12.98 10.05 13.18 10.11Q13.45 10.2 13.71 10.3H7.71Q5.26 8.65 5.4 6.54Q5.57 2.33 10.97 2.06Q15.98 1.82 18.13 5.38Q18.38 5.81 18.26 6.29Q18.15 6.77 17.72 7.03Q17.29 7.28 16.81 7.16Q16.33 7.05 16.07 6.62ZM18.07 13.45Q18.97 15.02 18.47 17.08Q17.55 21.11 12.35 21.39Q7.31 21.67 4.93 17.89Q4.67 17.47 4.78 16.98Q4.89 16.5 5.31 16.23Q5.73 15.97 6.22 16.08Q6.7 16.19 6.97 16.61Q8.59 19.2 12.22 19Q15.61 18.81 16.13 16.52Q16.58 14.7 14.71 13.45H18.07Z"/>
     <g id="knick-strikethrough-rear">
-      <use href="#knick-strikethrough-window" fill="url(#knick-strikethrough-metal)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round"/>
+      <use href="#knick-strikethrough-window" transform="translate(0.07 0.29)" fill="#55555f"/>
+      <use href="#knick-strikethrough-window" fill="url(#knick-strikethrough-metal)" stroke="url(#knick-strikethrough-bevel)" stroke-width="0.21" stroke-linejoin="round"/>
     </g>
+    <linearGradient id="knick-strikethrough-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="knick-strikethrough-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.11" dy="0.39"/>
+      <feGaussianBlur stdDeviation="0.28"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <use href="#knick-strikethrough-rear"/>
-  <path d="M3.4 11.05H20.6Q21.2 11.05 21.2 11.65V12.05Q21.2 12.65 20.6 12.65H3.4Q2.8 12.65 2.8 12.05V11.65Q2.8 11.05 3.4 11.05Z" fill="url(#knick-strikethrough-smoke)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round"/>
+  <g filter="url(#knick-strikethrough-cast)">
+    <use href="#knick-strikethrough-rear"/>
+    <path d="M3.4 11.05H20.6Q21.2 11.05 21.2 11.65V12.05Q21.2 12.65 20.6 12.65H3.4Q2.8 12.65 2.8 12.05V11.65Q2.8 11.05 3.4 11.05Z" fill="url(#knick-strikethrough-smoke)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round"/>
+  </g>
 </svg>

@@ -23,18 +23,37 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <path id="knick-full-screen-minimize-window" d="M3.5 7.2H7.2V3.5Q7.2 2.92 7.61 2.51Q8.02 2.1 8.6 2.1Q9.18 2.1 9.59 2.51Q10 2.92 10 3.5V8.6Q10 9.18 9.59 9.59Q9.18 10 8.6 10H3.5Q2.92 10 2.51 9.59Q2.1 9.18 2.1 8.6Q2.1 8.02 2.51 7.61Q2.92 7.2 3.5 7.2ZM16.8 3.5V7.2H20.5Q21.08 7.2 21.49 7.61Q21.9 8.02 21.9 8.6Q21.9 9.18 21.49 9.59Q21.08 10 20.5 10H15.4Q14.82 10 14.41 9.59Q14 9.18 14 8.6V3.5Q14 2.92 14.41 2.51Q14.82 2.1 15.4 2.1Q15.98 2.1 16.39 2.51Q16.8 2.92 16.8 3.5ZM7.2 20.5V16.8H3.5Q2.92 16.8 2.51 16.39Q2.1 15.98 2.1 15.4Q2.1 14.82 2.51 14.41Q2.92 14 3.5 14H8.6Q9.18 14 9.59 14.41Q10 14.82 10 15.4V20.5Q10 21.08 9.59 21.49Q9.18 21.9 8.6 21.9Q8.02 21.9 7.61 21.49Q7.2 21.08 7.2 20.5ZM20.5 16.8H16.8V20.5Q16.8 21.08 16.39 21.49Q15.98 21.9 15.4 21.9Q14.82 21.9 14.41 21.49Q14 21.08 14 20.5V15.4Q14 14.82 14.41 14.41Q14.82 14 15.4 14H20.5Q21.08 14 21.49 14.41Q21.9 14.82 21.9 15.4Q21.9 15.98 21.49 16.39Q21.08 16.8 20.5 16.8Z"/>
-    <linearGradient id="knick-full-screen-minimize-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="knick-full-screen-minimize-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="knick-full-screen-minimize-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="knick-full-screen-minimize-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
+    <filter id="knick-full-screen-minimize-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.12" dy="0.41"/>
+      <feGaussianBlur stdDeviation="0.3"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="knick-full-screen-minimize-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#knick-full-screen-minimize-window" fill="white"/>
+      <use href="#knick-full-screen-minimize-window" fill="black" transform="translate(0.14 0.22)"/>
+    </mask>
   </defs>
-  <use id="knick-full-screen-minimize-rear" href="#knick-full-screen-minimize-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#knick-full-screen-minimize-window" fill="url(#knick-full-screen-minimize-face)" stroke="url(#knick-full-screen-minimize-rim)" stroke-width=".34"/>
+  <g filter="url(#knick-full-screen-minimize-cast)">
+    <use id="knick-full-screen-minimize-rear" href="#knick-full-screen-minimize-window" transform="translate(0.08 0.37)" fill="#55555f"/>
+    <use href="#knick-full-screen-minimize-window" fill="url(#knick-full-screen-minimize-face)" stroke="url(#knick-full-screen-minimize-bevel)" stroke-width="0.27" stroke-linejoin="round"/>
+    <use href="#knick-full-screen-minimize-window" fill="#f4f4f8" opacity=".56" mask="url(#knick-full-screen-minimize-shoulder)"/>
+  </g>
 </svg>

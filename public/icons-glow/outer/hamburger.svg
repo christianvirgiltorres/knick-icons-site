@@ -24,19 +24,38 @@ SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
   <defs>
     <path id="kg-hamburger-window" d="M4.2 4.4H19.8Q20.38 4.4 20.79 4.81Q21.2 5.22 21.2 5.8Q21.2 6.38 20.79 6.79Q20.38 7.2 19.8 7.2H4.2Q3.62 7.2 3.21 6.79Q2.8 6.38 2.8 5.8Q2.8 5.22 3.21 4.81Q3.62 4.4 4.2 4.4ZM4.2 10.6H19.8Q20.38 10.6 20.79 11.01Q21.2 11.42 21.2 12Q21.2 12.58 20.79 12.99Q20.38 13.4 19.8 13.4H4.2Q3.62 13.4 3.21 12.99Q2.8 12.58 2.8 12Q2.8 11.42 3.21 11.01Q3.62 10.6 4.2 10.6ZM4.2 16.8H19.8Q20.38 16.8 20.79 17.21Q21.2 17.62 21.2 18.2Q21.2 18.78 20.79 19.19Q20.38 19.6 19.8 19.6H4.2Q3.62 19.6 3.21 19.19Q2.8 18.78 2.8 18.2Q2.8 17.62 3.21 17.21Q3.62 16.8 4.2 16.8Z"/>
-    <linearGradient id="kg-hamburger-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="kg-hamburger-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="kg-hamburger-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="kg-hamburger-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
-    <g id="kg-hamburger-art"><use id="kg-hamburger-rear" href="#kg-hamburger-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#kg-hamburger-window" fill="url(#kg-hamburger-face)" stroke="url(#kg-hamburger-rim)" stroke-width=".34"/></g>
+    <filter id="kg-hamburger-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.12" dy="0.41"/>
+      <feGaussianBlur stdDeviation="0.3"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-hamburger-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-hamburger-window" fill="white"/>
+      <use href="#kg-hamburger-window" fill="black" transform="translate(0.14 0.22)"/>
+    </mask>
+    <g id="kg-hamburger-art"><g filter="url(#kg-hamburger-cast)">
+    <use id="kg-hamburger-rear" href="#kg-hamburger-window" transform="translate(0.08 0.38)" fill="#55555f"/>
+    <use href="#kg-hamburger-window" fill="url(#kg-hamburger-face)" stroke="url(#kg-hamburger-bevel)" stroke-width="0.28" stroke-linejoin="round"/>
+    <use href="#kg-hamburger-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-hamburger-shoulder)"/>
+  </g></g>
     <filter id="kg-hamburger-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-hamburger-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-hamburger-art" filter="url(#kg-hamburger-halo)"/></mask><radialGradient id="kg-hamburger-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-hamburger-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-hamburger-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-hamburger-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-hamburger-shade)" opacity="0.6"/></g></g>

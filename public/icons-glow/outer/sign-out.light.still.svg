@@ -22,22 +22,44 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="kg-sign-out-mist" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
-      <stop stop-color="#c9c9d0"/>
-      <stop offset=".48" stop-color="#aba9b3"/>
-      <stop offset="1" stop-color="#777782"/>
+    <linearGradient id="kg-sign-out-mist" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6cf"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#7e7e89"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
-    <linearGradient id="kg-sign-out-metal" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
-      <stop stop-color="#b6b6bc"/>
-      <stop offset=".48" stop-color="#85858e"/>
-      <stop offset="1" stop-color="#56565e"/>
+    <linearGradient id="kg-sign-out-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-sign-out-window" d="M12.8 3.03H17.5Q20.88 3.03 20.88 6.4V17.6Q20.88 20.98 17.5 20.98H12.8Q12.27 20.97 11.9 20.6Q11.52 20.23 11.52 19.7Q11.52 19.17 11.9 18.8Q12.27 18.43 12.8 18.43H17.5Q18.33 18.43 18.33 17.6V6.4Q18.33 5.58 17.5 5.58H12.8Q12.27 5.57 11.9 5.2Q11.52 4.83 11.52 4.3Q11.52 3.77 11.9 3.4Q12.27 3.03 12.8 3.03Z"/>
     <g id="kg-sign-out-rear">
-      <use href="#kg-sign-out-window" fill="url(#kg-sign-out-mist)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round"/>
+      <use href="#kg-sign-out-window" transform="translate(0.08 0.31)" fill="#55555f"/>
+      <use href="#kg-sign-out-window" fill="url(#kg-sign-out-mist)" stroke="url(#kg-sign-out-bevel)" stroke-width="0.22" stroke-linejoin="round"/>
     </g>
-    <g id="kg-sign-out-art"><use href="#kg-sign-out-rear"/>
-  <path d="M15.2 13.32H6.1L7.94 15.16Q8.12 15.35 8.22 15.59Q8.32 15.84 8.32 16.1Q8.32 16.36 8.22 16.61Q8.12 16.85 7.94 17.04Q7.75 17.22 7.51 17.32Q7.26 17.42 7 17.42Q6.74 17.42 6.49 17.32Q6.25 17.22 6.06 17.04L1.96 12.94Q1.79 12.76 1.69 12.54Q1.68 12.52 1.68 12.51Q1.58 12.28 1.58 12.03Q1.57 12.02 1.57 12Q1.57 11.77 1.65 11.55Q1.66 11.52 1.68 11.49Q1.78 11.25 1.96 11.06L6.06 6.96Q6.25 6.78 6.49 6.68Q6.74 6.57 7 6.57Q7.26 6.57 7.51 6.68Q7.75 6.78 7.94 6.96Q8.12 7.15 8.22 7.39Q8.32 7.64 8.32 7.9Q8.32 8.16 8.22 8.41Q8.12 8.65 7.94 8.84L6.1 10.68H15.2Q15.46 10.68 15.71 10.78Q15.95 10.88 16.14 11.06Q16.32 11.25 16.42 11.49Q16.52 11.74 16.52 12Q16.52 12.26 16.42 12.51Q16.32 12.75 16.14 12.94Q15.95 13.12 15.71 13.22Q15.46 13.32 15.2 13.32Z" fill="url(#kg-sign-out-metal)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round"/></g>
+    <linearGradient id="kg-sign-out-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-sign-out-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.12" dy="0.42"/>
+      <feGaussianBlur stdDeviation="0.3"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-sign-out-art"><g filter="url(#kg-sign-out-cast)">
+    <use href="#kg-sign-out-rear"/>
+    <path d="M15.2 13.32H6.1L7.94 15.16Q8.12 15.35 8.22 15.59Q8.32 15.84 8.32 16.1Q8.32 16.36 8.22 16.61Q8.12 16.85 7.94 17.04Q7.75 17.22 7.51 17.32Q7.26 17.42 7 17.42Q6.74 17.42 6.49 17.32Q6.25 17.22 6.06 17.04L1.96 12.94Q1.79 12.76 1.69 12.54Q1.68 12.52 1.68 12.51Q1.58 12.28 1.58 12.03Q1.57 12.02 1.57 12Q1.57 11.77 1.65 11.55Q1.66 11.52 1.68 11.49Q1.78 11.25 1.96 11.06L6.06 6.96Q6.25 6.78 6.49 6.68Q6.74 6.57 7 6.57Q7.26 6.57 7.51 6.68Q7.75 6.78 7.94 6.96Q8.12 7.15 8.22 7.39Q8.32 7.64 8.32 7.9Q8.32 8.16 8.22 8.41Q8.12 8.65 7.94 8.84L6.1 10.68H15.2Q15.46 10.68 15.71 10.78Q15.95 10.88 16.14 11.06Q16.32 11.25 16.42 11.49Q16.52 11.74 16.52 12Q16.52 12.26 16.42 12.51Q16.32 12.75 16.14 12.94Q15.95 13.12 15.71 13.22Q15.46 13.32 15.2 13.32Z" fill="url(#kg-sign-out-metal)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round"/>
+  </g></g>
     <filter id="kg-sign-out-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-sign-out-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-sign-out-art" filter="url(#kg-sign-out-halo)"/></mask><radialGradient id="kg-sign-out-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-sign-out-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-sign-out-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-sign-out-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-sign-out-shade)" opacity="0.9"/></g></g>

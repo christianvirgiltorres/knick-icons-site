@@ -22,21 +22,43 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-contact-card-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#a9a9b4"/>
-      <stop offset=".5" stop-color="#777784"/>
-      <stop offset="1" stop-color="#4e4e58"/>
+    <linearGradient id="knick-contact-card-smoke" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#b5b5be"/>
+      <stop offset="0.27" stop-color="#898993"/>
+      <stop offset="0.66" stop-color="#64646f"/>
+      <stop offset="1" stop-color="#464650"/>
     </linearGradient>
-    <linearGradient id="knick-contact-card-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="knick-contact-card-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="knick-contact-card-window" d="M4.6 5.25H19.4Q21.75 5.25 21.75 7.6V16.4Q21.75 18.75 19.4 18.75H4.6Q2.25 18.75 2.25 16.4V7.6Q2.25 5.25 4.6 5.25ZM4.6 6.95Q3.95 6.95 3.95 7.6V16.4Q3.95 17.05 4.6 17.05H19.4Q20.05 17.05 20.05 16.4V7.6Q20.05 6.95 19.4 6.95Z"/>
     <g id="knick-contact-card-rear">
-      <path d="M4.6 5.25H19.4Q21.75 5.25 21.75 7.6V16.4Q21.75 18.75 19.4 18.75H4.6Q2.25 18.75 2.25 16.4V7.6Q2.25 5.25 4.6 5.25ZM4.6 6.95Q3.95 6.95 3.95 7.6V16.4Q3.95 17.05 4.6 17.05H19.4Q20.05 17.05 20.05 16.4V7.6Q20.05 6.95 19.4 6.95Z" fill="url(#knick-contact-card-smoke)"/>
-      <path d="M4.98 15.2Q5.2 12.6 8.05 12.6Q10.9 12.6 11.12 15.2ZM6.25 10.4C6.25 9.41 7.06 8.6 8.05 8.6C9.04 8.6 9.85 9.41 9.85 10.4C9.85 11.39 9.04 12.2 8.05 12.2C7.06 12.2 6.25 11.39 6.25 10.4ZM13.2 9.53H18Q18.28 9.53 18.47 9.73Q18.66 9.92 18.66 10.2Q18.66 10.48 18.47 10.67Q18.28 10.86 18 10.86H13.2Q12.92 10.86 12.73 10.67Q12.53 10.48 12.53 10.2Q12.53 9.92 12.73 9.73Q12.92 9.53 13.2 9.53ZM13.2 13.34H17Q17.28 13.34 17.47 13.53Q17.67 13.72 17.67 14Q17.67 14.28 17.47 14.47Q17.28 14.66 17 14.66H13.2Q12.92 14.66 12.73 14.47Q12.53 14.28 12.53 14Q12.53 13.72 12.73 13.53Q12.92 13.34 13.2 13.34Z" fill="url(#knick-contact-card-metal)"/>
+      <use href="#knick-contact-card-window" transform="translate(0.07 0.28)" fill="#55555f"/>
+      <path d="M4.6 5.25H19.4Q21.75 5.25 21.75 7.6V16.4Q21.75 18.75 19.4 18.75H4.6Q2.25 18.75 2.25 16.4V7.6Q2.25 5.25 4.6 5.25ZM4.6 6.95Q3.95 6.95 3.95 7.6V16.4Q3.95 17.05 4.6 17.05H19.4Q20.05 17.05 20.05 16.4V7.6Q20.05 6.95 19.4 6.95Z" fill="url(#knick-contact-card-smoke)" stroke="url(#knick-contact-card-bevel)" stroke-width="0.2" stroke-linejoin="round"/>
+      <path d="M4.98 15.2Q5.2 12.6 8.05 12.6Q10.9 12.6 11.12 15.2ZM6.25 10.4C6.25 9.41 7.06 8.6 8.05 8.6C9.04 8.6 9.85 9.41 9.85 10.4C9.85 11.39 9.04 12.2 8.05 12.2C7.06 12.2 6.25 11.39 6.25 10.4ZM13.2 9.53H18Q18.28 9.53 18.47 9.73Q18.66 9.92 18.66 10.2Q18.66 10.48 18.47 10.67Q18.28 10.86 18 10.86H13.2Q12.92 10.86 12.73 10.67Q12.53 10.48 12.53 10.2Q12.53 9.92 12.73 9.73Q12.92 9.53 13.2 9.53ZM13.2 13.34H17Q17.28 13.34 17.47 13.53Q17.67 13.72 17.67 14Q17.67 14.28 17.47 14.47Q17.28 14.66 17 14.66H13.2Q12.92 14.66 12.73 14.47Q12.53 14.28 12.53 14Q12.53 13.72 12.73 13.53Q12.92 13.34 13.2 13.34Z" fill="url(#knick-contact-card-metal)" stroke="url(#knick-contact-card-bevel)" stroke-width="0.17" stroke-linejoin="round"/>
     </g>
+    <linearGradient id="knick-contact-card-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="knick-contact-card-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.11" dy="0.38"/>
+      <feGaussianBlur stdDeviation="0.27"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <use href="#knick-contact-card-rear"/>
+  <g filter="url(#knick-contact-card-cast)">
+    <use href="#knick-contact-card-rear"/>
+  </g>
 </svg>

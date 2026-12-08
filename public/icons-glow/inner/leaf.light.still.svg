@@ -23,16 +23,17 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-leaf-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-leaf-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-leaf-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-leaf-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
     <linearGradient id="kg-leaf-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
@@ -55,19 +56,42 @@ SOFTWARE.</metadata>
       <path d="M3.05 21.05q4.82-6.37 12.51-12.79" fill="none" stroke="#929297" stroke-width="2.08" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M3.05 21.05q4.82-6.37 12.51-12.79" fill="none" stroke="url(#kg-leaf-graphite)" stroke-width="1.87" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <g id="kg-leaf-art"><g mask="url(#kg-leaf-outside)">
-    <use href="#kg-leaf-rear"/>
-  </g>
-  <g clip-path="url(#kg-leaf-inside)">
-    <g filter="url(#kg-leaf-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-leaf-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-leaf-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.19" dy="0.66"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-leaf-art"><g filter="url(#kg-leaf-cast)">
+    <g mask="url(#kg-leaf-outside)">
       <use href="#kg-leaf-rear"/>
     </g>
-    <use href="#kg-leaf-window" fill="url(#kg-leaf-frost)"/>
-    <use href="#kg-leaf-window" fill="none" stroke="url(#kg-leaf-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="M7.25 16.63q2.9-4.12 7.28-7.48" fill="none" stroke="#929297" stroke-width="1.46" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M7.25 16.63q2.9-4.12 7.28-7.48" fill="none" stroke="url(#kg-leaf-graphite)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="m11.82 12.2 3.41-.25" fill="none" stroke="url(#kg-leaf-edge)" stroke-width="0.63" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g mask="url(#kg-leaf-outside)">
+      <use href="#kg-leaf-window" transform="translate(0.18 0.53)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-leaf-inside)">
+      <g filter="url(#kg-leaf-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-leaf-rear"/>
+      </g>
+      <use href="#kg-leaf-window" fill="url(#kg-leaf-frost)"/>
+      <use href="#kg-leaf-window" fill="none" stroke="url(#kg-leaf-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+      <path d="M4.25 20q6.6-9.45 16.43-17.06-.5 13.6-13.31 15.58Z" fill="#727380" opacity=".20"/>
+    </g>
+    <path d="M7.25 16.63q2.9-4.12 7.28-7.48" fill="none" stroke="#929297" stroke-width="1.46" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M7.25 16.63q2.9-4.12 7.28-7.48" fill="none" stroke="url(#kg-leaf-graphite)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m11.82 12.2 3.41-.25" fill="none" stroke="url(#kg-leaf-edge)" stroke-width="0.63" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
     <clipPath id="kg-leaf-glass"><use href="#kg-leaf-window"/></clipPath><filter id="kg-leaf-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-leaf-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-leaf-art"/>

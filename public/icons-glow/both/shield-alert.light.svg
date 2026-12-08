@@ -23,16 +23,17 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-shield-alert-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-shield-alert-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-shield-alert-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-shield-alert-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec"/>
+      <stop offset="0.27" stop-color="#d2d2da"/>
+      <stop offset="0.66" stop-color="#b6b7c0"/>
+      <stop offset="1" stop-color="#9697a3"/>
     </linearGradient>
     <linearGradient id="kg-shield-alert-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
@@ -42,12 +43,32 @@ SOFTWARE.</metadata>
     </linearGradient>
     <path id="kg-shield-alert-window" d="M12 4.8q3.8 2.4 6.8 2.7v4.8q0 4.1-6.8 7.4-6.8-3.3-6.8-7.4V7.5q3-.3 6.8-2.7Z"/>
     <g id="kg-shield-alert-rear">
-      <path d="M12 2.5q4.4 3.1 8.7 3.6v6.1c0 4.4-3.4 7.4-8.7 9.8-5.3-2.4-8.7-5.4-8.7-9.8V6.1q4.3-.5 8.7-3.6Z" fill="url(#kg-shield-alert-graphite)"/>
+      <path d="M12 2.5q4.4 3.1 8.7 3.6v6.1c0 4.4-3.4 7.4-8.7 9.8-5.3-2.4-8.7-5.4-8.7-9.8V6.1q4.3-.5 8.7-3.6Z" fill="url(#kg-shield-alert-graphite)" stroke="url(#kg-shield-alert-bevel)" stroke-width="0.35" stroke-linejoin="round"/>
     </g>
-    <g id="kg-shield-alert-art"><use href="#kg-shield-alert-rear"/>
-  <path d="M12 4.8q3.8 2.4 6.8 2.7v4.8q0 4.1-6.8 7.4-6.8-3.3-6.8-7.4V7.5q3-.3 6.8-2.7Z" fill="url(#kg-shield-alert-frost)" stroke="url(#kg-shield-alert-edge)" stroke-width=".65"/>
-  <path d="M12 8v5.1" fill="none" stroke="url(#kg-shield-alert-graphite)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="12" cy="16" r="1.2" fill="url(#kg-shield-alert-graphite)"/></g>
+    <linearGradient id="kg-shield-alert-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-shield-alert-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.19" dy="0.66"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-shield-alert-art"><g filter="url(#kg-shield-alert-cast)">
+    <use href="#kg-shield-alert-rear"/>
+    <path d="M12 4.8q3.8 2.4 6.8 2.7v4.8q0 4.1-6.8 7.4-6.8-3.3-6.8-7.4V7.5q3-.3 6.8-2.7Z" fill="url(#kg-shield-alert-frost)" stroke="url(#kg-shield-alert-edge)" stroke-width=".65"/>
+    <path d="M12 4.8q3.8 2.4 6.8 2.7v4.8q0 4.1-6.8 7.4Z" fill="#62626e" opacity=".18"/>
+    <path d="M12 8v5.1" fill="none" stroke="url(#kg-shield-alert-graphite)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="12" cy="16" r="1.2" fill="url(#kg-shield-alert-graphite)"/>
+  </g></g>
     <filter id="kg-shield-alert-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-shield-alert-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-shield-alert-art" filter="url(#kg-shield-alert-halo)"/></mask><radialGradient id="kg-shield-alert-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-shield-alert-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-shield-alert-glass"><use href="#kg-shield-alert-window"/></clipPath><filter id="kg-shield-alert-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-shield-alert-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>

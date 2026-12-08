@@ -22,22 +22,44 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="kg-chart-bar-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#a9a9b4"/>
-      <stop offset=".5" stop-color="#777784"/>
-      <stop offset="1" stop-color="#4e4e58"/>
+    <linearGradient id="kg-chart-bar-smoke" x1="0" y1="0" x2="1" y2=".24">
+      <stop offset="0" stop-color="#64646f"/>
+      <stop offset="0.24" stop-color="#b5b5be"/>
+      <stop offset="0.66" stop-color="#898993"/>
+      <stop offset="1" stop-color="#464650"/>
     </linearGradient>
-    <linearGradient id="kg-chart-bar-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-chart-bar-metal" x1="0" y1="0" x2="1" y2=".24">
+      <stop offset="0" stop-color="#82828e"/>
+      <stop offset="0.24" stop-color="#d4d4da"/>
+      <stop offset="0.66" stop-color="#aaaab4"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-chart-bar-window" d="M4.07 3.65V19.48H20.8Q21.16 19.48 21.42 19.73Q21.67 19.99 21.67 20.35Q21.67 20.71 21.42 20.97Q21.16 21.22 20.8 21.23H3.2Q2.84 21.22 2.58 20.97Q2.32 20.71 2.33 20.35V3.65Q2.32 3.29 2.58 3.03Q2.84 2.78 3.2 2.78Q3.56 2.78 3.82 3.03Q4.07 3.29 4.07 3.65Z"/>
     <g id="kg-chart-bar-rear">
-      <path d="M4.07 3.65V19.48H20.8Q21.16 19.48 21.42 19.73Q21.67 19.99 21.67 20.35Q21.67 20.71 21.42 20.97Q21.16 21.22 20.8 21.23H3.2Q2.84 21.22 2.58 20.97Q2.32 20.71 2.33 20.35V3.65Q2.32 3.29 2.58 3.03Q2.84 2.78 3.2 2.78Q3.56 2.78 3.82 3.03Q4.07 3.29 4.07 3.65Z" fill="url(#kg-chart-bar-smoke)"/>
-      <path d="M16.8 5.05H18.63Q19.29 5.05 19.29 5.71V16.8Q19.29 17.46 18.63 17.46H16.8Q16.14 17.46 16.14 16.8V5.71Q16.14 5.05 16.8 5.05ZM11.93 8.65H13.76Q14.42 8.65 14.42 9.31V16.8Q14.42 17.46 13.76 17.46H11.93Q11.27 17.46 11.27 16.8V9.31Q11.27 8.65 11.93 8.65ZM7.06 12H8.89Q9.55 12 9.55 12.66V16.8Q9.55 17.46 8.89 17.46H7.06Q6.4 17.46 6.4 16.8V12.66Q6.4 12 7.06 12Z" fill="url(#kg-chart-bar-metal)"/>
+      <use href="#kg-chart-bar-window" transform="translate(0.07 0.27)" fill="#55555f"/>
+      <path d="M4.07 3.65V19.48H20.8Q21.16 19.48 21.42 19.73Q21.67 19.99 21.67 20.35Q21.67 20.71 21.42 20.97Q21.16 21.22 20.8 21.23H3.2Q2.84 21.22 2.58 20.97Q2.32 20.71 2.33 20.35V3.65Q2.32 3.29 2.58 3.03Q2.84 2.78 3.2 2.78Q3.56 2.78 3.82 3.03Q4.07 3.29 4.07 3.65Z" fill="url(#kg-chart-bar-smoke)" stroke="url(#kg-chart-bar-bevel)" stroke-width="0.19" stroke-linejoin="round"/>
+      <path d="M16.8 5.05H18.63Q19.29 5.05 19.29 5.71V16.8Q19.29 17.46 18.63 17.46H16.8Q16.14 17.46 16.14 16.8V5.71Q16.14 5.05 16.8 5.05ZM11.93 8.65H13.76Q14.42 8.65 14.42 9.31V16.8Q14.42 17.46 13.76 17.46H11.93Q11.27 17.46 11.27 16.8V9.31Q11.27 8.65 11.93 8.65ZM7.06 12H8.89Q9.55 12 9.55 12.66V16.8Q9.55 17.46 8.89 17.46H7.06Q6.4 17.46 6.4 16.8V12.66Q6.4 12 7.06 12Z" fill="url(#kg-chart-bar-metal)" stroke="url(#kg-chart-bar-bevel)" stroke-width="0.22" stroke-linejoin="round"/>
     </g>
-    <g id="kg-chart-bar-art"><use href="#kg-chart-bar-rear"/></g>
+    <linearGradient id="kg-chart-bar-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-chart-bar-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.11" dy="0.37"/>
+      <feGaussianBlur stdDeviation="0.25"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-chart-bar-art"><g filter="url(#kg-chart-bar-cast)">
+    <use href="#kg-chart-bar-rear"/>
+  </g></g>
     <filter id="kg-chart-bar-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-chart-bar-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-chart-bar-art" filter="url(#kg-chart-bar-halo)"/></mask><radialGradient id="kg-chart-bar-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-chart-bar-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-chart-bar-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-chart-bar-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-chart-bar-shade)" opacity="0.9"/></g></g>

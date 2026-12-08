@@ -23,34 +23,69 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-windmill-glass" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
-      <stop stop-color="#e4e4e8"/>
-      <stop offset=".48" stop-color="#c1c1c9"/>
-      <stop offset="1" stop-color="#9898a3"/>
+    <linearGradient id="kg-windmill-face-glass" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e2e2e8"/>
+      <stop offset="0.27" stop-color="#c6c6d0"/>
+      <stop offset="0.66" stop-color="#aaaab4"/>
+      <stop offset="1" stop-color="#858591"/>
     </linearGradient>
-    <linearGradient id="kg-windmill-smoke" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
-      <stop stop-color="#95959e"/>
-      <stop offset=".48" stop-color="#707079"/>
-      <stop offset="1" stop-color="#484851"/>
+    <linearGradient id="kg-windmill-smoke" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#b5b5be"/>
+      <stop offset="0.27" stop-color="#898993"/>
+      <stop offset="0.66" stop-color="#64646f"/>
+      <stop offset="1" stop-color="#464650"/>
     </linearGradient>
-    <linearGradient id="kg-windmill-metal" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
-      <stop stop-color="#b6b6bc"/>
-      <stop offset=".48" stop-color="#85858e"/>
-      <stop offset="1" stop-color="#56565e"/>
-    </linearGradient>
-    <linearGradient id="kg-windmill-mist" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
-      <stop stop-color="#c9c9d0"/>
-      <stop offset=".48" stop-color="#aba9b3"/>
-      <stop offset="1" stop-color="#777782"/>
+    <linearGradient id="kg-windmill-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-windmill-window" d="M9.45 10.4H14.5L16.95 21.15Q11.98 22.25 7.03 21.15L9.45 10.4Z"/>
     <g id="kg-windmill-rear">
-      <use href="#kg-windmill-window" fill="url(#kg-windmill-glass)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round"/>
+      <use href="#kg-windmill-window" transform="translate(0.12 0.46)" fill="#55555f"/>
+      <use href="#kg-windmill-window" fill="url(#kg-windmill-face-glass)" stroke="url(#kg-windmill-bevel)" stroke-width="0.33" stroke-linejoin="round"/>
     </g>
-    <g id="kg-windmill-art"><use href="#kg-windmill-rear"/>
-  <path d="M11.88 17.8H12.17Q13.05 17.8 13.05 18.68V20.57Q13.05 21.45 12.17 21.45H11.88Q11 21.45 11 20.57V18.68Q11 17.8 11.88 17.8Z" fill="url(#kg-windmill-smoke)"/>
-  <path d="M11.28 10.22 4.95 6.98Q4.43 6.71 4.67 6.2L5.82 3.93L10.57 7.46L10.12 8.41L11.83 9.33L15.07 3Q15.34 2.48 15.85 2.72L18.12 3.87L14.59 8.62L13.64 8.17L12.72 9.88L19.05 13.12Q19.57 13.39 19.33 13.9L18.18 16.17L13.43 12.64L13.88 11.69L12.17 10.77L8.93 17.1Q8.66 17.62 8.15 17.38L5.88 16.23L9.41 11.48L10.36 11.93L11.28 10.22ZM11.99 9.99 11.94 10.06 12.01 10.11 12.06 10.04 11.99 9.99Z" fill="url(#kg-windmill-metal)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round"/>
-  <path d="M10.86 10.05C10.86 10.68 11.37 11.19 12 11.19C12.63 11.19 13.14 10.68 13.14 10.05C13.14 9.42 12.63 8.91 12 8.91C11.37 8.91 10.86 9.42 10.86 10.05Z" fill="url(#kg-windmill-mist)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round"/></g>
+    <linearGradient id="kg-windmill-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-windmill-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.18" dy="0.62"/>
+      <feGaussianBlur stdDeviation="0.47"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="kg-windmill-contact" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.08" dy="0.6"/>
+      <feGaussianBlur stdDeviation="0.31"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.43"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <radialGradient id="kg-windmill-polish" cx=".33" cy=".22" r=".85">
+      <stop offset="0" stop-color="#efeff4"/>
+      <stop offset="0.27" stop-color="#cbccd5"/>
+      <stop offset="0.67" stop-color="#a0a1ae"/>
+      <stop offset="1" stop-color="#7b7c89"/>
+    </radialGradient>
+    <g id="kg-windmill-art"><g filter="url(#kg-windmill-cast)">
+    <use href="#kg-windmill-rear"/>
+    <path d="M11.88 17.8H12.17Q13.05 17.8 13.05 18.68V20.57Q13.05 21.45 12.17 21.45H11.88Q11 21.45 11 20.57V18.68Q11 17.8 11.88 17.8Z" fill="url(#kg-windmill-smoke)" filter="url(#kg-windmill-contact)"/>
+    <path d="M11.28 10.22 4.95 6.98Q4.43 6.71 4.67 6.2L5.82 3.93L10.57 7.46L10.12 8.41L11.83 9.33L15.07 3Q15.34 2.48 15.85 2.72L18.12 3.87L14.59 8.62L13.64 8.17L12.72 9.88L19.05 13.12Q19.57 13.39 19.33 13.9L18.18 16.17L13.43 12.64L13.88 11.69L12.17 10.77L8.93 17.1Q8.66 17.62 8.15 17.38L5.88 16.23L9.41 11.48L10.36 11.93L11.28 10.22ZM11.99 9.99 11.94 10.06 12.01 10.11 12.06 10.04 11.99 9.99Z" fill="url(#kg-windmill-metal)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round" filter="url(#kg-windmill-contact)"/>
+    <path d="M10.86 10.05C10.86 10.68 11.37 11.19 12 11.19C12.63 11.19 13.14 10.68 13.14 10.05C13.14 9.42 12.63 8.91 12 8.91C11.37 8.91 10.86 9.42 10.86 10.05Z" fill="url(#kg-windmill-polish)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round" filter="url(#kg-windmill-contact)"/>
+  </g></g>
     <clipPath id="kg-windmill-glass"><use href="#kg-windmill-window"/></clipPath><filter id="kg-windmill-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-windmill-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-windmill-art"/>

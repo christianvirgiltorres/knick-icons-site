@@ -23,22 +23,17 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-map-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-map-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-map-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-map-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    <linearGradient id="kg-map-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e4e4eb" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#c9c9d2" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#aaaab5" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#8f8f9a" stop-opacity="0.92"/>
     </linearGradient>
     <path id="kg-map-window" d="M2.71 6.02 8.85 3.5l6.44 2.48 6-2.45V18.1l-6 2.48-6.44-2.45-6.14 2.43Z" fill-rule="nonzero" clip-rule="nonzero"/>
     <clipPath id="kg-map-inside">
@@ -54,18 +49,42 @@ SOFTWARE.</metadata>
     <g id="kg-map-rear">
       <path d="m8.85 3.5 6.44 2.48v14.6l-6.44-2.45Z" fill="url(#kg-map-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
     </g>
-    <g id="kg-map-art"><g mask="url(#kg-map-outside)">
-    <use href="#kg-map-rear"/>
-  </g>
-  <g clip-path="url(#kg-map-inside)">
-    <g filter="url(#kg-map-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-map-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-map-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.19" dy="0.66"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-map-art"><g filter="url(#kg-map-cast)">
+    <g mask="url(#kg-map-outside)">
       <use href="#kg-map-rear"/>
     </g>
-    <use href="#kg-map-window" fill="url(#kg-map-frost)"/>
-    <use href="#kg-map-window" fill="none" stroke="url(#kg-map-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="m5.01 14.11 3.77-3.29 4.5 1.55 5.59-4.05" fill="none" stroke="#929297" stroke-width="1.3599999999999999" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="m5.01 14.11 3.77-3.29 4.5 1.55 5.59-4.05" fill="none" stroke="url(#kg-map-graphite)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g mask="url(#kg-map-outside)">
+      <use href="#kg-map-window" transform="translate(0.18 0.53)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-map-inside)">
+      <g filter="url(#kg-map-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-map-rear"/>
+      </g>
+      <use href="#kg-map-window" fill="url(#kg-map-frost)"/>
+      <use href="#kg-map-window" fill="none" stroke="url(#kg-map-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+      <path d="m8.85 3.5 6.44 2.48v14.6l-6.44-2.45Z" fill="#646571" opacity=".23"/>
+      <path d="M8.8 3.55v14.5" stroke="#f1f1f6" stroke-width=".23"/>
+    </g>
+    <path d="m5.01 14.11 3.77-3.29 4.5 1.55 5.59-4.05" fill="none" stroke="#929297" stroke-width="1.3599999999999999" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m5.01 14.11 3.77-3.29 4.5 1.55 5.59-4.05" fill="none" stroke="url(#kg-map-graphite)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
     <filter id="kg-map-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-map-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-map-art" filter="url(#kg-map-halo)"/></mask><radialGradient id="kg-map-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-map-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-map-glass"><use href="#kg-map-window"/></clipPath><filter id="kg-map-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-map-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>

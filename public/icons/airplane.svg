@@ -23,18 +23,37 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <path id="knick-airplane-window" d="M11.02 3.83q.98-2.66 1.96 0l.85 5.62 7.08 4.73q.72.49.44 1.28l-.38 1.06-7.31-2.09-.51 4.43 2.24 1.62v1.02L12 20.43l-3.39 1.07v-1.02l2.24-1.62-.51-4.43-7.31 2.09-.38-1.06q-.28-.79.44-1.28l7.08-4.73Z"/>
-    <linearGradient id="knick-airplane-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="knick-airplane-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="knick-airplane-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="knick-airplane-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
+    <filter id="knick-airplane-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.13" dy="0.44"/>
+      <feGaussianBlur stdDeviation="0.33"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="knick-airplane-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#knick-airplane-window" fill="white"/>
+      <use href="#knick-airplane-window" fill="black" transform="translate(0.15 0.24)"/>
+    </mask>
   </defs>
-  <use id="knick-airplane-rear" href="#knick-airplane-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#knick-airplane-window" fill="url(#knick-airplane-face)" stroke="url(#knick-airplane-rim)" stroke-width=".34"/>
+  <g filter="url(#knick-airplane-cast)">
+    <use id="knick-airplane-rear" href="#knick-airplane-window" transform="translate(0.09 0.39)" fill="#55555f"/>
+    <use href="#knick-airplane-window" fill="url(#knick-airplane-face)" stroke="url(#knick-airplane-bevel)" stroke-width="0.29" stroke-linejoin="round"/>
+    <use href="#knick-airplane-window" fill="#f4f4f8" opacity=".56" mask="url(#knick-airplane-shoulder)"/>
+  </g>
 </svg>

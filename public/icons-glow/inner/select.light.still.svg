@@ -23,22 +23,44 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-select-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#a9a9b4"/>
-      <stop offset=".5" stop-color="#777784"/>
-      <stop offset="1" stop-color="#4e4e58"/>
+    <linearGradient id="kg-select-smoke" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#b5b5be"/>
+      <stop offset="0.27" stop-color="#898993"/>
+      <stop offset="0.66" stop-color="#64646f"/>
+      <stop offset="1" stop-color="#464650"/>
     </linearGradient>
-    <linearGradient id="kg-select-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-select-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-select-window" d="M4.8 6.25H19.2Q21.65 6.25 21.65 8.7V15.3Q21.65 17.75 19.2 17.75H4.8Q2.35 17.75 2.35 15.3V8.7Q2.35 6.25 4.8 6.25ZM4.8 7.97Q4.07 7.97 4.07 8.7V15.3Q4.07 16.03 4.8 16.03H19.2Q19.93 16.03 19.93 15.3V8.7Q19.93 7.97 19.2 7.97Z"/>
     <g id="kg-select-rear">
-      <path d="M4.8 6.25H19.2Q21.65 6.25 21.65 8.7V15.3Q21.65 17.75 19.2 17.75H4.8Q2.35 17.75 2.35 15.3V8.7Q2.35 6.25 4.8 6.25ZM4.8 7.97Q4.07 7.97 4.07 8.7V15.3Q4.07 16.03 4.8 16.03H19.2Q19.93 16.03 19.93 15.3V8.7Q19.93 7.97 19.2 7.97Z" fill="url(#kg-select-smoke)"/>
-      <path d="M15.61 10.02 17 11.41 18.39 10.02Q18.62 9.79 18.95 9.79Q19.28 9.79 19.51 10.02Q19.74 10.25 19.74 10.58Q19.74 10.91 19.51 11.14L17.56 13.09Q17.33 13.32 17 13.32Q16.67 13.32 16.44 13.09L14.49 11.14Q14.26 10.91 14.26 10.58Q14.26 10.25 14.49 10.02Q14.72 9.79 15.05 9.79Q15.38 9.79 15.61 10.02ZM5.85 11.21H11.25Q11.58 11.21 11.81 11.44Q12.04 11.67 12.04 12Q12.04 12.33 11.81 12.56Q11.58 12.79 11.25 12.79H5.85Q5.52 12.79 5.29 12.56Q5.06 12.33 5.06 12Q5.06 11.67 5.29 11.44Q5.52 11.21 5.85 11.21Z" fill="url(#kg-select-metal)"/>
+      <use href="#kg-select-window" transform="translate(0.07 0.27)" fill="#55555f"/>
+      <path d="M4.8 6.25H19.2Q21.65 6.25 21.65 8.7V15.3Q21.65 17.75 19.2 17.75H4.8Q2.35 17.75 2.35 15.3V8.7Q2.35 6.25 4.8 6.25ZM4.8 7.97Q4.07 7.97 4.07 8.7V15.3Q4.07 16.03 4.8 16.03H19.2Q19.93 16.03 19.93 15.3V8.7Q19.93 7.97 19.2 7.97Z" fill="url(#kg-select-smoke)" stroke="url(#kg-select-bevel)" stroke-width="0.19" stroke-linejoin="round"/>
+      <path d="M15.61 10.02 17 11.41 18.39 10.02Q18.62 9.79 18.95 9.79Q19.28 9.79 19.51 10.02Q19.74 10.25 19.74 10.58Q19.74 10.91 19.51 11.14L17.56 13.09Q17.33 13.32 17 13.32Q16.67 13.32 16.44 13.09L14.49 11.14Q14.26 10.91 14.26 10.58Q14.26 10.25 14.49 10.02Q14.72 9.79 15.05 9.79Q15.38 9.79 15.61 10.02ZM5.85 11.21H11.25Q11.58 11.21 11.81 11.44Q12.04 11.67 12.04 12Q12.04 12.33 11.81 12.56Q11.58 12.79 11.25 12.79H5.85Q5.52 12.79 5.29 12.56Q5.06 12.33 5.06 12Q5.06 11.67 5.29 11.44Q5.52 11.21 5.85 11.21Z" fill="url(#kg-select-metal)" stroke="url(#kg-select-bevel)" stroke-width="0.17" stroke-linejoin="round"/>
     </g>
-    <g id="kg-select-art"><use href="#kg-select-rear"/></g>
+    <linearGradient id="kg-select-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-select-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.11" dy="0.37"/>
+      <feGaussianBlur stdDeviation="0.25"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-select-art"><g filter="url(#kg-select-cast)">
+    <use href="#kg-select-rear"/>
+  </g></g>
     <clipPath id="kg-select-glass"><use href="#kg-select-window"/></clipPath><filter id="kg-select-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-select-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-select-art"/>

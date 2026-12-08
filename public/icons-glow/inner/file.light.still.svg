@@ -23,16 +23,17 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-file-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-file-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-file-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-file-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
     <linearGradient id="kg-file-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
@@ -54,20 +55,53 @@ SOFTWARE.</metadata>
     <g id="kg-file-rear">
       <path d="M13.15 2.95q3.4.8 6.65 5.85l-1.4 3.55-6-2Z" fill="url(#kg-file-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
     </g>
-    <g id="kg-file-art"><g mask="url(#kg-file-outside)">
-    <use href="#kg-file-rear"/>
-  </g>
-  <g clip-path="url(#kg-file-inside)">
-    <g filter="url(#kg-file-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-file-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-file-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.21" dy="0.73"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="kg-file-contact" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.08" dy="0.6"/>
+      <feGaussianBlur stdDeviation="0.31"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.43"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-file-art"><g filter="url(#kg-file-cast)">
+    <g mask="url(#kg-file-outside)">
       <use href="#kg-file-rear"/>
     </g>
-    <use href="#kg-file-window" fill="url(#kg-file-frost)"/>
-    <use href="#kg-file-window" fill="none" stroke="url(#kg-file-edge)" stroke-width="0.95"/>
-    <path d="M4.7 8V6.3q0-2.6 2.8-2.6h4.1" fill="none" stroke="url(#kg-file-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <path d="M13.55 3q1 .2 1.86 1.12l4.02 4.3q.43.48.57 1.02l-4.03-.48q-2.14-.22-2.2-2.27Z" fill="url(#kg-file-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
-  <path d="M7.9 13.3h7.68m-7.68 3.4h5.05" fill="none" stroke="#929297" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M7.9 13.3h7.68m-7.68 3.4h5.05" fill="none" stroke="url(#kg-file-graphite)" stroke-width="1.46" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g mask="url(#kg-file-outside)">
+      <use href="#kg-file-window" transform="translate(0.2 0.59)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-file-inside)">
+      <g filter="url(#kg-file-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-file-rear"/>
+      </g>
+      <use href="#kg-file-window" fill="url(#kg-file-frost)"/>
+      <use href="#kg-file-window" fill="none" stroke="url(#kg-file-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+      <path d="M4.7 8V6.3q0-2.6 2.8-2.6h4.1" fill="none" stroke="url(#kg-file-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M13.55 3q1 .2 1.86 1.12l4.02 4.3q.43.48.57 1.02l-4.03-.48q-2.14-.22-2.2-2.27Z" fill="url(#kg-file-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round" filter="url(#kg-file-contact)"/>
+    <path d="M7.9 13.3h7.68m-7.68 3.4h5.05" fill="none" stroke="#929297" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M7.9 13.3h7.68m-7.68 3.4h5.05" fill="none" stroke="url(#kg-file-graphite)" stroke-width="1.46" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
     <clipPath id="kg-file-glass"><use href="#kg-file-window"/></clipPath><filter id="kg-file-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-file-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-file-art"/>

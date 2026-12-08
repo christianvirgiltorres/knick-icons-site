@@ -23,16 +23,42 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-trend-up-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-trend-up-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-trend-up-window" d="M2.85 16.3 8.25 11.3Q8.51 11.06 8.87 11.05Q9.22 11.04 9.49 11.26L12.14 13.37L17.89 8.55H15.2Q14.81 8.55 14.53 8.27Q14.25 7.99 14.25 7.6Q14.25 7.21 14.53 6.93Q14.81 6.65 15.2 6.65H20.46Q20.5 6.65 20.54 6.65Q20.74 6.66 20.9 6.74Q21.07 6.81 21.2 6.96Q21.33 7.1 21.4 7.27Q21.46 7.44 21.45 7.62V13Q21.45 13.39 21.17 13.67Q20.89 13.95 20.5 13.95Q20.11 13.95 19.83 13.67Q19.55 13.39 19.55 13V9.64L12.76 15.33Q12.16 15.83 11.56 15.34L8.95 13.25L4.15 17.7Q3.86 17.96 3.46 17.95Q3.07 17.93 2.8 17.65Q2.54 17.36 2.55 16.96Q2.57 16.57 2.85 16.3Z"/>
     <g id="kg-trend-up-rear">
-      <path d="M2.85 16.3 8.25 11.3Q8.51 11.06 8.87 11.05Q9.22 11.04 9.49 11.26L12.14 13.37L17.89 8.55H15.2Q14.81 8.55 14.53 8.27Q14.25 7.99 14.25 7.6Q14.25 7.21 14.53 6.93Q14.81 6.65 15.2 6.65H20.46Q20.5 6.65 20.54 6.65Q20.74 6.66 20.9 6.74Q21.07 6.81 21.2 6.96Q21.33 7.1 21.4 7.27Q21.46 7.44 21.45 7.62V13Q21.45 13.39 21.17 13.67Q20.89 13.95 20.5 13.95Q20.11 13.95 19.83 13.67Q19.55 13.39 19.55 13V9.64L12.76 15.33Q12.16 15.83 11.56 15.34L8.95 13.25L4.15 17.7Q3.86 17.96 3.46 17.95Q3.07 17.93 2.8 17.65Q2.54 17.36 2.55 16.96Q2.57 16.57 2.85 16.3Z" fill="url(#kg-trend-up-metal)"/>
+      <use href="#kg-trend-up-window" transform="translate(0.07 0.25)" fill="#55555f"/>
+      <path d="M2.85 16.3 8.25 11.3Q8.51 11.06 8.87 11.05Q9.22 11.04 9.49 11.26L12.14 13.37L17.89 8.55H15.2Q14.81 8.55 14.53 8.27Q14.25 7.99 14.25 7.6Q14.25 7.21 14.53 6.93Q14.81 6.65 15.2 6.65H20.46Q20.5 6.65 20.54 6.65Q20.74 6.66 20.9 6.74Q21.07 6.81 21.2 6.96Q21.33 7.1 21.4 7.27Q21.46 7.44 21.45 7.62V13Q21.45 13.39 21.17 13.67Q20.89 13.95 20.5 13.95Q20.11 13.95 19.83 13.67Q19.55 13.39 19.55 13V9.64L12.76 15.33Q12.16 15.83 11.56 15.34L8.95 13.25L4.15 17.7Q3.86 17.96 3.46 17.95Q3.07 17.93 2.8 17.65Q2.54 17.36 2.55 16.96Q2.57 16.57 2.85 16.3Z" fill="url(#kg-trend-up-metal)" stroke="url(#kg-trend-up-bevel)" stroke-width="0.18" stroke-linejoin="round"/>
     </g>
-    <g id="kg-trend-up-art"><use href="#kg-trend-up-rear"/></g>
+    <linearGradient id="kg-trend-up-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-trend-up-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.1" dy="0.34"/>
+      <feGaussianBlur stdDeviation="0.24"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-trend-up-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-trend-up-window" fill="white"/>
+      <use href="#kg-trend-up-window" fill="black" transform="translate(0.12 0.19)"/>
+    </mask>
+    <g id="kg-trend-up-art"><g filter="url(#kg-trend-up-cast)">
+    <use href="#kg-trend-up-rear"/>
+    <use href="#kg-trend-up-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-trend-up-shoulder)"/>
+  </g></g>
     <clipPath id="kg-trend-up-glass"><use href="#kg-trend-up-window"/></clipPath><filter id="kg-trend-up-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-trend-up-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-trend-up-art"/>

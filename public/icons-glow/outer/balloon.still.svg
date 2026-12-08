@@ -22,17 +22,18 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="kg-balloon-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-balloon-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-balloon-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
+    <radialGradient id="kg-balloon-frost" cx=".31" cy=".22" r=".91">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
+    </radialGradient>
     <linearGradient id="kg-balloon-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
       <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
@@ -56,17 +57,39 @@ SOFTWARE.</metadata>
       <path d="m12 16.35 1.68 2.67h-3.36Z" fill="url(#kg-balloon-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
       <circle cx="10.31" cy="7.59" r="3.4" fill="url(#kg-balloon-graphite)"/>
     </g>
-    <g id="kg-balloon-art"><g mask="url(#kg-balloon-outside)">
-    <use href="#kg-balloon-rear"/>
-  </g>
-  <g clip-path="url(#kg-balloon-inside)">
-    <g filter="url(#kg-balloon-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-balloon-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-balloon-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.17" dy="0.59"/>
+      <feGaussianBlur stdDeviation="0.56"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-balloon-art"><g filter="url(#kg-balloon-cast)">
+    <g mask="url(#kg-balloon-outside)">
       <use href="#kg-balloon-rear"/>
     </g>
-    <use href="#kg-balloon-window" fill="url(#kg-balloon-frost)"/>
-    <use href="#kg-balloon-window" fill="none" stroke="url(#kg-balloon-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="M7.38 9.24Q7.31 6.43 9.81 5" fill="none" stroke="url(#kg-balloon-edge)" stroke-width="0.76" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g mask="url(#kg-balloon-outside)">
+      <use href="#kg-balloon-window" transform="translate(0.16 0.48)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-balloon-inside)">
+      <g filter="url(#kg-balloon-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-balloon-rear"/>
+      </g>
+      <use href="#kg-balloon-window" fill="url(#kg-balloon-frost)"/>
+      <use href="#kg-balloon-window" fill="none" stroke="url(#kg-balloon-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+    </g>
+    <path d="M7.38 9.24Q7.31 6.43 9.81 5" fill="none" stroke="url(#kg-balloon-edge)" stroke-width="0.76" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
     <filter id="kg-balloon-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-balloon-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-balloon-art" filter="url(#kg-balloon-halo)"/></mask><radialGradient id="kg-balloon-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-balloon-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-balloon-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-balloon-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-balloon-shade)" opacity="0.6"/></g></g>

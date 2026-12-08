@@ -23,17 +23,45 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
   <defs>
-    <linearGradient id="kg-search-mist" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
-      <stop stop-color="#c9c9d0"/>
-      <stop offset=".48" stop-color="#aba9b3"/>
-      <stop offset="1" stop-color="#53535e"/>
+    <linearGradient id="kg-search-mist" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6cf"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#7e7e89"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-search-window" d="M10.3 2.4C14.55 2.4 18 5.85 18 10.1C18 11.85 17.49 13.28 16.58 14.58Q16.19 15.19 16.82 15.71L21.93 19.84C23.48 21.09 21.26 23.45 19.93 21.96L15.47 16.94Q14.96 16.34 14.35 16.7C13.06 17.46 11.77 17.8 10.3 17.8C6.05 17.8 2.6 14.35 2.6 10.1C2.6 5.85 6.05 2.4 10.3 2.4ZM10.3 4.15C7.01 4.15 4.35 6.81 4.35 10.1C4.35 13.39 7.01 16.05 10.3 16.05C13.59 16.05 16.25 13.39 16.25 10.1C16.25 6.81 13.59 4.15 10.3 4.15Z"/>
     <g id="kg-search-rear">
-      <use href="#kg-search-window" fill="url(#kg-search-mist)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width=".22"/>
+      <use href="#kg-search-window" transform="translate(0.07 0.27)" fill="#55555f"/>
+      <use href="#kg-search-window" fill="url(#kg-search-mist)" stroke="url(#kg-search-bevel)" stroke-width="0.19" stroke-linejoin="round"/>
     </g>
-    <g id="kg-search-art"><use href="#kg-search-rear"/>
-  <path d="M4.07 8.34Q4.96 5.12 7.92 4.04Q8.14 3.96 8.22 4.18Q8.26 4.29 8.23 4.37Q8.19 4.44 8.08 4.48Q5.34 5.48 4.53 8.46Q4.46 8.69 4.24 8.63Q4.12 8.6 4.08 8.52Q4.04 8.45 4.07 8.34Z" fill="#e5e5e9"/></g>
+    <linearGradient id="kg-search-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-search-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.11" dy="0.37"/>
+      <feGaussianBlur stdDeviation="0.25"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="kg-search-lens-seat" x1=".15" y1="0" x2=".77" y2="1">
+      <stop offset="0" stop-color="#484855"/>
+      <stop offset="0.27" stop-color="#787885"/>
+      <stop offset="0.67" stop-color="#b9b9c4"/>
+      <stop offset="1" stop-color="#f1f1f6"/>
+    </linearGradient>
+    <g id="kg-search-art"><g filter="url(#kg-search-cast)">
+    <use href="#kg-search-rear"/>
+    <circle cx="10.3" cy="10.1" r="6.03" fill="none" stroke="url(#kg-search-lens-seat)" stroke-width=".31"/>
+    <path d="M4.07 8.34Q4.96 5.12 7.92 4.04Q8.14 3.96 8.22 4.18Q8.26 4.29 8.23 4.37Q8.19 4.44 8.08 4.48Q5.34 5.48 4.53 8.46Q4.46 8.69 4.24 8.63Q4.12 8.6 4.08 8.52Q4.04 8.45 4.07 8.34Z" fill="#e5e5e9"/>
+  </g></g>
     <filter id="kg-search-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-search-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-search-art" filter="url(#kg-search-halo)"/></mask><radialGradient id="kg-search-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-search-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-search-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-search-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-search-shade)" opacity="0.6"/></g></g>

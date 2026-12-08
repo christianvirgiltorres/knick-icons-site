@@ -22,21 +22,23 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-help-circle-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="knick-help-circle-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="knick-help-circle-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
-      <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
-      <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
-      <stop offset="1" stop-color="#56565c" stop-opacity="1"/>
+    <linearGradient id="knick-help-circle-steel" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d1d1d8"/>
+      <stop offset="0.27" stop-color="#aaaab3"/>
+      <stop offset="0.66" stop-color="#81818b"/>
+      <stop offset="1" stop-color="#575762"/>
     </linearGradient>
-    <linearGradient id="knick-help-circle-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="knick-help-circle-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
     <linearGradient id="knick-help-circle-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
@@ -58,19 +60,41 @@ SOFTWARE.</metadata>
     <g id="knick-help-circle-rear">
       <path d="M3.57 14.4c1.36 3.19 4.2 5.84 8.48 5.84s7.27-2.54 8.58-5.82c-.63 4.42-4.08 7.2-8.58 7.2s-7.91-2.81-8.48-7.22Z" fill="url(#knick-help-circle-steel)"/>
     </g>
+    <linearGradient id="knick-help-circle-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="knick-help-circle-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.19" dy="0.66"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <g mask="url(#knick-help-circle-outside)">
-    <use href="#knick-help-circle-rear"/>
-  </g>
-  <g clip-path="url(#knick-help-circle-inside)">
-    <g filter="url(#knick-help-circle-diffuse)" transform="translate(.12 .36)">
+  <g filter="url(#knick-help-circle-cast)">
+    <g mask="url(#knick-help-circle-outside)">
       <use href="#knick-help-circle-rear"/>
     </g>
-    <use href="#knick-help-circle-window" fill="url(#knick-help-circle-frost)"/>
-    <use href="#knick-help-circle-window" fill="none" stroke="url(#knick-help-circle-edge)" stroke-width="0.95"/>
-    <path d="M4.45 8.65a8.3 8.3 0 0 1 6.9-5.17" fill="none" stroke="url(#knick-help-circle-edge)" stroke-width="0.49" stroke-linecap="round" stroke-linejoin="round"/>
+    <g mask="url(#knick-help-circle-outside)">
+      <use href="#knick-help-circle-window" transform="translate(0.18 0.53)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#knick-help-circle-inside)">
+      <g filter="url(#knick-help-circle-diffuse)" transform="translate(.12 .36)">
+        <use href="#knick-help-circle-rear"/>
+      </g>
+      <use href="#knick-help-circle-window" fill="url(#knick-help-circle-frost)"/>
+      <use href="#knick-help-circle-window" fill="none" stroke="url(#knick-help-circle-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+      <path d="M4.45 8.65a8.3 8.3 0 0 1 6.9-5.17" fill="none" stroke="url(#knick-help-circle-edge)" stroke-width="0.49" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M9.14 9.13c.17-1.66 1.44-2.47 3.03-2.47 1.68 0 2.83.96 2.83 2.44 0 1.2-.7 1.8-1.83 2.52-.95.61-1.29 1.1-1.29 2.11" fill="none" stroke="#929297" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M9.14 9.13c.17-1.66 1.44-2.47 3.03-2.47 1.68 0 2.83.96 2.83 2.44 0 1.2-.7 1.8-1.83 2.52-.95.61-1.29 1.1-1.29 2.11" fill="none" stroke="url(#knick-help-circle-graphite)" stroke-width="1.74" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="11.9" cy="16.97" r="1.05" fill="url(#knick-help-circle-graphite)"/>
   </g>
-  <path d="M9.14 9.13c.17-1.66 1.44-2.47 3.03-2.47 1.68 0 2.83.96 2.83 2.44 0 1.2-.7 1.8-1.83 2.52-.95.61-1.29 1.1-1.29 2.11" fill="none" stroke="#929297" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M9.14 9.13c.17-1.66 1.44-2.47 3.03-2.47 1.68 0 2.83.96 2.83 2.44 0 1.2-.7 1.8-1.83 2.52-.95.61-1.29 1.1-1.29 2.11" fill="none" stroke="url(#knick-help-circle-graphite)" stroke-width="1.74" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="11.9" cy="16.97" r="1.05" fill="url(#knick-help-circle-graphite)"/>
 </svg>

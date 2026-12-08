@@ -22,22 +22,17 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-headset-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="knick-headset-graphite" gradientUnits="userSpaceOnUse" x1="3" y1="3" x2="21" y2="10">
+      <stop offset="0" stop-color="#55555f"/>
+      <stop offset="0.24" stop-color="#a4a4ac"/>
+      <stop offset="0.66" stop-color="#797982"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="knick-headset-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="knick-headset-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    <linearGradient id="knick-headset-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
     <path id="knick-headset-window" d="M5.05 11.25h0.65a2.55 2.55 0 0 1 2.55 2.55v3.18a2.55 2.55 0 0 1 -2.55 2.55h-0.65a2.55 2.55 0 0 1 -2.55 -2.55v-3.18a2.55 2.55 0 0 1 2.55 -2.55ZM18.3 11.25h0.65a2.55 2.55 0 0 1 2.55 2.55v3.18a2.55 2.55 0 0 1 -2.55 2.55h-0.65a2.55 2.55 0 0 1 -2.55 -2.55v-3.18a2.55 2.55 0 0 1 2.55 -2.55Z" fill-rule="nonzero" clip-rule="nonzero"/>
     <clipPath id="knick-headset-inside">
@@ -53,20 +48,48 @@ SOFTWARE.</metadata>
     <g id="knick-headset-rear">
       <path d="M3.79 14.23V11.6a8.21 8.21 0 1 1 16.42 0v2.63" fill="none" stroke="#929297" stroke-width="2.36" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M3.79 14.23V11.6a8.21 8.21 0 1 1 16.42 0v2.63" fill="none" stroke="url(#knick-headset-graphite)" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M19.28 16.37v1.11q0 4.01-7 3.7" fill="none" stroke="#929297" stroke-width="1.69" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M19.28 16.37v1.11q0 4.01-7 3.7" fill="none" stroke="url(#knick-headset-graphite)" stroke-width="1.48" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M19.25 16.55v.88q0 4.06-5.05 3.77l-2.46-.19" fill="none" stroke="#929297" stroke-width="1.48" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M19.25 16.55v.88q0 4.06-5.05 3.77l-2.46-.19" fill="none" stroke="url(#knick-headset-satin)" stroke-width="1.22" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
+    <linearGradient id="knick-headset-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="knick-headset-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.15" dy="0.52"/>
+      <feGaussianBlur stdDeviation="0.39"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="knick-headset-satin" gradientUnits="userSpaceOnUse" x1="5" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#bcbcc5" stop-opacity="1"/>
+      <stop offset=".35" stop-color="#9999a4" stop-opacity="1"/>
+      <stop offset=".77" stop-color="#777783" stop-opacity="1"/>
+      <stop offset="1" stop-color="#686875" stop-opacity="1"/>
+    </linearGradient>
   </defs>
-  <g mask="url(#knick-headset-outside)">
-    <use href="#knick-headset-rear"/>
-  </g>
-  <g clip-path="url(#knick-headset-inside)">
-    <g filter="url(#knick-headset-diffuse)" transform="translate(.12 .36)">
+  <g filter="url(#knick-headset-cast)">
+    <g mask="url(#knick-headset-outside)">
       <use href="#knick-headset-rear"/>
     </g>
-    <use href="#knick-headset-window" fill="url(#knick-headset-frost)"/>
-    <use href="#knick-headset-window" fill="none" stroke="url(#knick-headset-edge)" stroke-width="0.95"/>
+    <g mask="url(#knick-headset-outside)">
+      <use href="#knick-headset-window" transform="translate(0.14 0.42)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#knick-headset-inside)">
+      <g filter="url(#knick-headset-diffuse)" transform="translate(.12 .36)">
+        <use href="#knick-headset-rear"/>
+      </g>
+      <use href="#knick-headset-window" fill="url(#knick-headset-frost)"/>
+      <use href="#knick-headset-window" fill="none" stroke="url(#knick-headset-bevel)" stroke-width="0.53" stroke-linejoin="round"/>
+    </g>
+    <rect x="8.22" y="19.83" width="4.85" height="2.37" rx="1.15" fill="url(#knick-headset-satin)" stroke="#777882" stroke-width=".22"/>
+    <path d="M9.27 20.45h1.97" fill="none" stroke="#e9e9f0" stroke-width=".31" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <path d="M10.86 19.8h2.24a1.14 1.14 0 0 1 1.14 1.14v0.02a1.14 1.14 0 0 1 -1.14 1.14h-2.24a1.14 1.14 0 0 1 -1.14 -1.14v-0.02a1.14 1.14 0 0 1 1.14 -1.14Z" fill="url(#knick-headset-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
-  <path d="M11.2 20.65h2.2" stroke="#d5d5da" stroke-width=".9" stroke-linecap="round"/>
 </svg>

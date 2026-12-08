@@ -23,22 +23,17 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-confetti-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-confetti-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-confetti-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-confetti-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    <linearGradient id="kg-confetti-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
     <path id="kg-confetti-window" d="M3.17 20.22 7.48 7.94q.55-1.51 1.75-.27l7.05 7.23q1.07 1.11-.28 1.63L4.35 21.45q-1.83.72-1.18-1.23Z" fill-rule="nonzero" clip-rule="nonzero"/>
     <clipPath id="kg-confetti-inside">
@@ -59,18 +54,40 @@ SOFTWARE.</metadata>
       <circle cx="20.88" cy="13.13" r="0.91" fill="url(#kg-confetti-graphite)"/>
       <circle cx="8.82" cy="3.7" r="0.91" fill="url(#kg-confetti-graphite)"/>
     </g>
-    <g id="kg-confetti-art"><g mask="url(#kg-confetti-outside)">
-    <use href="#kg-confetti-rear"/>
-  </g>
-  <g clip-path="url(#kg-confetti-inside)">
-    <g filter="url(#kg-confetti-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-confetti-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-confetti-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.18" dy="0.63"/>
+      <feGaussianBlur stdDeviation="0.48"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-confetti-art"><g filter="url(#kg-confetti-cast)">
+    <g mask="url(#kg-confetti-outside)">
       <use href="#kg-confetti-rear"/>
     </g>
-    <use href="#kg-confetti-window" fill="url(#kg-confetti-frost)"/>
-    <use href="#kg-confetti-window" fill="none" stroke="url(#kg-confetti-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="m5.51 15.18 3.03 3.27" fill="none" stroke="#929297" stroke-width="1.33" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="m5.51 15.18 3.03 3.27" fill="none" stroke="url(#kg-confetti-graphite)" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g mask="url(#kg-confetti-outside)">
+      <use href="#kg-confetti-window" transform="translate(0.17 0.51)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-confetti-inside)">
+      <g filter="url(#kg-confetti-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-confetti-rear"/>
+      </g>
+      <use href="#kg-confetti-window" fill="url(#kg-confetti-frost)"/>
+      <use href="#kg-confetti-window" fill="none" stroke="url(#kg-confetti-bevel)" stroke-width="0.6" stroke-linejoin="round"/>
+    </g>
+    <path d="m5.51 15.18 3.03 3.27" fill="none" stroke="#929297" stroke-width="1.33" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m5.51 15.18 3.03 3.27" fill="none" stroke="url(#kg-confetti-graphite)" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
     <filter id="kg-confetti-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-confetti-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-confetti-art" filter="url(#kg-confetti-halo)"/></mask><radialGradient id="kg-confetti-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-confetti-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-confetti-glass"><use href="#kg-confetti-window"/></clipPath><filter id="kg-confetti-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-confetti-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>

@@ -24,19 +24,38 @@ SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
   <defs>
     <path id="kg-airplane-window" d="M11.02 3.83q.98-2.66 1.96 0l.85 5.62 7.08 4.73q.72.49.44 1.28l-.38 1.06-7.31-2.09-.51 4.43 2.24 1.62v1.02L12 20.43l-3.39 1.07v-1.02l2.24-1.62-.51-4.43-7.31 2.09-.38-1.06q-.28-.79.44-1.28l7.08-4.73Z"/>
-    <linearGradient id="kg-airplane-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="kg-airplane-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="kg-airplane-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="kg-airplane-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
-    <g id="kg-airplane-art"><use id="kg-airplane-rear" href="#kg-airplane-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#kg-airplane-window" fill="url(#kg-airplane-face)" stroke="url(#kg-airplane-rim)" stroke-width=".34"/></g>
+    <filter id="kg-airplane-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.13" dy="0.44"/>
+      <feGaussianBlur stdDeviation="0.33"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-airplane-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-airplane-window" fill="white"/>
+      <use href="#kg-airplane-window" fill="black" transform="translate(0.15 0.24)"/>
+    </mask>
+    <g id="kg-airplane-art"><g filter="url(#kg-airplane-cast)">
+    <use id="kg-airplane-rear" href="#kg-airplane-window" transform="translate(0.09 0.39)" fill="#55555f"/>
+    <use href="#kg-airplane-window" fill="url(#kg-airplane-face)" stroke="url(#kg-airplane-bevel)" stroke-width="0.29" stroke-linejoin="round"/>
+    <use href="#kg-airplane-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-airplane-shoulder)"/>
+  </g></g>
     <filter id="kg-airplane-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-airplane-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-airplane-art" filter="url(#kg-airplane-halo)"/></mask><radialGradient id="kg-airplane-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-airplane-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-airplane-glass"><use href="#kg-airplane-window"/></clipPath><filter id="kg-airplane-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-airplane-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>

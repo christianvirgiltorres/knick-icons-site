@@ -23,23 +23,18 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-campfire-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-campfire-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-campfire-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-campfire-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
+    <radialGradient id="kg-campfire-frost" cx=".31" cy=".22" r=".91">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
+    </radialGradient>
     <path id="kg-campfire-window" d="M12.96 2.14c1.42 4.68.79 6.45.39 7.68 1.97-.73 2.57-2.08 2.79-3.23 3.91 4.03 4.33 9.99-.53 11.94-2.99 1.29-7.17 1.08-9.25-1.29-2.52-2.87-.81-6.71 1.42-9.28.31 1.28.41 1.65 1.14 2.37.42-3.21 2.66-5.71 4.04-8.19Z" fill-rule="nonzero" clip-rule="nonzero"/>
     <clipPath id="kg-campfire-inside">
       <use href="#kg-campfire-window"/>
@@ -55,17 +50,50 @@ SOFTWARE.</metadata>
       <path d="m4.4 17.74 14.17 3.37M4.79 21.1l14.65-3.61" fill="none" stroke="#929297" stroke-width="2.23" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="m4.4 17.74 14.17 3.37M4.79 21.1l14.65-3.61" fill="none" stroke="url(#kg-campfire-graphite)" stroke-width="2.02" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <g id="kg-campfire-art"><g mask="url(#kg-campfire-outside)">
-    <use href="#kg-campfire-rear"/>
-  </g>
-  <g clip-path="url(#kg-campfire-inside)">
-    <g filter="url(#kg-campfire-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-campfire-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-campfire-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.17" dy="0.59"/>
+      <feGaussianBlur stdDeviation="0.56"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="kg-campfire-contact" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.08" dy="0.6"/>
+      <feGaussianBlur stdDeviation="0.31"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.43"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-campfire-art"><g filter="url(#kg-campfire-cast)">
+    <g mask="url(#kg-campfire-outside)">
       <use href="#kg-campfire-rear"/>
     </g>
-    <use href="#kg-campfire-window" fill="url(#kg-campfire-frost)"/>
-    <use href="#kg-campfire-window" fill="none" stroke="url(#kg-campfire-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="M12.39 11.67c1.78 2.4 2.81 4.64 1.52 5.72-1.21.94-2.96.86-3.71-.22-1.07-1.59 1.09-3.57 2.19-5.5Z" fill="url(#kg-campfire-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/></g>
+    <g mask="url(#kg-campfire-outside)">
+      <use href="#kg-campfire-window" transform="translate(0.16 0.48)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-campfire-inside)">
+      <g filter="url(#kg-campfire-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-campfire-rear"/>
+      </g>
+      <use href="#kg-campfire-window" fill="url(#kg-campfire-frost)"/>
+      <use href="#kg-campfire-window" fill="none" stroke="url(#kg-campfire-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+    </g>
+    <path d="M12.39 11.67c1.78 2.4 2.81 4.64 1.52 5.72-1.21.94-2.96.86-3.71-.22-1.07-1.59 1.09-3.57 2.19-5.5Z" fill="url(#kg-campfire-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round" filter="url(#kg-campfire-contact)"/>
+  </g></g>
     <clipPath id="kg-campfire-glass"><use href="#kg-campfire-window"/></clipPath><filter id="kg-campfire-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-campfire-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-campfire-art"/>

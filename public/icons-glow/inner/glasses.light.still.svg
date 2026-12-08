@@ -23,49 +23,32 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-glasses-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-glasses-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-glasses-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-glasses-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
-    <path id="kg-glasses-window" d="M2.32 13.56a4.38 4.38 0 1 0 8.76 0a4.38 4.38 0 1 0 -8.76 0ZM12.92 13.56a4.38 4.38 0 1 0 8.76 0a4.38 4.38 0 1 0 -8.76 0Z" fill-rule="nonzero" clip-rule="nonzero"/>
-    <clipPath id="kg-glasses-inside">
-      <use href="#kg-glasses-window"/>
-    </clipPath>
-    <mask id="kg-glasses-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
-      <rect width="24" height="24" fill="white"/>
-      <use href="#kg-glasses-window" fill="black"/>
-    </mask>
-    <filter id="kg-glasses-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1.17"/>
-    </filter>
+    <path id="kg-glasses-window" d="M2.35 12q0-1.35 1.42-1.48l5.61-.25q1.61-.04 1.56 1.55l-.18 2.16q-.32 3.51-3.81 3.65-3.74.11-4.32-3.06Z M21.65 12q0-1.35-1.42-1.48l-5.61-.25q-1.61-.04-1.56 1.55l.18 2.16q.32 3.51 3.81 3.65 3.74.11 4.32-3.06Z" fill-rule="nonzero" clip-rule="nonzero"/>
     <g id="kg-glasses-rear">
-      <path d="M2.61 13.18 3.97 6.7q.35-1.35 1.63-1.42m15.79 7.9L20.03 6.7q-.35-1.35-1.63-1.42M10.88 13.16q1.11-1.28 2.24 0" fill="none" stroke="#929297" stroke-width="1.66" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M2.61 13.18 3.97 6.7q.35-1.35 1.63-1.42m15.79 7.9L20.03 6.7q-.35-1.35-1.63-1.42M10.88 13.16q1.11-1.28 2.24 0" fill="none" stroke="url(#kg-glasses-graphite)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="6.67" cy="14.18" r="3.7" fill="url(#kg-glasses-graphite)"/>
-      <circle cx="17.33" cy="14.18" r="3.7" fill="url(#kg-glasses-graphite)"/>
+      <path d="M2.72 12.18 4.1 7.05q.24-1.01 1.42-1.14m15.76 6.27L19.9 7.05q-.24-1.01-1.42-1.14" fill="none" stroke="url(#kg-glasses-satin)" stroke-width="1.32" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M10.48 12.75q1.52-1.55 3.04 0" fill="none" stroke="url(#kg-glasses-graphite)" stroke-width="1.32" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <g id="kg-glasses-art"><g mask="url(#kg-glasses-outside)">
+    <linearGradient id="kg-glasses-satin" gradientUnits="userSpaceOnUse" x1="5" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#bcbcc5" stop-opacity="1"/>
+      <stop offset=".35" stop-color="#9999a4" stop-opacity="1"/>
+      <stop offset=".77" stop-color="#777783" stop-opacity="1"/>
+      <stop offset="1" stop-color="#686875" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="kg-glasses-lens-tint" x1=".15" y1="0" x2=".84" y2="1">
+      <stop offset="0" stop-color="#d9d9e1" stop-opacity=".42"/>
+      <stop offset=".48" stop-color="#b7b8c5" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#898b9a" stop-opacity=".34"/>
+    </linearGradient>
+    <g id="kg-glasses-art"><g>
     <use href="#kg-glasses-rear"/>
-  </g>
-  <g clip-path="url(#kg-glasses-inside)">
-    <g filter="url(#kg-glasses-diffuse)" transform="translate(.12 .36)">
-      <use href="#kg-glasses-rear"/>
-    </g>
-    <use href="#kg-glasses-window" fill="url(#kg-glasses-frost)"/>
-    <use href="#kg-glasses-window" fill="none" stroke="url(#kg-glasses-edge)" stroke-width="0.95"/>
+    <use href="#kg-glasses-window" fill="url(#kg-glasses-lens-tint)" stroke="url(#kg-glasses-satin)" stroke-width="1.03" stroke-linejoin="round"/>
+    <path d="M3.68 12.66q.02-.76.8-.79l1.95-.1m7.8.81q.02-.74.78-.69l1.73.08" fill="none" stroke="#f2f2f6" stroke-width=".40" stroke-linecap="round" stroke-linejoin="round"/>
   </g></g>
     <clipPath id="kg-glasses-glass"><use href="#kg-glasses-window"/></clipPath><filter id="kg-glasses-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-glasses-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>

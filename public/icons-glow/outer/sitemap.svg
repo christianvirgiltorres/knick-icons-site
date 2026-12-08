@@ -23,22 +23,49 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
   <defs>
-    <linearGradient id="kg-sitemap-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#a9a9b4"/>
-      <stop offset=".5" stop-color="#777784"/>
-      <stop offset="1" stop-color="#4e4e58"/>
+    <linearGradient id="kg-sitemap-smoke" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#b5b5be"/>
+      <stop offset="0.27" stop-color="#898993"/>
+      <stop offset="0.66" stop-color="#64646f"/>
+      <stop offset="1" stop-color="#464650"/>
     </linearGradient>
-    <linearGradient id="kg-sitemap-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-sitemap-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-sitemap-window" d="M12.82 7V11.18H19.15Q19.49 11.18 19.73 11.42Q19.97 11.66 19.98 12V16.3Q19.97 16.64 19.73 16.88Q19.49 17.12 19.15 17.12Q18.81 17.12 18.57 16.88Q18.32 16.64 18.32 16.3V12.82H12.82V16.4Q12.82 16.74 12.58 16.98Q12.34 17.22 12 17.22Q11.66 17.22 11.42 16.98Q11.17 16.74 11.18 16.4V12.82H5.67V16.3Q5.67 16.64 5.43 16.88Q5.19 17.12 4.85 17.12Q4.51 17.12 4.27 16.88Q4.02 16.64 4.03 16.3V12Q4.02 11.66 4.27 11.42Q4.51 11.18 4.85 11.18H11.18V7Q11.17 6.66 11.42 6.42Q11.66 6.18 12 6.18Q12.34 6.18 12.58 6.42Q12.82 6.66 12.82 7Z"/>
     <g id="kg-sitemap-rear">
-      <path d="M12.82 7V11.18H19.15Q19.49 11.18 19.73 11.42Q19.97 11.66 19.98 12V16.3Q19.97 16.64 19.73 16.88Q19.49 17.12 19.15 17.12Q18.81 17.12 18.57 16.88Q18.32 16.64 18.32 16.3V12.82H12.82V16.4Q12.82 16.74 12.58 16.98Q12.34 17.22 12 17.22Q11.66 17.22 11.42 16.98Q11.17 16.74 11.18 16.4V12.82H5.67V16.3Q5.67 16.64 5.43 16.88Q5.19 17.12 4.85 17.12Q4.51 17.12 4.27 16.88Q4.02 16.64 4.03 16.3V12Q4.02 11.66 4.27 11.42Q4.51 11.18 4.85 11.18H11.18V7Q11.17 6.66 11.42 6.42Q11.66 6.18 12 6.18Q12.34 6.18 12.58 6.42Q12.82 6.66 12.82 7Z" fill="url(#kg-sitemap-smoke)"/>
-      <path d="M9.92 2.6H14.08Q15 2.6 15 3.52V6.13Q15 7.05 14.08 7.05H9.92Q9 7.05 9 6.13V3.52Q9 2.6 9.92 2.6ZM10.45 16.2H13.55Q14.55 16.2 14.55 17.2V20.3Q14.55 21.3 13.55 21.3H10.45Q9.45 21.3 9.45 20.3V17.2Q9.45 16.2 10.45 16.2ZM17.6 16.2H20.7Q21.7 16.2 21.7 17.2V20.3Q21.7 21.3 20.7 21.3H17.6Q16.6 21.3 16.6 20.3V17.2Q16.6 16.2 17.6 16.2ZM3.3 16.2H6.4Q7.4 16.2 7.4 17.2V20.3Q7.4 21.3 6.4 21.3H3.3Q2.3 21.3 2.3 20.3V17.2Q2.3 16.2 3.3 16.2Z" fill="url(#kg-sitemap-metal)"/>
+      <use href="#kg-sitemap-window" transform="translate(0.07 0.26)" fill="#55555f"/>
+      <path d="M12.82 7V11.18H19.15Q19.49 11.18 19.73 11.42Q19.97 11.66 19.98 12V16.3Q19.97 16.64 19.73 16.88Q19.49 17.12 19.15 17.12Q18.81 17.12 18.57 16.88Q18.32 16.64 18.32 16.3V12.82H12.82V16.4Q12.82 16.74 12.58 16.98Q12.34 17.22 12 17.22Q11.66 17.22 11.42 16.98Q11.17 16.74 11.18 16.4V12.82H5.67V16.3Q5.67 16.64 5.43 16.88Q5.19 17.12 4.85 17.12Q4.51 17.12 4.27 16.88Q4.02 16.64 4.03 16.3V12Q4.02 11.66 4.27 11.42Q4.51 11.18 4.85 11.18H11.18V7Q11.17 6.66 11.42 6.42Q11.66 6.18 12 6.18Q12.34 6.18 12.58 6.42Q12.82 6.66 12.82 7Z" fill="url(#kg-sitemap-smoke)" stroke="url(#kg-sitemap-bevel)" stroke-width="0.18" stroke-linejoin="round"/>
+      <path d="M9.92 2.6H14.08Q15 2.6 15 3.52V6.13Q15 7.05 14.08 7.05H9.92Q9 7.05 9 6.13V3.52Q9 2.6 9.92 2.6ZM10.45 16.2H13.55Q14.55 16.2 14.55 17.2V20.3Q14.55 21.3 13.55 21.3H10.45Q9.45 21.3 9.45 20.3V17.2Q9.45 16.2 10.45 16.2ZM17.6 16.2H20.7Q21.7 16.2 21.7 17.2V20.3Q21.7 21.3 20.7 21.3H17.6Q16.6 21.3 16.6 20.3V17.2Q16.6 16.2 17.6 16.2ZM3.3 16.2H6.4Q7.4 16.2 7.4 17.2V20.3Q7.4 21.3 6.4 21.3H3.3Q2.3 21.3 2.3 20.3V17.2Q2.3 16.2 3.3 16.2Z" fill="url(#kg-sitemap-metal)" stroke="url(#kg-sitemap-bevel)" stroke-width="0.23" stroke-linejoin="round"/>
     </g>
-    <g id="kg-sitemap-art"><use href="#kg-sitemap-rear"/></g>
+    <linearGradient id="kg-sitemap-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-sitemap-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.1" dy="0.35"/>
+      <feGaussianBlur stdDeviation="0.24"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.22"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-sitemap-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-sitemap-window" fill="white"/>
+      <use href="#kg-sitemap-window" fill="black" transform="translate(0.12 0.17)"/>
+    </mask>
+    <g id="kg-sitemap-art"><g filter="url(#kg-sitemap-cast)">
+    <use href="#kg-sitemap-rear"/>
+    <use href="#kg-sitemap-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-sitemap-shoulder)"/>
+  </g></g>
     <filter id="kg-sitemap-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-sitemap-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-sitemap-art" filter="url(#kg-sitemap-halo)"/></mask><radialGradient id="kg-sitemap-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-sitemap-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-sitemap-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-sitemap-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-sitemap-shade)" opacity="0.6"/></g></g>

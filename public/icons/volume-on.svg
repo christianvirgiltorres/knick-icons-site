@@ -22,21 +22,43 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-volume-on-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#e1e1e7"/>
-      <stop offset=".5" stop-color="#adaeb8"/>
-      <stop offset="1" stop-color="#757683"/>
+    <linearGradient id="knick-volume-on-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4dd"/>
+      <stop offset="0.27" stop-color="#b9b9c4"/>
+      <stop offset="0.66" stop-color="#9797a4"/>
+      <stop offset="1" stop-color="#72727f"/>
     </linearGradient>
-    <linearGradient id="knick-volume-on-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="knick-volume-on-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="knick-volume-on-window" d="M3.55 9.05H6.55L11.52 5.04C12.23 4.45 13.05 4.8 13.05 5.72V18.28C13.05 19.2 12.23 19.55 11.52 18.96L6.55 14.95H3.55Q2.3 14.95 2.3 13.7V10.3Q2.3 9.05 3.55 9.05Z"/>
     <g id="knick-volume-on-rear">
-      <path d="M3.55 9.05H6.55L11.52 5.04C12.23 4.45 13.05 4.8 13.05 5.72V18.28C13.05 19.2 12.23 19.55 11.52 18.96L6.55 14.95H3.55Q2.3 14.95 2.3 13.7V10.3Q2.3 9.05 3.55 9.05Z" fill="url(#knick-volume-on-frost)"/>
-      <path d="M15.68 9.02C16.22 8.67 16.8 8.84 17.14 9.32C18.43 11.09 18.43 12.91 17.14 14.68C16.8 15.16 16.22 15.33 15.68 14.98C15.24 14.68 15.18 14.09 15.5 13.61C16.27 12.52 16.27 11.48 15.5 10.39C15.18 9.91 15.24 9.32 15.68 9.02ZM18.68 6.05C19.16 5.72 19.77 5.85 20.13 6.31C22.83 9.87 22.83 14.13 20.13 17.69C19.77 18.15 19.16 18.28 18.68 17.95C18.21 17.62 18.15 17.04 18.47 16.57C20.66 13.7 20.66 10.3 18.47 7.43C18.15 6.96 18.21 6.38 18.68 6.05Z" fill="url(#knick-volume-on-metal)"/>
+      <use href="#knick-volume-on-window" transform="translate(0.11 0.45)" fill="#55555f"/>
+      <path d="M3.55 9.05H6.55L11.52 5.04C12.23 4.45 13.05 4.8 13.05 5.72V18.28C13.05 19.2 12.23 19.55 11.52 18.96L6.55 14.95H3.55Q2.3 14.95 2.3 13.7V10.3Q2.3 9.05 3.55 9.05Z" fill="url(#knick-volume-on-frost)" stroke="url(#knick-volume-on-bevel)" stroke-width="0.33" stroke-linejoin="round"/>
+      <path d="M15.68 9.02C16.22 8.67 16.8 8.84 17.14 9.32C18.43 11.09 18.43 12.91 17.14 14.68C16.8 15.16 16.22 15.33 15.68 14.98C15.24 14.68 15.18 14.09 15.5 13.61C16.27 12.52 16.27 11.48 15.5 10.39C15.18 9.91 15.24 9.32 15.68 9.02ZM18.68 6.05C19.16 5.72 19.77 5.85 20.13 6.31C22.83 9.87 22.83 14.13 20.13 17.69C19.77 18.15 19.16 18.28 18.68 17.95C18.21 17.62 18.15 17.04 18.47 16.57C20.66 13.7 20.66 10.3 18.47 7.43C18.15 6.96 18.21 6.38 18.68 6.05Z" fill="url(#knick-volume-on-metal)" stroke="url(#knick-volume-on-bevel)" stroke-width="0.19" stroke-linejoin="round"/>
     </g>
+    <linearGradient id="knick-volume-on-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="knick-volume-on-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.18" dy="0.6"/>
+      <feGaussianBlur stdDeviation="0.46"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <use href="#knick-volume-on-rear"/>
+  <g filter="url(#knick-volume-on-cast)">
+    <use href="#knick-volume-on-rear"/>
+  </g>
 </svg>

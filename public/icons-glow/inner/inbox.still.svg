@@ -23,22 +23,17 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-inbox-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-inbox-graphite" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-inbox-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-inbox-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    <linearGradient id="kg-inbox-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
     <path id="kg-inbox-window" d="M2.15 13.05q0-1.05 1.15-1.05h4.55q.85 0 1.16.93l.49 1.39q.41 1.08 1.55 1.08h1.95q1.14 0 1.55-1.08l.49-1.39q.31-.93 1.16-.93h4.55q1.15 0 1.15 1.05v4.55q0 3.15-3.35 3.15H5.5q-3.35 0-3.35-3.15Z" fill-rule="nonzero" clip-rule="nonzero"/>
     <clipPath id="kg-inbox-inside">
@@ -55,15 +50,37 @@ SOFTWARE.</metadata>
       <path d="M5.77 5.8q.69-1.92 2.62-1.92h7.21q1.95 0 2.62 1.92l3.48 9.74v1.9H2.3v-1.9Z" fill="url(#kg-inbox-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
       <path d="M8.05 7.55h7.9" fill="none" stroke="#88888d" stroke-width="0.78" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <g id="kg-inbox-art"><g mask="url(#kg-inbox-outside)">
-    <use href="#kg-inbox-rear"/>
-  </g>
-  <g clip-path="url(#kg-inbox-inside)">
-    <g filter="url(#kg-inbox-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-inbox-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-inbox-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.19" dy="0.66"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-inbox-art"><g filter="url(#kg-inbox-cast)">
+    <g mask="url(#kg-inbox-outside)">
       <use href="#kg-inbox-rear"/>
     </g>
-    <use href="#kg-inbox-window" fill="url(#kg-inbox-frost)"/>
-    <use href="#kg-inbox-window" fill="none" stroke="url(#kg-inbox-edge)" stroke-width="0.95"/>
+    <g mask="url(#kg-inbox-outside)">
+      <use href="#kg-inbox-window" transform="translate(0.18 0.53)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-inbox-inside)">
+      <g filter="url(#kg-inbox-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-inbox-rear"/>
+      </g>
+      <use href="#kg-inbox-window" fill="url(#kg-inbox-frost)"/>
+      <use href="#kg-inbox-window" fill="none" stroke="url(#kg-inbox-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+    </g>
   </g></g>
     <clipPath id="kg-inbox-glass"><use href="#kg-inbox-window"/></clipPath><filter id="kg-inbox-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-inbox-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>

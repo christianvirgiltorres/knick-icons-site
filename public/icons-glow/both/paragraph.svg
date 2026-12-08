@@ -23,16 +23,42 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-paragraph-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-paragraph-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-paragraph-window" d="M11.43 19.6V13.9H9.2C7.48 13.98 5.85 13.11 4.97 11.63C4.08 10.15 4.08 8.3 4.97 6.82C5.85 5.34 7.48 4.47 9.2 4.55H11.43V4.5Q11.43 4.1 11.71 3.81Q12 3.53 12.4 3.53H19Q19.4 3.53 19.69 3.81Q19.97 4.1 19.97 4.5Q19.97 4.9 19.69 5.19Q19.4 5.47 19 5.47H17.62V19.6Q17.62 20 17.34 20.29Q17.05 20.57 16.65 20.57Q16.25 20.57 15.96 20.29Q15.68 20 15.68 19.6V5.47H13.37V19.6Q13.37 20 13.09 20.29Q12.8 20.57 12.4 20.57Q12 20.57 11.71 20.29Q11.43 20 11.43 19.6Z"/>
     <g id="kg-paragraph-rear">
-      <path d="M11.43 19.6V13.9H9.2C7.48 13.98 5.85 13.11 4.97 11.63C4.08 10.15 4.08 8.3 4.97 6.82C5.85 5.34 7.48 4.47 9.2 4.55H11.43V4.5Q11.43 4.1 11.71 3.81Q12 3.53 12.4 3.53H19Q19.4 3.53 19.69 3.81Q19.97 4.1 19.97 4.5Q19.97 4.9 19.69 5.19Q19.4 5.47 19 5.47H17.62V19.6Q17.62 20 17.34 20.29Q17.05 20.57 16.65 20.57Q16.25 20.57 15.96 20.29Q15.68 20 15.68 19.6V5.47H13.37V19.6Q13.37 20 13.09 20.29Q12.8 20.57 12.4 20.57Q12 20.57 11.71 20.29Q11.43 20 11.43 19.6Z" fill="url(#kg-paragraph-metal)"/>
+      <use href="#kg-paragraph-window" transform="translate(0.06 0.24)" fill="#55555f"/>
+      <path d="M11.43 19.6V13.9H9.2C7.48 13.98 5.85 13.11 4.97 11.63C4.08 10.15 4.08 8.3 4.97 6.82C5.85 5.34 7.48 4.47 9.2 4.55H11.43V4.5Q11.43 4.1 11.71 3.81Q12 3.53 12.4 3.53H19Q19.4 3.53 19.69 3.81Q19.97 4.1 19.97 4.5Q19.97 4.9 19.69 5.19Q19.4 5.47 19 5.47H17.62V19.6Q17.62 20 17.34 20.29Q17.05 20.57 16.65 20.57Q16.25 20.57 15.96 20.29Q15.68 20 15.68 19.6V5.47H13.37V19.6Q13.37 20 13.09 20.29Q12.8 20.57 12.4 20.57Q12 20.57 11.71 20.29Q11.43 20 11.43 19.6Z" fill="url(#kg-paragraph-metal)" stroke="url(#kg-paragraph-bevel)" stroke-width="0.17" stroke-linejoin="round"/>
     </g>
-    <g id="kg-paragraph-art"><use href="#kg-paragraph-rear"/></g>
+    <linearGradient id="kg-paragraph-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-paragraph-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.09" dy="0.32"/>
+      <feGaussianBlur stdDeviation="0.23"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.22"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-paragraph-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-paragraph-window" fill="white"/>
+      <use href="#kg-paragraph-window" fill="black" transform="translate(0.15 0.23)"/>
+    </mask>
+    <g id="kg-paragraph-art"><g filter="url(#kg-paragraph-cast)">
+    <use href="#kg-paragraph-rear"/>
+    <use href="#kg-paragraph-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-paragraph-shoulder)"/>
+  </g></g>
     <filter id="kg-paragraph-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-paragraph-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-paragraph-art" filter="url(#kg-paragraph-halo)"/></mask><radialGradient id="kg-paragraph-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-paragraph-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-paragraph-glass"><use href="#kg-paragraph-window"/></clipPath><filter id="kg-paragraph-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-paragraph-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>

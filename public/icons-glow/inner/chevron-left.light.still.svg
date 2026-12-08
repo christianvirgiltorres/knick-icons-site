@@ -24,19 +24,38 @@ SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
     <path id="kg-chevron-left-window" d="M13.81 19.79 7.31 13.29Q7.05 13.03 6.91 12.7Q6.78 12.36 6.78 12Q6.78 11.64 6.91 11.3Q7.05 10.97 7.31 10.71L13.81 4.21Q14.07 3.95 14.4 3.81Q14.74 3.68 15.1 3.68Q15.46 3.68 15.8 3.81Q16.13 3.95 16.39 4.21Q16.65 4.47 16.79 4.8Q16.93 5.14 16.93 5.5Q16.93 5.86 16.79 6.2Q16.65 6.53 16.39 6.79L11.18 12L16.39 17.21Q16.65 17.47 16.79 17.8Q16.93 18.14 16.93 18.5Q16.93 18.86 16.79 19.2Q16.65 19.53 16.39 19.79Q16.13 20.05 15.8 20.19Q15.46 20.33 15.1 20.33Q14.74 20.33 14.4 20.19Q14.07 20.05 13.81 19.79Z"/>
-    <linearGradient id="kg-chevron-left-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="kg-chevron-left-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="kg-chevron-left-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="kg-chevron-left-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
-    <g id="kg-chevron-left-art"><use id="kg-chevron-left-rear" href="#kg-chevron-left-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#kg-chevron-left-window" fill="url(#kg-chevron-left-face)" stroke="url(#kg-chevron-left-rim)" stroke-width=".34"/></g>
+    <filter id="kg-chevron-left-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.13" dy="0.46"/>
+      <feGaussianBlur stdDeviation="0.34"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-chevron-left-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-chevron-left-window" fill="white"/>
+      <use href="#kg-chevron-left-window" fill="black" transform="translate(0.15 0.25)"/>
+    </mask>
+    <g id="kg-chevron-left-art"><g filter="url(#kg-chevron-left-cast)">
+    <use id="kg-chevron-left-rear" href="#kg-chevron-left-window" transform="translate(0.09 0.4)" fill="#55555f"/>
+    <use href="#kg-chevron-left-window" fill="url(#kg-chevron-left-face)" stroke="url(#kg-chevron-left-bevel)" stroke-width="0.3" stroke-linejoin="round"/>
+    <use href="#kg-chevron-left-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-chevron-left-shoulder)"/>
+  </g></g>
     <clipPath id="kg-chevron-left-glass"><use href="#kg-chevron-left-window"/></clipPath><filter id="kg-chevron-left-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-chevron-left-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-chevron-left-art"/>

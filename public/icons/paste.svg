@@ -22,21 +22,23 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-paste-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="knick-paste-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="knick-paste-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
-      <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
-      <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
-      <stop offset="1" stop-color="#56565c" stop-opacity="1"/>
+    <linearGradient id="knick-paste-steel" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d1d1d8"/>
+      <stop offset="0.27" stop-color="#aaaab3"/>
+      <stop offset="0.66" stop-color="#81818b"/>
+      <stop offset="1" stop-color="#575762"/>
     </linearGradient>
-    <linearGradient id="knick-paste-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="knick-paste-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec"/>
+      <stop offset="0.27" stop-color="#d2d2da"/>
+      <stop offset="0.66" stop-color="#b6b7c0"/>
+      <stop offset="1" stop-color="#9697a3"/>
     </linearGradient>
     <linearGradient id="knick-paste-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
@@ -46,11 +48,30 @@ SOFTWARE.</metadata>
     </linearGradient>
     <path id="knick-paste-window" d="M11.7 9.4h7.2q1.7 0 1.7 1.7v8.6q0 1.7 -1.7 1.7h-7.2q-1.7 0 -1.7 -1.7v-8.6q0 -1.7 1.7 -1.7Z"/>
     <g id="knick-paste-rear">
-      <rect x="3.3" y="4.8" width="12" height="15.7" rx="2.1" fill="url(#knick-paste-graphite)"/>
+      <rect x="3.3" y="4.8" width="12" height="15.7" rx="2.1" fill="url(#knick-paste-graphite)" stroke="url(#knick-paste-bevel)" stroke-width="0.35" stroke-linejoin="round"/>
     </g>
+    <linearGradient id="knick-paste-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="knick-paste-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.19" dy="0.66"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <use href="#knick-paste-rear"/>
-  <rect x="6.5" y="2.8" width="6.3" height="4.1" rx="1.5" fill="url(#knick-paste-steel)"/>
-  <rect x="10" y="9.4" width="10.6" height="12" rx="1.7" fill="url(#knick-paste-frost)" stroke="url(#knick-paste-edge)" stroke-width=".65"/>
-  <path d="M12.7 13.4h5.4m-5.4 3h3.6" fill="none" stroke="url(#knick-paste-graphite)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g filter="url(#knick-paste-cast)">
+    <use href="#knick-paste-rear"/>
+    <rect x="6.5" y="2.8" width="6.3" height="4.1" rx="1.5" fill="url(#knick-paste-steel)"/>
+    <rect x="10" y="9.4" width="10.6" height="12" rx="1.7" fill="url(#knick-paste-frost)" stroke="url(#knick-paste-edge)" stroke-width=".65"/>
+    <path d="M12.7 13.4h5.4m-5.4 3h3.6" fill="none" stroke="url(#knick-paste-graphite)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
 </svg>

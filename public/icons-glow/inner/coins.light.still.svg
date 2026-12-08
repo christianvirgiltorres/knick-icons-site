@@ -23,28 +23,63 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-coins-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#a9a9b4"/>
-      <stop offset=".5" stop-color="#777784"/>
-      <stop offset="1" stop-color="#4e4e58"/>
+    <linearGradient id="kg-coins-smoke" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#b5b5be"/>
+      <stop offset="0.27" stop-color="#898993"/>
+      <stop offset="0.66" stop-color="#64646f"/>
+      <stop offset="1" stop-color="#464650"/>
     </linearGradient>
-    <linearGradient id="kg-coins-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-coins-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
-    <linearGradient id="kg-coins-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#e1e1e7"/>
-      <stop offset=".5" stop-color="#adaeb8"/>
-      <stop offset="1" stop-color="#757683"/>
-    </linearGradient>
-    <path id="kg-coins-window" d="M10.07 5.24C11.23 3.64 13.12 2.6 15.25 2.6C18.78 2.6 21.65 5.47 21.65 9C21.65 11.9 19.72 14.36 17.07 15.14C17.21 14.56 17.28 13.95 17.29 13.32C18.91 12.56 20.03 10.91 20.03 9C20.03 6.36 17.89 4.22 15.25 4.22C13.92 4.22 12.72 4.76 11.86 5.63C11.29 5.44 10.69 5.31 10.07 5.24Z"/>
+    <path id="kg-coins-window" d="M8.85 9a6.4 6.4 0 1 1 12.8 0 6.4 6.4 0 1 1-12.8 0Z"/>
     <g id="kg-coins-rear">
-      <path d="M10.07 5.24C11.23 3.64 13.12 2.6 15.25 2.6C18.78 2.6 21.65 5.47 21.65 9C21.65 11.9 19.72 14.36 17.07 15.14C17.21 14.56 17.28 13.95 17.29 13.32C18.91 12.56 20.03 10.91 20.03 9C20.03 6.36 17.89 4.22 15.25 4.22C13.92 4.22 12.72 4.76 11.86 5.63C11.29 5.44 10.69 5.31 10.07 5.24Z" fill="url(#kg-coins-smoke)"/>
-      <path d="M2.09 13.25C2.09 9.3 5.29 6.1 9.24 6.1C13.19 6.1 16.39 9.3 16.39 13.25C16.39 17.2 13.19 20.4 9.24 20.4C5.29 20.4 2.09 17.2 2.09 13.25ZM3.92 13.25C3.92 16.19 6.3 18.57 9.24 18.57C12.18 18.57 14.56 16.19 14.56 13.25C14.56 10.31 12.18 7.93 9.24 7.93C6.3 7.93 3.92 10.31 3.92 13.25Z" fill="url(#kg-coins-metal)"/>
-      <path d="M6.95 12.3Q7.53 11.24 8.82 11.11V10.13Q8.82 9.73 9.23 9.73Q9.63 9.73 9.63 10.13V11.11Q11.03 11.25 11.49 12.27Q11.49 12.28 11.5 12.29Q11.8 13.06 11.2 13.58Q10.73 13.99 9.64 14.19Q9.64 14.19 9.63 14.19V15.57Q9.67 15.57 9.7 15.58Q10.51 15.57 11.35 15Q11.68 14.77 11.91 15.1Q12.14 15.43 11.81 15.66Q10.77 16.39 9.68 16.38Q9.66 16.38 9.63 16.38V16.61Q9.63 17.02 9.23 17.02Q8.82 17.02 8.82 16.61V16.28Q7.77 16 7.57 15.03Q7.57 15.02 7.57 15.02Q7.45 14.34 8.06 13.9Q8.35 13.69 8.82 13.55V11.93Q8.01 12.05 7.65 12.7Q7.56 12.87 7.42 12.91Q7.28 12.95 7.1 12.85Q6.75 12.66 6.95 12.3ZM9.63 11.93V13.37Q10.39 13.21 10.67 12.97Q10.83 12.83 10.75 12.6Q10.49 12.04 9.63 11.93ZM8.82 14.4Q8.65 14.47 8.53 14.56Q8.34 14.7 8.37 14.88Q8.44 15.24 8.82 15.42V14.4Z" fill="url(#kg-coins-frost)"/>
+      <use href="#kg-coins-window" fill="url(#kg-coins-smoke)" stroke="url(#kg-coins-bevel)" stroke-width=".32"/>
+      <circle cx="15.25" cy="9" r="5.38" fill="none" stroke="#d0d0d6" stroke-width=".25" opacity=".72"/>
+      <circle cx="9.24" cy="13.25" r="7.14" fill="url(#kg-coins-metal)" stroke="url(#kg-coins-bevel)" stroke-width=".36" filter="url(#kg-coins-contact)"/>
+      <circle cx="9.24" cy="13.25" r="5.79" fill="url(#kg-coins-polish)" stroke="#878792" stroke-width=".28"/>
+      <path d="M11.34 10.85c-.56-.52-1.25-.72-2.06-.72-1.23 0-2.12.64-2.12 1.62 0 2.11 4.27 1.03 4.27 3.26 0 1.02-.94 1.69-2.18 1.69-.94 0-1.83-.37-2.49-1.02M9.27 9.13v.97m0 6.66v.96" fill="none" stroke="#474752" stroke-width="1.21" stroke-linecap="round"/>
     </g>
-    <g id="kg-coins-art"><use href="#kg-coins-rear"/></g>
+    <linearGradient id="kg-coins-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-coins-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.11" dy="0.38"/>
+      <feGaussianBlur stdDeviation="0.23"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="kg-coins-contact" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.08" dy="0.5"/>
+      <feGaussianBlur stdDeviation="0.25"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.43"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <radialGradient id="kg-coins-polish" cx=".33" cy=".22" r=".85">
+      <stop offset="0" stop-color="#efeff4"/>
+      <stop offset="0.27" stop-color="#cbccd5"/>
+      <stop offset="0.67" stop-color="#a0a1ae"/>
+      <stop offset="1" stop-color="#7b7c89"/>
+    </radialGradient>
+    <g id="kg-coins-art"><g filter="url(#kg-coins-cast)">
+    <use href="#kg-coins-rear"/>
+  </g></g>
     <clipPath id="kg-coins-glass"><use href="#kg-coins-window"/></clipPath><filter id="kg-coins-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-coins-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-coins-art"/>

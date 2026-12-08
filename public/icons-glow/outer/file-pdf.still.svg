@@ -22,22 +22,38 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="kg-file-pdf-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#a9a9b4"/>
-      <stop offset=".5" stop-color="#777784"/>
-      <stop offset="1" stop-color="#4e4e58"/>
+    <linearGradient id="kg-file-pdf-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
-    <linearGradient id="kg-file-pdf-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
-    </linearGradient>
-    <path id="kg-file-pdf-window" d="M7 2.45H17Q19.45 2.45 19.45 4.9V19.1Q19.45 21.55 17 21.55H7Q4.55 21.55 4.55 19.1V4.9Q4.55 2.45 7 2.45ZM7 4.1Q6.2 4.1 6.2 4.9V19.1Q6.2 19.9 7 19.9H17Q17.8 19.9 17.8 19.1V4.9Q17.8 4.1 17 4.1Z"/>
+    <path id="kg-file-pdf-window" d="M6.8 2.45h7.25q.8 0 1.36.57l3.47 3.55q.62.64.62 1.5v11.15q0 2.33-2.34 2.33H6.8q-2.3 0-2.3-2.33V4.78q0-2.33 2.3-2.33Z"/>
     <g id="kg-file-pdf-rear">
-      <path d="M7 2.45H17Q19.45 2.45 19.45 4.9V19.1Q19.45 21.55 17 21.55H7Q4.55 21.55 4.55 19.1V4.9Q4.55 2.45 7 2.45ZM7 4.1Q6.2 4.1 6.2 4.9V19.1Q6.2 19.9 7 19.9H17Q17.8 19.9 17.8 19.1V4.9Q17.8 4.1 17 4.1Z" fill="url(#kg-file-pdf-smoke)"/>
-      <path d="M11.05 9.31H11.88Q14.06 9.31 14.06 12.12Q14.06 14.91 11.9 14.99Q11.89 14.99 11.88 14.99H11.05Q10.56 14.99 10.56 14.5V9.8Q10.56 9.31 11.05 9.31ZM6.4 14.5V9.8Q6.4 9.31 6.88 9.31H8.43Q10.11 9.31 10.11 11.11Q10.11 12.89 8.44 12.93L7.37 12.93V14.5Q7.37 14.99 6.88 14.99Q6.4 14.99 6.4 14.5ZM14.75 14.5V9.8Q14.75 9.31 15.24 9.31H17.59Q18.08 9.31 18.08 9.8Q18.08 10.29 17.59 10.29H15.72V11.58H17.16Q17.65 11.58 17.65 12.07Q17.65 12.56 17.16 12.56H15.72V14.5Q15.72 14.99 15.24 14.99Q14.75 14.99 14.75 14.5ZM11.54 10.29V14.01H11.87Q13.08 13.96 13.08 12.12Q13.08 10.29 11.88 10.29H11.54ZM7.37 11.95 8.42 11.95Q9.13 11.94 9.13 11.11Q9.13 10.29 8.43 10.29H7.37V11.95Z" fill="url(#kg-file-pdf-metal)"/>
+      <use href="#kg-file-pdf-window" fill="url(#kg-file-pdf-paper)" stroke="#a7a7b0" stroke-width=".28"/>
+      <path d="M14.24 2.49q.65.09 1.15.6l3.58 3.68q.46.49.51 1.04l-3.66-.22q-1.52-.1-1.55-1.63Z" fill="url(#kg-file-pdf-metal)"/>
+      <rect x="2.32" y="9.34" width="19.35" height="8.76" rx="1.44" fill="#565660" stroke="#484853" stroke-width=".19"/>
+      <path d="M5.03 16.19v-4.98h1.71q1.68 0 1.68 1.57 0 1.52-1.68 1.52H5.1M10.45 16.19v-4.98h1.25q2.31 0 2.31 2.47 0 2.51-2.31 2.51ZM16.13 16.19v-4.98h3.04m-3.01 2.24h2.42" fill="none" stroke="#fafafd" stroke-width="1.03" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
-    <g id="kg-file-pdf-art"><use href="#kg-file-pdf-rear"/></g>
+    <filter id="kg-file-pdf-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.1" dy="0.35"/>
+      <feGaussianBlur stdDeviation="0.24"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="kg-file-pdf-paper" x1=".2" y1="0" x2=".76" y2="1">
+      <stop offset="0" stop-color="#eeeef1"/>
+      <stop offset=".55" stop-color="#d5d5dc"/>
+      <stop offset="1" stop-color="#abacb7"/>
+    </linearGradient>
+    <g id="kg-file-pdf-art"><g filter="url(#kg-file-pdf-cast)">
+    <use href="#kg-file-pdf-rear"/>
+  </g></g>
     <filter id="kg-file-pdf-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-file-pdf-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-file-pdf-art" filter="url(#kg-file-pdf-halo)"/></mask><radialGradient id="kg-file-pdf-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-file-pdf-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-file-pdf-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-file-pdf-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-file-pdf-shade)" opacity="0.6"/></g></g>

@@ -22,15 +22,41 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-blockquote-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="knick-blockquote-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="knick-blockquote-window" d="M3.2 12.4C3.2 8.27 5.43 5.34 9.25 5.1L9.61 6.73Q6.84 7.49 6.53 10.56H9.4Q10.45 10.56 10.45 11.64V17.59Q10.45 18.65 9.4 18.65H4.25Q3.2 18.65 3.2 17.59ZM13.4 12.4C13.4 8.27 15.63 5.34 19.45 5.1L19.81 6.73Q17.04 7.49 16.73 10.56H19.6Q20.65 10.56 20.65 11.64V17.59Q20.65 18.65 19.6 18.65H14.45Q13.4 18.65 13.4 17.59Z"/>
     <g id="knick-blockquote-rear">
-      <path d="M3.2 12.4C3.2 8.27 5.43 5.34 9.25 5.1L9.61 6.73Q6.84 7.49 6.53 10.56H9.4Q10.45 10.56 10.45 11.64V17.59Q10.45 18.65 9.4 18.65H4.25Q3.2 18.65 3.2 17.59ZM13.4 12.4C13.4 8.27 15.63 5.34 19.45 5.1L19.81 6.73Q17.04 7.49 16.73 10.56H19.6Q20.65 10.56 20.65 11.64V17.59Q20.65 18.65 19.6 18.65H14.45Q13.4 18.65 13.4 17.59Z" fill="url(#knick-blockquote-metal)"/>
+      <use href="#knick-blockquote-window" transform="translate(0.09 0.36)" fill="#55555f"/>
+      <path d="M3.2 12.4C3.2 8.27 5.43 5.34 9.25 5.1L9.61 6.73Q6.84 7.49 6.53 10.56H9.4Q10.45 10.56 10.45 11.64V17.59Q10.45 18.65 9.4 18.65H4.25Q3.2 18.65 3.2 17.59ZM13.4 12.4C13.4 8.27 15.63 5.34 19.45 5.1L19.81 6.73Q17.04 7.49 16.73 10.56H19.6Q20.65 10.56 20.65 11.64V17.59Q20.65 18.65 19.6 18.65H14.45Q13.4 18.65 13.4 17.59Z" fill="url(#knick-blockquote-metal)" stroke="url(#knick-blockquote-bevel)" stroke-width="0.26" stroke-linejoin="round"/>
     </g>
+    <linearGradient id="knick-blockquote-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="knick-blockquote-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.14" dy="0.48"/>
+      <feGaussianBlur stdDeviation="0.36"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="knick-blockquote-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#knick-blockquote-window" fill="white"/>
+      <use href="#knick-blockquote-window" fill="black" transform="translate(0.16 0.26)"/>
+    </mask>
   </defs>
-  <use href="#knick-blockquote-rear"/>
+  <g filter="url(#knick-blockquote-cast)">
+    <use href="#knick-blockquote-rear"/>
+    <use href="#knick-blockquote-window" fill="#f4f4f8" opacity=".56" mask="url(#knick-blockquote-shoulder)"/>
+  </g>
 </svg>

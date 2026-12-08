@@ -23,21 +23,23 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-user-remove-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-user-remove-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-user-remove-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
-      <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
-      <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
-      <stop offset="1" stop-color="#56565c" stop-opacity="1"/>
+    <linearGradient id="kg-user-remove-steel" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d1d1d8"/>
+      <stop offset="0.27" stop-color="#aaaab3"/>
+      <stop offset="0.66" stop-color="#81818b"/>
+      <stop offset="1" stop-color="#575762"/>
     </linearGradient>
-    <linearGradient id="kg-user-remove-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-user-remove-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec"/>
+      <stop offset="0.27" stop-color="#d2d2da"/>
+      <stop offset="0.66" stop-color="#b6b7c0"/>
+      <stop offset="1" stop-color="#9697a3"/>
     </linearGradient>
     <linearGradient id="kg-user-remove-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
@@ -47,12 +49,48 @@ SOFTWARE.</metadata>
     </linearGradient>
     <path id="kg-user-remove-window" d="M2.5 17q4.5-3.4 11.6-.3l.6 2.2q-6.4 2.4-12.4.1Z"/>
     <g id="kg-user-remove-rear">
-      <circle cx="8.4" cy="7" r="4.25" fill="url(#kg-user-remove-graphite)"/>
+      <circle cx="8.4" cy="7" r="4.25" fill="url(#kg-user-remove-crown)" stroke="url(#kg-user-remove-bevel)" stroke-width="0.32" stroke-linejoin="round"/>
     </g>
-    <g id="kg-user-remove-art"><use href="#kg-user-remove-rear"/>
-  <path d="M1.6 19.4c0-4.7 2.8-7.2 6.8-7.2s6.8 2.5 6.8 7.2q-6.8 2.6-13.6 0Z" fill="url(#kg-user-remove-steel)"/>
-  <path d="M2.5 17q4.5-3.4 11.6-.3l.6 2.2q-6.4 2.4-12.4.1Z" fill="url(#kg-user-remove-frost)" stroke="url(#kg-user-remove-edge)" stroke-width=".65"/>
-  <path d="M15.2 10h6.5" fill="none" stroke="url(#kg-user-remove-graphite)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <linearGradient id="kg-user-remove-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-user-remove-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.14" dy="0.5"/>
+      <feGaussianBlur stdDeviation="0.37"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="kg-user-remove-contact" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.08" dy="0.6"/>
+      <feGaussianBlur stdDeviation="0.31"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.43"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <radialGradient id="kg-user-remove-crown" cx=".33" cy=".23" r=".91">
+      <stop offset="0" stop-color="#a4a4af"/>
+      <stop offset="0.27" stop-color="#85858f"/>
+      <stop offset="0.67" stop-color="#656570"/>
+      <stop offset="1" stop-color="#484853"/>
+    </radialGradient>
+    <g id="kg-user-remove-art"><g filter="url(#kg-user-remove-cast)">
+    <use href="#kg-user-remove-rear"/>
+    <path d="M1.6 19.4c0-4.7 2.8-7.2 6.8-7.2s6.8 2.5 6.8 7.2q-6.8 2.6-13.6 0Z" fill="url(#kg-user-remove-steel)" filter="url(#kg-user-remove-contact)"/>
+    <path d="M2.5 17q4.5-3.4 11.6-.3l.6 2.2q-6.4 2.4-12.4.1Z" fill="url(#kg-user-remove-frost)" stroke="url(#kg-user-remove-edge)" stroke-width=".65" filter="url(#kg-user-remove-contact)"/>
+    <path d="M15.2 10h6.5" fill="none" stroke="url(#kg-user-remove-graphite)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
     <clipPath id="kg-user-remove-glass"><use href="#kg-user-remove-window"/></clipPath><filter id="kg-user-remove-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-user-remove-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-user-remove-art"/>

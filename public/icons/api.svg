@@ -22,15 +22,41 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-api-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="knick-api-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="knick-api-window" d="M6 7.2H8V4.4Q8 3.4 9 3.4Q10 3.4 10 4.4V7.2H14V4.4Q14 3.4 15 3.4Q16 3.4 16 4.4V7.2H18Q19 7.2 19 8.2V8.3Q19 9.3 18 9.3H17.73Q17.75 9.49 17.75 9.7V12.95Q17.75 15.45 15.25 15.45H13.1V17.1Q13.1 21.7 8.7 21.7H6.5Q6.04 21.7 5.72 21.38Q5.4 21.06 5.4 20.6Q5.4 20.14 5.72 19.82Q6.04 19.5 6.5 19.5H8.7Q10.9 19.5 10.9 17.1V15.45H8.75Q6.25 15.45 6.25 12.95V9.7Q6.25 9.49 6.27 9.3H6Q5 9.3 5 8.3V8.2Q5 7.2 6 7.2ZM9.15 10.1Q8.6 10.1 8.6 10.65V11.1Q8.6 11.65 9.15 11.65H14.85Q15.4 11.65 15.4 11.1V10.65Q15.4 10.1 14.85 10.1Z"/>
     <g id="knick-api-rear">
-      <path d="M6 7.2H8V4.4Q8 3.4 9 3.4Q10 3.4 10 4.4V7.2H14V4.4Q14 3.4 15 3.4Q16 3.4 16 4.4V7.2H18Q19 7.2 19 8.2V8.3Q19 9.3 18 9.3H17.73Q17.75 9.49 17.75 9.7V12.95Q17.75 15.45 15.25 15.45H13.1V17.1Q13.1 21.7 8.7 21.7H6.5Q6.04 21.7 5.72 21.38Q5.4 21.06 5.4 20.6Q5.4 20.14 5.72 19.82Q6.04 19.5 6.5 19.5H8.7Q10.9 19.5 10.9 17.1V15.45H8.75Q6.25 15.45 6.25 12.95V9.7Q6.25 9.49 6.27 9.3H6Q5 9.3 5 8.3V8.2Q5 7.2 6 7.2ZM9.15 10.1Q8.6 10.1 8.6 10.65V11.1Q8.6 11.65 9.15 11.65H14.85Q15.4 11.65 15.4 11.1V10.65Q15.4 10.1 14.85 10.1Z" fill="url(#knick-api-metal)"/>
+      <use href="#knick-api-window" transform="translate(0.08 0.3)" fill="#55555f"/>
+      <path d="M6 7.2H8V4.4Q8 3.4 9 3.4Q10 3.4 10 4.4V7.2H14V4.4Q14 3.4 15 3.4Q16 3.4 16 4.4V7.2H18Q19 7.2 19 8.2V8.3Q19 9.3 18 9.3H17.73Q17.75 9.49 17.75 9.7V12.95Q17.75 15.45 15.25 15.45H13.1V17.1Q13.1 21.7 8.7 21.7H6.5Q6.04 21.7 5.72 21.38Q5.4 21.06 5.4 20.6Q5.4 20.14 5.72 19.82Q6.04 19.5 6.5 19.5H8.7Q10.9 19.5 10.9 17.1V15.45H8.75Q6.25 15.45 6.25 12.95V9.7Q6.25 9.49 6.27 9.3H6Q5 9.3 5 8.3V8.2Q5 7.2 6 7.2ZM9.15 10.1Q8.6 10.1 8.6 10.65V11.1Q8.6 11.65 9.15 11.65H14.85Q15.4 11.65 15.4 11.1V10.65Q15.4 10.1 14.85 10.1Z" fill="url(#knick-api-metal)" stroke="url(#knick-api-bevel)" stroke-width="0.22" stroke-linejoin="round"/>
     </g>
+    <linearGradient id="knick-api-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="knick-api-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.12" dy="0.41"/>
+      <feGaussianBlur stdDeviation="0.3"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="knick-api-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#knick-api-window" fill="white"/>
+      <use href="#knick-api-window" fill="black" transform="translate(0.14 0.22)"/>
+    </mask>
   </defs>
-  <use href="#knick-api-rear"/>
+  <g filter="url(#knick-api-cast)">
+    <use href="#knick-api-rear"/>
+    <use href="#knick-api-window" fill="#f4f4f8" opacity=".56" mask="url(#knick-api-shoulder)"/>
+  </g>
 </svg>

@@ -23,22 +23,44 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}
     @media (prefers-reduced-motion: no-preference) {
-      svg > .kg-loading-dots-motion { transform-origin: center; transform-box: view-box; animation: kg-loading-dots-cycle 960ms steps(8, end) infinite; }
+      svg &gt; .kg-loading-dots-motion { transform-origin: center; transform-box: view-box; animation: kg-loading-dots-cycle 960ms steps(8, end) infinite; }
       @keyframes kg-loading-dots-cycle { to { transform: rotate(1turn); } }
     }
   </style>
   <defs>
-    <linearGradient id="kg-loading-dots-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop stop-color="#bcbcc5"/>
-      <stop offset=".54" stop-color="#91919b"/>
-      <stop offset="1" stop-color="#61616c"/>
-    </linearGradient>
     <path id="kg-loading-dots-window" d="M9.78 4.1a2.22 2.22 0 1 0 4.44 0a2.22 2.22 0 1 0 -4.44 0ZM16.74 6.41a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0ZM18.84 12a1.06 1.06 0 1 0 2.12 0a1.06 1.06 0 1 0 -2.12 0ZM16.36 17.59a1.23 1.23 0 1 0 2.46 0a1.23 1.23 0 1 0 -2.46 0ZM10.59 19.9a1.41 1.41 0 1 0 2.82 0a1.41 1.41 0 1 0 -2.82 0ZM4.82 17.59a1.59 1.59 0 1 0 3.18 0a1.59 1.59 0 1 0 -3.18 0ZM2.3 12a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM4.41 6.41a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"/>
     <g id="kg-loading-dots-rear">
-      <use href="#kg-loading-dots-window" fill="url(#kg-loading-dots-metal)"/>
+      <use href="#kg-loading-dots-window" transform="translate(0.06 0.24)" fill="#55555f"/>
+      <path d="M9.78 4.1a2.22 2.22 0 1 0 4.44 0a2.22 2.22 0 1 0 -4.44 0Z" fill="url(#kg-loading-dots-polish)"/>
+      <path d="M16.74 6.41a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0Z" fill="url(#kg-loading-dots-polish)"/>
+      <path d="M18.84 12a1.06 1.06 0 1 0 2.12 0a1.06 1.06 0 1 0 -2.12 0Z" fill="url(#kg-loading-dots-polish)"/>
+      <path d="M16.36 17.59a1.23 1.23 0 1 0 2.46 0a1.23 1.23 0 1 0 -2.46 0Z" fill="url(#kg-loading-dots-polish)"/>
+      <path d="M10.59 19.9a1.41 1.41 0 1 0 2.82 0a1.41 1.41 0 1 0 -2.82 0Z" fill="url(#kg-loading-dots-polish)"/>
+      <path d="M4.82 17.59a1.59 1.59 0 1 0 3.18 0a1.59 1.59 0 1 0 -3.18 0Z" fill="url(#kg-loading-dots-polish)"/>
+      <path d="M2.3 12a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0Z" fill="url(#kg-loading-dots-polish)"/>
+      <path d="M4.41 6.41a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="url(#kg-loading-dots-polish)"/>
     </g>
+    <filter id="kg-loading-dots-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.09" dy="0.32"/>
+      <feGaussianBlur stdDeviation="0.22"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <radialGradient id="kg-loading-dots-polish" cx=".33" cy=".22" r=".85">
+      <stop offset="0" stop-color="#efeff4"/>
+      <stop offset="0.27" stop-color="#cbccd5"/>
+      <stop offset="0.67" stop-color="#a0a1ae"/>
+      <stop offset="1" stop-color="#7b7c89"/>
+    </radialGradient>
     <g id="kg-loading-dots-art"><g class="kg-loading-dots-motion">
-    <use href="#kg-loading-dots-rear"/>
+    <g filter="url(#kg-loading-dots-cast)">
+      <use href="#kg-loading-dots-rear"/>
+    </g>
   </g></g>
     <clipPath id="kg-loading-dots-glass"><use href="#kg-loading-dots-window"/></clipPath><filter id="kg-loading-dots-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-loading-dots-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>

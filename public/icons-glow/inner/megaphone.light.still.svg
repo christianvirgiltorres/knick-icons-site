@@ -23,16 +23,17 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-megaphone-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-megaphone-graphite" x1="0" y1="0" x2="1" y2=".24">
+      <stop offset="0" stop-color="#55555f"/>
+      <stop offset="0.24" stop-color="#a4a4ac"/>
+      <stop offset="0.66" stop-color="#797982"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-megaphone-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-megaphone-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
     <linearGradient id="kg-megaphone-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
@@ -55,17 +56,39 @@ SOFTWARE.</metadata>
       <path d="M5.37 8.43h2.77a2.96 2.96 0 0 1 2.96 2.96v1.52a2.96 2.96 0 0 1 -2.96 2.96h-2.77a2.96 2.96 0 0 1 -2.96 -2.96v-1.52a2.96 2.96 0 0 1 2.96 -2.96Z" fill="url(#kg-megaphone-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
       <path d="m6.56 14.15 4.37.05 1.45 5.78q.22 1.07-.85 1.25l-1.71.3q-1.14.18-1.45-.98Z" fill="url(#kg-megaphone-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
     </g>
-    <g id="kg-megaphone-art"><g mask="url(#kg-megaphone-outside)">
-    <use href="#kg-megaphone-rear"/>
-  </g>
-  <g clip-path="url(#kg-megaphone-inside)">
-    <g filter="url(#kg-megaphone-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-megaphone-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-megaphone-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.19" dy="0.66"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-megaphone-art"><g filter="url(#kg-megaphone-cast)">
+    <g mask="url(#kg-megaphone-outside)">
       <use href="#kg-megaphone-rear"/>
     </g>
-    <use href="#kg-megaphone-window" fill="url(#kg-megaphone-frost)"/>
-    <use href="#kg-megaphone-window" fill="none" stroke="url(#kg-megaphone-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="M10.2 9.53q3.96-.99 7.96-3.49" fill="none" stroke="url(#kg-megaphone-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g mask="url(#kg-megaphone-outside)">
+      <use href="#kg-megaphone-window" transform="translate(0.18 0.53)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-megaphone-inside)">
+      <g filter="url(#kg-megaphone-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-megaphone-rear"/>
+      </g>
+      <use href="#kg-megaphone-window" fill="url(#kg-megaphone-frost)"/>
+      <use href="#kg-megaphone-window" fill="none" stroke="url(#kg-megaphone-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+    </g>
+    <path d="M10.2 9.53q3.96-.99 7.96-3.49" fill="none" stroke="url(#kg-megaphone-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
     <clipPath id="kg-megaphone-glass"><use href="#kg-megaphone-window"/></clipPath><filter id="kg-megaphone-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-megaphone-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-megaphone-art"/>

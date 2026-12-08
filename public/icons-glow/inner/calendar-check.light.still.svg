@@ -23,22 +23,55 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-calendar-check-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#a9a9b4"/>
-      <stop offset=".5" stop-color="#777784"/>
-      <stop offset="1" stop-color="#4e4e58"/>
+    <linearGradient id="kg-calendar-check-smoke" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#b5b5be"/>
+      <stop offset="0.27" stop-color="#898993"/>
+      <stop offset="0.66" stop-color="#64646f"/>
+      <stop offset="1" stop-color="#464650"/>
     </linearGradient>
-    <linearGradient id="kg-calendar-check-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-calendar-check-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-calendar-check-window" d="M5.2 5.5H7.18V3.25Q7.18 2.91 7.42 2.67Q7.66 2.43 8 2.43Q8.34 2.43 8.58 2.67Q8.81 2.91 8.81 3.25V5.5H15.19V3.25Q15.18 2.91 15.42 2.67Q15.66 2.43 16 2.43Q16.34 2.43 16.58 2.67Q16.81 2.91 16.82 3.25V5.5H18.8Q21.25 5.5 21.25 7.95V18.95Q21.25 21.4 18.8 21.4H5.2Q2.75 21.4 2.75 18.95V7.95Q2.75 5.5 5.2 5.5ZM4.41 10.96V18.95Q4.41 19.74 5.2 19.74H18.8Q19.59 19.74 19.59 18.95V10.96H4.41ZM5.2 7.16Q4.41 7.16 4.41 7.95V9.34H19.59V7.95Q19.59 7.16 18.8 7.16H16.8Q16.76 7.4 16.58 7.58Q16.34 7.81 16 7.81Q15.66 7.81 15.42 7.58Q15.24 7.4 15.2 7.16H8.8Q8.76 7.4 8.58 7.58Q8.34 7.81 8 7.81Q7.66 7.81 7.42 7.58Q7.24 7.4 7.2 7.16Z"/>
     <g id="kg-calendar-check-rear">
-      <path d="M5.2 5.5H7.18V3.25Q7.18 2.91 7.42 2.67Q7.66 2.43 8 2.43Q8.34 2.43 8.58 2.67Q8.81 2.91 8.81 3.25V5.5H15.19V3.25Q15.18 2.91 15.42 2.67Q15.66 2.43 16 2.43Q16.34 2.43 16.58 2.67Q16.81 2.91 16.82 3.25V5.5H18.8Q21.25 5.5 21.25 7.95V18.95Q21.25 21.4 18.8 21.4H5.2Q2.75 21.4 2.75 18.95V7.95Q2.75 5.5 5.2 5.5ZM4.41 10.96V18.95Q4.41 19.74 5.2 19.74H18.8Q19.59 19.74 19.59 18.95V10.96H4.41ZM5.2 7.16Q4.41 7.16 4.41 7.95V9.34H19.59V7.95Q19.59 7.16 18.8 7.16H16.8Q16.76 7.4 16.58 7.58Q16.34 7.81 16 7.81Q15.66 7.81 15.42 7.58Q15.24 7.4 15.2 7.16H8.8Q8.76 7.4 8.58 7.58Q8.34 7.81 8 7.81Q7.66 7.81 7.42 7.58Q7.24 7.4 7.2 7.16Z" fill="url(#kg-calendar-check-smoke)"/>
-      <path d="M9.79 14.81 11.08 16.1 13.79 13.18Q14.03 12.93 14.37 12.92Q14.71 12.91 14.97 13.14Q15.22 13.38 15.23 13.72Q15.24 14.06 15.01 14.32L11.71 17.87Q11.7 17.88 11.69 17.89Q11.44 18.13 11.1 18.13Q10.76 18.13 10.51 17.89L8.61 15.99Q8.37 15.74 8.37 15.4Q8.37 15.06 8.61 14.81Q8.86 14.57 9.2 14.57Q9.54 14.57 9.79 14.81Z" fill="url(#kg-calendar-check-metal)"/>
+      <use href="#kg-calendar-check-window" transform="translate(0.07 0.28)" fill="#55555f"/>
+      <path d="M5.2 5.5H7.18V3.25Q7.18 2.91 7.42 2.67Q7.66 2.43 8 2.43Q8.34 2.43 8.58 2.67Q8.81 2.91 8.81 3.25V5.5H15.19V3.25Q15.18 2.91 15.42 2.67Q15.66 2.43 16 2.43Q16.34 2.43 16.58 2.67Q16.81 2.91 16.82 3.25V5.5H18.8Q21.25 5.5 21.25 7.95V18.95Q21.25 21.4 18.8 21.4H5.2Q2.75 21.4 2.75 18.95V7.95Q2.75 5.5 5.2 5.5ZM4.41 10.96V18.95Q4.41 19.74 5.2 19.74H18.8Q19.59 19.74 19.59 18.95V10.96H4.41ZM5.2 7.16Q4.41 7.16 4.41 7.95V9.34H19.59V7.95Q19.59 7.16 18.8 7.16H16.8Q16.76 7.4 16.58 7.58Q16.34 7.81 16 7.81Q15.66 7.81 15.42 7.58Q15.24 7.4 15.2 7.16H8.8Q8.76 7.4 8.58 7.58Q8.34 7.81 8 7.81Q7.66 7.81 7.42 7.58Q7.24 7.4 7.2 7.16Z" fill="url(#kg-calendar-check-smoke)" stroke="url(#kg-calendar-check-bevel)" stroke-width="0.2" stroke-linejoin="round" filter="url(#kg-calendar-check-contact)"/>
+      <path d="M9.79 14.81 11.08 16.1 13.79 13.18Q14.03 12.93 14.37 12.92Q14.71 12.91 14.97 13.14Q15.22 13.38 15.23 13.72Q15.24 14.06 15.01 14.32L11.71 17.87Q11.7 17.88 11.69 17.89Q11.44 18.13 11.1 18.13Q10.76 18.13 10.51 17.89L8.61 15.99Q8.37 15.74 8.37 15.4Q8.37 15.06 8.61 14.81Q8.86 14.57 9.2 14.57Q9.54 14.57 9.79 14.81Z" fill="url(#kg-calendar-check-metal)" stroke="url(#kg-calendar-check-bevel)" stroke-width="0.17" stroke-linejoin="round" filter="url(#kg-calendar-check-contact)"/>
     </g>
-    <g id="kg-calendar-check-art"><use href="#kg-calendar-check-rear"/></g>
+    <linearGradient id="kg-calendar-check-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-calendar-check-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.11" dy="0.37"/>
+      <feGaussianBlur stdDeviation="0.26"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="kg-calendar-check-contact" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.08" dy="0.27"/>
+      <feGaussianBlur stdDeviation="0.28"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.3"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-calendar-check-art"><g filter="url(#kg-calendar-check-cast)">
+    <use href="#kg-calendar-check-rear"/>
+  </g></g>
     <clipPath id="kg-calendar-check-glass"><use href="#kg-calendar-check-window"/></clipPath><filter id="kg-calendar-check-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-calendar-check-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-calendar-check-art"/>

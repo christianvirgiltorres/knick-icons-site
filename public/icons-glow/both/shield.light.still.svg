@@ -23,16 +23,42 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-shield-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-shield-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-shield-window" d="M12 2.6C14.8 4.1 17.6 5.2 20.3 5.7V11C20.3 15.9 17.3 19.4 12 21.4C6.7 19.4 3.7 15.9 3.7 11V5.7C6.4 5.2 9.2 4.1 12 2.6ZM12 4.55C9.8 5.68 7.6 6.65 5.45 7.12V11C5.45 14.9 7.85 17.9 12 19.55C16.15 17.9 18.55 14.9 18.55 11V7.12C16.4 6.65 14.2 5.68 12 4.55Z"/>
     <g id="kg-shield-rear">
-      <path d="M12 2.6C14.8 4.1 17.6 5.2 20.3 5.7V11C20.3 15.9 17.3 19.4 12 21.4C6.7 19.4 3.7 15.9 3.7 11V5.7C6.4 5.2 9.2 4.1 12 2.6ZM12 4.55C9.8 5.68 7.6 6.65 5.45 7.12V11C5.45 14.9 7.85 17.9 12 19.55C16.15 17.9 18.55 14.9 18.55 11V7.12C16.4 6.65 14.2 5.68 12 4.55Z" fill="url(#kg-shield-metal)"/>
+      <use href="#kg-shield-window" transform="translate(0.06 0.24)" fill="#55555f"/>
+      <path d="M12 2.6C14.8 4.1 17.6 5.2 20.3 5.7V11C20.3 15.9 17.3 19.4 12 21.4C6.7 19.4 3.7 15.9 3.7 11V5.7C6.4 5.2 9.2 4.1 12 2.6ZM12 4.55C9.8 5.68 7.6 6.65 5.45 7.12V11C5.45 14.9 7.85 17.9 12 19.55C16.15 17.9 18.55 14.9 18.55 11V7.12C16.4 6.65 14.2 5.68 12 4.55Z" fill="url(#kg-shield-metal)" stroke="url(#kg-shield-bevel)" stroke-width="0.17" stroke-linejoin="round"/>
     </g>
-    <g id="kg-shield-art"><use href="#kg-shield-rear"/></g>
+    <linearGradient id="kg-shield-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-shield-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.1" dy="0.33"/>
+      <feGaussianBlur stdDeviation="0.22"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-shield-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-shield-window" fill="white"/>
+      <use href="#kg-shield-window" fill="black" transform="translate(0.12 0.18)"/>
+    </mask>
+    <g id="kg-shield-art"><g filter="url(#kg-shield-cast)">
+    <use href="#kg-shield-rear"/>
+    <use href="#kg-shield-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-shield-shoulder)"/>
+  </g></g>
     <filter id="kg-shield-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-shield-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-shield-art" filter="url(#kg-shield-halo)"/></mask><radialGradient id="kg-shield-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-shield-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-shield-glass"><use href="#kg-shield-window"/></clipPath><filter id="kg-shield-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-shield-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>

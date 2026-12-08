@@ -23,16 +23,42 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
   <defs>
-    <linearGradient id="kg-blockquote-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-blockquote-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-blockquote-window" d="M3.2 12.4C3.2 8.27 5.43 5.34 9.25 5.1L9.61 6.73Q6.84 7.49 6.53 10.56H9.4Q10.45 10.56 10.45 11.64V17.59Q10.45 18.65 9.4 18.65H4.25Q3.2 18.65 3.2 17.59ZM13.4 12.4C13.4 8.27 15.63 5.34 19.45 5.1L19.81 6.73Q17.04 7.49 16.73 10.56H19.6Q20.65 10.56 20.65 11.64V17.59Q20.65 18.65 19.6 18.65H14.45Q13.4 18.65 13.4 17.59Z"/>
     <g id="kg-blockquote-rear">
-      <path d="M3.2 12.4C3.2 8.27 5.43 5.34 9.25 5.1L9.61 6.73Q6.84 7.49 6.53 10.56H9.4Q10.45 10.56 10.45 11.64V17.59Q10.45 18.65 9.4 18.65H4.25Q3.2 18.65 3.2 17.59ZM13.4 12.4C13.4 8.27 15.63 5.34 19.45 5.1L19.81 6.73Q17.04 7.49 16.73 10.56H19.6Q20.65 10.56 20.65 11.64V17.59Q20.65 18.65 19.6 18.65H14.45Q13.4 18.65 13.4 17.59Z" fill="url(#kg-blockquote-metal)"/>
+      <use href="#kg-blockquote-window" transform="translate(0.09 0.36)" fill="#55555f"/>
+      <path d="M3.2 12.4C3.2 8.27 5.43 5.34 9.25 5.1L9.61 6.73Q6.84 7.49 6.53 10.56H9.4Q10.45 10.56 10.45 11.64V17.59Q10.45 18.65 9.4 18.65H4.25Q3.2 18.65 3.2 17.59ZM13.4 12.4C13.4 8.27 15.63 5.34 19.45 5.1L19.81 6.73Q17.04 7.49 16.73 10.56H19.6Q20.65 10.56 20.65 11.64V17.59Q20.65 18.65 19.6 18.65H14.45Q13.4 18.65 13.4 17.59Z" fill="url(#kg-blockquote-metal)" stroke="url(#kg-blockquote-bevel)" stroke-width="0.26" stroke-linejoin="round"/>
     </g>
-    <g id="kg-blockquote-art"><use href="#kg-blockquote-rear"/></g>
+    <linearGradient id="kg-blockquote-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-blockquote-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.14" dy="0.48"/>
+      <feGaussianBlur stdDeviation="0.36"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-blockquote-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-blockquote-window" fill="white"/>
+      <use href="#kg-blockquote-window" fill="black" transform="translate(0.16 0.26)"/>
+    </mask>
+    <g id="kg-blockquote-art"><g filter="url(#kg-blockquote-cast)">
+    <use href="#kg-blockquote-rear"/>
+    <use href="#kg-blockquote-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-blockquote-shoulder)"/>
+  </g></g>
     <filter id="kg-blockquote-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-blockquote-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-blockquote-art" filter="url(#kg-blockquote-halo)"/></mask><radialGradient id="kg-blockquote-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-blockquote-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-blockquote-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-blockquote-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-blockquote-shade)" opacity="0.9"/></g></g>

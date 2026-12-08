@@ -23,28 +23,24 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-emoji-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-emoji-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-emoji-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
-      <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
-      <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
-      <stop offset="1" stop-color="#56565c" stop-opacity="1"/>
+    <linearGradient id="kg-emoji-steel" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d1d1d8"/>
+      <stop offset="0.27" stop-color="#aaaab3"/>
+      <stop offset="0.66" stop-color="#81818b"/>
+      <stop offset="1" stop-color="#575762"/>
     </linearGradient>
-    <linearGradient id="kg-emoji-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-emoji-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
+    <radialGradient id="kg-emoji-frost" cx=".31" cy=".22" r=".91">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
+    </radialGradient>
     <path id="kg-emoji-window" d="M2.55 11.7a9.45 9.45 0 1 0 18.9 0a9.45 9.45 0 1 0 -18.9 0Z" fill-rule="nonzero" clip-rule="nonzero"/>
     <clipPath id="kg-emoji-inside">
       <use href="#kg-emoji-window"/>
@@ -59,20 +55,42 @@ SOFTWARE.</metadata>
     <g id="kg-emoji-rear">
       <path d="M3.1 14.3q3 6.2 8.95 6.2t8.85-6.2q-.65 7.52-8.85 7.52T3.1 14.3Z" fill="url(#kg-emoji-steel)"/>
     </g>
-    <g id="kg-emoji-art"><g mask="url(#kg-emoji-outside)">
-    <use href="#kg-emoji-rear"/>
-  </g>
-  <g clip-path="url(#kg-emoji-inside)">
-    <g filter="url(#kg-emoji-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-emoji-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-emoji-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.17" dy="0.59"/>
+      <feGaussianBlur stdDeviation="0.56"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-emoji-art"><g filter="url(#kg-emoji-cast)">
+    <g mask="url(#kg-emoji-outside)">
       <use href="#kg-emoji-rear"/>
     </g>
-    <use href="#kg-emoji-window" fill="url(#kg-emoji-frost)"/>
-    <use href="#kg-emoji-window" fill="none" stroke="url(#kg-emoji-edge)" stroke-width="0.95"/>
-  </g>
-  <circle cx="8.54" cy="9.1" r="1.06" fill="url(#kg-emoji-graphite)"/>
-  <circle cx="15.46" cy="9.1" r="1.06" fill="url(#kg-emoji-graphite)"/>
-  <path d="M7.57 13.6q4.43 5.2 8.86 0" fill="none" stroke="#929297" stroke-width="1.79" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M7.57 13.6q4.43 5.2 8.86 0" fill="none" stroke="url(#kg-emoji-graphite)" stroke-width="1.58" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g mask="url(#kg-emoji-outside)">
+      <use href="#kg-emoji-window" transform="translate(0.16 0.48)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-emoji-inside)">
+      <g filter="url(#kg-emoji-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-emoji-rear"/>
+      </g>
+      <use href="#kg-emoji-window" fill="url(#kg-emoji-frost)"/>
+      <use href="#kg-emoji-window" fill="none" stroke="url(#kg-emoji-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+    </g>
+    <circle cx="8.54" cy="9.1" r="1.06" fill="url(#kg-emoji-graphite)"/>
+    <circle cx="15.46" cy="9.1" r="1.06" fill="url(#kg-emoji-graphite)"/>
+    <path d="M7.57 13.6q4.43 5.2 8.86 0" fill="none" stroke="#929297" stroke-width="1.79" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M7.57 13.6q4.43 5.2 8.86 0" fill="none" stroke="url(#kg-emoji-graphite)" stroke-width="1.58" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
     <filter id="kg-emoji-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-emoji-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-emoji-art" filter="url(#kg-emoji-halo)"/></mask><radialGradient id="kg-emoji-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-emoji-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-emoji-glass"><use href="#kg-emoji-window"/></clipPath><filter id="kg-emoji-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-emoji-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>

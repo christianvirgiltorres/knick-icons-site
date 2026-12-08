@@ -23,22 +23,50 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-wallet-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-wallet-face" x1=".18" y1="0" x2=".73" y2="1">
+      <stop offset="0" stop-color="#d8d8df"/>
+      <stop offset=".28" stop-color="#c6c6cf"/>
+      <stop offset=".73" stop-color="#a8a9b3"/>
+      <stop offset="1" stop-color="#91929e"/>
     </linearGradient>
-    <linearGradient id="kg-wallet-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#e1e1e7"/>
-      <stop offset=".5" stop-color="#adaeb8"/>
-      <stop offset="1" stop-color="#757683"/>
+    <linearGradient id="kg-wallet-graphite" x1=".18" y1="0" x2=".73" y2="1">
+      <stop offset="0" stop-color="#9899a4"/>
+      <stop offset=".36" stop-color="#747480"/>
+      <stop offset="1" stop-color="#4e4f5a"/>
     </linearGradient>
-    <path id="kg-wallet-window" d="M3.84 5.42 15.74 3.02Q17.98 2.55 18.52 4.79Q18.6 5.11 18.42 5.4Q18.26 5.67 17.96 5.75H18.7Q20.25 5.75 20.25 7.3V9.3H16.35C14.31 9.3 12.65 10.96 12.65 13C12.65 15.04 14.31 16.7 16.35 16.7H20.25V18.55Q20.25 20.1 18.7 20.1H4.5Q2.45 20.1 2.45 18.05V7.8Q2.45 6.55 3.21 6.06Q3.24 5.9 3.33 5.76Q3.52 5.48 3.84 5.42ZM17.52 5.75Q17.42 5.72 17.32 5.66Q17.04 5.49 16.96 5.17Q16.78 4.43 16.06 4.58L10.28 5.75H17.52Z"/>
+    <linearGradient id="kg-wallet-edge" x1=".18" y1="0" x2=".73" y2="1">
+      <stop offset="0" stop-color="#f3f3f7"/>
+      <stop offset=".38" stop-color="#d3d3db"/>
+      <stop offset="1" stop-color="#767782"/>
+    </linearGradient>
+    <linearGradient id="kg-wallet-strap" x1=".18" y1="0" x2=".73" y2="1">
+      <stop offset="0" stop-color="#ababB5"/>
+      <stop offset=".48" stop-color="#92939e"/>
+      <stop offset="1" stop-color="#777884"/>
+    </linearGradient>
+    <path id="kg-wallet-window" d="M2.34 9.65q0-1.73 1.92-1.83h14.26q2.17 0 2.17 2.09v8.37q0 2.21-2.24 2.21H5.21q-2.87 0-2.87-2.81Z"/>
     <g id="kg-wallet-rear">
-      <path d="M3.84 5.42 15.74 3.02Q17.98 2.55 18.52 4.79Q18.6 5.11 18.42 5.4Q18.26 5.67 17.96 5.75H18.7Q20.25 5.75 20.25 7.3V9.3H16.35C14.31 9.3 12.65 10.96 12.65 13C12.65 15.04 14.31 16.7 16.35 16.7H20.25V18.55Q20.25 20.1 18.7 20.1H4.5Q2.45 20.1 2.45 18.05V7.8Q2.45 6.55 3.21 6.06Q3.24 5.9 3.33 5.76Q3.52 5.48 3.84 5.42ZM17.52 5.75Q17.42 5.72 17.32 5.66Q17.04 5.49 16.96 5.17Q16.78 4.43 16.06 4.58L10.28 5.75H17.52Z" fill="url(#kg-wallet-metal)"/>
-      <path d="M15.64 10.8H20.55Q21.77 10.8 21.77 12.02V14.02Q21.77 15.24 20.55 15.24H15.64Q14.42 15.24 14.42 14.02V12.02Q14.42 10.8 15.64 10.8ZM16.06 13C16.06 13.34 16.34 13.62 16.68 13.62C17.02 13.62 17.3 13.34 17.3 13C17.3 12.66 17.02 12.38 16.68 12.38C16.34 12.38 16.06 12.66 16.06 13Z" fill="url(#kg-wallet-frost)"/>
+      <path d="M2.36 10.4V7.69q0-1.78 2.08-2.17l11.62-2.26q1.53-.28 1.87 1.19l.62 3.04v3.23Z" fill="url(#kg-wallet-graphite)" stroke="#858590" stroke-width=".28"/>
+      <path d="m4.33 7.77 11.45-2.09q.76-.15.90.62l.31 1.65-12.67.81Z" fill="#d7d7de" stroke="#f0f0f3" stroke-width=".21"/>
     </g>
-    <g id="kg-wallet-art"><use href="#kg-wallet-rear"/></g>
+    <filter id="kg-wallet-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.21" dy="0.72"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-wallet-art"><g filter="url(#kg-wallet-cast)">
+    <use href="#kg-wallet-rear"/>
+    <use href="#kg-wallet-window" fill="url(#kg-wallet-face)" stroke="url(#kg-wallet-edge)" stroke-width=".27" stroke-linejoin="round"/>
+    <path d="M21.75 11.18v5.42h-5.32q-2.65 0-2.65-2.65 0-2.77 2.65-2.77Z" fill="#6b6b75" transform="translate(0 .30)"/>
+    <path d="M21.75 11.06v5.10h-5.12q-2.48 0-2.48-2.51t2.48-2.59Z" fill="url(#kg-wallet-strap)" stroke="#6c6d78" stroke-width=".21"/>
+    <circle cx="16.94" cy="13.54" r=".83" fill="#d9dae0" stroke="#595a65" stroke-width=".25"/>
+  </g></g>
     <clipPath id="kg-wallet-glass"><use href="#kg-wallet-window"/></clipPath><filter id="kg-wallet-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-wallet-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-wallet-art"/>

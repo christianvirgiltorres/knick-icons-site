@@ -23,39 +23,58 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-keyboard-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-keyboard-graphite" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-keyboard-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-keyboard-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    <linearGradient id="kg-keyboard-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec"/>
+      <stop offset="0.27" stop-color="#d2d2da"/>
+      <stop offset="0.66" stop-color="#b6b7c0"/>
+      <stop offset="1" stop-color="#9697a3"/>
     </linearGradient>
     <path id="kg-keyboard-window" d="M4.45 8h1.1q0.45 0 0.45 0.45v1.1q0 0.45 -0.45 0.45h-1.1q-0.45 0 -0.45 -0.45v-1.1q0 -0.45 0.45 -0.45Z M7.95 8h1.1q0.45 0 0.45 0.45v1.1q0 0.45 -0.45 0.45h-1.1q-0.45 0 -0.45 -0.45v-1.1q0 -0.45 0.45 -0.45Z M11.45 8h1.1q0.45 0 0.45 0.45v1.1q0 0.45 -0.45 0.45h-1.1q-0.45 0 -0.45 -0.45v-1.1q0 -0.45 0.45 -0.45Z M14.95 8h1.1q0.45 0 0.45 0.45v1.1q0 0.45 -0.45 0.45h-1.1q-0.45 0 -0.45 -0.45v-1.1q0 -0.45 0.45 -0.45Z M18.45 8h1.1q0.45 0 0.45 0.45v1.1q0 0.45 -0.45 0.45h-1.1q-0.45 0 -0.45 -0.45v-1.1q0 -0.45 0.45 -0.45Z M4.45 11.4h1.1q0.45 0 0.45 0.45v1.1q0 0.45 -0.45 0.45h-1.1q-0.45 0 -0.45 -0.45v-1.1q0 -0.45 0.45 -0.45Z M7.95 11.4h1.1q0.45 0 0.45 0.45v1.1q0 0.45 -0.45 0.45h-1.1q-0.45 0 -0.45 -0.45v-1.1q0 -0.45 0.45 -0.45Z M11.45 11.4h1.1q0.45 0 0.45 0.45v1.1q0 0.45 -0.45 0.45h-1.1q-0.45 0 -0.45 -0.45v-1.1q0 -0.45 0.45 -0.45Z M14.95 11.4h1.1q0.45 0 0.45 0.45v1.1q0 0.45 -0.45 0.45h-1.1q-0.45 0 -0.45 -0.45v-1.1q0 -0.45 0.45 -0.45Z M18.45 11.4h1.1q0.45 0 0.45 0.45v1.1q0 0.45 -0.45 0.45h-1.1q-0.45 0 -0.45 -0.45v-1.1q0 -0.45 0.45 -0.45Z M7.8 15h8.4q0.8 0 0.8 0.8v0.1q0 0.8 -0.8 0.8h-8.4q-0.8 0 -0.8 -0.8v-0.1q0 -0.8 0.8 -0.8Z"/>
     <g id="kg-keyboard-rear">
-      <rect x="1.5" y="5" width="21" height="14" rx="2.7" fill="url(#kg-keyboard-graphite)"/>
+      <rect x="1.5" y="5" width="21" height="14" rx="2.7" fill="url(#kg-keyboard-graphite)" stroke="url(#kg-keyboard-bevel)" stroke-width="0.35" stroke-linejoin="round"/>
     </g>
-    <g id="kg-keyboard-art"><use href="#kg-keyboard-rear"/>
-  <rect x="4" y="8" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-edge)" stroke-width=".65"/>
-  <rect x="7.5" y="8" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-edge)" stroke-width=".65"/>
-  <rect x="11" y="8" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-edge)" stroke-width=".65"/>
-  <rect x="14.5" y="8" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-edge)" stroke-width=".65"/>
-  <rect x="18" y="8" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-edge)" stroke-width=".65"/>
-  <rect x="4" y="11.4" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-edge)" stroke-width=".65"/>
-  <rect x="7.5" y="11.4" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-edge)" stroke-width=".65"/>
-  <rect x="11" y="11.4" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-edge)" stroke-width=".65"/>
-  <rect x="14.5" y="11.4" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-edge)" stroke-width=".65"/>
-  <rect x="18" y="11.4" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-edge)" stroke-width=".65"/>
-  <rect x="7" y="15" width="10" height="1.7" rx="0.8" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-edge)" stroke-width=".65"/></g>
+    <linearGradient id="kg-keyboard-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-keyboard-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.09" dy="0.31"/>
+      <feGaussianBlur stdDeviation="0.2"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.22"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-keyboard-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-keyboard-window" fill="white"/>
+      <use href="#kg-keyboard-window" fill="black" transform="translate(0.11 0.15)"/>
+    </mask>
+    <g id="kg-keyboard-art"><g filter="url(#kg-keyboard-cast)">
+    <use href="#kg-keyboard-rear"/>
+    <rect x="4" y="8" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-bevel)" stroke-width="0.23" stroke-linejoin="round"/>
+    <rect x="7.5" y="8" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-bevel)" stroke-width="0.23" stroke-linejoin="round"/>
+    <rect x="11" y="8" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-bevel)" stroke-width="0.23" stroke-linejoin="round"/>
+    <rect x="14.5" y="8" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-bevel)" stroke-width="0.23" stroke-linejoin="round"/>
+    <rect x="18" y="8" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-bevel)" stroke-width="0.23" stroke-linejoin="round"/>
+    <rect x="4" y="11.4" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-bevel)" stroke-width="0.23" stroke-linejoin="round"/>
+    <rect x="7.5" y="11.4" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-bevel)" stroke-width="0.23" stroke-linejoin="round"/>
+    <rect x="11" y="11.4" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-bevel)" stroke-width="0.23" stroke-linejoin="round"/>
+    <rect x="14.5" y="11.4" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-bevel)" stroke-width="0.23" stroke-linejoin="round"/>
+    <rect x="18" y="11.4" width="2" height="2" rx="0.45" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-bevel)" stroke-width="0.23" stroke-linejoin="round"/>
+    <rect x="7" y="15" width="10" height="1.7" rx="0.8" fill="url(#kg-keyboard-frost)" stroke="url(#kg-keyboard-bevel)" stroke-width="0.23" stroke-linejoin="round"/>
+    <use href="#kg-keyboard-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-keyboard-shoulder)"/>
+  </g></g>
     <filter id="kg-keyboard-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-keyboard-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-keyboard-art" filter="url(#kg-keyboard-halo)"/></mask><radialGradient id="kg-keyboard-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-keyboard-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-keyboard-glass"><use href="#kg-keyboard-window"/></clipPath><filter id="kg-keyboard-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-keyboard-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>

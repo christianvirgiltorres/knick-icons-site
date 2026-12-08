@@ -24,19 +24,38 @@ SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
     <path id="kg-checkmark-window" d="M4.94 11.06 9.19 15.31 18.85 5.47Q19.1 5.23 19.42 5.09Q19.74 4.95 20.08 4.95Q20.43 4.95 20.75 5.08Q21.08 5.21 21.33 5.45Q21.57 5.7 21.71 6.02Q21.85 6.34 21.85 6.68Q21.85 7.03 21.72 7.35Q21.59 7.68 21.35 7.93L10.45 19.03Q10.44 19.03 10.44 19.04Q10.19 19.28 9.87 19.42Q9.55 19.55 9.2 19.55Q8.85 19.55 8.53 19.42Q8.21 19.28 7.96 19.04L2.46 13.54Q2.22 13.29 2.08 12.97Q1.95 12.65 1.95 12.3Q1.95 11.95 2.08 11.63Q2.22 11.31 2.46 11.06Q2.71 10.82 3.03 10.68Q3.35 10.55 3.7 10.55Q4.05 10.55 4.37 10.68Q4.69 10.82 4.94 11.06Z"/>
-    <linearGradient id="kg-checkmark-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="kg-checkmark-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="kg-checkmark-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="kg-checkmark-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
-    <g id="kg-checkmark-art"><use id="kg-checkmark-rear" href="#kg-checkmark-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#kg-checkmark-window" fill="url(#kg-checkmark-face)" stroke="url(#kg-checkmark-rim)" stroke-width=".34"/></g>
+    <filter id="kg-checkmark-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.13" dy="0.45"/>
+      <feGaussianBlur stdDeviation="0.34"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-checkmark-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-checkmark-window" fill="white"/>
+      <use href="#kg-checkmark-window" fill="black" transform="translate(0.15 0.24)"/>
+    </mask>
+    <g id="kg-checkmark-art"><g filter="url(#kg-checkmark-cast)">
+    <use id="kg-checkmark-rear" href="#kg-checkmark-window" transform="translate(0.09 0.4)" fill="#55555f"/>
+    <use href="#kg-checkmark-window" fill="url(#kg-checkmark-face)" stroke="url(#kg-checkmark-bevel)" stroke-width="0.3" stroke-linejoin="round"/>
+    <use href="#kg-checkmark-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-checkmark-shoulder)"/>
+  </g></g>
     <filter id="kg-checkmark-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-checkmark-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-checkmark-art" filter="url(#kg-checkmark-halo)"/></mask><radialGradient id="kg-checkmark-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-checkmark-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-checkmark-glass"><use href="#kg-checkmark-window"/></clipPath><filter id="kg-checkmark-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-checkmark-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>

@@ -23,22 +23,47 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
   <defs>
-    <linearGradient id="kg-inbox-download-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#a9a9b4"/>
-      <stop offset=".5" stop-color="#777784"/>
-      <stop offset="1" stop-color="#4e4e58"/>
+    <linearGradient id="kg-inbox-download-face" x1=".18" y1="0" x2=".73" y2="1">
+      <stop offset="0" stop-color="#d8d8df"/>
+      <stop offset=".28" stop-color="#c6c6cf"/>
+      <stop offset=".73" stop-color="#a8a9b3"/>
+      <stop offset="1" stop-color="#91929e"/>
     </linearGradient>
-    <linearGradient id="kg-inbox-download-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-inbox-download-graphite" x1=".18" y1="0" x2=".73" y2="1">
+      <stop offset="0" stop-color="#9899a4"/>
+      <stop offset=".36" stop-color="#747480"/>
+      <stop offset="1" stop-color="#4e4f5a"/>
     </linearGradient>
-    <path id="kg-inbox-download-window" d="M16.2 8.32H18.2Q18.68 8.32 18.92 8.74L21.64 13.5Q21.72 13.61 21.75 13.74Q21.78 13.87 21.78 14V19.3Q21.78 21.18 19.9 21.18H4.1Q2.22 21.18 2.22 19.3V14Q2.22 13.87 2.25 13.74Q2.28 13.61 2.36 13.5L5.08 8.74Q5.32 8.32 5.8 8.32H7.8Q8.14 8.32 8.38 8.57Q8.62 8.81 8.62 9.15Q8.62 9.49 8.38 9.73Q8.14 9.97 7.8 9.97H6.28L4.47 13.12H8.2Q8.66 13.12 8.9 13.52L10.26 15.71H13.74L15.1 13.52Q15.34 13.12 15.8 13.12H19.53L17.72 9.97H16.2Q15.86 9.97 15.62 9.73Q15.38 9.49 15.38 9.15Q15.38 8.81 15.62 8.57Q15.86 8.32 16.2 8.32ZM3.88 14.77V19.3Q3.88 19.52 4.1 19.52H19.9Q20.12 19.52 20.12 19.3V14.77H16.26L14.9 16.96Q14.66 17.36 14.2 17.36H9.8Q9.34 17.36 9.1 16.96L7.74 14.77H3.88Z"/>
+    <linearGradient id="kg-inbox-download-edge" x1=".18" y1="0" x2=".73" y2="1">
+      <stop offset="0" stop-color="#f3f3f7"/>
+      <stop offset=".38" stop-color="#d3d3db"/>
+      <stop offset="1" stop-color="#767782"/>
+    </linearGradient>
+    <linearGradient id="kg-inbox-download-arrow" x1=".18" y1="0" x2=".73" y2="1">
+      <stop offset="0" stop-color="#a6a6b0"/>
+      <stop offset=".4" stop-color="#898995"/>
+      <stop offset="1" stop-color="#585964"/>
+    </linearGradient>
+    <path id="kg-inbox-download-window" d="M2.77 13.06h5.48q.58 0 .91.53l1.07 1.7h3.55l1.08-1.7q.32-.53.91-.53h5.44v5.89q0 1.62-1.71 1.62H4.48q-1.71 0-1.71-1.62Z"/>
     <g id="kg-inbox-download-rear">
-      <path d="M16.2 8.32H18.2Q18.68 8.32 18.92 8.74L21.64 13.5Q21.72 13.61 21.75 13.74Q21.78 13.87 21.78 14V19.3Q21.78 21.18 19.9 21.18H4.1Q2.22 21.18 2.22 19.3V14Q2.22 13.87 2.25 13.74Q2.28 13.61 2.36 13.5L5.08 8.74Q5.32 8.32 5.8 8.32H7.8Q8.14 8.32 8.38 8.57Q8.62 8.81 8.62 9.15Q8.62 9.49 8.38 9.73Q8.14 9.97 7.8 9.97H6.28L4.47 13.12H8.2Q8.66 13.12 8.9 13.52L10.26 15.71H13.74L15.1 13.52Q15.34 13.12 15.8 13.12H19.53L17.72 9.97H16.2Q15.86 9.97 15.62 9.73Q15.38 9.49 15.38 9.15Q15.38 8.81 15.62 8.57Q15.86 8.32 16.2 8.32ZM3.88 14.77V19.3Q3.88 19.52 4.1 19.52H19.9Q20.12 19.52 20.12 19.3V14.77H16.26L14.9 16.96Q14.66 17.36 14.2 17.36H9.8Q9.34 17.36 9.1 16.96L7.74 14.77H3.88Z" fill="url(#kg-inbox-download-smoke)"/>
-      <path d="M12.86 4.15V10.47L13.99 9.34Q14.24 9.09 14.6 9.09Q14.96 9.09 15.21 9.34Q15.46 9.59 15.46 9.95Q15.46 10.31 15.21 10.56L12.61 13.16Q12.36 13.41 12 13.41Q11.64 13.41 11.39 13.16L8.79 10.56Q8.54 10.31 8.54 9.95Q8.54 9.59 8.79 9.34Q9.04 9.09 9.4 9.09Q9.76 9.09 10.01 9.34L11.14 10.47V4.15Q11.14 3.79 11.39 3.54Q11.64 3.29 12 3.29Q12.36 3.29 12.61 3.54Q12.86 3.79 12.86 4.15Z" fill="url(#kg-inbox-download-metal)"/>
+      <path d="M2.77 13.06 5.52 7.6q.33-.64 1.02-.64h1.50v1.36h-1.33l-2.29 4.74h4.3l1.81 2.5h2.98l1.76-2.5h4.31L17.3 8.32h-1.34V6.96h1.50q.7 0 1.04.68l2.67 5.42v2.3H2.77Z" fill="url(#kg-inbox-download-graphite)"/>
     </g>
-    <g id="kg-inbox-download-art"><use href="#kg-inbox-download-rear"/></g>
+    <filter id="kg-inbox-download-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.12" dy="0.41"/>
+      <feGaussianBlur stdDeviation="0.25"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-inbox-download-art"><g filter="url(#kg-inbox-download-cast)">
+    <use href="#kg-inbox-download-rear"/>
+    <use href="#kg-inbox-download-window" fill="url(#kg-inbox-download-face)" stroke="url(#kg-inbox-download-edge)" stroke-width=".27" stroke-linejoin="round"/>
+    <path d="M11.02 3.16q0-.86.98-.86t.98.86v5.5l1.30-1.36q.64-.63 1.25-.05.68.62.04 1.31l-2.9 3.04q-.67.67-1.34 0l-2.9-3.04q-.63-.69.04-1.31.62-.59 1.25.05l1.3 1.36Z" fill="url(#kg-inbox-download-arrow)" stroke="#71717c" stroke-width=".16"/>
+  </g></g>
     <filter id="kg-inbox-download-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-inbox-download-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-inbox-download-art" filter="url(#kg-inbox-download-halo)"/></mask><radialGradient id="kg-inbox-download-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-inbox-download-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-inbox-download-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-inbox-download-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-inbox-download-shade)" opacity="0.9"/></g></g>

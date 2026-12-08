@@ -24,19 +24,38 @@ SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
     <path id="kg-replay-window" d="M4.6 4.5V6.35Q6.09 4.61 8.33 3.73Q11.44 2.51 14.63 3.5Q17.83 4.48 19.71 7.24Q21.59 10.01 21.34 13.34Q21.09 16.67 18.82 19.12Q16.54 21.57 13.24 22.07Q9.93 22.56 7.04 20.89Q4.14 19.21 2.93 16.1Q2.76 15.68 2.94 15.26Q3.13 14.84 3.55 14.68Q3.97 14.51 4.39 14.69Q4.81 14.88 4.97 15.3Q7.11 20.76 12.91 19.89Q18.71 19.02 19.15 13.17Q19.59 7.33 13.99 5.6Q8.88 4.02 6 8.1H8.2Q8.66 8.1 8.98 8.42Q9.05 8.49 9.1 8.56V8.3Q9.1 7.77 9.33 7.64Q9.58 7.49 10.1 7.8L15.35 11.2Q15.95 11.6 15.95 12Q15.95 12.4 15.35 12.8L10.1 16.2Q9.58 16.51 9.33 16.36Q9.1 16.23 9.1 15.7V9.84Q9.05 9.91 8.98 9.98Q8.66 10.3 8.2 10.3H3.5Q3.04 10.3 2.72 9.98Q2.4 9.66 2.4 9.2V4.5Q2.4 4.04 2.72 3.72Q3.04 3.4 3.5 3.4Q3.96 3.4 4.28 3.72Q4.6 4.04 4.6 4.5Z"/>
-    <linearGradient id="kg-replay-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="kg-replay-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="kg-replay-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="kg-replay-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
-    <g id="kg-replay-art"><use id="kg-replay-rear" href="#kg-replay-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#kg-replay-window" fill="url(#kg-replay-face)" stroke="url(#kg-replay-rim)" stroke-width=".34"/></g>
+    <filter id="kg-replay-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.11" dy="0.37"/>
+      <feGaussianBlur stdDeviation="0.27"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-replay-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-replay-window" fill="white"/>
+      <use href="#kg-replay-window" fill="black" transform="translate(0.13 0.2)"/>
+    </mask>
+    <g id="kg-replay-art"><g filter="url(#kg-replay-cast)">
+    <use id="kg-replay-rear" href="#kg-replay-window" transform="translate(0.07 0.35)" fill="#55555f"/>
+    <use href="#kg-replay-window" fill="url(#kg-replay-face)" stroke="url(#kg-replay-bevel)" stroke-width="0.26" stroke-linejoin="round"/>
+    <use href="#kg-replay-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-replay-shoulder)"/>
+  </g></g>
     <clipPath id="kg-replay-glass"><use href="#kg-replay-window"/></clipPath><filter id="kg-replay-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-replay-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-replay-art"/>

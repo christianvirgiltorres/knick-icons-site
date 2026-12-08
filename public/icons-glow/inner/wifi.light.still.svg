@@ -24,19 +24,38 @@ SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
     <path id="kg-wifi-window" d="M1.63 7.44Q12 -1.95 22.37 7.44Q22.77 7.8 22.8 8.34Q22.83 8.87 22.46 9.27Q22.1 9.67 21.56 9.7Q21.03 9.73 20.63 9.36Q12 1.55 3.37 9.36Q2.97 9.73 2.44 9.7Q1.9 9.67 1.54 9.27Q1.17 8.87 1.2 8.34Q1.23 7.8 1.63 7.44ZM4.91 11.25Q12 4.62 19.09 11.25Q19.48 11.62 19.5 12.16Q19.52 12.69 19.15 13.09Q18.78 13.48 18.24 13.5Q17.71 13.52 17.31 13.15Q12 8.18 6.69 13.15Q6.29 13.52 5.76 13.5Q5.22 13.48 4.85 13.09Q4.48 12.69 4.5 12.16Q4.52 11.62 4.91 11.25ZM8.1 15.07Q12 11.29 15.9 15.07Q16.29 15.44 16.3 15.98Q16.31 16.52 15.93 16.9Q15.56 17.29 15.02 17.3Q14.48 17.31 14.1 16.93Q12 14.91 9.9 16.93Q9.52 17.31 8.98 17.3Q8.44 17.29 8.07 16.9Q7.69 16.52 7.7 15.98Q7.71 15.44 8.1 15.07ZM10.3 19C10.3 18.06 11.06 17.3 12 17.3C12.94 17.3 13.7 18.06 13.7 19C13.7 19.94 12.94 20.7 12 20.7C11.06 20.7 10.3 19.94 10.3 19Z"/>
-    <linearGradient id="kg-wifi-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="kg-wifi-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="kg-wifi-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="kg-wifi-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
-    <g id="kg-wifi-art"><use id="kg-wifi-rear" href="#kg-wifi-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#kg-wifi-window" fill="url(#kg-wifi-face)" stroke="url(#kg-wifi-rim)" stroke-width=".34"/></g>
+    <filter id="kg-wifi-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.11" dy="0.38"/>
+      <feGaussianBlur stdDeviation="0.27"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-wifi-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-wifi-window" fill="white"/>
+      <use href="#kg-wifi-window" fill="black" transform="translate(0.13 0.2)"/>
+    </mask>
+    <g id="kg-wifi-art"><g filter="url(#kg-wifi-cast)">
+    <use id="kg-wifi-rear" href="#kg-wifi-window" transform="translate(0.08 0.36)" fill="#55555f"/>
+    <use href="#kg-wifi-window" fill="url(#kg-wifi-face)" stroke="url(#kg-wifi-bevel)" stroke-width="0.26" stroke-linejoin="round"/>
+    <use href="#kg-wifi-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-wifi-shoulder)"/>
+  </g></g>
     <clipPath id="kg-wifi-glass"><use href="#kg-wifi-window"/></clipPath><filter id="kg-wifi-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-wifi-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-wifi-art"/>

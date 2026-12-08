@@ -22,16 +22,42 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="kg-at-sign-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-at-sign-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-at-sign-window" d="M16.98 8.1V14.2Q16.98 14.94 17.16 15.08Q17.3 15.19 17.91 14.98Q19.82 14.25 19.82 11.52Q19.5 6.07 14.25 4.53Q8.98 2.99 5.76 7.44Q2.55 11.88 5.66 16.4Q8.77 20.92 14.07 19.5Q14.42 19.41 14.74 19.59Q15.05 19.77 15.15 20.12Q15.24 20.47 15.06 20.79Q14.88 21.1 14.53 21.2Q8.03 22.93 4.22 17.4Q0.41 11.86 4.35 6.41Q8.29 0.97 14.74 2.85Q21.19 4.74 21.57 11.45Q21.58 11.47 21.58 11.5Q21.58 15.45 18.49 16.62Q17 17.16 16.09 16.47Q15.59 16.09 15.38 15.39Q14.05 16.55 12.16 16.52Q7.38 16.46 7.38 11.75Q7.38 6.73 12.12 6.45Q13.97 6.33 15.36 7.28Q15.46 7.34 15.56 7.41Q15.79 7.23 16.1 7.23Q16.46 7.23 16.72 7.48Q16.97 7.74 16.98 8.1ZM15.23 10.2Q15.23 9.3 14.38 8.73Q13.48 8.12 12.23 8.19Q9.12 8.38 9.12 11.75Q9.12 14.74 12.19 14.78Q13.44 14.79 14.28 14.03Q15.23 13.17 15.23 11.6V10.2Z"/>
     <g id="kg-at-sign-rear">
-      <path d="M16.98 8.1V14.2Q16.98 14.94 17.16 15.08Q17.3 15.19 17.91 14.98Q19.82 14.25 19.82 11.52Q19.5 6.07 14.25 4.53Q8.98 2.99 5.76 7.44Q2.55 11.88 5.66 16.4Q8.77 20.92 14.07 19.5Q14.42 19.41 14.74 19.59Q15.05 19.77 15.15 20.12Q15.24 20.47 15.06 20.79Q14.88 21.1 14.53 21.2Q8.03 22.93 4.22 17.4Q0.41 11.86 4.35 6.41Q8.29 0.97 14.74 2.85Q21.19 4.74 21.57 11.45Q21.58 11.47 21.58 11.5Q21.58 15.45 18.49 16.62Q17 17.16 16.09 16.47Q15.59 16.09 15.38 15.39Q14.05 16.55 12.16 16.52Q7.38 16.46 7.38 11.75Q7.38 6.73 12.12 6.45Q13.97 6.33 15.36 7.28Q15.46 7.34 15.56 7.41Q15.79 7.23 16.1 7.23Q16.46 7.23 16.72 7.48Q16.97 7.74 16.98 8.1ZM15.23 10.2Q15.23 9.3 14.38 8.73Q13.48 8.12 12.23 8.19Q9.12 8.38 9.12 11.75Q9.12 14.74 12.19 14.78Q13.44 14.79 14.28 14.03Q15.23 13.17 15.23 11.6V10.2Z" fill="url(#kg-at-sign-metal)"/>
+      <use href="#kg-at-sign-window" transform="translate(0.06 0.25)" fill="#55555f"/>
+      <path d="M16.98 8.1V14.2Q16.98 14.94 17.16 15.08Q17.3 15.19 17.91 14.98Q19.82 14.25 19.82 11.52Q19.5 6.07 14.25 4.53Q8.98 2.99 5.76 7.44Q2.55 11.88 5.66 16.4Q8.77 20.92 14.07 19.5Q14.42 19.41 14.74 19.59Q15.05 19.77 15.15 20.12Q15.24 20.47 15.06 20.79Q14.88 21.1 14.53 21.2Q8.03 22.93 4.22 17.4Q0.41 11.86 4.35 6.41Q8.29 0.97 14.74 2.85Q21.19 4.74 21.57 11.45Q21.58 11.47 21.58 11.5Q21.58 15.45 18.49 16.62Q17 17.16 16.09 16.47Q15.59 16.09 15.38 15.39Q14.05 16.55 12.16 16.52Q7.38 16.46 7.38 11.75Q7.38 6.73 12.12 6.45Q13.97 6.33 15.36 7.28Q15.46 7.34 15.56 7.41Q15.79 7.23 16.1 7.23Q16.46 7.23 16.72 7.48Q16.97 7.74 16.98 8.1ZM15.23 10.2Q15.23 9.3 14.38 8.73Q13.48 8.12 12.23 8.19Q9.12 8.38 9.12 11.75Q9.12 14.74 12.19 14.78Q13.44 14.79 14.28 14.03Q15.23 13.17 15.23 11.6V10.2Z" fill="url(#kg-at-sign-metal)" stroke="url(#kg-at-sign-bevel)" stroke-width="0.18" stroke-linejoin="round"/>
     </g>
-    <g id="kg-at-sign-art"><use href="#kg-at-sign-rear"/></g>
+    <linearGradient id="kg-at-sign-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-at-sign-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.1" dy="0.33"/>
+      <feGaussianBlur stdDeviation="0.23"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-at-sign-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-at-sign-window" fill="white"/>
+      <use href="#kg-at-sign-window" fill="black" transform="translate(0.12 0.18)"/>
+    </mask>
+    <g id="kg-at-sign-art"><g filter="url(#kg-at-sign-cast)">
+    <use href="#kg-at-sign-rear"/>
+    <use href="#kg-at-sign-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-at-sign-shoulder)"/>
+  </g></g>
     <filter id="kg-at-sign-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-at-sign-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-at-sign-art" filter="url(#kg-at-sign-halo)"/></mask><radialGradient id="kg-at-sign-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-at-sign-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-at-sign-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-at-sign-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-at-sign-shade)" opacity="0.9"/></g></g>

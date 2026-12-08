@@ -23,18 +23,37 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <path id="knick-arrow-counterclockwise-window" d="M2.75 3.6V9.4Q2.75 10 3.17 10.43Q3.6 10.85 4.2 10.85H9.9Q10.5 10.85 10.93 10.43Q11.35 10 11.35 9.4Q11.35 8.8 10.93 8.37Q10.5 7.95 9.9 7.95H6.66Q8.95 4.78 13.27 5.81Q18.47 7.05 18.3 12.39Q18.13 17.73 12.86 18.64Q7.6 19.55 5.65 14.57Q5.43 14.01 4.88 13.77Q4.33 13.53 3.77 13.75Q3.21 13.97 2.97 14.52Q2.73 15.07 2.95 15.63Q4.18 18.76 7.11 20.41Q10.04 22.07 13.35 21.5Q16.67 20.92 18.88 18.39Q21.09 15.85 21.19 12.48Q21.3 9.12 19.26 6.45Q17.22 3.77 13.94 2.99Q10.67 2.21 7.64 3.67Q6.54 4.21 5.65 4.95V3.6Q5.65 3 5.23 2.57Q4.8 2.15 4.2 2.15Q3.6 2.15 3.17 2.57Q2.75 3 2.75 3.6Z"/>
-    <linearGradient id="knick-arrow-counterclockwise-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="knick-arrow-counterclockwise-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="knick-arrow-counterclockwise-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="knick-arrow-counterclockwise-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
+    <filter id="knick-arrow-counterclockwise-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.12" dy="0.42"/>
+      <feGaussianBlur stdDeviation="0.3"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="knick-arrow-counterclockwise-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#knick-arrow-counterclockwise-window" fill="white"/>
+      <use href="#knick-arrow-counterclockwise-window" fill="black" transform="translate(0.14 0.22)"/>
+    </mask>
   </defs>
-  <use id="knick-arrow-counterclockwise-rear" href="#knick-arrow-counterclockwise-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#knick-arrow-counterclockwise-window" fill="url(#knick-arrow-counterclockwise-face)" stroke="url(#knick-arrow-counterclockwise-rim)" stroke-width=".34"/>
+  <g filter="url(#knick-arrow-counterclockwise-cast)">
+    <use id="knick-arrow-counterclockwise-rear" href="#knick-arrow-counterclockwise-window" transform="translate(0.08 0.38)" fill="#55555f"/>
+    <use href="#knick-arrow-counterclockwise-window" fill="url(#knick-arrow-counterclockwise-face)" stroke="url(#knick-arrow-counterclockwise-bevel)" stroke-width="0.28" stroke-linejoin="round"/>
+    <use href="#knick-arrow-counterclockwise-window" fill="#f4f4f8" opacity=".56" mask="url(#knick-arrow-counterclockwise-shoulder)"/>
+  </g>
 </svg>

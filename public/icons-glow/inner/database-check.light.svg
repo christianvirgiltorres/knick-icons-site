@@ -23,22 +23,55 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-database-check-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#a9a9b4"/>
-      <stop offset=".5" stop-color="#777784"/>
-      <stop offset="1" stop-color="#4e4e58"/>
-    </linearGradient>
-    <linearGradient id="kg-database-check-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-database-check-smoke" x1="0" y1="0" x2="1" y2=".24">
+      <stop offset="0" stop-color="#64646f"/>
+      <stop offset="0.24" stop-color="#b5b5be"/>
+      <stop offset="0.66" stop-color="#898993"/>
+      <stop offset="1" stop-color="#464650"/>
     </linearGradient>
     <path id="kg-database-check-window" d="M4.45 11.62Q4.28 11.43 4.02 11.43Q3.84 11.42 3.7 11.5V7.69Q6.04 10.05 12 10.05Q17.96 10.05 20.3 7.69V13.08C19.52 12.62 18.62 12.36 17.65 12.36C14.76 12.36 12.41 14.71 12.41 17.6C12.41 19.1 13.04 20.46 14.05 21.41C13.4 21.47 12.72 21.5 12 21.5C7.2 21.5 3.7 20.15 3.7 17.7V12.64Q6.18 15.1 11.2 15.1Q11.46 15.09 11.64 14.91Q11.82 14.73 11.82 14.47Q11.82 14.21 11.64 14.03Q11.46 13.85 11.2 13.85Q6.55 13.85 4.45 11.62ZM3.7 6.2C3.7 3.55 8.1 2.4 12 2.4C15.9 2.4 20.3 3.55 20.3 6.2V6.55Q20.15 6.47 19.97 6.48Q19.71 6.49 19.54 6.68Q17.62 8.8 12 8.8Q6.38 8.8 4.46 6.68Q4.29 6.49 4.03 6.48Q3.85 6.47 3.7 6.55Z"/>
     <g id="kg-database-check-rear">
-      <path d="M4.45 11.62Q4.28 11.43 4.02 11.43Q3.84 11.42 3.7 11.5V7.69Q6.04 10.05 12 10.05Q17.96 10.05 20.3 7.69V13.08C19.52 12.62 18.62 12.36 17.65 12.36C14.76 12.36 12.41 14.71 12.41 17.6C12.41 19.1 13.04 20.46 14.05 21.41C13.4 21.47 12.72 21.5 12 21.5C7.2 21.5 3.7 20.15 3.7 17.7V12.64Q6.18 15.1 11.2 15.1Q11.46 15.09 11.64 14.91Q11.82 14.73 11.82 14.47Q11.82 14.21 11.64 14.03Q11.46 13.85 11.2 13.85Q6.55 13.85 4.45 11.62ZM3.7 6.2C3.7 3.55 8.1 2.4 12 2.4C15.9 2.4 20.3 3.55 20.3 6.2V6.55Q20.15 6.47 19.97 6.48Q19.71 6.49 19.54 6.68Q17.62 8.8 12 8.8Q6.38 8.8 4.46 6.68Q4.29 6.49 4.03 6.48Q3.85 6.47 3.7 6.55Z" fill="url(#kg-database-check-smoke)"/>
-      <path d="M13.9 17.72C13.9 15.62 15.6 13.92 17.7 13.92C19.8 13.92 21.5 15.62 21.5 17.72C21.5 19.82 19.8 21.52 17.7 21.52C15.6 21.52 13.9 19.82 13.9 17.72ZM15.82 17.31Q15.61 17.12 15.33 17.13Q15.05 17.13 14.86 17.33Q14.67 17.54 14.68 17.82Q14.68 18.1 14.88 18.29L16.53 19.86Q16.74 20.05 17.02 20.04Q17.3 20.04 17.49 19.84Q17.49 19.83 17.5 19.83L20.35 16.73Q20.54 16.52 20.52 16.24Q20.51 15.96 20.31 15.77Q20.1 15.58 19.82 15.6Q19.54 15.61 19.35 15.81L16.97 18.41Z" fill="url(#kg-database-check-metal)"/>
+      <use href="#kg-database-check-window" transform="translate(0.1 0.38)" fill="#55555f"/>
+      <path d="M4.45 11.62Q4.28 11.43 4.02 11.43Q3.84 11.42 3.7 11.5V7.69Q6.04 10.05 12 10.05Q17.96 10.05 20.3 7.69V13.08C19.52 12.62 18.62 12.36 17.65 12.36C14.76 12.36 12.41 14.71 12.41 17.6C12.41 19.1 13.04 20.46 14.05 21.41C13.4 21.47 12.72 21.5 12 21.5C7.2 21.5 3.7 20.15 3.7 17.7V12.64Q6.18 15.1 11.2 15.1Q11.46 15.09 11.64 14.91Q11.82 14.73 11.82 14.47Q11.82 14.21 11.64 14.03Q11.46 13.85 11.2 13.85Q6.55 13.85 4.45 11.62ZM3.7 6.2C3.7 3.55 8.1 2.4 12 2.4C15.9 2.4 20.3 3.55 20.3 6.2V6.55Q20.15 6.47 19.97 6.48Q19.71 6.49 19.54 6.68Q17.62 8.8 12 8.8Q6.38 8.8 4.46 6.68Q4.29 6.49 4.03 6.48Q3.85 6.47 3.7 6.55Z" fill="url(#kg-database-check-smoke)" stroke="url(#kg-database-check-bevel)" stroke-width="0.28" stroke-linejoin="round"/>
+      <circle cx="17.7" cy="17.72" r="3.82" fill="url(#kg-database-check-badge-face)" stroke="#777882" stroke-width=".26"/>
+      <path transform="translate(17.70 17.72)" d="M-2.16-.06l1.4 1.49L2.15-1.65" fill="none" stroke="#393943" stroke-width="1.14" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <g id="kg-database-check-art"><use href="#kg-database-check-rear"/></g>
+    <linearGradient id="kg-database-check-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-database-check-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.15" dy="0.52"/>
+      <feGaussianBlur stdDeviation="0.39"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="kg-database-check-contact" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.08" dy="0.37"/>
+      <feGaussianBlur stdDeviation="0.31"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.3"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="kg-database-check-badge-face" x1=".2" y1="0" x2=".75" y2="1">
+      <stop offset="0" stop-color="#e6e6eb"/>
+      <stop offset=".58" stop-color="#c9cad2"/>
+      <stop offset="1" stop-color="#acaeb9"/>
+    </linearGradient>
+    <g id="kg-database-check-art"><g filter="url(#kg-database-check-cast)">
+    <use href="#kg-database-check-rear"/>
+  </g></g>
     <clipPath id="kg-database-check-glass"><use href="#kg-database-check-window"/></clipPath><filter id="kg-database-check-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-database-check-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-database-check-art"/>

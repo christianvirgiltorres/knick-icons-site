@@ -22,22 +22,44 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="kg-dashboard-mist" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
-      <stop stop-color="#c9c9d0"/>
-      <stop offset=".48" stop-color="#aba9b3"/>
-      <stop offset="1" stop-color="#777782"/>
+    <linearGradient id="kg-dashboard-mist" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6cf"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#7e7e89"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
-    <linearGradient id="kg-dashboard-metal" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
-      <stop stop-color="#b6b6bc"/>
-      <stop offset=".48" stop-color="#85858e"/>
-      <stop offset="1" stop-color="#56565e"/>
+    <linearGradient id="kg-dashboard-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-dashboard-window" d="M14.93 10.7H19.65Q21.5 10.7 21.5 12.55V19.65Q21.5 21.5 19.65 21.5H14.93Q13.08 21.5 13.08 19.65V12.55Q13.08 10.7 14.93 10.7ZM4.35 2.5H9.07Q10.92 2.5 10.92 4.35V11.45Q10.92 13.3 9.07 13.3H4.35Q2.5 13.3 2.5 11.45V4.35Q2.5 2.5 4.35 2.5Z"/>
     <g id="kg-dashboard-rear">
-      <use href="#kg-dashboard-window" fill="url(#kg-dashboard-mist)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round"/>
+      <use href="#kg-dashboard-window" transform="translate(0.12 0.47)" fill="#55555f"/>
+      <use href="#kg-dashboard-window" fill="url(#kg-dashboard-mist)" stroke="url(#kg-dashboard-bevel)" stroke-width="0.35" stroke-linejoin="round"/>
     </g>
-    <g id="kg-dashboard-art"><use href="#kg-dashboard-rear"/>
-  <path d="M4.17 15.4H9.25Q10.92 15.4 10.92 17.07V19.83Q10.92 21.5 9.25 21.5H4.17Q2.5 21.5 2.5 19.83V17.07Q2.5 15.4 4.17 15.4ZM14.75 2.5H19.83Q21.5 2.5 21.5 4.17V6.93Q21.5 8.6 19.83 8.6H14.75Q13.08 8.6 13.08 6.93V4.17Q13.08 2.5 14.75 2.5Z" fill="url(#kg-dashboard-metal)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round"/></g>
+    <linearGradient id="kg-dashboard-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-dashboard-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.19" dy="0.65"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-dashboard-art"><g filter="url(#kg-dashboard-cast)">
+    <use href="#kg-dashboard-rear"/>
+    <path d="M4.17 15.4H9.25Q10.92 15.4 10.92 17.07V19.83Q10.92 21.5 9.25 21.5H4.17Q2.5 21.5 2.5 19.83V17.07Q2.5 15.4 4.17 15.4ZM14.75 2.5H19.83Q21.5 2.5 21.5 4.17V6.93Q21.5 8.6 19.83 8.6H14.75Q13.08 8.6 13.08 6.93V4.17Q13.08 2.5 14.75 2.5Z" fill="url(#kg-dashboard-metal)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round"/>
+  </g></g>
     <filter id="kg-dashboard-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-dashboard-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-dashboard-art" filter="url(#kg-dashboard-halo)"/></mask><radialGradient id="kg-dashboard-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-dashboard-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-dashboard-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-dashboard-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-dashboard-shade)" opacity="0.6"/></g></g>

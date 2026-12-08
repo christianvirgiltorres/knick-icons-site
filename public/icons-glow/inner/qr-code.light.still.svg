@@ -23,16 +23,42 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-qr-code-metal" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
-      <stop stop-color="#b6b6bc"/>
-      <stop offset=".48" stop-color="#85858e"/>
-      <stop offset="1" stop-color="#56565e"/>
+    <linearGradient id="kg-qr-code-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-qr-code-window" d="M3.75 2.5H9.25Q10.5 2.5 10.5 3.75V9.25Q10.5 10.5 9.25 10.5H3.75Q2.5 10.5 2.5 9.25V3.75Q2.5 2.5 3.75 2.5ZM14.75 2.5H20.25Q21.5 2.5 21.5 3.75V9.25Q21.5 10.5 20.25 10.5H14.75Q13.5 10.5 13.5 9.25V3.75Q13.5 2.5 14.75 2.5ZM3.75 13.5H9.25Q10.5 13.5 10.5 14.75V20.25Q10.5 21.5 9.25 21.5H3.75Q2.5 21.5 2.5 20.25V14.75Q2.5 13.5 3.75 13.5ZM13.65 13.5H15.35Q15.5 13.5 15.5 13.65V15.65Q15.5 15.5 15.65 15.5H17.65Q17.5 15.5 17.5 15.35V13.65Q17.5 13.5 17.65 13.5H21.35Q21.5 13.5 21.5 13.65V15.35Q21.5 15.5 21.35 15.5H19.35Q19.5 15.5 19.5 15.65V17.35Q19.5 17.5 19.35 17.5H15.65Q15.5 17.5 15.5 17.35Q15.5 17.5 15.35 17.5H13.65Q13.5 17.5 13.5 17.35V13.65Q13.5 13.5 13.65 13.5ZM4.48 4.1Q4.1 4.1 4.1 4.48V8.52Q4.1 8.9 4.48 8.9H8.52Q8.9 8.9 8.9 8.52V4.48Q8.9 4.1 8.52 4.1ZM15.48 4.1Q15.1 4.1 15.1 4.48V8.52Q15.1 8.9 15.48 8.9H19.52Q19.9 8.9 19.9 8.52V4.48Q19.9 4.1 19.52 4.1ZM4.48 15.1Q4.1 15.1 4.1 15.48V19.52Q4.1 19.9 4.48 19.9H8.52Q8.9 19.9 8.9 19.52V15.48Q8.9 15.1 8.52 15.1ZM13.65 19.5H17.35Q17.5 19.5 17.5 19.65V21.35Q17.5 21.5 17.35 21.5H13.65Q13.5 21.5 13.5 21.35V19.65Q13.5 19.5 13.65 19.5ZM16.52 5.3H18.48Q18.7 5.3 18.7 5.52V7.48Q18.7 7.7 18.48 7.7H16.52Q16.3 7.7 16.3 7.48V5.52Q16.3 5.3 16.52 5.3ZM5.52 16.3H7.48Q7.7 16.3 7.7 16.52V18.48Q7.7 18.7 7.48 18.7H5.52Q5.3 18.7 5.3 18.48V16.52Q5.3 16.3 5.52 16.3ZM5.52 5.3H7.48Q7.7 5.3 7.7 5.52V7.48Q7.7 7.7 7.48 7.7H5.52Q5.3 7.7 5.3 7.48V5.52Q5.3 5.3 5.52 5.3ZM19.65 19.5H21.35Q21.5 19.5 21.5 19.65V21.35Q21.5 21.5 21.35 21.5H19.65Q19.5 21.5 19.5 21.35V19.65Q19.5 19.5 19.65 19.5Z"/>
     <g id="kg-qr-code-rear">
-      <use href="#kg-qr-code-window" fill="url(#kg-qr-code-metal)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.12" stroke-linejoin="round"/>
+      <use href="#kg-qr-code-window" transform="translate(0.04 0.16)" fill="#55555f"/>
+      <use href="#kg-qr-code-window" fill="url(#kg-qr-code-metal)" stroke="url(#kg-qr-code-bevel)" stroke-width="0.11" stroke-linejoin="round"/>
     </g>
-    <g id="kg-qr-code-art"><use href="#kg-qr-code-rear"/></g>
+    <linearGradient id="kg-qr-code-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-qr-code-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.06" dy="0.22"/>
+      <feGaussianBlur stdDeviation="0.15"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.22"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-qr-code-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-qr-code-window" fill="white"/>
+      <use href="#kg-qr-code-window" fill="black" transform="translate(0.11 0.16)"/>
+    </mask>
+    <g id="kg-qr-code-art"><g filter="url(#kg-qr-code-cast)">
+    <use href="#kg-qr-code-rear"/>
+    <use href="#kg-qr-code-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-qr-code-shoulder)"/>
+  </g></g>
     <clipPath id="kg-qr-code-glass"><use href="#kg-qr-code-window"/></clipPath><filter id="kg-qr-code-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-qr-code-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-qr-code-art"/>

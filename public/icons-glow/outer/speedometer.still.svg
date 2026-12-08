@@ -22,22 +22,44 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="kg-speedometer-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-speedometer-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
-    <linearGradient id="kg-speedometer-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#e1e1e7"/>
-      <stop offset=".5" stop-color="#adaeb8"/>
-      <stop offset="1" stop-color="#757683"/>
+    <linearGradient id="kg-speedometer-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4dd"/>
+      <stop offset="0.27" stop-color="#b9b9c4"/>
+      <stop offset="0.66" stop-color="#9797a4"/>
+      <stop offset="1" stop-color="#72727f"/>
     </linearGradient>
     <path id="kg-speedometer-window" d="M3.78 18.12Q1.68 15.02 2.15 11.3Q2.63 7.58 5.44 5.1Q8.25 2.63 12 2.63Q15.75 2.63 18.56 5.1Q21.37 7.58 21.85 11.3Q22.32 15.02 20.22 18.12Q20 18.44 19.62 18.51Q19.25 18.58 18.93 18.37Q18.61 18.15 18.54 17.77Q18.47 17.4 18.68 17.08Q20.4 14.56 20.01 11.53Q19.63 8.51 17.34 6.49Q15.05 4.48 12 4.48Q8.95 4.48 6.66 6.49Q4.37 8.51 3.99 11.53Q3.6 14.56 5.32 17.08Q5.53 17.4 5.46 17.77Q5.39 18.15 5.07 18.37Q4.75 18.58 4.38 18.51Q4 18.44 3.78 18.12ZM12.88 6.55V8.6Q12.87 8.98 12.6 9.25Q12.33 9.52 11.95 9.52Q11.57 9.52 11.3 9.25Q11.02 8.98 11.02 8.6V6.55Q11.02 6.17 11.3 5.9Q11.57 5.62 11.95 5.62Q12.33 5.62 12.6 5.9Q12.87 6.17 12.88 6.55ZM5.05 11.62H7.05Q7.43 11.62 7.7 11.9Q7.97 12.17 7.97 12.55Q7.97 12.93 7.7 13.2Q7.43 13.48 7.05 13.48H5.05Q4.67 13.48 4.4 13.2Q4.12 12.93 4.12 12.55Q4.12 12.17 4.4 11.9Q4.67 11.62 5.05 11.62ZM16.95 11.62H18.95Q19.33 11.62 19.6 11.9Q19.88 12.17 19.88 12.55Q19.88 12.93 19.6 13.2Q19.33 13.48 18.95 13.48H16.95Q16.57 13.48 16.3 13.2Q16.03 12.93 16.03 12.55Q16.03 12.17 16.3 11.9Q16.57 11.62 16.95 11.62Z"/>
     <g id="kg-speedometer-rear">
-      <path d="M3.78 18.12Q1.68 15.02 2.15 11.3Q2.63 7.58 5.44 5.1Q8.25 2.63 12 2.63Q15.75 2.63 18.56 5.1Q21.37 7.58 21.85 11.3Q22.32 15.02 20.22 18.12Q20 18.44 19.62 18.51Q19.25 18.58 18.93 18.37Q18.61 18.15 18.54 17.77Q18.47 17.4 18.68 17.08Q20.4 14.56 20.01 11.53Q19.63 8.51 17.34 6.49Q15.05 4.48 12 4.48Q8.95 4.48 6.66 6.49Q4.37 8.51 3.99 11.53Q3.6 14.56 5.32 17.08Q5.53 17.4 5.46 17.77Q5.39 18.15 5.07 18.37Q4.75 18.58 4.38 18.51Q4 18.44 3.78 18.12ZM12.88 6.55V8.6Q12.87 8.98 12.6 9.25Q12.33 9.52 11.95 9.52Q11.57 9.52 11.3 9.25Q11.02 8.98 11.02 8.6V6.55Q11.02 6.17 11.3 5.9Q11.57 5.62 11.95 5.62Q12.33 5.62 12.6 5.9Q12.87 6.17 12.88 6.55ZM5.05 11.62H7.05Q7.43 11.62 7.7 11.9Q7.97 12.17 7.97 12.55Q7.97 12.93 7.7 13.2Q7.43 13.48 7.05 13.48H5.05Q4.67 13.48 4.4 13.2Q4.12 12.93 4.12 12.55Q4.12 12.17 4.4 11.9Q4.67 11.62 5.05 11.62ZM16.95 11.62H18.95Q19.33 11.62 19.6 11.9Q19.88 12.17 19.88 12.55Q19.88 12.93 19.6 13.2Q19.33 13.48 18.95 13.48H16.95Q16.57 13.48 16.3 13.2Q16.03 12.93 16.03 12.55Q16.03 12.17 16.3 11.9Q16.57 11.62 16.95 11.62Z" fill="url(#kg-speedometer-metal)"/>
-      <path d="M10.3 15.55C10.3 14.61 11.06 13.85 12 13.85C12.09 13.85 12.17 13.86 12.26 13.87L15.41 10.33Q15.66 10.05 16.05 10.03Q16.43 10 16.72 10.26Q17 10.51 17.02 10.9Q17.05 11.28 16.79 11.57L13.64 15.1C13.68 15.24 13.7 15.39 13.7 15.55C13.7 16.49 12.94 17.25 12 17.25C11.06 17.25 10.3 16.49 10.3 15.55Z" fill="url(#kg-speedometer-frost)"/>
+      <use href="#kg-speedometer-window" transform="translate(0.07 0.26)" fill="#55555f"/>
+      <path d="M3.78 18.12Q1.68 15.02 2.15 11.3Q2.63 7.58 5.44 5.1Q8.25 2.63 12 2.63Q15.75 2.63 18.56 5.1Q21.37 7.58 21.85 11.3Q22.32 15.02 20.22 18.12Q20 18.44 19.62 18.51Q19.25 18.58 18.93 18.37Q18.61 18.15 18.54 17.77Q18.47 17.4 18.68 17.08Q20.4 14.56 20.01 11.53Q19.63 8.51 17.34 6.49Q15.05 4.48 12 4.48Q8.95 4.48 6.66 6.49Q4.37 8.51 3.99 11.53Q3.6 14.56 5.32 17.08Q5.53 17.4 5.46 17.77Q5.39 18.15 5.07 18.37Q4.75 18.58 4.38 18.51Q4 18.44 3.78 18.12ZM12.88 6.55V8.6Q12.87 8.98 12.6 9.25Q12.33 9.52 11.95 9.52Q11.57 9.52 11.3 9.25Q11.02 8.98 11.02 8.6V6.55Q11.02 6.17 11.3 5.9Q11.57 5.62 11.95 5.62Q12.33 5.62 12.6 5.9Q12.87 6.17 12.88 6.55ZM5.05 11.62H7.05Q7.43 11.62 7.7 11.9Q7.97 12.17 7.97 12.55Q7.97 12.93 7.7 13.2Q7.43 13.48 7.05 13.48H5.05Q4.67 13.48 4.4 13.2Q4.12 12.93 4.12 12.55Q4.12 12.17 4.4 11.9Q4.67 11.62 5.05 11.62ZM16.95 11.62H18.95Q19.33 11.62 19.6 11.9Q19.88 12.17 19.88 12.55Q19.88 12.93 19.6 13.2Q19.33 13.48 18.95 13.48H16.95Q16.57 13.48 16.3 13.2Q16.03 12.93 16.03 12.55Q16.03 12.17 16.3 11.9Q16.57 11.62 16.95 11.62Z" fill="url(#kg-speedometer-metal)" stroke="url(#kg-speedometer-bevel)" stroke-width="0.19" stroke-linejoin="round"/>
+      <path d="M10.3 15.55C10.3 14.61 11.06 13.85 12 13.85C12.09 13.85 12.17 13.86 12.26 13.87L15.41 10.33Q15.66 10.05 16.05 10.03Q16.43 10 16.72 10.26Q17 10.51 17.02 10.9Q17.05 11.28 16.79 11.57L13.64 15.1C13.68 15.24 13.7 15.39 13.7 15.55C13.7 16.49 12.94 17.25 12 17.25C11.06 17.25 10.3 16.49 10.3 15.55Z" fill="url(#kg-speedometer-frost)" stroke="url(#kg-speedometer-bevel)" stroke-width="0.19" stroke-linejoin="round"/>
     </g>
-    <g id="kg-speedometer-art"><use href="#kg-speedometer-rear"/></g>
+    <linearGradient id="kg-speedometer-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-speedometer-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.1" dy="0.35"/>
+      <feGaussianBlur stdDeviation="0.24"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-speedometer-art"><g filter="url(#kg-speedometer-cast)">
+    <use href="#kg-speedometer-rear"/>
+  </g></g>
     <filter id="kg-speedometer-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-speedometer-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-speedometer-art" filter="url(#kg-speedometer-halo)"/></mask><radialGradient id="kg-speedometer-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-speedometer-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-speedometer-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-speedometer-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-speedometer-shade)" opacity="0.6"/></g></g>

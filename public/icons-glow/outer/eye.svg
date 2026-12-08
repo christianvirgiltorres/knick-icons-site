@@ -23,23 +23,18 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
   <defs>
-    <linearGradient id="kg-eye-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-eye-graphite" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-eye-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-eye-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
+    <radialGradient id="kg-eye-frost" cx=".31" cy=".22" r=".91">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
+    </radialGradient>
     <path id="kg-eye-window" d="M2.05 11.1C4.4 6.9 7.9 4.8 12 4.8s7.65 2.3 9.9 6.4q.45.78-.06 1.62C19.3 17.1 16 19.1 12 19.1s-7.82-2.48-9.95-6.46q-.4-.77 0-1.54Z" fill-rule="nonzero" clip-rule="nonzero"/>
     <clipPath id="kg-eye-inside">
       <use href="#kg-eye-window"/>
@@ -54,18 +49,46 @@ SOFTWARE.</metadata>
     <g id="kg-eye-rear">
       <circle cx="12.1" cy="12.05" r="4.7" fill="url(#kg-eye-graphite)"/>
     </g>
-    <g id="kg-eye-art"><g mask="url(#kg-eye-outside)">
-    <use href="#kg-eye-rear"/>
-  </g>
-  <g clip-path="url(#kg-eye-inside)">
-    <g filter="url(#kg-eye-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-eye-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-eye-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.17" dy="0.59"/>
+      <feGaussianBlur stdDeviation="0.56"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <radialGradient id="kg-eye-polish" cx=".33" cy=".22" r=".85">
+      <stop offset="0" stop-color="#a1a1ae"/>
+      <stop offset="0.27" stop-color="#777783"/>
+      <stop offset="0.67" stop-color="#464652"/>
+      <stop offset="1" stop-color="#34343e"/>
+    </radialGradient>
+    <g id="kg-eye-art"><g filter="url(#kg-eye-cast)">
+    <g mask="url(#kg-eye-outside)">
       <use href="#kg-eye-rear"/>
     </g>
-    <use href="#kg-eye-window" fill="url(#kg-eye-frost)"/>
-    <use href="#kg-eye-window" fill="none" stroke="url(#kg-eye-edge)" stroke-width="0.95"/>
-  </g>
-  <circle cx="12.15" cy="11.9" r="3.6" fill="url(#kg-eye-graphite)"/>
-  <circle cx="13.05" cy="10.75" r="0.74" fill="#ededf0"/></g>
+    <g mask="url(#kg-eye-outside)">
+      <use href="#kg-eye-window" transform="translate(0.16 0.48)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-eye-inside)">
+      <g filter="url(#kg-eye-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-eye-rear"/>
+      </g>
+      <use href="#kg-eye-window" fill="url(#kg-eye-frost)"/>
+      <use href="#kg-eye-window" fill="none" stroke="url(#kg-eye-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+    </g>
+    <circle cx="12.15" cy="11.9" r="3.6" fill="url(#kg-eye-polish)" stroke="url(#kg-eye-bevel)" stroke-width="0.25" stroke-linejoin="round"/>
+    <circle cx="13.05" cy="10.75" r="0.74" fill="#ededf0"/>
+  </g></g>
     <filter id="kg-eye-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-eye-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-eye-art" filter="url(#kg-eye-halo)"/></mask><radialGradient id="kg-eye-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-eye-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-eye-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-eye-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-eye-shade)" opacity="0.6"/></g></g>

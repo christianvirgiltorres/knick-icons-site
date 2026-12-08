@@ -23,28 +23,62 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-mail-open-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#a9a9b4"/>
-      <stop offset=".5" stop-color="#777784"/>
-      <stop offset="1" stop-color="#4e4e58"/>
+    <linearGradient id="kg-mail-open-smoke" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#b5b5be"/>
+      <stop offset="0.27" stop-color="#898993"/>
+      <stop offset="0.66" stop-color="#64646f"/>
+      <stop offset="1" stop-color="#464650"/>
     </linearGradient>
-    <linearGradient id="kg-mail-open-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#e1e1e7"/>
-      <stop offset=".5" stop-color="#adaeb8"/>
-      <stop offset="1" stop-color="#757683"/>
+    <linearGradient id="kg-mail-open-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4dd"/>
+      <stop offset="0.27" stop-color="#b9b9c4"/>
+      <stop offset="0.66" stop-color="#9797a4"/>
+      <stop offset="1" stop-color="#72727f"/>
     </linearGradient>
-    <linearGradient id="kg-mail-open-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-mail-open-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-mail-open-window" d="M2.5 9.65 11.05 3.08Q12 2.32 12.95 3.08L21.5 9.65L12 15.05L2.5 9.65Z"/>
     <g id="kg-mail-open-rear">
-      <path d="M2.5 9.65 11.05 3.08Q12 2.32 12.95 3.08L21.5 9.65L12 15.05L2.5 9.65Z" fill="url(#kg-mail-open-smoke)"/>
-      <path d="M7.83 7.2H16.17Q17.25 7.2 17.25 8.28V14.22Q17.25 15.3 16.17 15.3H7.83Q6.75 15.3 6.75 14.22V8.28Q6.75 7.2 7.83 7.2ZM8.45 9.83Q8.1 9.83 8.1 10.18V10.68Q8.1 11.03 8.45 11.03H15.55Q15.9 11.03 15.9 10.68V10.18Q15.9 9.83 15.55 9.83Z" fill="url(#kg-mail-open-frost)"/>
-      <path d="M2.5 10.55 11.06 15.1Q12 15.6 12.94 15.1L21.5 10.55V18.42Q21.5 20.15 19.7 20.15H4.3Q2.5 20.15 2.5 18.42V10.55Z" fill="url(#kg-mail-open-metal)"/>
+      <use href="#kg-mail-open-window" transform="translate(0.14 0.47)" fill="#55555f"/>
+      <path d="M2.5 9.65 11.05 3.08Q12 2.32 12.95 3.08L21.5 9.65L12 15.05L2.5 9.65Z" fill="url(#kg-mail-open-smoke)" stroke="url(#kg-mail-open-bevel)" stroke-width="0.35" stroke-linejoin="round" filter="url(#kg-mail-open-contact)"/>
+      <path d="M7.83 7.2H16.17Q17.25 7.2 17.25 8.28V14.22Q17.25 15.3 16.17 15.3H7.83Q6.75 15.3 6.75 14.22V8.28Q6.75 7.2 7.83 7.2ZM8.45 9.83Q8.1 9.83 8.1 10.18V10.68Q8.1 11.03 8.45 11.03H15.55Q15.9 11.03 15.9 10.68V10.18Q15.9 9.83 15.55 9.83Z" fill="url(#kg-mail-open-frost)" stroke="url(#kg-mail-open-bevel)" stroke-width="0.24" stroke-linejoin="round" filter="url(#kg-mail-open-contact)"/>
+      <path d="M2.5 10.55 11.06 15.1Q12 15.6 12.94 15.1L21.5 10.55V18.42Q21.5 20.15 19.7 20.15H4.3Q2.5 20.15 2.5 18.42V10.55Z" fill="url(#kg-mail-open-metal)" stroke="url(#kg-mail-open-bevel)" stroke-width="0.33" stroke-linejoin="round" filter="url(#kg-mail-open-contact)"/>
     </g>
-    <g id="kg-mail-open-art"><use href="#kg-mail-open-rear"/></g>
+    <linearGradient id="kg-mail-open-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-mail-open-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.21" dy="0.73"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="kg-mail-open-contact" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.08" dy="0.6"/>
+      <feGaussianBlur stdDeviation="0.31"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.43"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-mail-open-art"><g filter="url(#kg-mail-open-cast)">
+    <use href="#kg-mail-open-rear"/>
+  </g></g>
     <clipPath id="kg-mail-open-glass"><use href="#kg-mail-open-window"/></clipPath><filter id="kg-mail-open-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-mail-open-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-mail-open-art"/>

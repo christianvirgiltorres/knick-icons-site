@@ -23,22 +23,44 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-memory-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-memory-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
-    <linearGradient id="kg-memory-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#e1e1e7"/>
-      <stop offset=".5" stop-color="#adaeb8"/>
-      <stop offset="1" stop-color="#757683"/>
+    <linearGradient id="kg-memory-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4dd"/>
+      <stop offset="0.27" stop-color="#b9b9c4"/>
+      <stop offset="0.66" stop-color="#9797a4"/>
+      <stop offset="1" stop-color="#72727f"/>
     </linearGradient>
     <path id="kg-memory-window" d="M4 6.05H20Q21.6 6.05 21.6 7.65V15.9Q21.6 17.5 20 17.5H12.6V16.25Q12.6 16 12.35 16H11.65Q11.4 16 11.4 16.25V17.5H4Q2.4 17.5 2.4 15.9V7.65Q2.4 6.05 4 6.05ZM14.34 8.1Q13.9 8.1 13.9 8.54V12.21Q13.9 12.65 14.34 12.65H16.56Q17 12.65 17 12.21V8.54Q17 8.1 16.56 8.1ZM5.14 8.1Q4.7 8.1 4.7 8.54V12.21Q4.7 12.65 5.14 12.65H7.36Q7.8 12.65 7.8 12.21V8.54Q7.8 8.1 7.36 8.1ZM9.74 8.1Q9.3 8.1 9.3 8.54V12.21Q9.3 12.65 9.74 12.65H11.96Q12.4 12.65 12.4 12.21V8.54Q12.4 8.1 11.96 8.1ZM18.75 8.1Q18.4 8.1 18.4 8.45V12.3Q18.4 12.65 18.75 12.65H18.93Q19.28 12.65 19.28 12.3V8.45Q19.28 8.1 18.93 8.1Z"/>
     <g id="kg-memory-rear">
-      <path d="M4 6.05H20Q21.6 6.05 21.6 7.65V15.9Q21.6 17.5 20 17.5H12.6V16.25Q12.6 16 12.35 16H11.65Q11.4 16 11.4 16.25V17.5H4Q2.4 17.5 2.4 15.9V7.65Q2.4 6.05 4 6.05ZM14.34 8.1Q13.9 8.1 13.9 8.54V12.21Q13.9 12.65 14.34 12.65H16.56Q17 12.65 17 12.21V8.54Q17 8.1 16.56 8.1ZM5.14 8.1Q4.7 8.1 4.7 8.54V12.21Q4.7 12.65 5.14 12.65H7.36Q7.8 12.65 7.8 12.21V8.54Q7.8 8.1 7.36 8.1ZM9.74 8.1Q9.3 8.1 9.3 8.54V12.21Q9.3 12.65 9.74 12.65H11.96Q12.4 12.65 12.4 12.21V8.54Q12.4 8.1 11.96 8.1ZM18.75 8.1Q18.4 8.1 18.4 8.45V12.3Q18.4 12.65 18.75 12.65H18.93Q19.28 12.65 19.28 12.3V8.45Q19.28 8.1 18.93 8.1Z" fill="url(#kg-memory-metal)"/>
-      <path d="M9.48 17.2V19.3Q9.48 19.77 9 19.77Q8.52 19.77 8.52 19.3V17.2Q8.52 16.73 9 16.73Q9.48 16.73 9.48 17.2ZM15.48 17.2V19.3Q15.48 19.77 15 19.77Q14.52 19.77 14.52 19.3V17.2Q14.52 16.73 15 16.73Q15.48 16.73 15.48 17.2ZM17.98 17.2V19.3Q17.98 19.77 17.5 19.77Q17.02 19.77 17.02 19.3V17.2Q17.02 16.73 17.5 16.73Q17.98 16.73 17.98 17.2ZM20.48 17.2V19.3Q20.48 19.77 20 19.77Q19.52 19.77 19.52 19.3V17.2Q19.52 16.73 20 16.73Q20.48 16.73 20.48 17.2ZM4.47 17.2V19.3Q4.47 19.77 4 19.77Q3.53 19.77 3.53 19.3V17.2Q3.53 16.73 4 16.73Q4.47 16.73 4.47 17.2ZM6.97 17.2V19.3Q6.97 19.77 6.5 19.77Q6.03 19.77 6.03 19.3V17.2Q6.03 16.73 6.5 16.73Q6.97 16.73 6.97 17.2Z" fill="url(#kg-memory-frost)"/>
+      <use href="#kg-memory-window" transform="translate(0.09 0.34)" fill="#55555f"/>
+      <path d="M4 6.05H20Q21.6 6.05 21.6 7.65V15.9Q21.6 17.5 20 17.5H12.6V16.25Q12.6 16 12.35 16H11.65Q11.4 16 11.4 16.25V17.5H4Q2.4 17.5 2.4 15.9V7.65Q2.4 6.05 4 6.05ZM14.34 8.1Q13.9 8.1 13.9 8.54V12.21Q13.9 12.65 14.34 12.65H16.56Q17 12.65 17 12.21V8.54Q17 8.1 16.56 8.1ZM5.14 8.1Q4.7 8.1 4.7 8.54V12.21Q4.7 12.65 5.14 12.65H7.36Q7.8 12.65 7.8 12.21V8.54Q7.8 8.1 7.36 8.1ZM9.74 8.1Q9.3 8.1 9.3 8.54V12.21Q9.3 12.65 9.74 12.65H11.96Q12.4 12.65 12.4 12.21V8.54Q12.4 8.1 11.96 8.1ZM18.75 8.1Q18.4 8.1 18.4 8.45V12.3Q18.4 12.65 18.75 12.65H18.93Q19.28 12.65 19.28 12.3V8.45Q19.28 8.1 18.93 8.1Z" fill="url(#kg-memory-metal)" stroke="url(#kg-memory-bevel)" stroke-width="0.25" stroke-linejoin="round"/>
+      <path d="M9.48 17.2V19.3Q9.48 19.77 9 19.77Q8.52 19.77 8.52 19.3V17.2Q8.52 16.73 9 16.73Q9.48 16.73 9.48 17.2ZM15.48 17.2V19.3Q15.48 19.77 15 19.77Q14.52 19.77 14.52 19.3V17.2Q14.52 16.73 15 16.73Q15.48 16.73 15.48 17.2ZM17.98 17.2V19.3Q17.98 19.77 17.5 19.77Q17.02 19.77 17.02 19.3V17.2Q17.02 16.73 17.5 16.73Q17.98 16.73 17.98 17.2ZM20.48 17.2V19.3Q20.48 19.77 20 19.77Q19.52 19.77 19.52 19.3V17.2Q19.52 16.73 20 16.73Q20.48 16.73 20.48 17.2ZM4.47 17.2V19.3Q4.47 19.77 4 19.77Q3.53 19.77 3.53 19.3V17.2Q3.53 16.73 4 16.73Q4.47 16.73 4.47 17.2ZM6.97 17.2V19.3Q6.97 19.77 6.5 19.77Q6.03 19.77 6.03 19.3V17.2Q6.03 16.73 6.5 16.73Q6.97 16.73 6.97 17.2Z" fill="url(#kg-memory-frost)" stroke="url(#kg-memory-bevel)" stroke-width="0.14" stroke-linejoin="round"/>
     </g>
-    <g id="kg-memory-art"><use href="#kg-memory-rear"/></g>
+    <linearGradient id="kg-memory-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-memory-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.13" dy="0.46"/>
+      <feGaussianBlur stdDeviation="0.34"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-memory-art"><g filter="url(#kg-memory-cast)">
+    <use href="#kg-memory-rear"/>
+  </g></g>
     <filter id="kg-memory-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-memory-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-memory-art" filter="url(#kg-memory-halo)"/></mask><radialGradient id="kg-memory-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-memory-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-memory-glass"><use href="#kg-memory-window"/></clipPath><filter id="kg-memory-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-memory-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>

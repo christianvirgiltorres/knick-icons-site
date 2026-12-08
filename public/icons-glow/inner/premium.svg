@@ -23,22 +23,17 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-premium-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-premium-graphite" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-premium-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-premium-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    <linearGradient id="kg-premium-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e4e4eb" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#c9c9d2" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#aaaab5" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#8f8f9a" stop-opacity="0.92"/>
     </linearGradient>
     <path id="kg-premium-window" d="M2.65 7.23 8.7 11.2 12 4.1l3.3 7.1 6.05-3.97-2.4 10.68H5.05Z" fill-rule="nonzero" clip-rule="nonzero"/>
     <clipPath id="kg-premium-inside">
@@ -55,17 +50,39 @@ SOFTWARE.</metadata>
       <path d="M6.57 16.22h10.86a1.6 1.6 0 0 1 1.6 1.6v1.05a1.6 1.6 0 0 1 -1.6 1.6h-10.86a1.6 1.6 0 0 1 -1.6 -1.6v-1.05a1.6 1.6 0 0 1 1.6 -1.6Z" fill="url(#kg-premium-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
       <circle cx="12" cy="4.85" r="1.65" fill="url(#kg-premium-graphite)"/>
     </g>
-    <g id="kg-premium-art"><g mask="url(#kg-premium-outside)">
-    <use href="#kg-premium-rear"/>
-  </g>
-  <g clip-path="url(#kg-premium-inside)">
-    <g filter="url(#kg-premium-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-premium-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-premium-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.18" dy="0.61"/>
+      <feGaussianBlur stdDeviation="0.47"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-premium-art"><g filter="url(#kg-premium-cast)">
+    <g mask="url(#kg-premium-outside)">
       <use href="#kg-premium-rear"/>
     </g>
-    <use href="#kg-premium-window" fill="url(#kg-premium-frost)"/>
-    <use href="#kg-premium-window" fill="none" stroke="url(#kg-premium-edge)" stroke-width="0.95"/>
-  </g>
-  <circle cx="12" cy="14.03" r="1.3" fill="url(#kg-premium-graphite)"/></g>
+    <g mask="url(#kg-premium-outside)">
+      <use href="#kg-premium-window" transform="translate(0.17 0.5)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-premium-inside)">
+      <g filter="url(#kg-premium-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-premium-rear"/>
+      </g>
+      <use href="#kg-premium-window" fill="url(#kg-premium-frost)"/>
+      <use href="#kg-premium-window" fill="none" stroke="url(#kg-premium-bevel)" stroke-width="0.6" stroke-linejoin="round"/>
+    </g>
+    <circle cx="12" cy="14.03" r="1.3" fill="url(#kg-premium-graphite)"/>
+  </g></g>
     <clipPath id="kg-premium-glass"><use href="#kg-premium-window"/></clipPath><filter id="kg-premium-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-premium-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-premium-art"/>

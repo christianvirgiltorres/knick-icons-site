@@ -23,22 +23,44 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-file-text-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#a9a9b4"/>
-      <stop offset=".5" stop-color="#777784"/>
-      <stop offset="1" stop-color="#4e4e58"/>
+    <linearGradient id="kg-file-text-smoke" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#b5b5be"/>
+      <stop offset="0.27" stop-color="#898993"/>
+      <stop offset="0.66" stop-color="#64646f"/>
+      <stop offset="1" stop-color="#464650"/>
     </linearGradient>
-    <linearGradient id="kg-file-text-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-file-text-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-file-text-window" d="M7 2.45H17Q19.45 2.45 19.45 4.9V19.1Q19.45 21.55 17 21.55H7Q4.55 21.55 4.55 19.1V4.9Q4.55 2.45 7 2.45ZM7 4.1Q6.2 4.1 6.2 4.9V19.1Q6.2 19.9 7 19.9H17Q17.8 19.9 17.8 19.1V4.9Q17.8 4.1 17 4.1Z"/>
     <g id="kg-file-text-rear">
-      <path d="M7 2.45H17Q19.45 2.45 19.45 4.9V19.1Q19.45 21.55 17 21.55H7Q4.55 21.55 4.55 19.1V4.9Q4.55 2.45 7 2.45ZM7 4.1Q6.2 4.1 6.2 4.9V19.1Q6.2 19.9 7 19.9H17Q17.8 19.9 17.8 19.1V4.9Q17.8 4.1 17 4.1Z" fill="url(#kg-file-text-smoke)"/>
-      <path d="M8.05 7.37H15.95Q16.25 7.37 16.47 7.58Q16.68 7.8 16.68 8.1Q16.68 8.4 16.47 8.62Q16.25 8.83 15.95 8.84H8.05Q7.75 8.83 7.53 8.62Q7.31 8.4 7.31 8.1Q7.31 7.8 7.53 7.58Q7.75 7.37 8.05 7.37ZM8.05 11.27H15.95Q16.25 11.27 16.47 11.48Q16.68 11.7 16.68 12Q16.68 12.3 16.47 12.52Q16.25 12.73 15.95 12.73H8.05Q7.75 12.73 7.53 12.52Q7.31 12.3 7.31 12Q7.31 11.7 7.53 11.48Q7.75 11.27 8.05 11.27ZM8.05 15.16H13.35Q13.65 15.16 13.87 15.38Q14.08 15.6 14.08 15.9Q14.08 16.2 13.87 16.42Q13.65 16.64 13.35 16.64H8.05Q7.75 16.64 7.53 16.42Q7.31 16.2 7.31 15.9Q7.31 15.6 7.53 15.38Q7.75 15.16 8.05 15.16Z" fill="url(#kg-file-text-metal)"/>
+      <use href="#kg-file-text-window" transform="translate(0.07 0.26)" fill="#55555f"/>
+      <path d="M7 2.45H17Q19.45 2.45 19.45 4.9V19.1Q19.45 21.55 17 21.55H7Q4.55 21.55 4.55 19.1V4.9Q4.55 2.45 7 2.45ZM7 4.1Q6.2 4.1 6.2 4.9V19.1Q6.2 19.9 7 19.9H17Q17.8 19.9 17.8 19.1V4.9Q17.8 4.1 17 4.1Z" fill="url(#kg-file-text-smoke)" stroke="url(#kg-file-text-bevel)" stroke-width="0.19" stroke-linejoin="round"/>
+      <path d="M8.05 7.37H15.95Q16.25 7.37 16.47 7.58Q16.68 7.8 16.68 8.1Q16.68 8.4 16.47 8.62Q16.25 8.83 15.95 8.84H8.05Q7.75 8.83 7.53 8.62Q7.31 8.4 7.31 8.1Q7.31 7.8 7.53 7.58Q7.75 7.37 8.05 7.37ZM8.05 11.27H15.95Q16.25 11.27 16.47 11.48Q16.68 11.7 16.68 12Q16.68 12.3 16.47 12.52Q16.25 12.73 15.95 12.73H8.05Q7.75 12.73 7.53 12.52Q7.31 12.3 7.31 12Q7.31 11.7 7.53 11.48Q7.75 11.27 8.05 11.27ZM8.05 15.16H13.35Q13.65 15.16 13.87 15.38Q14.08 15.6 14.08 15.9Q14.08 16.2 13.87 16.42Q13.65 16.64 13.35 16.64H8.05Q7.75 16.64 7.53 16.42Q7.31 16.2 7.31 15.9Q7.31 15.6 7.53 15.38Q7.75 15.16 8.05 15.16Z" fill="url(#kg-file-text-metal)" stroke="url(#kg-file-text-bevel)" stroke-width="0.17" stroke-linejoin="round"/>
     </g>
-    <g id="kg-file-text-art"><use href="#kg-file-text-rear"/></g>
+    <linearGradient id="kg-file-text-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-file-text-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.1" dy="0.35"/>
+      <feGaussianBlur stdDeviation="0.24"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-file-text-art"><g filter="url(#kg-file-text-cast)">
+    <use href="#kg-file-text-rear"/>
+  </g></g>
     <filter id="kg-file-text-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-file-text-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-file-text-art" filter="url(#kg-file-text-halo)"/></mask><radialGradient id="kg-file-text-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-file-text-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-file-text-glass"><use href="#kg-file-text-window"/></clipPath><filter id="kg-file-text-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-file-text-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>

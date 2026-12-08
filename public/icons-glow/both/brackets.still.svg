@@ -23,16 +23,42 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-brackets-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-brackets-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-brackets-window" d="M15.75 3.53H19.7Q20.17 3.53 20.5 3.85Q20.83 4.18 20.83 4.65V19.35Q20.83 19.82 20.5 20.15Q20.17 20.47 19.7 20.48H15.75Q15.28 20.47 14.95 20.15Q14.62 19.82 14.62 19.35Q14.62 18.88 14.95 18.55Q15.28 18.23 15.75 18.23H18.58V5.78H15.75Q15.28 5.77 14.95 5.45Q14.62 5.12 14.62 4.65Q14.62 4.18 14.95 3.85Q15.28 3.53 15.75 3.53ZM8.25 5.78H5.43V18.23H8.25Q8.72 18.23 9.05 18.55Q9.37 18.88 9.37 19.35Q9.37 19.82 9.05 20.15Q8.72 20.47 8.25 20.48H4.3Q3.83 20.47 3.5 20.15Q3.18 19.82 3.18 19.35V4.65Q3.18 4.18 3.5 3.85Q3.83 3.53 4.3 3.53H8.25Q8.72 3.53 9.05 3.85Q9.37 4.18 9.37 4.65Q9.37 5.12 9.05 5.45Q8.72 5.77 8.25 5.78Z"/>
     <g id="kg-brackets-rear">
-      <path d="M15.75 3.53H19.7Q20.17 3.53 20.5 3.85Q20.83 4.18 20.83 4.65V19.35Q20.83 19.82 20.5 20.15Q20.17 20.47 19.7 20.48H15.75Q15.28 20.47 14.95 20.15Q14.62 19.82 14.62 19.35Q14.62 18.88 14.95 18.55Q15.28 18.23 15.75 18.23H18.58V5.78H15.75Q15.28 5.77 14.95 5.45Q14.62 5.12 14.62 4.65Q14.62 4.18 14.95 3.85Q15.28 3.53 15.75 3.53ZM8.25 5.78H5.43V18.23H8.25Q8.72 18.23 9.05 18.55Q9.37 18.88 9.37 19.35Q9.37 19.82 9.05 20.15Q8.72 20.47 8.25 20.48H4.3Q3.83 20.47 3.5 20.15Q3.18 19.82 3.18 19.35V4.65Q3.18 4.18 3.5 3.85Q3.83 3.53 4.3 3.53H8.25Q8.72 3.53 9.05 3.85Q9.37 4.18 9.37 4.65Q9.37 5.12 9.05 5.45Q8.72 5.77 8.25 5.78Z" fill="url(#kg-brackets-metal)"/>
+      <use href="#kg-brackets-window" transform="translate(0.05 0.21)" fill="#55555f"/>
+      <path d="M15.75 3.53H19.7Q20.17 3.53 20.5 3.85Q20.83 4.18 20.83 4.65V19.35Q20.83 19.82 20.5 20.15Q20.17 20.47 19.7 20.48H15.75Q15.28 20.47 14.95 20.15Q14.62 19.82 14.62 19.35Q14.62 18.88 14.95 18.55Q15.28 18.23 15.75 18.23H18.58V5.78H15.75Q15.28 5.77 14.95 5.45Q14.62 5.12 14.62 4.65Q14.62 4.18 14.95 3.85Q15.28 3.53 15.75 3.53ZM8.25 5.78H5.43V18.23H8.25Q8.72 18.23 9.05 18.55Q9.37 18.88 9.37 19.35Q9.37 19.82 9.05 20.15Q8.72 20.47 8.25 20.48H4.3Q3.83 20.47 3.5 20.15Q3.18 19.82 3.18 19.35V4.65Q3.18 4.18 3.5 3.85Q3.83 3.53 4.3 3.53H8.25Q8.72 3.53 9.05 3.85Q9.37 4.18 9.37 4.65Q9.37 5.12 9.05 5.45Q8.72 5.77 8.25 5.78Z" fill="url(#kg-brackets-metal)" stroke="url(#kg-brackets-bevel)" stroke-width="0.15" stroke-linejoin="round"/>
     </g>
-    <g id="kg-brackets-art"><use href="#kg-brackets-rear"/></g>
+    <linearGradient id="kg-brackets-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-brackets-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.08" dy="0.28"/>
+      <feGaussianBlur stdDeviation="0.2"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.22"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-brackets-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-brackets-window" fill="white"/>
+      <use href="#kg-brackets-window" fill="black" transform="translate(0.13 0.21)"/>
+    </mask>
+    <g id="kg-brackets-art"><g filter="url(#kg-brackets-cast)">
+    <use href="#kg-brackets-rear"/>
+    <use href="#kg-brackets-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-brackets-shoulder)"/>
+  </g></g>
     <filter id="kg-brackets-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-brackets-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-brackets-art" filter="url(#kg-brackets-halo)"/></mask><radialGradient id="kg-brackets-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-brackets-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-brackets-glass"><use href="#kg-brackets-window"/></clipPath><filter id="kg-brackets-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-brackets-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>

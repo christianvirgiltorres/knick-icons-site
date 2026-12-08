@@ -22,22 +22,17 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-umbrella-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="knick-umbrella-graphite" gradientUnits="userSpaceOnUse" x1="3" y1="3" x2="21" y2="10">
+      <stop offset="0" stop-color="#55555f"/>
+      <stop offset="0.24" stop-color="#a4a4ac"/>
+      <stop offset="0.66" stop-color="#797982"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="knick-umbrella-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="knick-umbrella-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    <linearGradient id="knick-umbrella-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
     <path id="knick-umbrella-window" d="M1.85 12.59Q3.73 3.82 12 3.82t10.15 8.77q-3.42-2.26-6.54.08-3.69-2.26-7.2 0-3.1-2.34-6.56-.08Z" fill-rule="nonzero" clip-rule="nonzero"/>
     <clipPath id="knick-umbrella-inside">
@@ -52,18 +47,49 @@ SOFTWARE.</metadata>
     </filter>
     <g id="knick-umbrella-rear">
       <path d="M12 2.64v15.49q0 2.56 2.18 2.56 1.92 0 2.1-1.86" fill="none" stroke="#929297" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M12 2.64v15.49q0 2.56 2.18 2.56 1.92 0 2.1-1.86" fill="none" stroke="url(#knick-umbrella-graphite)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M12 2.64v15.49q0 2.56 2.18 2.56 1.92 0 2.1-1.86" fill="none" stroke="url(#knick-umbrella-satin)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M12 3.66q-4.01 3.09-4.08 8.45l-5.96.53Q4 4.6 12 3.66Z" fill="url(#knick-umbrella-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
     </g>
+    <linearGradient id="knick-umbrella-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="knick-umbrella-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.19" dy="0.64"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="knick-umbrella-satin" gradientUnits="userSpaceOnUse" x1="5" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#bcbcc5" stop-opacity="1"/>
+      <stop offset=".35" stop-color="#9999a4" stop-opacity="1"/>
+      <stop offset=".77" stop-color="#777783" stop-opacity="1"/>
+      <stop offset="1" stop-color="#686875" stop-opacity="1"/>
+    </linearGradient>
   </defs>
-  <g mask="url(#knick-umbrella-outside)">
-    <use href="#knick-umbrella-rear"/>
-  </g>
-  <g clip-path="url(#knick-umbrella-inside)">
-    <g filter="url(#knick-umbrella-diffuse)" transform="translate(.12 .36)">
+  <g filter="url(#knick-umbrella-cast)">
+    <g mask="url(#knick-umbrella-outside)">
       <use href="#knick-umbrella-rear"/>
     </g>
-    <use href="#knick-umbrella-window" fill="url(#knick-umbrella-frost)"/>
-    <use href="#knick-umbrella-window" fill="none" stroke="url(#knick-umbrella-edge)" stroke-width="0.95"/>
+    <g mask="url(#knick-umbrella-outside)">
+      <use href="#knick-umbrella-window" transform="translate(0.17 0.52)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#knick-umbrella-inside)">
+      <g filter="url(#knick-umbrella-diffuse)" transform="translate(.12 .36)">
+        <use href="#knick-umbrella-rear"/>
+      </g>
+      <use href="#knick-umbrella-window" fill="url(#knick-umbrella-frost)"/>
+      <use href="#knick-umbrella-window" fill="none" stroke="url(#knick-umbrella-bevel)" stroke-width="0.61" stroke-linejoin="round"/>
+      <path d="M12 3.82q-3.53 3.32-3.59 8.85-3.63-2.34-6.56-.08Q3.73 3.82 12 3.82Z" fill="#7a7a86" opacity=".26"/>
+      <path d="M12 3.82q3.65 3.45 3.61 8.85 3.12-2.34 6.54-.08Q20.27 3.82 12 3.82Z" fill="#5f606c" opacity=".22"/>
+      <path d="M12.15 4.31q2.56 2.93 3.14 6.88" fill="none" stroke="#f4f4f7" stroke-width=".23" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
   </g>
 </svg>

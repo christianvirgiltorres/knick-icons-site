@@ -22,21 +22,23 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-cube-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="knick-cube-graphite" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="knick-cube-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
-      <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
-      <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
-      <stop offset="1" stop-color="#56565c" stop-opacity="1"/>
+    <linearGradient id="knick-cube-steel" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d1d1d8"/>
+      <stop offset="0.27" stop-color="#aaaab3"/>
+      <stop offset="0.66" stop-color="#81818b"/>
+      <stop offset="1" stop-color="#575762"/>
     </linearGradient>
-    <linearGradient id="knick-cube-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="knick-cube-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e4e4eb" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#c9c9d2" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#aaaab5" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#8f8f9a" stop-opacity="0.92"/>
     </linearGradient>
     <linearGradient id="knick-cube-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
@@ -58,17 +60,39 @@ SOFTWARE.</metadata>
     <g id="knick-cube-rear">
       <path d="m2.98 7.5 9.04 4.88 9-4.88v9.68L12 22.04l-9.02-4.86Z" fill="url(#knick-cube-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
     </g>
+    <linearGradient id="knick-cube-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="knick-cube-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.18" dy="0.61"/>
+      <feGaussianBlur stdDeviation="0.47"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <g mask="url(#knick-cube-outside)">
-    <use href="#knick-cube-rear"/>
-  </g>
-  <g clip-path="url(#knick-cube-inside)">
-    <g filter="url(#knick-cube-diffuse)" transform="translate(.12 .36)">
+  <g filter="url(#knick-cube-cast)">
+    <g mask="url(#knick-cube-outside)">
       <use href="#knick-cube-rear"/>
     </g>
-    <use href="#knick-cube-window" fill="url(#knick-cube-frost)"/>
-    <use href="#knick-cube-window" fill="none" stroke="url(#knick-cube-edge)" stroke-width="0.95"/>
+    <g mask="url(#knick-cube-outside)">
+      <use href="#knick-cube-window" transform="translate(0.16 0.49)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#knick-cube-inside)">
+      <g filter="url(#knick-cube-diffuse)" transform="translate(.12 .36)">
+        <use href="#knick-cube-rear"/>
+      </g>
+      <use href="#knick-cube-window" fill="url(#knick-cube-frost)"/>
+      <use href="#knick-cube-window" fill="none" stroke="url(#knick-cube-bevel)" stroke-width="0.59" stroke-linejoin="round"/>
+    </g>
+    <path d="M12.15 13.03 20.82 7.9v9.02l-8.67 4.77Z" fill="url(#knick-cube-steel)"/>
+    <path d="m3.86 7.54 8.18 4.62" fill="none" stroke="url(#knick-cube-edge)" stroke-width="0.46" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <path d="M12.15 13.03 20.82 7.9v9.02l-8.67 4.77Z" fill="url(#knick-cube-steel)"/>
-  <path d="m3.86 7.54 8.18 4.62" fill="none" stroke="url(#knick-cube-edge)" stroke-width="0.46" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

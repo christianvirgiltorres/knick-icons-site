@@ -22,21 +22,54 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-mail-plus-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#a9a9b4"/>
-      <stop offset=".5" stop-color="#777784"/>
-      <stop offset="1" stop-color="#4e4e58"/>
-    </linearGradient>
-    <linearGradient id="knick-mail-plus-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="knick-mail-plus-smoke" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#b5b5be"/>
+      <stop offset="0.27" stop-color="#898993"/>
+      <stop offset="0.66" stop-color="#64646f"/>
+      <stop offset="1" stop-color="#464650"/>
     </linearGradient>
     <path id="knick-mail-plus-window" d="M4.92 5H19.08Q21.5 5 21.5 7.42V13.67C21.05 13.08 20.47 12.61 19.8 12.28V7.78Q19.78 7.79 19.76 7.81L12.48 13.08Q12 13.43 11.52 13.08L4.24 7.81Q4.22 7.79 4.2 7.78V16.58Q4.2 17.3 4.92 17.3H12.82C12.9 17.91 13.1 18.48 13.38 19H4.92Q2.5 19 2.5 16.58V7.42Q2.5 5 4.92 5ZM18.51 6.7H5.49L12 11.41Z"/>
     <g id="knick-mail-plus-rear">
-      <path d="M4.92 5H19.08Q21.5 5 21.5 7.42V13.67C21.05 13.08 20.47 12.61 19.8 12.28V7.78Q19.78 7.79 19.76 7.81L12.48 13.08Q12 13.43 11.52 13.08L4.24 7.81Q4.22 7.79 4.2 7.78V16.58Q4.2 17.3 4.92 17.3H12.82C12.9 17.91 13.1 18.48 13.38 19H4.92Q2.5 19 2.5 16.58V7.42Q2.5 5 4.92 5ZM18.51 6.7H5.49L12 11.41Z" fill="url(#knick-mail-plus-smoke)"/>
-      <path d="M13.85 16.65C13.85 14.55 15.55 12.85 17.65 12.85C19.75 12.85 21.45 14.55 21.45 16.65C21.45 18.75 19.75 20.45 17.65 20.45C15.55 20.45 13.85 18.75 13.85 16.65ZM15.35 15.97Q15.07 15.97 14.87 16.17Q14.67 16.37 14.67 16.65Q14.67 16.93 14.87 17.13Q15.07 17.32 15.35 17.32H16.98V18.95Q16.97 19.23 17.17 19.43Q17.37 19.62 17.65 19.62Q17.93 19.62 18.13 19.43Q18.32 19.23 18.32 18.95V17.32H19.95Q20.23 17.32 20.43 17.13Q20.62 16.93 20.62 16.65Q20.62 16.37 20.43 16.17Q20.23 15.97 19.95 15.97H18.32V14.35Q18.32 14.07 18.13 13.87Q17.93 13.68 17.65 13.68Q17.37 13.68 17.17 13.87Q16.97 14.07 16.98 14.35V15.97Z" fill="url(#knick-mail-plus-metal)"/>
+      <use href="#knick-mail-plus-window" transform="translate(0.08 0.29)" fill="#55555f"/>
+      <path d="M4.92 5H19.08Q21.5 5 21.5 7.42V13.67C21.05 13.08 20.47 12.61 19.8 12.28V7.78Q19.78 7.79 19.76 7.81L12.48 13.08Q12 13.43 11.52 13.08L4.24 7.81Q4.22 7.79 4.2 7.78V16.58Q4.2 17.3 4.92 17.3H12.82C12.9 17.91 13.1 18.48 13.38 19H4.92Q2.5 19 2.5 16.58V7.42Q2.5 5 4.92 5ZM18.51 6.7H5.49L12 11.41Z" fill="url(#knick-mail-plus-smoke)" stroke="url(#knick-mail-plus-bevel)" stroke-width="0.19" stroke-linejoin="round"/>
+      <circle cx="17.65" cy="16.65" r="3.82" fill="url(#knick-mail-plus-badge-face)" stroke="#777882" stroke-width=".26"/>
+      <path transform="translate(17.65 16.65)" d="M-1.95 0h3.9M0-1.95v3.9" fill="none" stroke="#393943" stroke-width="1.14" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
+    <linearGradient id="knick-mail-plus-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="knick-mail-plus-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.11" dy="0.4"/>
+      <feGaussianBlur stdDeviation="0.24"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="knick-mail-plus-contact" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.08" dy="0.29"/>
+      <feGaussianBlur stdDeviation="0.26"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.3"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="knick-mail-plus-badge-face" x1=".2" y1="0" x2=".75" y2="1">
+      <stop offset="0" stop-color="#e6e6eb"/>
+      <stop offset=".58" stop-color="#c9cad2"/>
+      <stop offset="1" stop-color="#acaeb9"/>
+    </linearGradient>
   </defs>
-  <use href="#knick-mail-plus-rear"/>
+  <g filter="url(#knick-mail-plus-cast)">
+    <use href="#knick-mail-plus-rear"/>
+  </g>
 </svg>

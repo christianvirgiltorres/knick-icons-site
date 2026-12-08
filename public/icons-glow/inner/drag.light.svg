@@ -24,19 +24,38 @@ SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
   <defs>
     <path id="kg-drag-window" d="M6.5 19.3C6.5 18.31 7.31 17.5 8.3 17.5C9.29 17.5 10.1 18.31 10.1 19.3C10.1 20.29 9.29 21.1 8.3 21.1C7.31 21.1 6.5 20.29 6.5 19.3ZM13.9 19.3C13.9 18.31 14.71 17.5 15.7 17.5C16.69 17.5 17.5 18.31 17.5 19.3C17.5 20.29 16.69 21.1 15.7 21.1C14.71 21.1 13.9 20.29 13.9 19.3ZM6.5 4.7C6.5 3.71 7.31 2.9 8.3 2.9C9.29 2.9 10.1 3.71 10.1 4.7C10.1 5.69 9.29 6.5 8.3 6.5C7.31 6.5 6.5 5.69 6.5 4.7ZM13.9 4.7C13.9 3.71 14.71 2.9 15.7 2.9C16.69 2.9 17.5 3.71 17.5 4.7C17.5 5.69 16.69 6.5 15.7 6.5C14.71 6.5 13.9 5.69 13.9 4.7ZM6.5 12C6.5 11.01 7.31 10.2 8.3 10.2C9.29 10.2 10.1 11.01 10.1 12C10.1 12.99 9.29 13.8 8.3 13.8C7.31 13.8 6.5 12.99 6.5 12ZM13.9 12C13.9 11.01 14.71 10.2 15.7 10.2C16.69 10.2 17.5 11.01 17.5 12C17.5 12.99 16.69 13.8 15.7 13.8C14.71 13.8 13.9 12.99 13.9 12Z"/>
-    <linearGradient id="kg-drag-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="kg-drag-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="kg-drag-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="kg-drag-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
-    <g id="kg-drag-art"><use id="kg-drag-rear" href="#kg-drag-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#kg-drag-window" fill="url(#kg-drag-face)" stroke="url(#kg-drag-rim)" stroke-width=".34"/></g>
+    <filter id="kg-drag-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.1" dy="0.33"/>
+      <feGaussianBlur stdDeviation="0.23"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-drag-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-drag-window" fill="white"/>
+      <use href="#kg-drag-window" fill="black" transform="translate(0.12 0.18)"/>
+    </mask>
+    <g id="kg-drag-art"><g filter="url(#kg-drag-cast)">
+    <use id="kg-drag-rear" href="#kg-drag-window" transform="translate(0.07 0.33)" fill="#55555f"/>
+    <use href="#kg-drag-window" fill="url(#kg-drag-face)" stroke="url(#kg-drag-bevel)" stroke-width="0.24" stroke-linejoin="round"/>
+    <use href="#kg-drag-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-drag-shoulder)"/>
+  </g></g>
     <clipPath id="kg-drag-glass"><use href="#kg-drag-window"/></clipPath><filter id="kg-drag-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-drag-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-drag-art"/>

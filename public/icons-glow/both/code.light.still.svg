@@ -24,19 +24,38 @@ SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
     <path id="kg-code-window" d="M15.21 4.3 11.21 20.3Q11.09 20.81 10.64 21.07Q10.2 21.34 9.7 21.21Q9.19 21.09 8.93 20.64Q8.66 20.2 8.79 19.7L12.79 3.7Q12.91 3.19 13.36 2.93Q13.8 2.66 14.3 2.79Q14.81 2.91 15.07 3.36Q15.34 3.8 15.21 4.3ZM16.99 6.01 21.99 11.01Q22.4 11.42 22.4 12Q22.4 12.58 21.99 12.99L16.99 17.99Q16.58 18.4 16 18.4Q15.42 18.4 15.01 17.99Q14.6 17.58 14.6 17Q14.6 16.42 15.01 16.01L19.02 12L15.01 7.99Q14.6 7.58 14.6 7Q14.6 6.42 15.01 6.01Q15.42 5.6 16 5.6Q16.58 5.6 16.99 6.01ZM8.99 7.99 4.98 12 8.99 16.01Q9.4 16.42 9.4 17Q9.4 17.58 8.99 17.99Q8.58 18.4 8 18.4Q7.42 18.4 7.01 17.99L2.01 12.99Q1.6 12.58 1.6 12Q1.6 11.42 2.01 11.01L7.01 6.01Q7.42 5.6 8 5.6Q8.58 5.6 8.99 6.01Q9.4 6.42 9.4 7Q9.4 7.58 8.99 7.99Z"/>
-    <linearGradient id="kg-code-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="kg-code-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="kg-code-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="kg-code-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
-    <g id="kg-code-art"><use id="kg-code-rear" href="#kg-code-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#kg-code-window" fill="url(#kg-code-face)" stroke="url(#kg-code-rim)" stroke-width=".34"/></g>
+    <filter id="kg-code-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.08" dy="0.28"/>
+      <feGaussianBlur stdDeviation="0.2"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.22"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-code-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-code-window" fill="white"/>
+      <use href="#kg-code-window" fill="black" transform="translate(0.13 0.21)"/>
+    </mask>
+    <g id="kg-code-art"><g filter="url(#kg-code-cast)">
+    <use id="kg-code-rear" href="#kg-code-window" transform="translate(0.06 0.36)" fill="#55555f"/>
+    <use href="#kg-code-window" fill="url(#kg-code-face)" stroke="url(#kg-code-bevel)" stroke-width="0.19" stroke-linejoin="round"/>
+    <use href="#kg-code-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-code-shoulder)"/>
+  </g></g>
     <filter id="kg-code-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-code-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-code-art" filter="url(#kg-code-halo)"/></mask><radialGradient id="kg-code-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-code-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-code-glass"><use href="#kg-code-window"/></clipPath><filter id="kg-code-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-code-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>

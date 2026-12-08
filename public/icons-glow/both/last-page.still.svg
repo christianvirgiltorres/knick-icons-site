@@ -24,19 +24,38 @@ SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
     <path id="kg-last-page-window" d="M5.32 6.71 10.77 12 5.32 17.29Q4.86 17.73 4.85 18.38Q4.84 19.02 5.29 19.48Q5.73 19.94 6.38 19.95Q7.02 19.96 7.48 19.51L14.08 13.11Q14.1 13.1 14.11 13.08Q14.56 12.62 14.55 11.98Q14.54 11.33 14.08 10.89L7.48 4.49Q7.02 4.04 6.38 4.05Q5.73 4.06 5.29 4.52Q4.84 4.98 4.85 5.62Q4.86 6.27 5.32 6.71ZM16.45 5.5V18.5Q16.45 19.14 16.9 19.6Q17.36 20.05 18 20.05Q18.64 20.05 19.1 19.6Q19.55 19.14 19.55 18.5V5.5Q19.55 4.86 19.1 4.4Q18.64 3.95 18 3.95Q17.36 3.95 16.9 4.4Q16.45 4.86 16.45 5.5Z"/>
-    <linearGradient id="kg-last-page-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="kg-last-page-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="kg-last-page-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="kg-last-page-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
-    <g id="kg-last-page-art"><use id="kg-last-page-rear" href="#kg-last-page-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#kg-last-page-window" fill="url(#kg-last-page-face)" stroke="url(#kg-last-page-rim)" stroke-width=".34"/></g>
+    <filter id="kg-last-page-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.12" dy="0.41"/>
+      <feGaussianBlur stdDeviation="0.3"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-last-page-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-last-page-window" fill="white"/>
+      <use href="#kg-last-page-window" fill="black" transform="translate(0.14 0.22)"/>
+    </mask>
+    <g id="kg-last-page-art"><g filter="url(#kg-last-page-cast)">
+    <use id="kg-last-page-rear" href="#kg-last-page-window" transform="translate(0.08 0.38)" fill="#55555f"/>
+    <use href="#kg-last-page-window" fill="url(#kg-last-page-face)" stroke="url(#kg-last-page-bevel)" stroke-width="0.28" stroke-linejoin="round"/>
+    <use href="#kg-last-page-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-last-page-shoulder)"/>
+  </g></g>
     <filter id="kg-last-page-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-last-page-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-last-page-art" filter="url(#kg-last-page-halo)"/></mask><radialGradient id="kg-last-page-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-last-page-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-last-page-glass"><use href="#kg-last-page-window"/></clipPath><filter id="kg-last-page-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-last-page-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>

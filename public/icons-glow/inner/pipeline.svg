@@ -23,22 +23,43 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-pipeline-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#a9a9b4"/>
-      <stop offset=".5" stop-color="#777784"/>
-      <stop offset="1" stop-color="#4e4e58"/>
+    <linearGradient id="kg-pipeline-smoke" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#b5b5be"/>
+      <stop offset="0.27" stop-color="#898993"/>
+      <stop offset="0.66" stop-color="#64646f"/>
+      <stop offset="1" stop-color="#464650"/>
     </linearGradient>
-    <linearGradient id="kg-pipeline-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-pipeline-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-pipeline-window" d="M17.75 8.5H20.35Q21.7 8.5 21.7 9.85V14.15Q21.7 15.5 20.35 15.5H17.75Q16.4 15.5 16.4 14.15V9.85Q16.4 8.5 17.75 8.5ZM3.65 8.5H6.25Q7.6 8.5 7.6 9.85V14.15Q7.6 15.5 6.25 15.5H3.65Q2.3 15.5 2.3 14.15V9.85Q2.3 8.5 3.65 8.5ZM10.7 8.5H13.3Q14.65 8.5 14.65 9.85V14.15Q14.65 15.5 13.3 15.5H10.7Q9.35 15.5 9.35 14.15V9.85Q9.35 8.5 10.7 8.5ZM11.55 10.2Q10.9 10.2 10.9 10.85V13.15Q10.9 13.8 11.55 13.8H12.45Q13.1 13.8 13.1 13.15V10.85Q13.1 10.2 12.45 10.2Z"/>
     <g id="kg-pipeline-rear">
-      <path d="M14.4 11.27H16.85Q17.15 11.27 17.36 11.49Q17.58 11.7 17.58 12Q17.58 12.3 17.36 12.51Q17.15 12.72 16.85 12.73H14.4Q14.1 12.72 13.89 12.51Q13.67 12.3 13.67 12Q13.67 11.7 13.89 11.49Q14.1 11.27 14.4 11.27ZM7.15 11.27H9.6Q9.9 11.27 10.11 11.49Q10.33 11.7 10.33 12Q10.33 12.3 10.11 12.51Q9.9 12.72 9.6 12.73H7.15Q6.85 12.72 6.64 12.51Q6.43 12.3 6.43 12Q6.43 11.7 6.64 11.49Q6.85 11.27 7.15 11.27Z" fill="url(#kg-pipeline-smoke)"/>
-      <path d="M17.75 8.5H20.35Q21.7 8.5 21.7 9.85V14.15Q21.7 15.5 20.35 15.5H17.75Q16.4 15.5 16.4 14.15V9.85Q16.4 8.5 17.75 8.5ZM3.65 8.5H6.25Q7.6 8.5 7.6 9.85V14.15Q7.6 15.5 6.25 15.5H3.65Q2.3 15.5 2.3 14.15V9.85Q2.3 8.5 3.65 8.5ZM10.7 8.5H13.3Q14.65 8.5 14.65 9.85V14.15Q14.65 15.5 13.3 15.5H10.7Q9.35 15.5 9.35 14.15V9.85Q9.35 8.5 10.7 8.5ZM11.55 10.2Q10.9 10.2 10.9 10.85V13.15Q10.9 13.8 11.55 13.8H12.45Q13.1 13.8 13.1 13.15V10.85Q13.1 10.2 12.45 10.2Z" fill="url(#kg-pipeline-metal)"/>
+      <path d="M14.4 11.27H16.85Q17.15 11.27 17.36 11.49Q17.58 11.7 17.58 12Q17.58 12.3 17.36 12.51Q17.15 12.72 16.85 12.73H14.4Q14.1 12.72 13.89 12.51Q13.67 12.3 13.67 12Q13.67 11.7 13.89 11.49Q14.1 11.27 14.4 11.27ZM7.15 11.27H9.6Q9.9 11.27 10.11 11.49Q10.33 11.7 10.33 12Q10.33 12.3 10.11 12.51Q9.9 12.72 9.6 12.73H7.15Q6.85 12.72 6.64 12.51Q6.43 12.3 6.43 12Q6.43 11.7 6.64 11.49Q6.85 11.27 7.15 11.27Z" fill="url(#kg-pipeline-smoke)" stroke="url(#kg-pipeline-bevel)" stroke-width="0.16" stroke-linejoin="round"/>
+      <path d="M17.75 8.5H20.35Q21.7 8.5 21.7 9.85V14.15Q21.7 15.5 20.35 15.5H17.75Q16.4 15.5 16.4 14.15V9.85Q16.4 8.5 17.75 8.5ZM3.65 8.5H6.25Q7.6 8.5 7.6 9.85V14.15Q7.6 15.5 6.25 15.5H3.65Q2.3 15.5 2.3 14.15V9.85Q2.3 8.5 3.65 8.5ZM10.7 8.5H13.3Q14.65 8.5 14.65 9.85V14.15Q14.65 15.5 13.3 15.5H10.7Q9.35 15.5 9.35 14.15V9.85Q9.35 8.5 10.7 8.5ZM11.55 10.2Q10.9 10.2 10.9 10.85V13.15Q10.9 13.8 11.55 13.8H12.45Q13.1 13.8 13.1 13.15V10.85Q13.1 10.2 12.45 10.2Z" fill="url(#kg-pipeline-metal)" stroke="url(#kg-pipeline-bevel)" stroke-width="0.23" stroke-linejoin="round"/>
     </g>
-    <g id="kg-pipeline-art"><use href="#kg-pipeline-rear"/></g>
+    <linearGradient id="kg-pipeline-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-pipeline-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.12" dy="0.43"/>
+      <feGaussianBlur stdDeviation="0.31"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-pipeline-art"><g filter="url(#kg-pipeline-cast)">
+    <use href="#kg-pipeline-rear"/>
+  </g></g>
     <clipPath id="kg-pipeline-glass"><use href="#kg-pipeline-window"/></clipPath><filter id="kg-pipeline-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-pipeline-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-pipeline-art"/>

@@ -23,16 +23,17 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
   <defs>
-    <linearGradient id="kg-eraser-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-eraser-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-eraser-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-eraser-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e4e4eb" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#c9c9d2" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#aaaab5" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#8f8f9a" stop-opacity="0.92"/>
     </linearGradient>
     <linearGradient id="kg-eraser-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
@@ -56,17 +57,39 @@ SOFTWARE.</metadata>
       <path d="M12.41 20.58h8.58" fill="none" stroke="#929297" stroke-width="1.66" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M12.41 20.58h8.58" fill="none" stroke="url(#kg-eraser-graphite)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <g id="kg-eraser-art"><g mask="url(#kg-eraser-outside)">
-    <use href="#kg-eraser-rear"/>
-  </g>
-  <g clip-path="url(#kg-eraser-inside)">
-    <g filter="url(#kg-eraser-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-eraser-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-eraser-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.21" dy="0.73"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-eraser-art"><g filter="url(#kg-eraser-cast)">
+    <g mask="url(#kg-eraser-outside)">
       <use href="#kg-eraser-rear"/>
     </g>
-    <use href="#kg-eraser-window" fill="url(#kg-eraser-frost)"/>
-    <use href="#kg-eraser-window" fill="none" stroke="url(#kg-eraser-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="m6.97 10.18 4.68-4.75" fill="none" stroke="url(#kg-eraser-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g mask="url(#kg-eraser-outside)">
+      <use href="#kg-eraser-window" transform="translate(0.2 0.59)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-eraser-inside)">
+      <g filter="url(#kg-eraser-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-eraser-rear"/>
+      </g>
+      <use href="#kg-eraser-window" fill="url(#kg-eraser-frost)"/>
+      <use href="#kg-eraser-window" fill="none" stroke="url(#kg-eraser-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+    </g>
+    <path d="m6.97 10.18 4.68-4.75" fill="none" stroke="url(#kg-eraser-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
     <filter id="kg-eraser-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-eraser-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-eraser-art" filter="url(#kg-eraser-halo)"/></mask><radialGradient id="kg-eraser-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-eraser-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-eraser-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-eraser-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-eraser-shade)" opacity="0.6"/></g></g>

@@ -23,22 +23,55 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-notification-dot-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
-    </linearGradient>
-    <linearGradient id="kg-notification-dot-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#e1e1e7"/>
-      <stop offset=".5" stop-color="#adaeb8"/>
-      <stop offset="1" stop-color="#757683"/>
+    <linearGradient id="kg-notification-dot-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-notification-dot-window" d="M4.45 16.35C6.6 14.41 6.85 12.13 6.85 9.15C6.85 6.31 9.16 4 12 4C12.91 4 13.76 4.23 14.5 4.64C14.48 4.8 14.47 4.96 14.47 5.12C14.47 6.89 15.58 8.41 17.15 9C17.15 9.05 17.15 9.1 17.15 9.15C17.15 12.13 17.4 14.41 19.55 16.35Q19.91 16.78 19.81 17.05Q19.72 17.31 19.2 17.42H4.8Q4.28 17.31 4.19 17.05Q4.09 16.78 4.45 16.35ZM9.5 18.97H14.5Q14 21.02 12 21.02Q10 21.02 9.5 18.97Z"/>
     <g id="kg-notification-dot-rear">
-      <path d="M4.45 16.35C6.6 14.41 6.85 12.13 6.85 9.15C6.85 6.31 9.16 4 12 4C12.91 4 13.76 4.23 14.5 4.64C14.48 4.8 14.47 4.96 14.47 5.12C14.47 6.89 15.58 8.41 17.15 9C17.15 9.05 17.15 9.1 17.15 9.15C17.15 12.13 17.4 14.41 19.55 16.35Q19.91 16.78 19.81 17.05Q19.72 17.31 19.2 17.42H4.8Q4.28 17.31 4.19 17.05Q4.09 16.78 4.45 16.35ZM9.5 18.97H14.5Q14 21.02 12 21.02Q10 21.02 9.5 18.97Z" fill="url(#kg-notification-dot-metal)"/>
-      <path d="M15.94 5.12C15.94 6.6 17.14 7.8 18.62 7.8C20.1 7.8 21.3 6.6 21.3 5.12C21.3 3.64 20.1 2.44 18.62 2.44C17.14 2.44 15.94 3.64 15.94 5.12Z" fill="url(#kg-notification-dot-frost)"/>
+      <use href="#kg-notification-dot-window" transform="translate(0.14 0.47)" fill="#55555f"/>
+      <path d="M4.45 16.35C6.6 14.41 6.85 12.13 6.85 9.15C6.85 6.31 9.16 4 12 4C12.91 4 13.76 4.23 14.5 4.64C14.48 4.8 14.47 4.96 14.47 5.12C14.47 6.89 15.58 8.41 17.15 9C17.15 9.05 17.15 9.1 17.15 9.15C17.15 12.13 17.4 14.41 19.55 16.35Q19.91 16.78 19.81 17.05Q19.72 17.31 19.2 17.42H4.8Q4.28 17.31 4.19 17.05Q4.09 16.78 4.45 16.35ZM9.5 18.97H14.5Q14 21.02 12 21.02Q10 21.02 9.5 18.97Z" fill="url(#kg-notification-dot-metal)" stroke="url(#kg-notification-dot-bevel)" stroke-width="0.35" stroke-linejoin="round" filter="url(#kg-notification-dot-contact)"/>
+      <path d="M15.94 5.12C15.94 6.6 17.14 7.8 18.62 7.8C20.1 7.8 21.3 6.6 21.3 5.12C21.3 3.64 20.1 2.44 18.62 2.44C17.14 2.44 15.94 3.64 15.94 5.12Z" fill="url(#kg-notification-dot-polish)" stroke="url(#kg-notification-dot-bevel)" stroke-width="0.24" stroke-linejoin="round" filter="url(#kg-notification-dot-contact)"/>
     </g>
-    <g id="kg-notification-dot-art"><use href="#kg-notification-dot-rear"/></g>
+    <linearGradient id="kg-notification-dot-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-notification-dot-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.21" dy="0.71"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="kg-notification-dot-contact" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.08" dy="0.6"/>
+      <feGaussianBlur stdDeviation="0.31"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.43"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <radialGradient id="kg-notification-dot-polish" cx=".33" cy=".22" r=".85">
+      <stop offset="0" stop-color="#efeff4"/>
+      <stop offset="0.27" stop-color="#cbccd5"/>
+      <stop offset="0.67" stop-color="#a0a1ae"/>
+      <stop offset="1" stop-color="#7b7c89"/>
+    </radialGradient>
+    <g id="kg-notification-dot-art"><g filter="url(#kg-notification-dot-cast)">
+    <use href="#kg-notification-dot-rear"/>
+  </g></g>
     <clipPath id="kg-notification-dot-glass"><use href="#kg-notification-dot-window"/></clipPath><filter id="kg-notification-dot-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-notification-dot-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-notification-dot-art"/>

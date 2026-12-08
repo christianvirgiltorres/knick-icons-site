@@ -23,22 +23,17 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-upload-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-upload-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-upload-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-upload-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    <linearGradient id="kg-upload-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
     <path id="kg-upload-window" d="M2.91 15.28q0-1.42 1.46-1.42t1.47 1.42v2.37q0 .84.89.84h10.54q.89 0 .89-.84v-2.37q0-1.42 1.47-1.42t1.46 1.42v3.25q0 2.63-2.63 2.63H5.54q-2.63 0-2.63-2.63Z" fill-rule="nonzero" clip-rule="nonzero"/>
     <clipPath id="kg-upload-inside">
@@ -55,18 +50,40 @@ SOFTWARE.</metadata>
       <path d="M4.23 16.07v2.27q0 1.4 1.5 1.4h12.54q1.5 0 1.5-1.4v-2.27" fill="none" stroke="#929297" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M4.23 16.07v2.27q0 1.4 1.5 1.4h12.54q1.5 0 1.5-1.4v-2.27" fill="none" stroke="url(#kg-upload-graphite)" stroke-width="1.77" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <g id="kg-upload-art"><g mask="url(#kg-upload-outside)">
-    <use href="#kg-upload-rear"/>
-  </g>
-  <g clip-path="url(#kg-upload-inside)">
-    <g filter="url(#kg-upload-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-upload-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-upload-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.12" dy="0.43"/>
+      <feGaussianBlur stdDeviation="0.31"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-upload-art"><g filter="url(#kg-upload-cast)">
+    <g mask="url(#kg-upload-outside)">
       <use href="#kg-upload-rear"/>
     </g>
-    <use href="#kg-upload-window" fill="url(#kg-upload-frost)"/>
-    <use href="#kg-upload-window" fill="none" stroke="url(#kg-upload-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="M12 15.45V3.42m-4.23 4.36L12 3.42l4.23 4.36" fill="none" stroke="#929297" stroke-width="2.38" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M12 15.45V3.42m-4.23 4.36L12 3.42l4.23 4.36" fill="none" stroke="url(#kg-upload-graphite)" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g mask="url(#kg-upload-outside)">
+      <use href="#kg-upload-window" transform="translate(0.12 0.35)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-upload-inside)">
+      <g filter="url(#kg-upload-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-upload-rear"/>
+      </g>
+      <use href="#kg-upload-window" fill="url(#kg-upload-frost)"/>
+      <use href="#kg-upload-window" fill="none" stroke="url(#kg-upload-bevel)" stroke-width="0.47" stroke-linejoin="round"/>
+    </g>
+    <path d="M12 15.45V3.42m-4.23 4.36L12 3.42l4.23 4.36" fill="none" stroke="#929297" stroke-width="2.38" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12 15.45V3.42m-4.23 4.36L12 3.42l4.23 4.36" fill="none" stroke="url(#kg-upload-graphite)" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
     <filter id="kg-upload-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-upload-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-upload-art" filter="url(#kg-upload-halo)"/></mask><radialGradient id="kg-upload-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-upload-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-upload-glass"><use href="#kg-upload-window"/></clipPath><filter id="kg-upload-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-upload-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>

@@ -23,18 +23,37 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <path id="knick-subtract-window" d="M4 9.9h16q1.3 0 1.3 1.3v1.6q0 1.3-1.3 1.3H4q-1.3 0-1.3-1.3v-1.6Q2.7 9.9 4 9.9Z"/>
-    <linearGradient id="knick-subtract-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="knick-subtract-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="knick-subtract-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="knick-subtract-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
+    <filter id="knick-subtract-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.14" dy="0.48"/>
+      <feGaussianBlur stdDeviation="0.36"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="knick-subtract-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#knick-subtract-window" fill="white"/>
+      <use href="#knick-subtract-window" fill="black" transform="translate(0.16 0.26)"/>
+    </mask>
   </defs>
-  <use id="knick-subtract-rear" href="#knick-subtract-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#knick-subtract-window" fill="url(#knick-subtract-face)" stroke="url(#knick-subtract-rim)" stroke-width=".34"/>
+  <g filter="url(#knick-subtract-cast)">
+    <use id="knick-subtract-rear" href="#knick-subtract-window" transform="translate(0.1 0.42)" fill="#55555f"/>
+    <use href="#knick-subtract-window" fill="url(#knick-subtract-face)" stroke="url(#knick-subtract-bevel)" stroke-width="0.31" stroke-linejoin="round"/>
+    <use href="#knick-subtract-window" fill="#f4f4f8" opacity=".56" mask="url(#knick-subtract-shoulder)"/>
+  </g>
 </svg>

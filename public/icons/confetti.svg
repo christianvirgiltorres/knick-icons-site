@@ -22,22 +22,17 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-confetti-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="knick-confetti-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="knick-confetti-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="knick-confetti-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    <linearGradient id="knick-confetti-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
     <path id="knick-confetti-window" d="M3.17 20.22 7.48 7.94q.55-1.51 1.75-.27l7.05 7.23q1.07 1.11-.28 1.63L4.35 21.45q-1.83.72-1.18-1.23Z" fill-rule="nonzero" clip-rule="nonzero"/>
     <clipPath id="knick-confetti-inside">
@@ -58,17 +53,39 @@ SOFTWARE.</metadata>
       <circle cx="20.88" cy="13.13" r="0.91" fill="url(#knick-confetti-graphite)"/>
       <circle cx="8.82" cy="3.7" r="0.91" fill="url(#knick-confetti-graphite)"/>
     </g>
+    <linearGradient id="knick-confetti-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="knick-confetti-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.18" dy="0.63"/>
+      <feGaussianBlur stdDeviation="0.48"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <g mask="url(#knick-confetti-outside)">
-    <use href="#knick-confetti-rear"/>
-  </g>
-  <g clip-path="url(#knick-confetti-inside)">
-    <g filter="url(#knick-confetti-diffuse)" transform="translate(.12 .36)">
+  <g filter="url(#knick-confetti-cast)">
+    <g mask="url(#knick-confetti-outside)">
       <use href="#knick-confetti-rear"/>
     </g>
-    <use href="#knick-confetti-window" fill="url(#knick-confetti-frost)"/>
-    <use href="#knick-confetti-window" fill="none" stroke="url(#knick-confetti-edge)" stroke-width="0.95"/>
+    <g mask="url(#knick-confetti-outside)">
+      <use href="#knick-confetti-window" transform="translate(0.17 0.51)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#knick-confetti-inside)">
+      <g filter="url(#knick-confetti-diffuse)" transform="translate(.12 .36)">
+        <use href="#knick-confetti-rear"/>
+      </g>
+      <use href="#knick-confetti-window" fill="url(#knick-confetti-frost)"/>
+      <use href="#knick-confetti-window" fill="none" stroke="url(#knick-confetti-bevel)" stroke-width="0.6" stroke-linejoin="round"/>
+    </g>
+    <path d="m5.51 15.18 3.03 3.27" fill="none" stroke="#929297" stroke-width="1.33" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m5.51 15.18 3.03 3.27" fill="none" stroke="url(#knick-confetti-graphite)" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <path d="m5.51 15.18 3.03 3.27" fill="none" stroke="#929297" stroke-width="1.33" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="m5.51 15.18 3.03 3.27" fill="none" stroke="url(#knick-confetti-graphite)" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

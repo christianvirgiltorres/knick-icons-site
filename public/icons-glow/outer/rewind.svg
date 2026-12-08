@@ -24,19 +24,38 @@ SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
   <defs>
     <path id="kg-rewind-window" d="M21.9 6.3Q21.9 5.51 21.57 5.33Q21.23 5.15 20.55 5.6L12.8 10.85Q12.08 11.38 12.08 11.9Q12.07 12.42 12.8 12.95L20.55 18.2Q21.23 18.65 21.57 18.47Q21.9 18.29 21.9 17.5ZM11.3 6.3Q11.3 5.51 10.97 5.33Q10.63 5.15 9.95 5.6L2.2 10.85Q1.48 11.38 1.48 11.9Q1.48 12.42 2.2 12.95L9.95 18.2Q10.63 18.65 10.97 18.47Q11.3 18.29 11.3 17.5Z"/>
-    <linearGradient id="kg-rewind-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="kg-rewind-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="kg-rewind-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="kg-rewind-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
-    <g id="kg-rewind-art"><use id="kg-rewind-rear" href="#kg-rewind-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#kg-rewind-window" fill="url(#kg-rewind-face)" stroke="url(#kg-rewind-rim)" stroke-width=".34"/></g>
+    <filter id="kg-rewind-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.16" dy="0.54"/>
+      <feGaussianBlur stdDeviation="0.41"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-rewind-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-rewind-window" fill="white"/>
+      <use href="#kg-rewind-window" fill="black" transform="translate(0.17 0.29)"/>
+    </mask>
+    <g id="kg-rewind-art"><g filter="url(#kg-rewind-cast)">
+    <use id="kg-rewind-rear" href="#kg-rewind-window" transform="translate(0.11 0.45)" fill="#55555f"/>
+    <use href="#kg-rewind-window" fill="url(#kg-rewind-face)" stroke="url(#kg-rewind-bevel)" stroke-width="0.34" stroke-linejoin="round"/>
+    <use href="#kg-rewind-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-rewind-shoulder)"/>
+  </g></g>
     <filter id="kg-rewind-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-rewind-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-rewind-art" filter="url(#kg-rewind-halo)"/></mask><radialGradient id="kg-rewind-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-rewind-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-rewind-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-rewind-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-rewind-shade)" opacity="0.6"/></g></g>

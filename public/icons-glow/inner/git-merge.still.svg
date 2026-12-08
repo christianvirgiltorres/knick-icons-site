@@ -23,16 +23,17 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-git-merge-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-git-merge-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-git-merge-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-git-merge-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec"/>
+      <stop offset="0.27" stop-color="#d2d2da"/>
+      <stop offset="0.66" stop-color="#b6b7c0"/>
+      <stop offset="1" stop-color="#9697a3"/>
     </linearGradient>
     <linearGradient id="kg-git-merge-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
@@ -44,12 +45,36 @@ SOFTWARE.</metadata>
     <g id="kg-git-merge-rear">
       <path d="M6 5.3v2.1c0 4.4 6 4.4 6 8.4m6-10.5v2.1c0 4.4-6 4.4-6 8.4v4" fill="none" stroke="url(#kg-git-merge-graphite)" stroke-width="2.4" stroke-linecap="round"/>
     </g>
-    <g id="kg-git-merge-art"><use href="#kg-git-merge-rear"/>
-  <path d="m9.1 17.6 2.9 3 2.9-3" fill="none" stroke="url(#kg-git-merge-graphite)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="6" cy="5.2" r="3.15" fill="url(#kg-git-merge-graphite)"/>
-  <circle cx="6" cy="5.2" r="1.4" fill="url(#kg-git-merge-frost)" stroke="url(#kg-git-merge-edge)" stroke-width=".6"/>
-  <circle cx="18" cy="5.2" r="3.15" fill="url(#kg-git-merge-graphite)"/>
-  <circle cx="18" cy="5.2" r="1.4" fill="url(#kg-git-merge-frost)" stroke="url(#kg-git-merge-edge)" stroke-width=".6"/></g>
+    <filter id="kg-git-merge-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.1" dy="0.33"/>
+      <feGaussianBlur stdDeviation="0.22"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="kg-git-merge-contact" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.08" dy="0.45"/>
+      <feGaussianBlur stdDeviation="0.24"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.43"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-git-merge-art"><g filter="url(#kg-git-merge-cast)">
+    <use href="#kg-git-merge-rear"/>
+    <path d="m9.1 17.6 2.9 3 2.9-3" fill="none" stroke="url(#kg-git-merge-graphite)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="6" cy="5.2" r="3.15" fill="url(#kg-git-merge-graphite)" filter="url(#kg-git-merge-contact)"/>
+    <circle cx="6" cy="5.2" r="1.4" fill="url(#kg-git-merge-frost)" stroke="url(#kg-git-merge-edge)" stroke-width=".6" filter="url(#kg-git-merge-contact)"/>
+    <circle cx="18" cy="5.2" r="3.15" fill="url(#kg-git-merge-graphite)" filter="url(#kg-git-merge-contact)"/>
+    <circle cx="18" cy="5.2" r="1.4" fill="url(#kg-git-merge-frost)" stroke="url(#kg-git-merge-edge)" stroke-width=".6" filter="url(#kg-git-merge-contact)"/>
+  </g></g>
     <clipPath id="kg-git-merge-glass"><use href="#kg-git-merge-window"/></clipPath><filter id="kg-git-merge-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-git-merge-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-git-merge-art"/>

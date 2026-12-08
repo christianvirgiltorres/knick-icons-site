@@ -22,16 +22,17 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-puzzle-piece-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="knick-puzzle-piece-graphite" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="knick-puzzle-piece-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="knick-puzzle-piece-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
     <linearGradient id="knick-puzzle-piece-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
@@ -55,16 +56,38 @@ SOFTWARE.</metadata>
         <path d="M3.47 5.24h5.38q-.73-3.17 2.31-3.17 3.05 0 2.32 3.17h5.25v5.27q3.18-.74 3.18 2.27t-3.18 2.28v5.31h-5.39q.71-3.09-2.27-3.09-2.99 0-2.28 3.09H3.47v-5.3q3.16.72 3.16-2.29t-3.16-2.3Z" fill="url(#knick-puzzle-piece-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
       </g>
     </g>
+    <linearGradient id="knick-puzzle-piece-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="knick-puzzle-piece-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.19" dy="0.66"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <g mask="url(#knick-puzzle-piece-outside)">
-    <use href="#knick-puzzle-piece-rear"/>
-  </g>
-  <g clip-path="url(#knick-puzzle-piece-inside)">
-    <g filter="url(#knick-puzzle-piece-diffuse)" transform="translate(.12 .36)">
+  <g filter="url(#knick-puzzle-piece-cast)">
+    <g mask="url(#knick-puzzle-piece-outside)">
       <use href="#knick-puzzle-piece-rear"/>
     </g>
-    <use href="#knick-puzzle-piece-window" fill="url(#knick-puzzle-piece-frost)"/>
-    <use href="#knick-puzzle-piece-window" fill="none" stroke="url(#knick-puzzle-piece-edge)" stroke-width="0.95"/>
+    <g mask="url(#knick-puzzle-piece-outside)">
+      <use href="#knick-puzzle-piece-window" transform="translate(0.18 0.53)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#knick-puzzle-piece-inside)">
+      <g filter="url(#knick-puzzle-piece-diffuse)" transform="translate(.12 .36)">
+        <use href="#knick-puzzle-piece-rear"/>
+      </g>
+      <use href="#knick-puzzle-piece-window" fill="url(#knick-puzzle-piece-frost)"/>
+      <use href="#knick-puzzle-piece-window" fill="none" stroke="url(#knick-puzzle-piece-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+    </g>
+    <path d="M4.72 9V6.48h4.91" fill="none" stroke="url(#knick-puzzle-piece-edge)" stroke-width="0.53" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <path d="M4.72 9V6.48h4.91" fill="none" stroke="url(#knick-puzzle-piece-edge)" stroke-width="0.53" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

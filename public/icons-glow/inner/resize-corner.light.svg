@@ -23,16 +23,42 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-resize-corner-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-resize-corner-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-resize-corner-window" d="M4.91 17.81 17.81 4.91Q18.1 4.62 18.5 4.62Q18.9 4.62 19.19 4.91Q19.47 5.2 19.47 5.6Q19.47 6 19.19 6.29L6.29 19.19Q6 19.47 5.6 19.47Q5.2 19.47 4.91 19.19Q4.62 18.9 4.62 18.5Q4.62 18.1 4.91 17.81ZM11.21 17.91 17.81 11.31Q18.1 11.02 18.5 11.02Q18.9 11.02 19.19 11.31Q19.47 11.6 19.47 12Q19.47 12.4 19.19 12.69L12.59 19.29Q12.3 19.57 11.9 19.57Q11.5 19.57 11.21 19.29Q10.92 19 10.92 18.6Q10.92 18.2 11.21 17.91ZM17.66 17.96 17.91 17.71Q18.2 17.42 18.6 17.42Q19 17.42 19.29 17.71Q19.57 18 19.57 18.4Q19.57 18.8 19.29 19.09L19.04 19.34Q18.75 19.62 18.35 19.62Q17.95 19.62 17.66 19.34Q17.38 19.05 17.38 18.65Q17.38 18.25 17.66 17.96Z"/>
     <g id="kg-resize-corner-rear">
-      <path d="M4.91 17.81 17.81 4.91Q18.1 4.62 18.5 4.62Q18.9 4.62 19.19 4.91Q19.47 5.2 19.47 5.6Q19.47 6 19.19 6.29L6.29 19.19Q6 19.47 5.6 19.47Q5.2 19.47 4.91 19.19Q4.62 18.9 4.62 18.5Q4.62 18.1 4.91 17.81ZM11.21 17.91 17.81 11.31Q18.1 11.02 18.5 11.02Q18.9 11.02 19.19 11.31Q19.47 11.6 19.47 12Q19.47 12.4 19.19 12.69L12.59 19.29Q12.3 19.57 11.9 19.57Q11.5 19.57 11.21 19.29Q10.92 19 10.92 18.6Q10.92 18.2 11.21 17.91ZM17.66 17.96 17.91 17.71Q18.2 17.42 18.6 17.42Q19 17.42 19.29 17.71Q19.57 18 19.57 18.4Q19.57 18.8 19.29 19.09L19.04 19.34Q18.75 19.62 18.35 19.62Q17.95 19.62 17.66 19.34Q17.38 19.05 17.38 18.65Q17.38 18.25 17.66 17.96Z" fill="url(#kg-resize-corner-metal)"/>
+      <use href="#kg-resize-corner-window" transform="translate(0.05 0.18)" fill="#55555f"/>
+      <path d="M4.91 17.81 17.81 4.91Q18.1 4.62 18.5 4.62Q18.9 4.62 19.19 4.91Q19.47 5.2 19.47 5.6Q19.47 6 19.19 6.29L6.29 19.19Q6 19.47 5.6 19.47Q5.2 19.47 4.91 19.19Q4.62 18.9 4.62 18.5Q4.62 18.1 4.91 17.81ZM11.21 17.91 17.81 11.31Q18.1 11.02 18.5 11.02Q18.9 11.02 19.19 11.31Q19.47 11.6 19.47 12Q19.47 12.4 19.19 12.69L12.59 19.29Q12.3 19.57 11.9 19.57Q11.5 19.57 11.21 19.29Q10.92 19 10.92 18.6Q10.92 18.2 11.21 17.91ZM17.66 17.96 17.91 17.71Q18.2 17.42 18.6 17.42Q19 17.42 19.29 17.71Q19.57 18 19.57 18.4Q19.57 18.8 19.29 19.09L19.04 19.34Q18.75 19.62 18.35 19.62Q17.95 19.62 17.66 19.34Q17.38 19.05 17.38 18.65Q17.38 18.25 17.66 17.96Z" fill="url(#kg-resize-corner-metal)" stroke="url(#kg-resize-corner-bevel)" stroke-width="0.13" stroke-linejoin="round"/>
     </g>
-    <g id="kg-resize-corner-art"><use href="#kg-resize-corner-rear"/></g>
+    <linearGradient id="kg-resize-corner-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-resize-corner-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.07" dy="0.24"/>
+      <feGaussianBlur stdDeviation="0.17"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.22"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-resize-corner-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-resize-corner-window" fill="white"/>
+      <use href="#kg-resize-corner-window" fill="black" transform="translate(0.12 0.18)"/>
+    </mask>
+    <g id="kg-resize-corner-art"><g filter="url(#kg-resize-corner-cast)">
+    <use href="#kg-resize-corner-rear"/>
+    <use href="#kg-resize-corner-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-resize-corner-shoulder)"/>
+  </g></g>
     <clipPath id="kg-resize-corner-glass"><use href="#kg-resize-corner-window"/></clipPath><filter id="kg-resize-corner-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-resize-corner-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-resize-corner-art"/>

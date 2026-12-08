@@ -23,22 +23,44 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-chart-scatter-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#a9a9b4"/>
-      <stop offset=".5" stop-color="#777784"/>
-      <stop offset="1" stop-color="#4e4e58"/>
+    <linearGradient id="kg-chart-scatter-smoke" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#b5b5be"/>
+      <stop offset="0.27" stop-color="#898993"/>
+      <stop offset="0.66" stop-color="#64646f"/>
+      <stop offset="1" stop-color="#464650"/>
     </linearGradient>
-    <linearGradient id="kg-chart-scatter-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-chart-scatter-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-chart-scatter-window" d="M4.07 3.65V19.48H20.8Q21.16 19.48 21.42 19.73Q21.67 19.99 21.67 20.35Q21.67 20.71 21.42 20.97Q21.16 21.22 20.8 21.23H3.2Q2.84 21.22 2.58 20.97Q2.32 20.71 2.33 20.35V3.65Q2.32 3.29 2.58 3.03Q2.84 2.78 3.2 2.78Q3.56 2.78 3.82 3.03Q4.07 3.29 4.07 3.65Z"/>
     <g id="kg-chart-scatter-rear">
-      <path d="M4.07 3.65V19.48H20.8Q21.16 19.48 21.42 19.73Q21.67 19.99 21.67 20.35Q21.67 20.71 21.42 20.97Q21.16 21.22 20.8 21.23H3.2Q2.84 21.22 2.58 20.97Q2.32 20.71 2.33 20.35V3.65Q2.32 3.29 2.58 3.03Q2.84 2.78 3.2 2.78Q3.56 2.78 3.82 3.03Q4.07 3.29 4.07 3.65Z" fill="url(#kg-chart-scatter-smoke)"/>
-      <path d="M12.31 7.72C12.31 6.98 12.91 6.38 13.65 6.38C14.39 6.38 14.99 6.98 14.99 7.72C14.99 8.46 14.39 9.06 13.65 9.06C12.91 9.06 12.31 8.46 12.31 7.72ZM17.82 5.9C17.82 5.2 18.38 4.64 19.08 4.64C19.78 4.64 20.34 5.2 20.34 5.9C20.34 6.6 19.78 7.16 19.08 7.16C18.38 7.16 17.82 6.6 17.82 5.9ZM8.9 11.45C8.9 10.76 9.46 10.2 10.15 10.2C10.84 10.2 11.4 10.76 11.4 11.45C11.4 12.14 10.84 12.7 10.15 12.7C9.46 12.7 8.9 12.14 8.9 11.45ZM10.86 15.9C10.86 15.25 11.38 14.73 12.03 14.73C12.68 14.73 13.2 15.25 13.2 15.9C13.2 16.55 12.68 17.07 12.03 17.07C11.38 17.07 10.86 16.55 10.86 15.9ZM15.67 10.07C15.67 9.43 16.18 8.92 16.82 8.92C17.46 8.92 17.97 9.43 17.97 10.07C17.97 10.71 17.46 11.22 16.82 11.22C16.18 11.22 15.67 10.71 15.67 10.07ZM5.91 14.55C5.91 13.92 6.42 13.41 7.05 13.41C7.68 13.41 8.19 13.92 8.19 14.55C8.19 15.18 7.68 15.69 7.05 15.69C6.42 15.69 5.91 15.18 5.91 14.55Z" fill="url(#kg-chart-scatter-metal)"/>
+      <use href="#kg-chart-scatter-window" transform="translate(0.07 0.27)" fill="#55555f"/>
+      <path d="M4.07 3.65V19.48H20.8Q21.16 19.48 21.42 19.73Q21.67 19.99 21.67 20.35Q21.67 20.71 21.42 20.97Q21.16 21.22 20.8 21.23H3.2Q2.84 21.22 2.58 20.97Q2.32 20.71 2.33 20.35V3.65Q2.32 3.29 2.58 3.03Q2.84 2.78 3.2 2.78Q3.56 2.78 3.82 3.03Q4.07 3.29 4.07 3.65Z" fill="url(#kg-chart-scatter-smoke)" stroke="url(#kg-chart-scatter-bevel)" stroke-width="0.19" stroke-linejoin="round"/>
+      <path d="M12.31 7.72C12.31 6.98 12.91 6.38 13.65 6.38C14.39 6.38 14.99 6.98 14.99 7.72C14.99 8.46 14.39 9.06 13.65 9.06C12.91 9.06 12.31 8.46 12.31 7.72ZM17.82 5.9C17.82 5.2 18.38 4.64 19.08 4.64C19.78 4.64 20.34 5.2 20.34 5.9C20.34 6.6 19.78 7.16 19.08 7.16C18.38 7.16 17.82 6.6 17.82 5.9ZM8.9 11.45C8.9 10.76 9.46 10.2 10.15 10.2C10.84 10.2 11.4 10.76 11.4 11.45C11.4 12.14 10.84 12.7 10.15 12.7C9.46 12.7 8.9 12.14 8.9 11.45ZM10.86 15.9C10.86 15.25 11.38 14.73 12.03 14.73C12.68 14.73 13.2 15.25 13.2 15.9C13.2 16.55 12.68 17.07 12.03 17.07C11.38 17.07 10.86 16.55 10.86 15.9ZM15.67 10.07C15.67 9.43 16.18 8.92 16.82 8.92C17.46 8.92 17.97 9.43 17.97 10.07C17.97 10.71 17.46 11.22 16.82 11.22C16.18 11.22 15.67 10.71 15.67 10.07ZM5.91 14.55C5.91 13.92 6.42 13.41 7.05 13.41C7.68 13.41 8.19 13.92 8.19 14.55C8.19 15.18 7.68 15.69 7.05 15.69C6.42 15.69 5.91 15.18 5.91 14.55Z" fill="url(#kg-chart-scatter-metal)" stroke="url(#kg-chart-scatter-bevel)" stroke-width="0.16" stroke-linejoin="round"/>
     </g>
-    <g id="kg-chart-scatter-art"><use href="#kg-chart-scatter-rear"/></g>
+    <linearGradient id="kg-chart-scatter-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-chart-scatter-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.11" dy="0.37"/>
+      <feGaussianBlur stdDeviation="0.25"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-chart-scatter-art"><g filter="url(#kg-chart-scatter-cast)">
+    <use href="#kg-chart-scatter-rear"/>
+  </g></g>
     <clipPath id="kg-chart-scatter-glass"><use href="#kg-chart-scatter-window"/></clipPath><filter id="kg-chart-scatter-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-chart-scatter-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-chart-scatter-art"/>

@@ -22,17 +22,18 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="kg-cloud-download-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-cloud-download-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-cloud-download-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
+    <radialGradient id="kg-cloud-download-frost" cx=".31" cy=".22" r=".91">
+      <stop offset="0" stop-color="#e7e7ec"/>
+      <stop offset="0.27" stop-color="#d2d2da"/>
+      <stop offset="0.66" stop-color="#b6b7c0"/>
+      <stop offset="1" stop-color="#9697a3"/>
+    </radialGradient>
     <linearGradient id="kg-cloud-download-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
       <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
@@ -41,11 +42,42 @@ SOFTWARE.</metadata>
     </linearGradient>
     <path id="kg-cloud-download-window" d="M2.8 14q2.1-3.2 6.4-1.4 2.4-4.3 6.6-2.5 2.6 1 5.1.2 3.4 8.3-3.7 8.6H7q-4.2 0-4.2-4.9Z"/>
     <g id="kg-cloud-download-rear">
-      <path d="M6.4 18.8a5 5 0 0 1-.8-9.9 6.5 6.5 0 0 1 12.5-.5 5.3 5.3 0 0 1-.1 10.5Z" fill="url(#kg-cloud-download-graphite)"/>
+      <path d="M6.4 18.8a5 5 0 0 1-.8-9.9 6.5 6.5 0 0 1 12.5-.5 5.3 5.3 0 0 1-.1 10.5Z" fill="url(#kg-cloud-download-graphite)" stroke="url(#kg-cloud-download-bevel)" stroke-width="0.35" stroke-linejoin="round"/>
     </g>
-    <g id="kg-cloud-download-art"><use href="#kg-cloud-download-rear"/><path d="M2.8 14q2.1-3.2 6.4-1.4 2.4-4.3 6.6-2.5 2.6 1 5.1.2 3.4 8.3-3.7 8.6H7q-4.2 0-4.2-4.9Z" fill="url(#kg-cloud-download-frost)" stroke="url(#kg-cloud-download-edge)" stroke-width=".65"/>
-  <path d="M12 9.2v7.2m-3.2-3.1 3.2 3.2 3.2-3.2" fill="none" stroke="#ececee" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M12 9.2v7.2m-3.2-3.1 3.2 3.2 3.2-3.2" fill="none" stroke="url(#kg-cloud-download-graphite)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <linearGradient id="kg-cloud-download-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-cloud-download-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.17" dy="0.59"/>
+      <feGaussianBlur stdDeviation="0.56"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="kg-cloud-download-contact" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.08" dy="0.6"/>
+      <feGaussianBlur stdDeviation="0.31"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.43"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-cloud-download-art"><g filter="url(#kg-cloud-download-cast)">
+    <use href="#kg-cloud-download-rear"/>
+    <path d="M2.8 14q2.1-3.2 6.4-1.4 2.4-4.3 6.6-2.5 2.6 1 5.1.2 3.4 8.3-3.7 8.6H7q-4.2 0-4.2-4.9Z" fill="url(#kg-cloud-download-frost)" stroke="url(#kg-cloud-download-edge)" stroke-width=".65" filter="url(#kg-cloud-download-contact)"/>
+    <path d="M12 9.2v7.2m-3.2-3.1 3.2 3.2 3.2-3.2" fill="none" stroke="#ececee" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12 9.2v7.2m-3.2-3.1 3.2 3.2 3.2-3.2" fill="none" stroke="url(#kg-cloud-download-graphite)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
     <filter id="kg-cloud-download-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-cloud-download-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-cloud-download-art" filter="url(#kg-cloud-download-halo)"/></mask><radialGradient id="kg-cloud-download-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-cloud-download-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-cloud-download-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-cloud-download-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-cloud-download-shade)" opacity="0.6"/></g></g>

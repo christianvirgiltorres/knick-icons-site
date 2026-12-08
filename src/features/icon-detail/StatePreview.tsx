@@ -4,36 +4,7 @@ import { useEffect, useId, useRef, useState, useSyncExternalStore, type ReactNod
 import { morphPath } from "./morph-path";
 import type { StatePair } from "./state-pairs";
 import { motionPreference, subscribeToMotion } from "./motion-preference";
-
-interface Layer {
-  d: string;
-  angle: number;
-  scale: number;
-  paint: { x1: string; y1: string; x2: string; y2: string; stops: { offset: string; color: string }[] };
-}
-type Pose = Pick<Layer, "d" | "angle" | "scale">[];
-
-function readLayers(source: string, name: string): Layer[] {
-  const document = new DOMParser().parseFromString(source, "image/svg+xml");
-  const rear = document.getElementById(`knick-${name}-rear`);
-  const layers = Array.from(rear?.children ?? [], (shape) => {
-    const d = shape.getAttribute("d");
-    const paintID = shape.getAttribute("fill")?.match(/^url\(#([a-z0-9-]+)\)$/)?.[1];
-    const gradient = paintID ? document.getElementById(paintID) : null;
-    if (shape.localName !== "path" || !d || gradient?.localName !== "linearGradient") {
-      throw new Error(`Unsupported transition layer in ${name}`);
-    }
-    const angle = Number(shape.getAttribute("transform")?.match(/^rotate\(([-\d.]+) 12 12\)$/)?.[1] ?? 0);
-    const axis = (attribute: string) => gradient.getAttribute(attribute) ?? "0";
-    const stops = Array.from(gradient.querySelectorAll("stop"), (stop) => ({
-      offset: stop.getAttribute("offset") ?? "0",
-      color: stop.getAttribute("stop-color") ?? "#888",
-    }));
-    return { d, angle, scale: 1, paint: { x1: axis("x1"), y1: axis("y1"), x2: axis("x2"), y2: axis("y2"), stops } };
-  });
-  if (!layers.length) throw new Error(`Missing transition layers in ${name}`);
-  return layers;
-}
+import { readStateArtwork, type StateArtwork, type PoseLayer } from "./state-artwork";
 
 interface Props {
   pair: StatePair;
@@ -45,24 +16,25 @@ interface Props {
 
 export function StatePreview({ pair, name, title, loadSvg, fallback }: Props) {
   const reduced = useSyncExternalStore(subscribeToMotion, () => window.matchMedia(motionPreference).matches, () => true);
-  const [art, setArt] = useState<Layer[][] | null>(null);
+  const instance = useId();
+  const [art, setArt] = useState<StateArtwork[] | null>(null);
   const target = art?.[pair.states.findIndex((state) => state.name === name)];
 
   useEffect(() => {
     let active = true;
-    void Promise.all(pair.states.map(async ({ name }) => readLayers(await loadSvg(`/icons/${name}.svg`), name)))
+    void Promise.all(pair.states.map(async ({ name }) => readStateArtwork(await loadSvg(`/icons/${name}.svg`), name, instance)))
       .then((layers) => { if (active) setArt(layers); }, () => {});
     return () => { active = false; };
-  }, [pair, loadSvg]);
+  }, [pair, loadSvg, instance]);
 
   if (reduced || !target) return fallback;
   return <MovingArtwork target={target} title={title} collapse={pair.collapse} />;
 }
 
-function MovingArtwork({ target, title, collapse }: { target: Layer[]; title: string; collapse: StatePair["collapse"] }) {
-  const id = useId();
-  const [frame, setFrame] = useState<Pose>(target);
-  const pose = useRef<Pose>(target);
+function MovingArtwork({ target: artwork, title, collapse }: { target: StateArtwork; title: string; collapse: StatePair["collapse"] }) {
+  const target = artwork.pose;
+  const [frame, setFrame] = useState<PoseLayer[]>(target);
+  const pose = useRef<PoseLayer[]>(target);
 
   useEffect(() => {
     const start = pose.current;
@@ -96,21 +68,15 @@ function MovingArtwork({ target, title, collapse }: { target: Layer[]; title: st
     job = requestAnimationFrame(step);
     return () => cancelAnimationFrame(job);
   }, [target, collapse]);
+  const transforms = frame.map(({ angle, scale }, i) => {
+    if (collapse?.layer === i && scale !== 1) {
+      return `translate(${collapse.x} ${collapse.y}) scale(${scale}) translate(${-collapse.x} ${-collapse.y})`;
+    }
+    return angle ? `rotate(${angle} 12 12)` : undefined;
+  });
   return (
     <svg width="144" height="144" viewBox="0 0 24 24" role="img" aria-label={`${title} icon preview, original`}>
-      <defs>
-        {target.map(({ paint: { stops, ...axis } }, i) => (
-          <linearGradient key={i} id={`${id}-${i}`} gradientUnits="userSpaceOnUse" {...axis}>
-            {stops.map(({ offset, color }) => <stop key={offset} offset={offset} stopColor={color} />)}
-          </linearGradient>
-        ))}
-      </defs>
-      {frame.map(({ d, angle, scale }, i) => {
-        const transform = collapse?.layer === i && scale !== 1
-          ? `translate(${collapse.x} ${collapse.y}) scale(${scale}) translate(${-collapse.x} ${-collapse.y})`
-          : angle ? `rotate(${angle} 12 12)` : undefined;
-        return <path key={i} d={d} fill={`url(#${id}-${i})`} transform={transform} />;
-      })}
+      {artwork.render(frame, transforms)}
     </svg>
   );
 }

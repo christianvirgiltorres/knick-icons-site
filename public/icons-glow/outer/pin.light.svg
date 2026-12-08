@@ -23,23 +23,18 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
   <defs>
-    <linearGradient id="kg-pin-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-pin-graphite" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-pin-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-pin-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
+    <radialGradient id="kg-pin-frost" cx=".31" cy=".22" r=".91">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
+    </radialGradient>
     <path id="kg-pin-window" d="M12 2.53a7.29 7.29 0 0 1 7.29 7.35c0 4.02-3.95 8.61-6.55 11.38q-.74.76-1.48 0c-2.6-2.77-6.55-7.36-6.55-11.38A7.29 7.29 0 0 1 12 2.53Z" fill-rule="nonzero" clip-rule="nonzero"/>
     <clipPath id="kg-pin-inside">
       <use href="#kg-pin-window"/>
@@ -56,18 +51,46 @@ SOFTWARE.</metadata>
         <path d="M12 2.53a7.29 7.29 0 0 1 7.29 7.35c0 4.02-3.95 8.61-6.55 11.38q-.74.76-1.48 0c-2.6-2.77-6.55-7.36-6.55-11.38A7.29 7.29 0 0 1 12 2.53Z" fill="url(#kg-pin-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
       </g>
     </g>
-    <g id="kg-pin-art"><g mask="url(#kg-pin-outside)">
-    <use href="#kg-pin-rear"/>
-  </g>
-  <g clip-path="url(#kg-pin-inside)">
-    <g filter="url(#kg-pin-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-pin-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-pin-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.17" dy="0.59"/>
+      <feGaussianBlur stdDeviation="0.56"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <radialGradient id="kg-pin-polish" cx=".33" cy=".22" r=".85">
+      <stop offset="0" stop-color="#a1a1ae"/>
+      <stop offset="0.27" stop-color="#777783"/>
+      <stop offset="0.67" stop-color="#464652"/>
+      <stop offset="1" stop-color="#34343e"/>
+    </radialGradient>
+    <g id="kg-pin-art"><g filter="url(#kg-pin-cast)">
+    <g mask="url(#kg-pin-outside)">
       <use href="#kg-pin-rear"/>
     </g>
-    <use href="#kg-pin-window" fill="url(#kg-pin-frost)"/>
-    <use href="#kg-pin-window" fill="none" stroke="url(#kg-pin-edge)" stroke-width="0.95"/>
-  </g>
-  <circle cx="12" cy="9.65" r="2.98" fill="url(#kg-pin-graphite)"/>
-  <circle cx="12.52" cy="9.1" r="0.57" fill="#e7e7eb"/></g>
+    <g mask="url(#kg-pin-outside)">
+      <use href="#kg-pin-window" transform="translate(0.16 0.48)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-pin-inside)">
+      <g filter="url(#kg-pin-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-pin-rear"/>
+      </g>
+      <use href="#kg-pin-window" fill="url(#kg-pin-frost)"/>
+      <use href="#kg-pin-window" fill="none" stroke="url(#kg-pin-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+    </g>
+    <circle cx="12" cy="9.65" r="2.98" fill="url(#kg-pin-polish)"/>
+    <circle cx="12.52" cy="9.1" r="0.57" fill="#e7e7eb"/>
+  </g></g>
     <filter id="kg-pin-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-pin-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-pin-art" filter="url(#kg-pin-halo)"/></mask><radialGradient id="kg-pin-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-pin-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-pin-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-pin-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-pin-shade)" opacity="0.9"/></g></g>

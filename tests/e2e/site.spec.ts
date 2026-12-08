@@ -1,5 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import { readdirSync, readFileSync } from "node:fs";
+import { statePairs } from "../../src/features/icon-detail/state-pairs";
 import manifest from "../../src/generated/manifest.json";
 
 const svgFiles = readdirSync("public/icons").filter((f) => f.endsWith(".svg"));
@@ -263,7 +264,7 @@ test("playback morphs between the exported Play and Pause contours", async ({ pa
   await openPage(page, "/?icon=play");
   const detail = page.getByTestId("icon-detail");
   const states = detail.getByRole("group", { name: "Playback" });
-  const shape = detail.locator('svg[aria-label*="icon preview"] > path');
+  const shape = detail.locator('svg[aria-label*="icon preview"] path[data-state-layer="0"]');
   const play = readFileSync("public/icons/play.svg", "utf8").match(/-window" d="([^"]+)"/)![1];
   const pause = readFileSync("public/icons/pause.svg", "utf8").match(/-window" d="([^"]+)"/)![1];
   await expect(shape).toHaveAttribute("d", play);
@@ -282,4 +283,34 @@ test("playback morphs between the exported Play and Pause contours", async ({ pa
   await page.emulateMedia({ reducedMotion: "reduce" });
   await states.getByRole("button", { name: "Play" }).evaluate((button: HTMLButtonElement) => button.click());
   await expect(detail.getByRole("img", { name: /Play icon preview/ })).toHaveAttribute("src", "/icons/play.svg");
+});
+
+test("moving state previews paint the same shaded artwork as the downloads", async ({ page }) => {
+  for (const { name } of statePairs.flatMap(pair => pair.states)) {
+    await page.goto(`/?icon=${name}`);
+    const preview = page.getByTestId("icon-detail").locator('svg[aria-label*="icon preview"]');
+    await expect(preview.locator('[data-state-layer="0"]')).toHaveCount(1);
+    const difference = await preview.evaluate(async (svg, source) => {
+      async function pixels(root: Element) {
+        const size = 96;
+        const copy = root.cloneNode(true) as Element;
+        copy.setAttribute("width", String(size));
+        copy.setAttribute("height", String(size));
+        const img = new Image();
+        img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(new XMLSerializer().serializeToString(copy));
+        await img.decode();
+        const canvas = document.createElement("canvas");
+        canvas.width = canvas.height = size;
+        const ctx = canvas.getContext("2d")!;
+        ctx.fillStyle = "#252528";
+        ctx.fillRect(0, 0, size, size);
+        ctx.drawImage(img, 0, 0);
+        return ctx.getImageData(0, 0, size, size).data;
+      }
+      const exported = new DOMParser().parseFromString(source, "image/svg+xml").documentElement;
+      const [actual, expected] = await Promise.all([pixels(svg), pixels(exported)]);
+      return actual.reduce((sum, value, i) => sum + Math.abs(value - expected[i]), 0) / actual.length;
+    }, readFileSync(`public/icons/${name}.svg`, "utf8"));
+    expect(difference, name).toBeLessThan(0.25);
+  }
 });

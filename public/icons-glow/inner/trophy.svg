@@ -23,16 +23,17 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-trophy-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-trophy-graphite" gradientUnits="userSpaceOnUse" x1="3" y1="3" x2="21" y2="10">
+      <stop offset="0" stop-color="#55555f"/>
+      <stop offset="0.24" stop-color="#a4a4ac"/>
+      <stop offset="0.66" stop-color="#797982"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-trophy-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-trophy-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
     <linearGradient id="kg-trophy-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
@@ -55,17 +56,39 @@ SOFTWARE.</metadata>
       <path d="M7 5.41H2.94q-.37 5.65 5.67 6.82m8.39-6.82h4.06q.37 5.65-5.67 6.82M12 13.7v5.24m-4.77 1.43h9.54" fill="none" stroke="#929297" stroke-width="2.16" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M7 5.41H2.94q-.37 5.65 5.67 6.82m8.39-6.82h4.06q.37 5.65-5.67 6.82M12 13.7v5.24m-4.77 1.43h9.54" fill="none" stroke="url(#kg-trophy-graphite)" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <g id="kg-trophy-art"><g mask="url(#kg-trophy-outside)">
-    <use href="#kg-trophy-rear"/>
-  </g>
-  <g clip-path="url(#kg-trophy-inside)">
-    <g filter="url(#kg-trophy-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-trophy-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-trophy-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.19" dy="0.66"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-trophy-art"><g filter="url(#kg-trophy-cast)">
+    <g mask="url(#kg-trophy-outside)">
       <use href="#kg-trophy-rear"/>
     </g>
-    <use href="#kg-trophy-window" fill="url(#kg-trophy-frost)"/>
-    <use href="#kg-trophy-window" fill="none" stroke="url(#kg-trophy-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="M7.53 5.05v2.79q0 2.55 1.37 4.01" fill="none" stroke="url(#kg-trophy-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g mask="url(#kg-trophy-outside)">
+      <use href="#kg-trophy-window" transform="translate(0.18 0.53)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-trophy-inside)">
+      <g filter="url(#kg-trophy-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-trophy-rear"/>
+      </g>
+      <use href="#kg-trophy-window" fill="url(#kg-trophy-frost)"/>
+      <use href="#kg-trophy-window" fill="none" stroke="url(#kg-trophy-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+    </g>
+    <path d="M7.53 5.05v2.79q0 2.55 1.37 4.01" fill="none" stroke="url(#kg-trophy-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
     <clipPath id="kg-trophy-glass"><use href="#kg-trophy-window"/></clipPath><filter id="kg-trophy-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-trophy-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-trophy-art"/>

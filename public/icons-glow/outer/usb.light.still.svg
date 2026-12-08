@@ -22,16 +22,45 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="kg-usb-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-usb-graphite" x1=".18" y1="0" x2=".73" y2="1">
+      <stop offset="0" stop-color="#9899a4"/>
+      <stop offset=".36" stop-color="#747480"/>
+      <stop offset="1" stop-color="#4e4f5a"/>
     </linearGradient>
-    <path id="kg-usb-window" d="M10.05 20C10.05 19.25 10.48 18.59 11.1 18.27V16.86Q11.1 16.81 11.1 16.76V13.87L5.74 10.14Q5.35 9.87 5.35 9.4V7.82C4.78 7.5 4.4 6.9 4.4 6.2C4.4 5.18 5.23 4.35 6.25 4.35C7.27 4.35 8.1 5.18 8.1 6.2C8.1 6.9 7.72 7.5 7.15 7.82V8.93L11.1 11.68V6.32H8.95L12 2.4L15.05 6.32H12.9V13.36Q12.9 13.41 12.9 13.46V15.06L16.75 12.33V11.95H16.42Q15.8 11.95 15.8 11.33V8.87Q15.8 8.25 16.42 8.25H18.88Q19.5 8.25 19.5 8.87V11.33Q19.5 11.95 18.88 11.95H18.55V12.8Q18.55 13.27 18.17 13.53L12.9 17.27V18.27C13.52 18.59 13.95 19.25 13.95 20C13.95 21.08 13.08 21.95 12 21.95C10.92 21.95 10.05 21.08 10.05 20Z"/>
+    <linearGradient id="kg-usb-edge" x1=".18" y1="0" x2=".73" y2="1">
+      <stop offset="0" stop-color="#f3f3f7"/>
+      <stop offset=".38" stop-color="#d3d3db"/>
+      <stop offset="1" stop-color="#767782"/>
+    </linearGradient>
+    <linearGradient id="kg-usb-shell" x1="0" y1=".1" x2="1" y2=".55">
+      <stop offset="0" stop-color="#a5a6af"/>
+      <stop offset=".28" stop-color="#dddde4"/>
+      <stop offset=".55" stop-color="#c8c8d0"/>
+      <stop offset="1" stop-color="#a3a4af"/>
+    </linearGradient>
+    <path id="kg-usb-window" d="M6.79 9.49q0-1.1 1.11-1.1h8.2q1.11 0 1.11 1.1v5.87q0 1.58-1.24 2.55l-1.94 1.42h-4.06l-1.94-1.42q-1.24-.97-1.24-2.55Z"/>
     <g id="kg-usb-rear">
-      <path d="M10.05 20C10.05 19.25 10.48 18.59 11.1 18.27V16.86Q11.1 16.81 11.1 16.76V13.87L5.74 10.14Q5.35 9.87 5.35 9.4V7.82C4.78 7.5 4.4 6.9 4.4 6.2C4.4 5.18 5.23 4.35 6.25 4.35C7.27 4.35 8.1 5.18 8.1 6.2C8.1 6.9 7.72 7.5 7.15 7.82V8.93L11.1 11.68V6.32H8.95L12 2.4L15.05 6.32H12.9V13.36Q12.9 13.41 12.9 13.46V15.06L16.75 12.33V11.95H16.42Q15.8 11.95 15.8 11.33V8.87Q15.8 8.25 16.42 8.25H18.88Q19.5 8.25 19.5 8.87V11.33Q19.5 11.95 18.88 11.95H18.55V12.8Q18.55 13.27 18.17 13.53L12.9 17.27V18.27C13.52 18.59 13.95 19.25 13.95 20C13.95 21.08 13.08 21.95 12 21.95C10.92 21.95 10.05 21.08 10.05 20Z" fill="url(#kg-usb-metal)"/>
+      <path d="M8.52 2.32h6.96q.62 0 .62.64v6.28H7.9V2.96q0-.64.62-.64Z" fill="url(#kg-usb-shell)" stroke="#80818c" stroke-width=".30"/>
+      <path d="M9.23 4.67h1.77v1.56H9.23Zm3.77 0h1.77v1.56H13Z" fill="#4b4c56"/>
+      <path d="M10.41 17.92h3.18v3.64q0 .61-.59.61h-2q-.59 0-.59-.61Z" fill="url(#kg-usb-graphite)"/>
     </g>
-    <g id="kg-usb-art"><use href="#kg-usb-rear"/></g>
+    <filter id="kg-usb-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.1" dy="0.35"/>
+      <feGaussianBlur stdDeviation="0.25"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-usb-art"><g filter="url(#kg-usb-cast)">
+    <use href="#kg-usb-rear"/>
+    <use href="#kg-usb-window" fill="url(#kg-usb-graphite)" stroke="url(#kg-usb-edge)" stroke-width=".35"/>
+    <path d="M8.74 10.04h6.48" fill="none" stroke="#d4d4db" stroke-width=".39" stroke-linecap="round"/>
+    <path d="M10.31 14.15h3.38m-3.38 1.49h3.38" fill="none" stroke="#b3b4bf" stroke-width=".52" stroke-linecap="round"/>
+  </g></g>
     <filter id="kg-usb-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-usb-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-usb-art" filter="url(#kg-usb-halo)"/></mask><radialGradient id="kg-usb-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-usb-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-usb-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-usb-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-usb-shade)" opacity="0.9"/></g></g>

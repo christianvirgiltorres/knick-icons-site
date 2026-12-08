@@ -23,22 +23,44 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-markdown-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#a9a9b4"/>
-      <stop offset=".5" stop-color="#777784"/>
-      <stop offset="1" stop-color="#4e4e58"/>
+    <linearGradient id="kg-markdown-smoke" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#b5b5be"/>
+      <stop offset="0.27" stop-color="#898993"/>
+      <stop offset="0.66" stop-color="#64646f"/>
+      <stop offset="1" stop-color="#464650"/>
     </linearGradient>
-    <linearGradient id="kg-markdown-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-markdown-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-markdown-window" d="M4.1 5H19.9Q22 5 22 7.1V16.9Q22 19 19.9 19H4.1Q2 19 2 16.9V7.1Q2 5 4.1 5ZM4.1 6.75Q3.75 6.75 3.75 7.1V16.9Q3.75 17.25 4.1 17.25H19.9Q20.25 17.25 20.25 16.9V7.1Q20.25 6.75 19.9 6.75Z"/>
     <g id="kg-markdown-rear">
-      <path d="M4.1 5H19.9Q22 5 22 7.1V16.9Q22 19 19.9 19H4.1Q2 19 2 16.9V7.1Q2 5 4.1 5ZM4.1 6.75Q3.75 6.75 3.75 7.1V16.9Q3.75 17.25 4.1 17.25H19.9Q20.25 17.25 20.25 16.9V7.1Q20.25 6.75 19.9 6.75Z" fill="url(#kg-markdown-smoke)"/>
-      <path d="M5.04 15V9Q5.03 8.68 5.26 8.46Q5.48 8.23 5.8 8.23Q6.13 8.23 6.36 8.47L8.55 10.79L10.74 8.47Q10.96 8.24 11.28 8.24Q11.6 8.23 11.83 8.44Q12.07 8.67 12.07 9V15Q12.07 15.32 11.84 15.54Q11.62 15.76 11.3 15.76Q10.98 15.76 10.76 15.54Q10.53 15.32 10.53 15V10.92L9.11 12.43Q9.09 12.44 9.08 12.46Q8.85 12.67 8.53 12.66Q8.21 12.66 7.99 12.43L6.57 10.92V15Q6.56 15.32 6.34 15.54Q6.12 15.76 5.8 15.76Q5.48 15.76 5.26 15.54Q5.03 15.32 5.04 15ZM16.81 9V13.15L17.36 12.61Q17.58 12.38 17.9 12.38Q18.22 12.38 18.44 12.61Q18.66 12.83 18.66 13.15Q18.66 13.47 18.44 13.69L16.59 15.54Q16.37 15.76 16.05 15.76Q15.77 15.76 15.57 15.59Q15.54 15.57 15.51 15.54L13.66 13.69Q13.43 13.47 13.43 13.15Q13.43 12.83 13.66 12.61Q13.88 12.38 14.2 12.38Q14.52 12.38 14.74 12.61L15.28 13.15V9Q15.28 8.68 15.51 8.46Q15.73 8.23 16.05 8.23Q16.37 8.23 16.59 8.46Q16.81 8.68 16.81 9Z" fill="url(#kg-markdown-metal)"/>
+      <use href="#kg-markdown-window" transform="translate(0.07 0.29)" fill="#55555f"/>
+      <path d="M4.1 5H19.9Q22 5 22 7.1V16.9Q22 19 19.9 19H4.1Q2 19 2 16.9V7.1Q2 5 4.1 5ZM4.1 6.75Q3.75 6.75 3.75 7.1V16.9Q3.75 17.25 4.1 17.25H19.9Q20.25 17.25 20.25 16.9V7.1Q20.25 6.75 19.9 6.75Z" fill="url(#kg-markdown-smoke)" stroke="url(#kg-markdown-bevel)" stroke-width="0.2" stroke-linejoin="round"/>
+      <path d="M5.04 15V9Q5.03 8.68 5.26 8.46Q5.48 8.23 5.8 8.23Q6.13 8.23 6.36 8.47L8.55 10.79L10.74 8.47Q10.96 8.24 11.28 8.24Q11.6 8.23 11.83 8.44Q12.07 8.67 12.07 9V15Q12.07 15.32 11.84 15.54Q11.62 15.76 11.3 15.76Q10.98 15.76 10.76 15.54Q10.53 15.32 10.53 15V10.92L9.11 12.43Q9.09 12.44 9.08 12.46Q8.85 12.67 8.53 12.66Q8.21 12.66 7.99 12.43L6.57 10.92V15Q6.56 15.32 6.34 15.54Q6.12 15.76 5.8 15.76Q5.48 15.76 5.26 15.54Q5.03 15.32 5.04 15ZM16.81 9V13.15L17.36 12.61Q17.58 12.38 17.9 12.38Q18.22 12.38 18.44 12.61Q18.66 12.83 18.66 13.15Q18.66 13.47 18.44 13.69L16.59 15.54Q16.37 15.76 16.05 15.76Q15.77 15.76 15.57 15.59Q15.54 15.57 15.51 15.54L13.66 13.69Q13.43 13.47 13.43 13.15Q13.43 12.83 13.66 12.61Q13.88 12.38 14.2 12.38Q14.52 12.38 14.74 12.61L15.28 13.15V9Q15.28 8.68 15.51 8.46Q15.73 8.23 16.05 8.23Q16.37 8.23 16.59 8.46Q16.81 8.68 16.81 9Z" fill="url(#kg-markdown-metal)" stroke="url(#kg-markdown-bevel)" stroke-width="0.17" stroke-linejoin="round"/>
     </g>
-    <g id="kg-markdown-art"><use href="#kg-markdown-rear"/></g>
+    <linearGradient id="kg-markdown-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-markdown-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.11" dy="0.39"/>
+      <feGaussianBlur stdDeviation="0.27"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-markdown-art"><g filter="url(#kg-markdown-cast)">
+    <use href="#kg-markdown-rear"/>
+  </g></g>
     <clipPath id="kg-markdown-glass"><use href="#kg-markdown-window"/></clipPath><filter id="kg-markdown-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-markdown-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-markdown-art"/>

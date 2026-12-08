@@ -24,19 +24,38 @@ SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
   <defs>
     <path id="kg-numbered-list-window" d="M10 16.3H20Q20.5 16.3 20.85 16.65Q21.2 17 21.2 17.5Q21.2 18 20.85 18.35Q20.5 18.7 20 18.7H10Q9.5 18.7 9.15 18.35Q8.8 18 8.8 17.5Q8.8 17 9.15 16.65Q9.5 16.3 10 16.3ZM10 5.8H20Q20.5 5.8 20.85 6.15Q21.2 6.5 21.2 7Q21.2 7.5 20.85 7.85Q20.5 8.2 20 8.2H10Q9.5 8.2 9.15 7.85Q8.8 7.5 8.8 7Q8.8 6.5 9.15 6.15Q9.5 5.8 10 5.8ZM2.68 13.89Q4.57 11.61 6.54 13Q7.41 13.61 7.45 14.68Q7.48 15.75 6.59 16.74Q6.57 16.76 6.56 16.78L5.18 18.1H6.6Q6.93 18.1 7.17 18.33Q7.4 18.57 7.4 18.9Q7.4 19.23 7.17 19.47Q6.93 19.7 6.6 19.7H3.2Q2.86 19.7 2.62 19.46Q2.39 19.22 2.4 18.89Q2.41 18.55 2.64 18.32L5.42 15.64Q5.86 15.15 5.85 14.74Q5.84 14.46 5.61 14.3Q4.86 13.77 3.92 14.91Q3.71 15.16 3.38 15.2Q3.05 15.23 2.79 15.02Q2.54 14.81 2.5 14.48Q2.47 14.15 2.68 13.89ZM3.19 4.71 4.89 3.71Q5.18 3.54 5.5 3.63Q5.82 3.71 5.99 3.99Q6.1 4.18 6.1 4.4V9.4Q6.1 9.73 5.87 9.97Q5.63 10.2 5.3 10.2Q4.97 10.2 4.73 9.97Q4.5 9.73 4.5 9.4V5.8L4.01 6.09Q3.72 6.26 3.4 6.17Q3.08 6.09 2.91 5.81Q2.74 5.52 2.83 5.2Q2.91 4.88 3.19 4.71Z"/>
-    <linearGradient id="kg-numbered-list-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="kg-numbered-list-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="kg-numbered-list-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="kg-numbered-list-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
-    <g id="kg-numbered-list-art"><use id="kg-numbered-list-rear" href="#kg-numbered-list-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#kg-numbered-list-window" fill="url(#kg-numbered-list-face)" stroke="url(#kg-numbered-list-rim)" stroke-width=".34"/></g>
+    <filter id="kg-numbered-list-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.07" dy="0.25"/>
+      <feGaussianBlur stdDeviation="0.17"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.22"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-numbered-list-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-numbered-list-window" fill="white"/>
+      <use href="#kg-numbered-list-window" fill="black" transform="translate(0.12 0.18)"/>
+    </mask>
+    <g id="kg-numbered-list-art"><g filter="url(#kg-numbered-list-cast)">
+    <use id="kg-numbered-list-rear" href="#kg-numbered-list-window" transform="translate(0.05 0.33)" fill="#55555f"/>
+    <use href="#kg-numbered-list-window" fill="url(#kg-numbered-list-face)" stroke="url(#kg-numbered-list-bevel)" stroke-width="0.18" stroke-linejoin="round"/>
+    <use href="#kg-numbered-list-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-numbered-list-shoulder)"/>
+  </g></g>
     <filter id="kg-numbered-list-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-numbered-list-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-numbered-list-art" filter="url(#kg-numbered-list-halo)"/></mask><radialGradient id="kg-numbered-list-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-numbered-list-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-numbered-list-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-numbered-list-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-numbered-list-shade)" opacity="0.9"/></g></g>

@@ -23,16 +23,42 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-slash-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-slash-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-slash-window" d="M5.2 19.23 17 3.43Q17.28 3.05 17.74 2.99Q18.2 2.92 18.57 3.2Q18.95 3.48 19.01 3.94Q19.08 4.4 18.8 4.77L7 20.57Q6.72 20.95 6.26 21.01Q5.8 21.08 5.43 20.8Q5.05 20.52 4.99 20.06Q4.92 19.6 5.2 19.23Z"/>
     <g id="kg-slash-rear">
-      <path d="M5.2 19.23 17 3.43Q17.28 3.05 17.74 2.99Q18.2 2.92 18.57 3.2Q18.95 3.48 19.01 3.94Q19.08 4.4 18.8 4.77L7 20.57Q6.72 20.95 6.26 21.01Q5.8 21.08 5.43 20.8Q5.05 20.52 4.99 20.06Q4.92 19.6 5.2 19.23Z" fill="url(#kg-slash-metal)"/>
+      <use href="#kg-slash-window" transform="translate(0.07 0.27)" fill="#55555f"/>
+      <path d="M5.2 19.23 17 3.43Q17.28 3.05 17.74 2.99Q18.2 2.92 18.57 3.2Q18.95 3.48 19.01 3.94Q19.08 4.4 18.8 4.77L7 20.57Q6.72 20.95 6.26 21.01Q5.8 21.08 5.43 20.8Q5.05 20.52 4.99 20.06Q4.92 19.6 5.2 19.23Z" fill="url(#kg-slash-metal)" stroke="url(#kg-slash-bevel)" stroke-width="0.19" stroke-linejoin="round"/>
     </g>
-    <g id="kg-slash-art"><use href="#kg-slash-rear"/></g>
+    <linearGradient id="kg-slash-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-slash-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.1" dy="0.36"/>
+      <feGaussianBlur stdDeviation="0.26"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-slash-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-slash-window" fill="white"/>
+      <use href="#kg-slash-window" fill="black" transform="translate(0.13 0.2)"/>
+    </mask>
+    <g id="kg-slash-art"><g filter="url(#kg-slash-cast)">
+    <use href="#kg-slash-rear"/>
+    <use href="#kg-slash-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-slash-shoulder)"/>
+  </g></g>
     <clipPath id="kg-slash-glass"><use href="#kg-slash-window"/></clipPath><filter id="kg-slash-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-slash-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-slash-art"/>

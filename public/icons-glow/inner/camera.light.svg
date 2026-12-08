@@ -23,50 +23,52 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-camera-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <path id="kg-camera-rear" d="M4.5 6.48h3.14l1.42-2.21q.65-.98 1.87-.98h3.26q1.2 0 1.8 1.08l1.06 2.11h2.28q2.57 0 2.57 2.62v8.43q0 2.68-2.57 2.68H4.5q-2.55 0-2.55-2.68V9.1q0-2.62 2.55-2.62Z"/>
+    <path id="kg-camera-window" d="M7.48 12.85a5.22 5.22 0 1 0 10.44 0a5.22 5.22 0 1 0 -10.44 0Z"/>
+    <linearGradient id="kg-camera-shell" x1=".28" y1="0" x2=".65" y2="1">
+      <stop stop-color="#919198"/>
+      <stop offset=".24" stop-color="#77777f"/>
+      <stop offset=".72" stop-color="#595961"/>
+      <stop offset="1" stop-color="#414149"/>
     </linearGradient>
-    <linearGradient id="kg-camera-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-camera-seam" x1=".22" y1="0" x2=".6" y2="1">
+      <stop stop-color="#c8c8ce"/>
+      <stop offset=".45" stop-color="#919198"/>
+      <stop offset=".88" stop-color="#4c4c54"/>
+      <stop offset="1" stop-color="#383840"/>
     </linearGradient>
-    <linearGradient id="kg-camera-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    <linearGradient id="kg-camera-ring" x1=".22" y1="0" x2=".76" y2="1">
+      <stop stop-color="#f5f5f7"/>
+      <stop offset=".23" stop-color="#d9d9df"/>
+      <stop offset=".52" stop-color="#bebec6"/>
+      <stop offset=".82" stop-color="#92929c"/>
+      <stop offset="1" stop-color="#aaaab3"/>
     </linearGradient>
-    <path id="kg-camera-window" d="M7.48 12.85a5.22 5.22 0 1 0 10.44 0a5.22 5.22 0 1 0 -10.44 0Z" fill-rule="nonzero" clip-rule="nonzero"/>
-    <clipPath id="kg-camera-inside">
-      <use href="#kg-camera-window"/>
-    </clipPath>
-    <mask id="kg-camera-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
-      <rect width="24" height="24" fill="white"/>
-      <use href="#kg-camera-window" fill="black"/>
-    </mask>
-    <filter id="kg-camera-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1.17"/>
+    <linearGradient id="kg-camera-socket" x1=".24" y1=".04" x2=".8" y2=".94">
+      <stop stop-color="#3c3c46"/>
+      <stop offset=".53" stop-color="#757580"/>
+      <stop offset="1" stop-color="#eeeef2"/>
+    </linearGradient>
+    <radialGradient id="kg-camera-face-glass" cx=".34" cy=".23" r=".88">
+      <stop stop-color="#8a8a97"/>
+      <stop offset=".37" stop-color="#5f5f6c"/>
+      <stop offset=".72" stop-color="#373741"/>
+      <stop offset="1" stop-color="#565660"/>
+    </radialGradient>
+    <filter id="kg-camera-soft" filterUnits="userSpaceOnUse" x="0" y="1" width="24" height="22" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation=".46"/>
     </filter>
-    <g id="kg-camera-rear">
-      <path d="M4.5 6.48h3.14l1.42-2.21q.65-.98 1.87-.98h3.26q1.2 0 1.8 1.08l1.06 2.11h2.28q2.57 0 2.57 2.62v8.43q0 2.68-2.57 2.68H4.5q-2.55 0-2.55-2.68V9.1q0-2.62 2.55-2.62Z" fill="url(#kg-camera-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
-    </g>
-    <g id="kg-camera-art"><g mask="url(#kg-camera-outside)">
-    <use href="#kg-camera-rear"/>
-  </g>
-  <g clip-path="url(#kg-camera-inside)">
-    <g filter="url(#kg-camera-diffuse)" transform="translate(.12 .36)">
-      <use href="#kg-camera-rear"/>
-    </g>
-    <use href="#kg-camera-window" fill="url(#kg-camera-frost)"/>
-    <use href="#kg-camera-window" fill="none" stroke="url(#kg-camera-edge)" stroke-width="0.95"/>
-  </g>
-  <circle cx="12.7" cy="12.85" r="2.63" fill="url(#kg-camera-graphite)"/>
-  <circle cx="13.53" cy="11.91" r="0.62" fill="#fff"/>
-  <circle cx="18.72" cy="8.5" r="0.74" fill="#e9e9eb"/></g>
+    <g id="kg-camera-art"><use href="#kg-camera-rear" transform="translate(.21 .71)" fill="#14141d" opacity=".26" filter="url(#kg-camera-soft)"/>
+  <use href="#kg-camera-rear" transform="translate(0 .23)" fill="#3e3e45"/>
+  <use href="#kg-camera-rear" fill="url(#kg-camera-shell)" stroke="url(#kg-camera-seam)" stroke-width=".26"/>
+  <use href="#kg-camera-window" transform="translate(.2 .68)" fill="#1c1c24" opacity=".75" filter="url(#kg-camera-soft)"/>
+  <use href="#kg-camera-window" transform="translate(.07 .25)" fill="#676773"/>
+  <use href="#kg-camera-window" fill="url(#kg-camera-ring)" stroke="url(#kg-camera-ring)" stroke-width=".16"/>
+  <circle cx="12.7" cy="12.85" r="3.42" fill="url(#kg-camera-socket)"/>
+  <circle cx="12.7" cy="12.85" r="2.96" fill="url(#kg-camera-face-glass)"/>
+  <path d="M10.62 12.23c.22-.75.77-1.27 1.49-1.43" fill="none" stroke="#ededf3" stroke-width=".39" stroke-linecap="round" opacity=".78"/>
+  <circle cx="18.72" cy="8.5" r=".78" fill="#42424b"/>
+  <circle cx="18.67" cy="8.41" r=".61" fill="#d6d6dc"/></g>
     <clipPath id="kg-camera-glass"><use href="#kg-camera-window"/></clipPath><filter id="kg-camera-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-camera-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-camera-art"/>

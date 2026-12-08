@@ -22,16 +22,17 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="kg-lock-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-lock-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-lock-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-lock-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
     <linearGradient id="kg-lock-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
@@ -54,20 +55,42 @@ SOFTWARE.</metadata>
       <path d="M7.91 14.02V7.42a4.09 4.09 0 0 1 8.18 0v6.6" fill="none" stroke="#929297" stroke-width="2.27" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M7.91 14.02V7.42a4.09 4.09 0 0 1 8.18 0v6.6" fill="none" stroke="url(#kg-lock-graphite)" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <g id="kg-lock-art"><g mask="url(#kg-lock-outside)">
-    <use href="#kg-lock-rear"/>
-  </g>
-  <g clip-path="url(#kg-lock-inside)">
-    <g filter="url(#kg-lock-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-lock-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-lock-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.19" dy="0.66"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-lock-art"><g filter="url(#kg-lock-cast)">
+    <g mask="url(#kg-lock-outside)">
       <use href="#kg-lock-rear"/>
     </g>
-    <use href="#kg-lock-window" fill="url(#kg-lock-frost)"/>
-    <use href="#kg-lock-window" fill="none" stroke="url(#kg-lock-edge)" stroke-width="0.95"/>
-    <path d="M4.45 14.15q0-3.3 3.5-3.3h5.8" fill="none" stroke="url(#kg-lock-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <circle cx="11.95" cy="15.06" r="1.14" fill="url(#kg-lock-graphite)"/>
-  <path d="M11.95 15.7v1.72" fill="none" stroke="#929297" stroke-width="1.56" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M11.95 15.7v1.72" fill="none" stroke="url(#kg-lock-graphite)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g mask="url(#kg-lock-outside)">
+      <use href="#kg-lock-window" transform="translate(0.18 0.53)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-lock-inside)">
+      <g filter="url(#kg-lock-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-lock-rear"/>
+      </g>
+      <use href="#kg-lock-window" fill="url(#kg-lock-frost)"/>
+      <use href="#kg-lock-window" fill="none" stroke="url(#kg-lock-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+      <path d="M4.45 14.15q0-3.3 3.5-3.3h5.8" fill="none" stroke="url(#kg-lock-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <circle cx="11.95" cy="15.06" r="1.14" fill="url(#kg-lock-graphite)"/>
+    <path d="M11.95 15.7v1.72" fill="none" stroke="#929297" stroke-width="1.56" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M11.95 15.7v1.72" fill="none" stroke="url(#kg-lock-graphite)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
     <filter id="kg-lock-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-lock-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-lock-art" filter="url(#kg-lock-halo)"/></mask><radialGradient id="kg-lock-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-lock-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-lock-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-lock-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-lock-shade)" opacity="0.9"/></g></g>

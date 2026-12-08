@@ -22,21 +22,23 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="kg-columns-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-columns-graphite" x1="0" y1="0" x2="1" y2=".24">
+      <stop offset="0" stop-color="#55555f"/>
+      <stop offset="0.24" stop-color="#a4a4ac"/>
+      <stop offset="0.66" stop-color="#797982"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-columns-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
-      <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
-      <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
-      <stop offset="1" stop-color="#56565c" stop-opacity="1"/>
+    <linearGradient id="kg-columns-steel" x1="0" y1="0" x2="1" y2=".24">
+      <stop offset="0" stop-color="#81818b"/>
+      <stop offset="0.24" stop-color="#d1d1d8"/>
+      <stop offset="0.66" stop-color="#aaaab3"/>
+      <stop offset="1" stop-color="#575762"/>
     </linearGradient>
-    <linearGradient id="kg-columns-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-columns-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec"/>
+      <stop offset="0.27" stop-color="#d2d2da"/>
+      <stop offset="0.66" stop-color="#b6b7c0"/>
+      <stop offset="1" stop-color="#9697a3"/>
     </linearGradient>
     <linearGradient id="kg-columns-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
@@ -46,12 +48,31 @@ SOFTWARE.</metadata>
     </linearGradient>
     <path id="kg-columns-window" d="M3.6 4.2h3.2q1.2 0 1.2 1.2v1.6q0 1.2 -1.2 1.2h-3.2q-1.2 0 -1.2 -1.2v-1.6q0 -1.2 1.2 -1.2Z"/>
     <g id="kg-columns-rear">
-      <rect x="2.3" y="4" width="5.8" height="16" rx="1.5" fill="url(#kg-columns-graphite)"/>
+      <rect x="2.3" y="4" width="5.8" height="16" rx="1.5" fill="url(#kg-columns-graphite)" stroke="url(#kg-columns-bevel)" stroke-width="0.33" stroke-linejoin="round"/>
     </g>
-    <g id="kg-columns-art"><use href="#kg-columns-rear"/>
-  <rect x="9.1" y="4" width="5.8" height="16" rx="1.5" fill="url(#kg-columns-steel)"/>
-  <rect x="15.9" y="4" width="5.8" height="16" rx="1.5" fill="url(#kg-columns-graphite)"/>
-  <rect x="2.4" y="4.2" width="5.6" height="4" rx="1.2" fill="url(#kg-columns-frost)" stroke="url(#kg-columns-edge)" stroke-width=".65"/></g>
+    <linearGradient id="kg-columns-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-columns-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.12" dy="0.43"/>
+      <feGaussianBlur stdDeviation="0.31"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-columns-art"><g filter="url(#kg-columns-cast)">
+    <use href="#kg-columns-rear"/>
+    <rect x="9.1" y="4" width="5.8" height="16" rx="1.5" fill="url(#kg-columns-steel)"/>
+    <rect x="15.9" y="4" width="5.8" height="16" rx="1.5" fill="url(#kg-columns-graphite)"/>
+    <rect x="2.4" y="4.2" width="5.6" height="4" rx="1.2" fill="url(#kg-columns-frost)" stroke="url(#kg-columns-edge)" stroke-width=".65"/>
+  </g></g>
     <filter id="kg-columns-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-columns-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-columns-art" filter="url(#kg-columns-halo)"/></mask><radialGradient id="kg-columns-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-columns-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-columns-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-columns-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-columns-shade)" opacity="0.9"/></g></g>

@@ -22,23 +22,18 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="kg-lightbulb-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-lightbulb-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-lightbulb-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-lightbulb-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
+    <radialGradient id="kg-lightbulb-frost" cx=".31" cy=".22" r=".91">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
+    </radialGradient>
     <path id="kg-lightbulb-window" d="M5.03 9.05a6.97 6.97 0 1 1 13.94 0q-.03 3.33-2.44 5.63-1.25 1.27-1.41 2.78H8.88q-.27-1.71-1.53-2.94-2.32-2.19-2.32-5.47Z" fill-rule="nonzero" clip-rule="nonzero"/>
     <clipPath id="kg-lightbulb-inside">
       <use href="#kg-lightbulb-window"/>
@@ -55,18 +50,40 @@ SOFTWARE.</metadata>
       <path d="M10.24 21.1h3.52" fill="none" stroke="#929297" stroke-width="1.66" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M10.24 21.1h3.52" fill="none" stroke="url(#kg-lightbulb-graphite)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <g id="kg-lightbulb-art"><g mask="url(#kg-lightbulb-outside)">
-    <use href="#kg-lightbulb-rear"/>
-  </g>
-  <g clip-path="url(#kg-lightbulb-inside)">
-    <g filter="url(#kg-lightbulb-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-lightbulb-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-lightbulb-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.17" dy="0.59"/>
+      <feGaussianBlur stdDeviation="0.56"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-lightbulb-art"><g filter="url(#kg-lightbulb-cast)">
+    <g mask="url(#kg-lightbulb-outside)">
       <use href="#kg-lightbulb-rear"/>
     </g>
-    <use href="#kg-lightbulb-window" fill="url(#kg-lightbulb-frost)"/>
-    <use href="#kg-lightbulb-window" fill="none" stroke="url(#kg-lightbulb-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="m9.23 10.23 2.77 2.58 2.77-2.58m-2.77 2.58v3.54" fill="none" stroke="#929297" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="m9.23 10.23 2.77 2.58 2.77-2.58m-2.77 2.58v3.54" fill="none" stroke="url(#kg-lightbulb-graphite)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g mask="url(#kg-lightbulb-outside)">
+      <use href="#kg-lightbulb-window" transform="translate(0.16 0.48)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-lightbulb-inside)">
+      <g filter="url(#kg-lightbulb-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-lightbulb-rear"/>
+      </g>
+      <use href="#kg-lightbulb-window" fill="url(#kg-lightbulb-frost)"/>
+      <use href="#kg-lightbulb-window" fill="none" stroke="url(#kg-lightbulb-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+    </g>
+    <path d="m9.23 10.23 2.77 2.58 2.77-2.58m-2.77 2.58v3.54" fill="none" stroke="#929297" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m9.23 10.23 2.77 2.58 2.77-2.58m-2.77 2.58v3.54" fill="none" stroke="url(#kg-lightbulb-graphite)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
     <filter id="kg-lightbulb-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-lightbulb-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-lightbulb-art" filter="url(#kg-lightbulb-halo)"/></mask><radialGradient id="kg-lightbulb-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-lightbulb-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-lightbulb-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-lightbulb-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-lightbulb-shade)" opacity="0.6"/></g></g>

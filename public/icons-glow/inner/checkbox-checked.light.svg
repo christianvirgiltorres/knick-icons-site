@@ -23,17 +23,42 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-checkbox-checked-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-checkbox-checked-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-checkbox-checked-window" d="M6.7 2.8H17.3C19.45 2.8 21.2 4.55 21.2 6.7V17.3C21.2 19.45 19.45 21.2 17.3 21.2H6.7C4.55 21.2 2.8 19.45 2.8 17.3V6.7C2.8 4.55 4.55 2.8 6.7 2.8ZM6.7 4.95C5.73 4.95 4.95 5.73 4.95 6.7V17.3C4.95 18.27 5.73 19.05 6.7 19.05H17.3C18.27 19.05 19.05 18.27 19.05 17.3V6.7C19.05 5.73 18.27 4.95 17.3 4.95ZM7.17 12.49Q6.58 11.77 7.25 11.12Q7.94 10.45 8.61 11.12L10.42 12.93L15.2 8.15Q15.91 7.43 16.59 8.12Q17.3 8.82 16.59 9.55L11.12 15.03Q10.41 15.73 9.71 15.03Z"/>
     <g id="kg-checkbox-checked-rear">
-      <path d="M6.7 2.8H17.3C19.45 2.8 21.2 4.55 21.2 6.7V17.3C21.2 19.45 19.45 21.2 17.3 21.2H6.7C4.55 21.2 2.8 19.45 2.8 17.3V6.7C2.8 4.55 4.55 2.8 6.7 2.8ZM6.7 4.95C5.73 4.95 4.95 5.73 4.95 6.7V17.3C4.95 18.27 5.73 19.05 6.7 19.05H17.3C18.27 19.05 19.05 18.27 19.05 17.3V6.7C19.05 5.73 18.27 4.95 17.3 4.95Z" fill="url(#kg-checkbox-checked-metal)"/>
-      <path d="M7.17 12.49Q6.58 11.77 7.25 11.12Q7.94 10.45 8.61 11.12L10.42 12.93L15.2 8.15Q15.91 7.43 16.59 8.12Q17.3 8.82 16.59 9.55L11.12 15.03Q10.41 15.73 9.71 15.03Z" fill="url(#kg-checkbox-checked-metal)"/>
+      <path d="M6.7 2.8H17.3C19.45 2.8 21.2 4.55 21.2 6.7V17.3C21.2 19.45 19.45 21.2 17.3 21.2H6.7C4.55 21.2 2.8 19.45 2.8 17.3V6.7C2.8 4.55 4.55 2.8 6.7 2.8ZM6.7 4.95C5.73 4.95 4.95 5.73 4.95 6.7V17.3C4.95 18.27 5.73 19.05 6.7 19.05H17.3C18.27 19.05 19.05 18.27 19.05 17.3V6.7C19.05 5.73 18.27 4.95 17.3 4.95Z" fill="url(#kg-checkbox-checked-metal)" stroke="url(#kg-checkbox-checked-bevel)" stroke-width="0.18" stroke-linejoin="round"/>
+      <path d="M7.17 12.49Q6.58 11.77 7.25 11.12Q7.94 10.45 8.61 11.12L10.42 12.93L15.2 8.15Q15.91 7.43 16.59 8.12Q17.3 8.82 16.59 9.55L11.12 15.03Q10.41 15.73 9.71 15.03Z" fill="url(#kg-checkbox-checked-metal)" stroke="url(#kg-checkbox-checked-bevel)" stroke-width="0.18" stroke-linejoin="round"/>
     </g>
-    <g id="kg-checkbox-checked-art"><use href="#kg-checkbox-checked-rear"/></g>
+    <linearGradient id="kg-checkbox-checked-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-checkbox-checked-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.1" dy="0.34"/>
+      <feGaussianBlur stdDeviation="0.24"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-checkbox-checked-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-checkbox-checked-window" fill="white"/>
+      <use href="#kg-checkbox-checked-window" fill="black" transform="translate(0.12 0.18)"/>
+    </mask>
+    <g id="kg-checkbox-checked-art"><g filter="url(#kg-checkbox-checked-cast)">
+    <use href="#kg-checkbox-checked-rear"/>
+    <use href="#kg-checkbox-checked-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-checkbox-checked-shoulder)"/>
+  </g></g>
     <clipPath id="kg-checkbox-checked-glass"><use href="#kg-checkbox-checked-window"/></clipPath><filter id="kg-checkbox-checked-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-checkbox-checked-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-checkbox-checked-art"/>

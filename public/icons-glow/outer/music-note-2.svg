@@ -24,19 +24,38 @@ SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
   <defs>
     <path id="kg-music-note-2-window" d="M8.15 5.35 19.79 2.86V4.39Q20 4.65 20 5V14.5Q20 14.65 19.96 14.79C19.63 18.05 17.21 19.55 14.7 18.9C12.3 18.3 12.1 15.6 14 14.2C15.05 13.43 16.48 13.2 18 13.44V8.38L10 10.15V16.8Q10 17.16 9.78 17.42C9.25 20.31 6.97 21.61 4.6 21C2.2 20.4 2 17.7 3.9 16.3C4.97 15.52 6.44 15.29 8 15.55V7.2Q8 6.9 8.15 6.67Z"/>
-    <linearGradient id="kg-music-note-2-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="kg-music-note-2-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="kg-music-note-2-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="kg-music-note-2-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
-    <g id="kg-music-note-2-art"><use id="kg-music-note-2-rear" href="#kg-music-note-2-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#kg-music-note-2-window" fill="url(#kg-music-note-2-face)" stroke="url(#kg-music-note-2-rim)" stroke-width=".34"/></g>
+    <filter id="kg-music-note-2-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.13" dy="0.46"/>
+      <feGaussianBlur stdDeviation="0.34"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-music-note-2-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-music-note-2-window" fill="white"/>
+      <use href="#kg-music-note-2-window" fill="black" transform="translate(0.15 0.25)"/>
+    </mask>
+    <g id="kg-music-note-2-art"><g filter="url(#kg-music-note-2-cast)">
+    <use id="kg-music-note-2-rear" href="#kg-music-note-2-window" transform="translate(0.09 0.4)" fill="#55555f"/>
+    <use href="#kg-music-note-2-window" fill="url(#kg-music-note-2-face)" stroke="url(#kg-music-note-2-bevel)" stroke-width="0.3" stroke-linejoin="round"/>
+    <use href="#kg-music-note-2-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-music-note-2-shoulder)"/>
+  </g></g>
     <filter id="kg-music-note-2-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-music-note-2-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-music-note-2-art" filter="url(#kg-music-note-2-halo)"/></mask><radialGradient id="kg-music-note-2-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-music-note-2-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-music-note-2-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-music-note-2-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-music-note-2-shade)" opacity="0.6"/></g></g>

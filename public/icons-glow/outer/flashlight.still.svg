@@ -22,27 +22,23 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="kg-flashlight-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-flashlight-graphite" gradientUnits="userSpaceOnUse" x1="3" y1="3" x2="21" y2="10">
+      <stop offset="0" stop-color="#55555f"/>
+      <stop offset="0.24" stop-color="#a4a4ac"/>
+      <stop offset="0.66" stop-color="#797982"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-flashlight-steel" gradientUnits="userSpaceOnUse" x1="10" y1="3" x2="13" y2="20">
-      <stop offset="0" stop-color="#bbbbbf" stop-opacity="1"/>
-      <stop offset="0.35" stop-color="#88888d" stop-opacity="1"/>
-      <stop offset="1" stop-color="#56565c" stop-opacity="1"/>
+    <linearGradient id="kg-flashlight-steel" x1="0" y1="0" x2="1" y2=".24">
+      <stop offset="0" stop-color="#81818b"/>
+      <stop offset="0.24" stop-color="#d1d1d8"/>
+      <stop offset="0.66" stop-color="#aaaab3"/>
+      <stop offset="1" stop-color="#575762"/>
     </linearGradient>
-    <linearGradient id="kg-flashlight-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-flashlight-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    <linearGradient id="kg-flashlight-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
     <path id="kg-flashlight-window" d="M13.82 3.31 21 10.49l-4.58 2.8-5.38-5.39Z" fill-rule="nonzero" clip-rule="nonzero"/>
     <clipPath id="kg-flashlight-inside">
@@ -58,19 +54,41 @@ SOFTWARE.</metadata>
     <g id="kg-flashlight-rear">
       <path d="m11.31 7.65 5.34 5.34-7.77 7.76q-1.4 1.4-2.8 0l-2.53-2.53q-1.4-1.4 0-2.8Z" fill="url(#kg-flashlight-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
     </g>
-    <g id="kg-flashlight-art"><g mask="url(#kg-flashlight-outside)">
-    <use href="#kg-flashlight-rear"/>
-  </g>
-  <g clip-path="url(#kg-flashlight-inside)">
-    <g filter="url(#kg-flashlight-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-flashlight-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-flashlight-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.15" dy="0.5"/>
+      <feGaussianBlur stdDeviation="0.37"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-flashlight-art"><g filter="url(#kg-flashlight-cast)">
+    <g mask="url(#kg-flashlight-outside)">
       <use href="#kg-flashlight-rear"/>
     </g>
-    <use href="#kg-flashlight-window" fill="url(#kg-flashlight-frost)"/>
-    <use href="#kg-flashlight-window" fill="none" stroke="url(#kg-flashlight-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="m13.91 3.27 7.12 7.14" fill="none" stroke="#929297" stroke-width="1.8399999999999999" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="m13.91 3.27 7.12 7.14" fill="none" stroke="url(#kg-flashlight-graphite)" stroke-width="1.63" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M9.55 13.04h0.36a0.83 0.83 0 0 1 0.83 0.83v0.36a0.83 0.83 0 0 1 -0.83 0.83h-0.36a0.83 0.83 0 0 1 -0.83 -0.83v-0.36a0.83 0.83 0 0 1 0.83 -0.83Z" fill="url(#kg-flashlight-steel)"/></g>
+    <g mask="url(#kg-flashlight-outside)">
+      <use href="#kg-flashlight-window" transform="translate(0.14 0.41)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-flashlight-inside)">
+      <g filter="url(#kg-flashlight-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-flashlight-rear"/>
+      </g>
+      <use href="#kg-flashlight-window" fill="url(#kg-flashlight-frost)"/>
+      <use href="#kg-flashlight-window" fill="none" stroke="url(#kg-flashlight-bevel)" stroke-width="0.52" stroke-linejoin="round"/>
+    </g>
+    <path d="m13.91 3.27 7.12 7.14" fill="none" stroke="#929297" stroke-width="1.8399999999999999" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m13.91 3.27 7.12 7.14" fill="none" stroke="url(#kg-flashlight-graphite)" stroke-width="1.63" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M9.55 13.04h0.36a0.83 0.83 0 0 1 0.83 0.83v0.36a0.83 0.83 0 0 1 -0.83 0.83h-0.36a0.83 0.83 0 0 1 -0.83 -0.83v-0.36a0.83 0.83 0 0 1 0.83 -0.83Z" fill="url(#kg-flashlight-steel)"/>
+  </g></g>
     <filter id="kg-flashlight-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-flashlight-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-flashlight-art" filter="url(#kg-flashlight-halo)"/></mask><radialGradient id="kg-flashlight-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-flashlight-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-flashlight-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-flashlight-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-flashlight-shade)" opacity="0.6"/></g></g>

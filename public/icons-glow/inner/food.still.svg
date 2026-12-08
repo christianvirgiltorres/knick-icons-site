@@ -23,24 +23,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-food-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-food-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
-    <linearGradient id="kg-food-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-food-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
-    <path id="kg-food-window" d="M13.96 3.23q4.95 1.48 4.95 9.12v1.89h-4.95Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <path id="kg-food-window" d="M14.86 2.71q.68-.23 1.36.6c2.01 2.39 3.04 5.71 3.04 9.17v.55q0 .83-.86.83h-3.54Z" fill-rule="nonzero" clip-rule="nonzero"/>
     <clipPath id="kg-food-inside">
       <use href="#kg-food-window"/>
     </clipPath>
@@ -52,18 +41,47 @@ SOFTWARE.</metadata>
       <feGaussianBlur stdDeviation="1.17"/>
     </filter>
     <g id="kg-food-rear">
-      <path d="M6.13 3.61v4.93m2.8-4.93v4.93m-5.6-4.93v4.93q0 3.17 2.8 3.17t2.8-3.17m-2.8 2.87v9.48m10.42-8.64v8.64" fill="none" stroke="#929297" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M6.13 3.61v4.93m2.8-4.93v4.93m-5.6-4.93v4.93q0 3.17 2.8 3.17t2.8-3.17m-2.8 2.87v9.48m10.42-8.64v8.64" fill="none" stroke="url(#kg-food-graphite)" stroke-width="1.74" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M4.05 3.36v5.01q0 2.68 2.7 2.68t2.7-2.68V3.36M6.75 3.36v4.86" fill="none" stroke="url(#kg-food-satin)" stroke-width="1.51" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M6.75 11.12v9.31M16.77 12.82v7.61" fill="none" stroke="url(#kg-food-satin)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <g id="kg-food-art"><g mask="url(#kg-food-outside)">
-    <use href="#kg-food-rear"/>
-  </g>
-  <g clip-path="url(#kg-food-inside)">
-    <g filter="url(#kg-food-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-food-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-food-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.14" dy="0.48"/>
+      <feGaussianBlur stdDeviation="0.35"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="kg-food-satin" gradientUnits="userSpaceOnUse" x1="5" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#bcbcc5" stop-opacity="1"/>
+      <stop offset=".35" stop-color="#9999a4" stop-opacity="1"/>
+      <stop offset=".77" stop-color="#777783" stop-opacity="1"/>
+      <stop offset="1" stop-color="#686875" stop-opacity="1"/>
+    </linearGradient>
+    <g id="kg-food-art"><g filter="url(#kg-food-cast)">
+    <g mask="url(#kg-food-outside)">
       <use href="#kg-food-rear"/>
     </g>
-    <use href="#kg-food-window" fill="url(#kg-food-frost)"/>
-    <use href="#kg-food-window" fill="none" stroke="url(#kg-food-edge)" stroke-width="0.95"/>
+    <g mask="url(#kg-food-outside)">
+      <use href="#kg-food-window" transform="translate(0.13 0.39)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-food-inside)">
+      <g filter="url(#kg-food-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-food-rear"/>
+      </g>
+      <use href="#kg-food-window" fill="url(#kg-food-frost)"/>
+      <use href="#kg-food-window" fill="none" stroke="url(#kg-food-bevel)" stroke-width="0.5" stroke-linejoin="round"/>
+      <path d="M15.46 4.13v8.47" fill="none" stroke="#f2f2f6" stroke-width=".31" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
   </g></g>
     <clipPath id="kg-food-glass"><use href="#kg-food-window"/></clipPath><filter id="kg-food-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-food-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>

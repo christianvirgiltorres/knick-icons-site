@@ -23,22 +23,43 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-messages-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#a9a9b4"/>
-      <stop offset=".5" stop-color="#777784"/>
-      <stop offset="1" stop-color="#4e4e58"/>
+    <linearGradient id="kg-messages-face" x1=".18" y1="0" x2=".73" y2="1">
+      <stop offset="0" stop-color="#d8d8df"/>
+      <stop offset=".28" stop-color="#c6c6cf"/>
+      <stop offset=".73" stop-color="#a8a9b3"/>
+      <stop offset="1" stop-color="#91929e"/>
     </linearGradient>
-    <linearGradient id="kg-messages-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-messages-graphite" x1=".18" y1="0" x2=".73" y2="1">
+      <stop offset="0" stop-color="#9899a4"/>
+      <stop offset=".36" stop-color="#747480"/>
+      <stop offset="1" stop-color="#4e4f5a"/>
     </linearGradient>
-    <path id="kg-messages-window" d="M7.9 3.65H18.2Q21.9 3.65 21.9 7.35V14.5Q21.9 14.85 21.65 15.1Q21.4 15.35 21.05 15.35Q20.83 15.35 20.63 15.24L17.84 13.66Q17.53 13.49 17.44 13.15Q17.35 12.81 17.52 12.5Q17.69 12.19 18.03 12.1Q18.37 12.01 18.68 12.18L20.2 13.04V7.35Q20.2 5.35 18.2 5.35H7.9Q7.55 5.35 7.3 5.1Q7.05 4.85 7.05 4.5Q7.05 4.15 7.3 3.9Q7.55 3.65 7.9 3.65Z"/>
+    <linearGradient id="kg-messages-edge" x1=".18" y1="0" x2=".73" y2="1">
+      <stop offset="0" stop-color="#f3f3f7"/>
+      <stop offset=".38" stop-color="#d3d3db"/>
+      <stop offset="1" stop-color="#767782"/>
+    </linearGradient>
+    <path id="kg-messages-window" d="M4.87 8.58h9.53q2.35 0 2.35 2.36v5.43q0 2.29-2.38 2.29H8.3l-3.53 2.63q-.6.44-.58-.35l.13-2.4q-2.32-.26-2.32-2.4v-5.06q0-2.5 2.87-2.5Z"/>
     <g id="kg-messages-rear">
-      <path d="M7.9 3.65H18.2Q21.9 3.65 21.9 7.35V14.5Q21.9 14.85 21.65 15.1Q21.4 15.35 21.05 15.35Q20.83 15.35 20.63 15.24L17.84 13.66Q17.53 13.49 17.44 13.15Q17.35 12.81 17.52 12.5Q17.69 12.19 18.03 12.1Q18.37 12.01 18.68 12.18L20.2 13.04V7.35Q20.2 5.35 18.2 5.35H7.9Q7.55 5.35 7.3 5.1Q7.05 4.85 7.05 4.5Q7.05 4.15 7.3 3.9Q7.55 3.65 7.9 3.65Z" fill="url(#kg-messages-smoke)"/>
-      <path d="M5.25 7.05H14.77Q17.26 7.05 17.26 9.55V15.4Q17.26 17.86 14.77 17.86H8.88L5.33 20.2V17.86H5.25Q2.76 17.86 2.76 15.4V9.55Q2.76 7.05 5.25 7.05ZM5.25 8.46Q4.16 8.46 4.16 9.55V15.4Q4.16 16.45 5.25 16.45H6.73V17.62L8.45 16.45H14.77Q15.86 16.45 15.86 15.4V9.55Q15.86 8.46 14.77 8.46Z" fill="url(#kg-messages-metal)"/>
+      <path d="M9.41 3.31h9.66q2.7 0 2.7 2.68v5.39q0 1.93-1.67 2.46l.21 2.13q.09.78-.61.35l-3.39-2.21H9.52q-2.71 0-2.71-2.66V6.01q0-2.70 2.60-2.70Z" fill="url(#kg-messages-graphite)" stroke="url(#kg-messages-edge)" stroke-width=".27"/>
     </g>
-    <g id="kg-messages-art"><use href="#kg-messages-rear"/></g>
+    <filter id="kg-messages-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.11" dy="0.39"/>
+      <feGaussianBlur stdDeviation="0.24"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-messages-art"><g filter="url(#kg-messages-cast)">
+    <use href="#kg-messages-rear"/>
+    <use href="#kg-messages-window" fill="#555560" transform="translate(.09 .34)"/>
+    <use href="#kg-messages-window" fill="url(#kg-messages-face)" stroke="url(#kg-messages-edge)" stroke-width=".27" stroke-linejoin="round"/>
+    <path d="M5.72 12.1h7.01m-7.01 2.82h4.11" fill="none" stroke="#73747f" stroke-width="1.06" stroke-linecap="round"/>
+  </g></g>
     <clipPath id="kg-messages-glass"><use href="#kg-messages-window"/></clipPath><filter id="kg-messages-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-messages-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-messages-art"/>

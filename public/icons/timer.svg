@@ -22,21 +22,54 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-timer-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="knick-timer-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
-    <linearGradient id="knick-timer-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#e1e1e7"/>
-      <stop offset=".5" stop-color="#adaeb8"/>
-      <stop offset="1" stop-color="#757683"/>
+    <linearGradient id="knick-timer-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4dd"/>
+      <stop offset="0.27" stop-color="#b9b9c4"/>
+      <stop offset="0.66" stop-color="#9797a4"/>
+      <stop offset="1" stop-color="#72727f"/>
     </linearGradient>
     <path id="knick-timer-window" d="M4.55 13.62C4.55 9.8 7.42 6.66 11.12 6.22Q11.12 6.21 11.12 6.2V3.68H9.65Q9.29 3.68 9.03 3.42Q8.77 3.16 8.77 2.8Q8.77 2.44 9.03 2.18Q9.29 1.92 9.65 1.92H14.35Q14.71 1.92 14.97 2.18Q15.23 2.44 15.23 2.8Q15.23 3.16 14.97 3.42Q14.71 3.68 14.35 3.68H12.88V6.2Q12.88 6.21 12.88 6.22C14.39 6.4 15.77 7.03 16.86 7.97Q16.82 7.85 16.82 7.7Q16.82 7.34 17.08 7.08L18.78 5.38Q19.04 5.12 19.4 5.12Q19.76 5.12 20.02 5.38Q20.28 5.64 20.28 6Q20.28 6.36 20.02 6.62L18.32 8.32Q18.06 8.58 17.7 8.58Q17.57 8.58 17.46 8.55C18.69 9.88 19.45 11.66 19.45 13.62C19.45 17.73 16.11 21.07 12 21.07C7.89 21.07 4.55 17.73 4.55 13.62ZM6.2 13.62C6.2 16.82 8.8 19.42 12 19.42C15.2 19.42 17.8 16.82 17.8 13.62C17.8 10.42 15.2 7.82 12 7.82C8.8 7.82 6.2 10.42 6.2 13.62Z"/>
     <g id="knick-timer-rear">
-      <path d="M4.55 13.62C4.55 9.8 7.42 6.66 11.12 6.22Q11.12 6.21 11.12 6.2V3.68H9.65Q9.29 3.68 9.03 3.42Q8.77 3.16 8.77 2.8Q8.77 2.44 9.03 2.18Q9.29 1.92 9.65 1.92H14.35Q14.71 1.92 14.97 2.18Q15.23 2.44 15.23 2.8Q15.23 3.16 14.97 3.42Q14.71 3.68 14.35 3.68H12.88V6.2Q12.88 6.21 12.88 6.22C14.39 6.4 15.77 7.03 16.86 7.97Q16.82 7.85 16.82 7.7Q16.82 7.34 17.08 7.08L18.78 5.38Q19.04 5.12 19.4 5.12Q19.76 5.12 20.02 5.38Q20.28 5.64 20.28 6Q20.28 6.36 20.02 6.62L18.32 8.32Q18.06 8.58 17.7 8.58Q17.57 8.58 17.46 8.55C18.69 9.88 19.45 11.66 19.45 13.62C19.45 17.73 16.11 21.07 12 21.07C7.89 21.07 4.55 17.73 4.55 13.62ZM6.2 13.62C6.2 16.82 8.8 19.42 12 19.42C15.2 19.42 17.8 16.82 17.8 13.62C17.8 10.42 15.2 7.82 12 7.82C8.8 7.82 6.2 10.42 6.2 13.62Z" fill="url(#knick-timer-metal)"/>
-      <path d="M12.77 9.4V13.25L14.76 14.36Q15.04 14.52 15.13 14.83Q15.21 15.14 15.06 15.42Q14.9 15.7 14.59 15.79Q14.28 15.87 14 15.72L11.62 14.38Q11.23 14.15 11.23 13.7V9.4Q11.23 9.08 11.45 8.85Q11.68 8.62 12 8.62Q12.32 8.62 12.55 8.85Q12.77 9.08 12.77 9.4Z" fill="url(#knick-timer-frost)"/>
+      <use href="#knick-timer-window" transform="translate(0.08 0.29)" fill="#55555f"/>
+      <path d="M4.55 13.62C4.55 9.8 7.42 6.66 11.12 6.22Q11.12 6.21 11.12 6.2V3.68H9.65Q9.29 3.68 9.03 3.42Q8.77 3.16 8.77 2.8Q8.77 2.44 9.03 2.18Q9.29 1.92 9.65 1.92H14.35Q14.71 1.92 14.97 2.18Q15.23 2.44 15.23 2.8Q15.23 3.16 14.97 3.42Q14.71 3.68 14.35 3.68H12.88V6.2Q12.88 6.21 12.88 6.22C14.39 6.4 15.77 7.03 16.86 7.97Q16.82 7.85 16.82 7.7Q16.82 7.34 17.08 7.08L18.78 5.38Q19.04 5.12 19.4 5.12Q19.76 5.12 20.02 5.38Q20.28 5.64 20.28 6Q20.28 6.36 20.02 6.62L18.32 8.32Q18.06 8.58 17.7 8.58Q17.57 8.58 17.46 8.55C18.69 9.88 19.45 11.66 19.45 13.62C19.45 17.73 16.11 21.07 12 21.07C7.89 21.07 4.55 17.73 4.55 13.62ZM6.2 13.62C6.2 16.82 8.8 19.42 12 19.42C15.2 19.42 17.8 16.82 17.8 13.62C17.8 10.42 15.2 7.82 12 7.82C8.8 7.82 6.2 10.42 6.2 13.62Z" fill="url(#knick-timer-metal)" stroke="url(#knick-timer-bevel)" stroke-width="0.19" stroke-linejoin="round" filter="url(#knick-timer-contact)"/>
+      <path d="M12.77 9.4V13.25L14.76 14.36Q15.04 14.52 15.13 14.83Q15.21 15.14 15.06 15.42Q14.9 15.7 14.59 15.79Q14.28 15.87 14 15.72L11.62 14.38Q11.23 14.15 11.23 13.7V9.4Q11.23 9.08 11.45 8.85Q11.68 8.62 12 8.62Q12.32 8.62 12.55 8.85Q12.77 9.08 12.77 9.4Z" fill="url(#knick-timer-frost)" stroke="url(#knick-timer-bevel)" stroke-width="0.17" stroke-linejoin="round" filter="url(#knick-timer-contact)"/>
     </g>
+    <linearGradient id="knick-timer-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="knick-timer-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.11" dy="0.4"/>
+      <feGaussianBlur stdDeviation="0.24"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="knick-timer-contact" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.08" dy="0.52"/>
+      <feGaussianBlur stdDeviation="0.26"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.43"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <use href="#knick-timer-rear"/>
+  <g filter="url(#knick-timer-cast)">
+    <use href="#knick-timer-rear"/>
+  </g>
 </svg>

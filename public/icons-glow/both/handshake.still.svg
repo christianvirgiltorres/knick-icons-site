@@ -23,30 +23,64 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-handshake-mist" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
-      <stop stop-color="#c9c9d0"/>
-      <stop offset=".48" stop-color="#aba9b3"/>
-      <stop offset="1" stop-color="#777782"/>
+    <linearGradient id="kg-handshake-mist" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6cf"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#7e7e89"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
-    <linearGradient id="kg-handshake-metal" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
-      <stop stop-color="#b6b6bc"/>
-      <stop offset=".48" stop-color="#85858e"/>
-      <stop offset="1" stop-color="#56565e"/>
+    <linearGradient id="kg-handshake-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
-    <linearGradient id="kg-handshake-smoke" gradientUnits="userSpaceOnUse" x1="7" y1="3" x2="15" y2="21">
-      <stop stop-color="#95959e"/>
-      <stop offset=".48" stop-color="#707079"/>
-      <stop offset="1" stop-color="#484851"/>
+    <linearGradient id="kg-handshake-smoke" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#b5b5be"/>
+      <stop offset="0.27" stop-color="#898993"/>
+      <stop offset="0.66" stop-color="#64646f"/>
+      <stop offset="1" stop-color="#464650"/>
     </linearGradient>
     <path id="kg-handshake-window" d="M3.8 7 6.89 4.76Q7.94 4.08 9.12 4.59L13.07 6.42L18.79 12.52Q19.79 13.48 18.97 14.48Q18.32 15.23 17.51 14.94Q17.86 16.59 16.16 16.86Q15.95 18.35 14.36 18.18Q13.89 19.59 12.41 18.94L5.3 14.4L2.54 11.7L3.8 7Z"/>
     <g id="kg-handshake-rear">
-      <use href="#kg-handshake-window" fill="url(#kg-handshake-mist)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round"/>
+      <use href="#kg-handshake-window" transform="translate(0.07 0.27)" fill="#55555f"/>
+      <use href="#kg-handshake-window" fill="url(#kg-handshake-mist)" stroke="url(#kg-handshake-bevel)" stroke-width="0.35" stroke-linejoin="round"/>
     </g>
-    <g id="kg-handshake-art"><use href="#kg-handshake-rear"/>
-  <path d="M20.23 6.7 16.61 4.6Q15.64 4.04 14.47 4.52L10.23 6.35L8.22 9.31C7.49 10.43 8.43 11.64 9.63 11.25C10.81 10.87 11.72 9.93 12.67 8.87L18.32 14.06L21.47 11.7L20.23 6.7Z" fill="url(#kg-handshake-metal)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round"/>
-  <path d="M6.05 14.46 7.55 12.6Q7.78 12.32 8.14 12.28Q8.5 12.25 8.78 12.47Q9.06 12.7 9.1 13.06Q9.13 13.42 8.91 13.7L7.41 15.56Q7.18 15.84 6.82 15.88Q6.46 15.91 6.18 15.69Q5.9 15.46 5.86 15.1Q5.83 14.74 6.05 14.46ZM7.73 15.69 9.1 13.98Q9.32 13.7 9.68 13.66Q10.03 13.62 10.3 13.84Q10.58 14.06 10.62 14.42Q10.66 14.77 10.44 15.04L9.07 16.75Q8.85 17.03 8.49 17.07Q8.14 17.11 7.87 16.89Q7.59 16.67 7.55 16.31Q7.51 15.96 7.73 15.69ZM4.55 13.15 5.65 11.67Q5.85 11.39 6.2 11.34Q6.54 11.29 6.82 11.5Q7.1 11.7 7.15 12.05Q7.2 12.39 6.99 12.67L5.89 14.15Q5.69 14.43 5.34 14.48Q5 14.53 4.72 14.32Q4.44 14.12 4.39 13.77Q4.34 13.43 4.55 13.15ZM9.39 16.84 10.39 15.56Q10.58 15.31 10.9 15.27Q11.23 15.23 11.48 15.43Q11.73 15.62 11.77 15.94Q11.81 16.27 11.61 16.52L10.61 17.8Q10.42 18.05 10.1 18.09Q9.77 18.13 9.52 17.93Q9.27 17.74 9.23 17.42Q9.19 17.09 9.39 16.84Z" fill="url(#kg-handshake-metal)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.15" stroke-linejoin="round"/>
-  <path d="M1.4 9.67 4.74 4.8 6.99 6.33 2.81 12.81 0.81 11.37ZM17.16 6.2 19.47 4.65 23.26 10.48 20.93 12.14Z" fill="url(#kg-handshake-smoke)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round"/>
-  <path d="M13.49 12.2 17.45 15.45Q17.68 15.64 17.49 15.87Q17.4 15.99 17.29 16Q17.19 16.01 17.07 15.91L13.11 12.66Q12.88 12.47 13.07 12.24Q13.26 12.01 13.49 12.2ZM11.55 14.23 14.91 17.06Q15.14 17.25 14.95 17.48Q14.76 17.71 14.53 17.52L11.17 14.69Q10.94 14.5 11.13 14.27Q11.32 14.04 11.55 14.23Z" fill="#62626c"/></g>
+    <linearGradient id="kg-handshake-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-handshake-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.1" dy="0.36"/>
+      <feGaussianBlur stdDeviation="0.25"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="kg-handshake-contact" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.08" dy="0.48"/>
+      <feGaussianBlur stdDeviation="0.27"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.43"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-handshake-art"><g filter="url(#kg-handshake-cast)">
+    <use href="#kg-handshake-rear"/>
+    <path d="M20.23 6.7 16.61 4.6Q15.64 4.04 14.47 4.52L10.23 6.35L8.22 9.31C7.49 10.43 8.43 11.64 9.63 11.25C10.81 10.87 11.72 9.93 12.67 8.87L18.32 14.06L21.47 11.7L20.23 6.7Z" fill="url(#kg-handshake-metal)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round" filter="url(#kg-handshake-contact)"/>
+    <path d="M6.05 14.46 7.55 12.6Q7.78 12.32 8.14 12.28Q8.5 12.25 8.78 12.47Q9.06 12.7 9.1 13.06Q9.13 13.42 8.91 13.7L7.41 15.56Q7.18 15.84 6.82 15.88Q6.46 15.91 6.18 15.69Q5.9 15.46 5.86 15.1Q5.83 14.74 6.05 14.46ZM7.73 15.69 9.1 13.98Q9.32 13.7 9.68 13.66Q10.03 13.62 10.3 13.84Q10.58 14.06 10.62 14.42Q10.66 14.77 10.44 15.04L9.07 16.75Q8.85 17.03 8.49 17.07Q8.14 17.11 7.87 16.89Q7.59 16.67 7.55 16.31Q7.51 15.96 7.73 15.69ZM4.55 13.15 5.65 11.67Q5.85 11.39 6.2 11.34Q6.54 11.29 6.82 11.5Q7.1 11.7 7.15 12.05Q7.2 12.39 6.99 12.67L5.89 14.15Q5.69 14.43 5.34 14.48Q5 14.53 4.72 14.32Q4.44 14.12 4.39 13.77Q4.34 13.43 4.55 13.15ZM9.39 16.84 10.39 15.56Q10.58 15.31 10.9 15.27Q11.23 15.23 11.48 15.43Q11.73 15.62 11.77 15.94Q11.81 16.27 11.61 16.52L10.61 17.8Q10.42 18.05 10.1 18.09Q9.77 18.13 9.52 17.93Q9.27 17.74 9.23 17.42Q9.19 17.09 9.39 16.84Z" fill="url(#kg-handshake-metal)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.15" stroke-linejoin="round" filter="url(#kg-handshake-contact)"/>
+    <path d="M1.4 9.67 4.74 4.8 6.99 6.33 2.81 12.81 0.81 11.37ZM17.16 6.2 19.47 4.65 23.26 10.48 20.93 12.14Z" fill="url(#kg-handshake-smoke)" stroke="#f2f2f5" stroke-opacity=".48" stroke-width="0.22" stroke-linejoin="round" filter="url(#kg-handshake-contact)"/>
+    <path d="M13.49 12.2 17.45 15.45Q17.68 15.64 17.49 15.87Q17.4 15.99 17.29 16Q17.19 16.01 17.07 15.91L13.11 12.66Q12.88 12.47 13.07 12.24Q13.26 12.01 13.49 12.2ZM11.55 14.23 14.91 17.06Q15.14 17.25 14.95 17.48Q14.76 17.71 14.53 17.52L11.17 14.69Q10.94 14.5 11.13 14.27Q11.32 14.04 11.55 14.23Z" fill="#62626c"/>
+  </g></g>
     <filter id="kg-handshake-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-handshake-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-handshake-art" filter="url(#kg-handshake-halo)"/></mask><radialGradient id="kg-handshake-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-handshake-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-handshake-glass"><use href="#kg-handshake-window"/></clipPath><filter id="kg-handshake-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-handshake-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>

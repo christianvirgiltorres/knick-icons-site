@@ -22,16 +22,17 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-unlock-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="knick-unlock-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="knick-unlock-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="knick-unlock-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
     <linearGradient id="knick-unlock-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
@@ -54,19 +55,41 @@ SOFTWARE.</metadata>
       <path d="M8.1 13.9V7.45c0-2.8 1.62-4.62 4.31-4.62 2.39 0 4.17 1.6 4.17 3.92" fill="none" stroke="#929297" stroke-width="2.23" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M8.1 13.9V7.45c0-2.8 1.62-4.62 4.31-4.62 2.39 0 4.17 1.6 4.17 3.92" fill="none" stroke="url(#knick-unlock-graphite)" stroke-width="2.02" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
+    <linearGradient id="knick-unlock-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="knick-unlock-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.19" dy="0.66"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <g mask="url(#knick-unlock-outside)">
-    <use href="#knick-unlock-rear"/>
-  </g>
-  <g clip-path="url(#knick-unlock-inside)">
-    <g filter="url(#knick-unlock-diffuse)" transform="translate(.12 .36)">
+  <g filter="url(#knick-unlock-cast)">
+    <g mask="url(#knick-unlock-outside)">
       <use href="#knick-unlock-rear"/>
     </g>
-    <use href="#knick-unlock-window" fill="url(#knick-unlock-frost)"/>
-    <use href="#knick-unlock-window" fill="none" stroke="url(#knick-unlock-edge)" stroke-width="0.95"/>
-    <path d="M4.45 14.15q0-3.3 3.5-3.3h5.8" fill="none" stroke="url(#knick-unlock-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
+    <g mask="url(#knick-unlock-outside)">
+      <use href="#knick-unlock-window" transform="translate(0.18 0.53)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#knick-unlock-inside)">
+      <g filter="url(#knick-unlock-diffuse)" transform="translate(.12 .36)">
+        <use href="#knick-unlock-rear"/>
+      </g>
+      <use href="#knick-unlock-window" fill="url(#knick-unlock-frost)"/>
+      <use href="#knick-unlock-window" fill="none" stroke="url(#knick-unlock-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+      <path d="M4.45 14.15q0-3.3 3.5-3.3h5.8" fill="none" stroke="url(#knick-unlock-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <circle cx="11.95" cy="15.06" r="1.14" fill="url(#knick-unlock-graphite)"/>
+    <path d="M11.95 15.7v1.72" fill="none" stroke="#929297" stroke-width="1.56" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M11.95 15.7v1.72" fill="none" stroke="url(#knick-unlock-graphite)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <circle cx="11.95" cy="15.06" r="1.14" fill="url(#knick-unlock-graphite)"/>
-  <path d="M11.95 15.7v1.72" fill="none" stroke="#929297" stroke-width="1.56" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M11.95 15.7v1.72" fill="none" stroke="url(#knick-unlock-graphite)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

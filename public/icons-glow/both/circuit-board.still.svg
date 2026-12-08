@@ -23,16 +23,42 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-circuit-board-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-circuit-board-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-circuit-board-window" d="M2.95 3.94H4.7Q5.35 3.94 5.35 4.59V4.72H11Q11.33 4.72 11.56 4.96L14.73 8.23H16.98C17.3 7.25 18.22 6.55 19.3 6.55C20.65 6.55 21.75 7.65 21.75 9C21.75 10.35 20.65 11.45 19.3 11.45C18.22 11.45 17.3 10.75 16.98 9.77H14.4Q14.07 9.77 13.84 9.54L10.67 6.28H5.35V6.39Q5.35 7.04 4.7 7.04H2.95Q2.3 7.04 2.3 6.39V5.84Q2.22 5.68 2.22 5.5Q2.22 5.32 2.3 5.16V4.59Q2.3 3.94 2.95 3.94ZM2.95 10.45H4.7Q5.35 10.45 5.35 11.1V11.23H8.55Q8.88 11.23 9.11 11.46L12.23 14.68H16.55C16.87 13.73 17.77 13.05 18.82 13.05C20.15 13.05 21.22 14.12 21.22 15.45C21.22 16.78 20.15 17.85 18.82 17.85C17.77 17.85 16.87 17.17 16.55 16.23H11.9Q11.57 16.23 11.34 15.99L8.22 12.77H5.35V12.9Q5.35 13.55 4.7 13.55H2.95Q2.3 13.55 2.3 12.9V12.34Q2.22 12.18 2.22 12Q2.22 11.82 2.3 11.66V11.1Q2.3 10.45 2.95 10.45ZM2.95 16.95H4.7Q5.35 16.95 5.35 17.6V17.73H8.5Q8.8 17.73 9.02 17.93L11.82 20.48Q12.06 20.69 12.07 21.01Q12.09 21.33 11.87 21.57Q11.66 21.81 11.34 21.82Q11.02 21.84 10.78 21.62L8.2 19.27H5.35V19.4Q5.35 20.05 4.7 20.05H2.95Q2.3 20.05 2.3 19.4V18.84Q2.22 18.68 2.22 18.5Q2.22 18.32 2.3 18.16V17.6Q2.3 16.95 2.95 16.95ZM17.82 15.45C17.82 16 18.27 16.45 18.82 16.45C19.37 16.45 19.82 16 19.82 15.45C19.82 14.9 19.37 14.45 18.82 14.45C18.27 14.45 17.82 14.9 17.82 15.45ZM18.33 9.26C18.45 9.68 18.84 10 19.3 10C19.85 10 20.3 9.55 20.3 9C20.3 8.45 19.85 8 19.3 8C18.84 8 18.45 8.32 18.33 8.74Q18.38 8.86 18.38 9Q18.38 9.14 18.33 9.26Z"/>
     <g id="kg-circuit-board-rear">
-      <path d="M2.95 3.94H4.7Q5.35 3.94 5.35 4.59V4.72H11Q11.33 4.72 11.56 4.96L14.73 8.23H16.98C17.3 7.25 18.22 6.55 19.3 6.55C20.65 6.55 21.75 7.65 21.75 9C21.75 10.35 20.65 11.45 19.3 11.45C18.22 11.45 17.3 10.75 16.98 9.77H14.4Q14.07 9.77 13.84 9.54L10.67 6.28H5.35V6.39Q5.35 7.04 4.7 7.04H2.95Q2.3 7.04 2.3 6.39V5.84Q2.22 5.68 2.22 5.5Q2.22 5.32 2.3 5.16V4.59Q2.3 3.94 2.95 3.94ZM2.95 10.45H4.7Q5.35 10.45 5.35 11.1V11.23H8.55Q8.88 11.23 9.11 11.46L12.23 14.68H16.55C16.87 13.73 17.77 13.05 18.82 13.05C20.15 13.05 21.22 14.12 21.22 15.45C21.22 16.78 20.15 17.85 18.82 17.85C17.77 17.85 16.87 17.17 16.55 16.23H11.9Q11.57 16.23 11.34 15.99L8.22 12.77H5.35V12.9Q5.35 13.55 4.7 13.55H2.95Q2.3 13.55 2.3 12.9V12.34Q2.22 12.18 2.22 12Q2.22 11.82 2.3 11.66V11.1Q2.3 10.45 2.95 10.45ZM2.95 16.95H4.7Q5.35 16.95 5.35 17.6V17.73H8.5Q8.8 17.73 9.02 17.93L11.82 20.48Q12.06 20.69 12.07 21.01Q12.09 21.33 11.87 21.57Q11.66 21.81 11.34 21.82Q11.02 21.84 10.78 21.62L8.2 19.27H5.35V19.4Q5.35 20.05 4.7 20.05H2.95Q2.3 20.05 2.3 19.4V18.84Q2.22 18.68 2.22 18.5Q2.22 18.32 2.3 18.16V17.6Q2.3 16.95 2.95 16.95ZM17.82 15.45C17.82 16 18.27 16.45 18.82 16.45C19.37 16.45 19.82 16 19.82 15.45C19.82 14.9 19.37 14.45 18.82 14.45C18.27 14.45 17.82 14.9 17.82 15.45ZM18.33 9.26C18.45 9.68 18.84 10 19.3 10C19.85 10 20.3 9.55 20.3 9C20.3 8.45 19.85 8 19.3 8C18.84 8 18.45 8.32 18.33 8.74Q18.38 8.86 18.38 9Q18.38 9.14 18.33 9.26Z" fill="url(#kg-circuit-board-metal)"/>
+      <use href="#kg-circuit-board-window" transform="translate(0.05 0.18)" fill="#55555f"/>
+      <path d="M2.95 3.94H4.7Q5.35 3.94 5.35 4.59V4.72H11Q11.33 4.72 11.56 4.96L14.73 8.23H16.98C17.3 7.25 18.22 6.55 19.3 6.55C20.65 6.55 21.75 7.65 21.75 9C21.75 10.35 20.65 11.45 19.3 11.45C18.22 11.45 17.3 10.75 16.98 9.77H14.4Q14.07 9.77 13.84 9.54L10.67 6.28H5.35V6.39Q5.35 7.04 4.7 7.04H2.95Q2.3 7.04 2.3 6.39V5.84Q2.22 5.68 2.22 5.5Q2.22 5.32 2.3 5.16V4.59Q2.3 3.94 2.95 3.94ZM2.95 10.45H4.7Q5.35 10.45 5.35 11.1V11.23H8.55Q8.88 11.23 9.11 11.46L12.23 14.68H16.55C16.87 13.73 17.77 13.05 18.82 13.05C20.15 13.05 21.22 14.12 21.22 15.45C21.22 16.78 20.15 17.85 18.82 17.85C17.77 17.85 16.87 17.17 16.55 16.23H11.9Q11.57 16.23 11.34 15.99L8.22 12.77H5.35V12.9Q5.35 13.55 4.7 13.55H2.95Q2.3 13.55 2.3 12.9V12.34Q2.22 12.18 2.22 12Q2.22 11.82 2.3 11.66V11.1Q2.3 10.45 2.95 10.45ZM2.95 16.95H4.7Q5.35 16.95 5.35 17.6V17.73H8.5Q8.8 17.73 9.02 17.93L11.82 20.48Q12.06 20.69 12.07 21.01Q12.09 21.33 11.87 21.57Q11.66 21.81 11.34 21.82Q11.02 21.84 10.78 21.62L8.2 19.27H5.35V19.4Q5.35 20.05 4.7 20.05H2.95Q2.3 20.05 2.3 19.4V18.84Q2.22 18.68 2.22 18.5Q2.22 18.32 2.3 18.16V17.6Q2.3 16.95 2.95 16.95ZM17.82 15.45C17.82 16 18.27 16.45 18.82 16.45C19.37 16.45 19.82 16 19.82 15.45C19.82 14.9 19.37 14.45 18.82 14.45C18.27 14.45 17.82 14.9 17.82 15.45ZM18.33 9.26C18.45 9.68 18.84 10 19.3 10C19.85 10 20.3 9.55 20.3 9C20.3 8.45 19.85 8 19.3 8C18.84 8 18.45 8.32 18.33 8.74Q18.38 8.86 18.38 9Q18.38 9.14 18.33 9.26Z" fill="url(#kg-circuit-board-metal)" stroke="url(#kg-circuit-board-bevel)" stroke-width="0.13" stroke-linejoin="round"/>
     </g>
-    <g id="kg-circuit-board-art"><use href="#kg-circuit-board-rear"/></g>
+    <linearGradient id="kg-circuit-board-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-circuit-board-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.07" dy="0.24"/>
+      <feGaussianBlur stdDeviation="0.17"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.22"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-circuit-board-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-circuit-board-window" fill="white"/>
+      <use href="#kg-circuit-board-window" fill="black" transform="translate(0.12 0.18)"/>
+    </mask>
+    <g id="kg-circuit-board-art"><g filter="url(#kg-circuit-board-cast)">
+    <use href="#kg-circuit-board-rear"/>
+    <use href="#kg-circuit-board-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-circuit-board-shoulder)"/>
+  </g></g>
     <filter id="kg-circuit-board-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-circuit-board-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-circuit-board-art" filter="url(#kg-circuit-board-halo)"/></mask><radialGradient id="kg-circuit-board-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-circuit-board-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-circuit-board-glass"><use href="#kg-circuit-board-window"/></clipPath><filter id="kg-circuit-board-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-circuit-board-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>

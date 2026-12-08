@@ -22,16 +22,17 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="kg-money-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-money-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-money-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-money-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec"/>
+      <stop offset="0.27" stop-color="#d2d2da"/>
+      <stop offset="0.66" stop-color="#b6b7c0"/>
+      <stop offset="1" stop-color="#9697a3"/>
     </linearGradient>
     <linearGradient id="kg-money-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
@@ -41,14 +42,33 @@ SOFTWARE.</metadata>
     </linearGradient>
     <path id="kg-money-window" d="M3.2 8.55h17.6q1.05 0 1.05 1.05v7.55q0 1.05 -1.05 1.05h-17.6q-1.05 0 -1.05 -1.05v-7.55q0 -1.05 1.05 -1.05Z"/>
     <g id="kg-money-rear">
-      <path d="m3.1 7.5 15.85-3.1q1.4-.28 1.65 1.15l1.25 7.2-18.45 3.1Z" fill="url(#kg-money-graphite)"/>
+      <path d="m3.1 7.5 15.85-3.1q1.4-.28 1.65 1.15l1.25 7.2-18.45 3.1Z" fill="url(#kg-money-graphite)" stroke="url(#kg-money-bevel)" stroke-width="0.35" stroke-linejoin="round"/>
     </g>
-    <g id="kg-money-art"><use href="#kg-money-rear"/>
-  <rect x="1.55" y="8.05" width="20.9" height="11.05" rx="1.45" fill="url(#kg-money-graphite)" stroke="#77777d" stroke-width=".42"/>
-  <rect x="2.15" y="8.55" width="19.7" height="9.65" rx="1.05" fill="url(#kg-money-frost)" stroke="url(#kg-money-edge)" stroke-width=".6"/>
-  <path d="M5 8.55h2.25v9.65H5Z" fill="url(#kg-money-graphite)"/>
-  <path d="M15.2 10.45h-2.4c-2 0-2.05 2.55-.18 2.85l.88.16c1.94.34 1.74 2.83-.26 2.83h-2.58m2.35-6.65v1.03m0 5.55v.93" fill="none" stroke="url(#kg-money-graphite)" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M18.3 15.7h1.8" stroke="#88888f" stroke-width=".95" stroke-linecap="round"/></g>
+    <linearGradient id="kg-money-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-money-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.19" dy="0.66"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-money-art"><g filter="url(#kg-money-cast)">
+    <use href="#kg-money-rear"/>
+    <rect x="1.55" y="8.05" width="20.9" height="11.05" rx="1.45" fill="url(#kg-money-graphite)" stroke="#77777d" stroke-width=".42"/>
+    <rect x="2.15" y="8.55" width="19.7" height="9.65" rx="1.05" fill="url(#kg-money-frost)" stroke="url(#kg-money-edge)" stroke-width=".6"/>
+    <path d="M5 8.55h2.25v9.65H5Z" fill="url(#kg-money-graphite)"/>
+    <path d="M15.2 10.45h-2.4c-2 0-2.05 2.55-.18 2.85l.88.16c1.94.34 1.74 2.83-.26 2.83h-2.58m2.35-6.65v1.03m0 5.55v.93" fill="none" stroke="url(#kg-money-graphite)" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M18.3 15.7h1.8" stroke="#88888f" stroke-width=".95" stroke-linecap="round"/>
+  </g></g>
     <filter id="kg-money-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-money-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-money-art" filter="url(#kg-money-halo)"/></mask><radialGradient id="kg-money-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-money-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-money-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-money-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-money-shade)" opacity="0.9"/></g></g>

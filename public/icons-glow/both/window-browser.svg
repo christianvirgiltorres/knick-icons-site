@@ -23,16 +23,42 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-window-browser-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-window-browser-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-window-browser-window" d="M4.85 3.7H19.15Q21.6 3.7 21.6 6.15V17.85Q21.6 20.3 19.15 20.3H4.85Q2.4 20.3 2.4 17.85V6.15Q2.4 3.7 4.85 3.7ZM4.25 9.85V17.85Q4.25 18.45 4.85 18.45H19.15Q19.75 18.45 19.75 17.85V9.85ZM5.41 7.38C5.41 7.72 5.68 7.99 6.02 7.99C6.36 7.99 6.63 7.72 6.63 7.38C6.63 7.04 6.36 6.77 6.02 6.77C5.68 6.77 5.41 7.04 5.41 7.38ZM7.75 7.38C7.75 7.72 8.02 7.99 8.36 7.99C8.7 7.99 8.97 7.72 8.97 7.38C8.97 7.04 8.7 6.77 8.36 6.77C8.02 6.77 7.75 7.04 7.75 7.38ZM10.09 7.38C10.09 7.72 10.36 7.99 10.7 7.99C11.04 7.99 11.31 7.72 11.31 7.38C11.31 7.04 11.04 6.77 10.7 6.77C10.36 6.77 10.09 7.04 10.09 7.38Z"/>
     <g id="kg-window-browser-rear">
-      <path d="M4.85 3.7H19.15Q21.6 3.7 21.6 6.15V17.85Q21.6 20.3 19.15 20.3H4.85Q2.4 20.3 2.4 17.85V6.15Q2.4 3.7 4.85 3.7ZM4.25 9.85V17.85Q4.25 18.45 4.85 18.45H19.15Q19.75 18.45 19.75 17.85V9.85ZM5.41 7.38C5.41 7.72 5.68 7.99 6.02 7.99C6.36 7.99 6.63 7.72 6.63 7.38C6.63 7.04 6.36 6.77 6.02 6.77C5.68 6.77 5.41 7.04 5.41 7.38ZM7.75 7.38C7.75 7.72 8.02 7.99 8.36 7.99C8.7 7.99 8.97 7.72 8.97 7.38C8.97 7.04 8.7 6.77 8.36 6.77C8.02 6.77 7.75 7.04 7.75 7.38ZM10.09 7.38C10.09 7.72 10.36 7.99 10.7 7.99C11.04 7.99 11.31 7.72 11.31 7.38C11.31 7.04 11.04 6.77 10.7 6.77C10.36 6.77 10.09 7.04 10.09 7.38Z" fill="url(#kg-window-browser-metal)"/>
+      <use href="#kg-window-browser-window" transform="translate(0.08 0.3)" fill="#55555f"/>
+      <path d="M4.85 3.7H19.15Q21.6 3.7 21.6 6.15V17.85Q21.6 20.3 19.15 20.3H4.85Q2.4 20.3 2.4 17.85V6.15Q2.4 3.7 4.85 3.7ZM4.25 9.85V17.85Q4.25 18.45 4.85 18.45H19.15Q19.75 18.45 19.75 17.85V9.85ZM5.41 7.38C5.41 7.72 5.68 7.99 6.02 7.99C6.36 7.99 6.63 7.72 6.63 7.38C6.63 7.04 6.36 6.77 6.02 6.77C5.68 6.77 5.41 7.04 5.41 7.38ZM7.75 7.38C7.75 7.72 8.02 7.99 8.36 7.99C8.7 7.99 8.97 7.72 8.97 7.38C8.97 7.04 8.7 6.77 8.36 6.77C8.02 6.77 7.75 7.04 7.75 7.38ZM10.09 7.38C10.09 7.72 10.36 7.99 10.7 7.99C11.04 7.99 11.31 7.72 11.31 7.38C11.31 7.04 11.04 6.77 10.7 6.77C10.36 6.77 10.09 7.04 10.09 7.38Z" fill="url(#kg-window-browser-metal)" stroke="url(#kg-window-browser-bevel)" stroke-width="0.22" stroke-linejoin="round"/>
     </g>
-    <g id="kg-window-browser-art"><use href="#kg-window-browser-rear"/></g>
+    <linearGradient id="kg-window-browser-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-window-browser-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.12" dy="0.41"/>
+      <feGaussianBlur stdDeviation="0.3"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-window-browser-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-window-browser-window" fill="white"/>
+      <use href="#kg-window-browser-window" fill="black" transform="translate(0.14 0.22)"/>
+    </mask>
+    <g id="kg-window-browser-art"><g filter="url(#kg-window-browser-cast)">
+    <use href="#kg-window-browser-rear"/>
+    <use href="#kg-window-browser-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-window-browser-shoulder)"/>
+  </g></g>
     <filter id="kg-window-browser-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-window-browser-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-window-browser-art" filter="url(#kg-window-browser-halo)"/></mask><radialGradient id="kg-window-browser-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-window-browser-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-window-browser-glass"><use href="#kg-window-browser-window"/></clipPath><filter id="kg-window-browser-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-window-browser-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>

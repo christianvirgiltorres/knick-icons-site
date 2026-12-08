@@ -23,18 +23,37 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <path id="knick-italic-window" d="M10 3.1H18Q18.58 3.1 18.99 3.51Q19.4 3.92 19.4 4.5Q19.4 5.08 18.99 5.49Q18.58 5.9 18 5.9H15.76L11.23 18.1H14Q14.58 18.1 14.99 18.51Q15.4 18.92 15.4 19.5Q15.4 20.08 14.99 20.49Q14.58 20.9 14 20.9H6Q5.42 20.9 5.01 20.49Q4.6 20.08 4.6 19.5Q4.6 18.92 5.01 18.51Q5.42 18.1 6 18.1H8.24L12.77 5.9H10Q9.42 5.9 9.01 5.49Q8.6 5.08 8.6 4.5Q8.6 3.92 9.01 3.51Q9.42 3.1 10 3.1Z"/>
-    <linearGradient id="knick-italic-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="knick-italic-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="knick-italic-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="knick-italic-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
+    <filter id="knick-italic-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.12" dy="0.41"/>
+      <feGaussianBlur stdDeviation="0.29"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="knick-italic-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#knick-italic-window" fill="white"/>
+      <use href="#knick-italic-window" fill="black" transform="translate(0.14 0.22)"/>
+    </mask>
   </defs>
-  <use id="knick-italic-rear" href="#knick-italic-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#knick-italic-window" fill="url(#knick-italic-face)" stroke="url(#knick-italic-rim)" stroke-width=".34"/>
+  <g filter="url(#knick-italic-cast)">
+    <use id="knick-italic-rear" href="#knick-italic-window" transform="translate(0.08 0.37)" fill="#55555f"/>
+    <use href="#knick-italic-window" fill="url(#knick-italic-face)" stroke="url(#knick-italic-bevel)" stroke-width="0.27" stroke-linejoin="round"/>
+    <use href="#knick-italic-window" fill="#f4f4f8" opacity=".56" mask="url(#knick-italic-shoulder)"/>
+  </g>
 </svg>

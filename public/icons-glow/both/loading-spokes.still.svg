@@ -23,17 +23,38 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-loading-spokes-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop stop-color="#bcbcc5"/>
-      <stop offset=".54" stop-color="#91919b"/>
-      <stop offset="1" stop-color="#61616c"/>
+    <linearGradient id="kg-loading-spokes-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-loading-spokes-window" d="M13.14 2.55L13.14 5.4a1.14 1.14 0 0 1 -2.28 0L10.86 2.55a1.14 1.14 0 0 1 2.28 0ZM17.42 5.68L16.42 7.05a0.67 0.67 0 0 1 -1.08 -0.79L16.34 4.89a0.67 0.67 0 0 1 1.08 0.79ZM20.31 10.07L18.5 10.65a0.73 0.73 0 0 1 -0.45 -1.39L19.86 8.68a0.73 0.73 0 0 1 0.45 1.39ZM19.98 15.42L18.03 14.79a0.79 0.79 0 0 1 0.49 -1.5L20.47 13.92a0.79 0.79 0 0 1 -0.49 1.5ZM16.48 19.62L15.19 17.84a0.85 0.85 0 0 1 1.38 -1L17.86 18.62a0.85 0.85 0 0 1 -1.38 1ZM11.09 20.95L11.09 18.6a0.91 0.91 0 0 1 1.82 0L12.91 20.95a0.91 0.91 0 0 1 -1.82 0ZM5.9 18.75L7.34 16.77a0.97 0.97 0 0 1 1.57 1.14L7.47 19.89a0.97 0.97 0 0 1 -1.57 -1.14ZM2.99 13.87L5.41 13.08a1.01 1.01 0 0 1 0.62 1.92L3.61 15.79a1.01 1.01 0 0 1 -0.62 -1.92ZM3.53 8.14L6.05 8.96a1.05 1.05 0 0 1 -0.65 2L2.88 10.14a1.05 1.05 0 0 1 0.65 -2ZM7.39 3.8L9 6.02a1.09 1.09 0 0 1 -1.76 1.28L5.62 5.08a1.09 1.09 0 0 1 1.76 -1.28Z"/>
     <g id="kg-loading-spokes-rear">
-      <use href="#kg-loading-spokes-window" fill="url(#kg-loading-spokes-metal)"/>
+      <use href="#kg-loading-spokes-window" transform="translate(0.04 0.16)" fill="#55555f"/>
+      <use href="#kg-loading-spokes-window" fill="url(#kg-loading-spokes-metal)" stroke="url(#kg-loading-spokes-bevel)" stroke-width="0.12" stroke-linejoin="round"/>
     </g>
+    <linearGradient id="kg-loading-spokes-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-loading-spokes-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.06" dy="0.22"/>
+      <feGaussianBlur stdDeviation="0.15"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.22"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
     <g id="kg-loading-spokes-art"><g class="kg-loading-spokes-motion">
-    <use href="#kg-loading-spokes-rear"/>
+    <g filter="url(#kg-loading-spokes-cast)">
+      <use href="#kg-loading-spokes-rear"/>
+    </g>
   </g></g>
     <filter id="kg-loading-spokes-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-loading-spokes-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-loading-spokes-art" filter="url(#kg-loading-spokes-halo)"/></mask><radialGradient id="kg-loading-spokes-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-loading-spokes-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-loading-spokes-glass"><use href="#kg-loading-spokes-window"/></clipPath><filter id="kg-loading-spokes-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-loading-spokes-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>

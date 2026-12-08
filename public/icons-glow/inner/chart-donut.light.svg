@@ -23,22 +23,43 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-chart-donut-frost" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#e1e1e7"/>
-      <stop offset=".5" stop-color="#adaeb8"/>
-      <stop offset="1" stop-color="#757683"/>
+    <linearGradient id="kg-chart-donut-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e0e0e6"/>
+      <stop offset="0.27" stop-color="#d1d1d9"/>
+      <stop offset="0.66" stop-color="#b9b9c4"/>
+      <stop offset="1" stop-color="#a2a2af"/>
     </linearGradient>
-    <linearGradient id="kg-chart-donut-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-chart-donut-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-chart-donut-window" d="M2.8 12C2.8 7.19 6.49 3.24 11.2 2.83V6.46C8.49 6.84 6.4 9.18 6.4 12C6.4 15.09 8.91 17.6 12 17.6C13.28 17.6 14.46 17.17 15.4 16.45L17.96 19.01C16.36 20.37 14.27 21.2 12 21.2C6.92 21.2 2.8 17.08 2.8 12ZM12.8 6.46V2.83C17.51 3.24 21.2 7.19 21.2 12C21.2 14.27 20.37 16.36 19.01 17.96L16.45 15.4C17.17 14.46 17.6 13.28 17.6 12C17.6 9.18 15.51 6.84 12.8 6.46Z"/>
     <g id="kg-chart-donut-rear">
-      <path d="M12.8 6.46V2.83C17.51 3.24 21.2 7.19 21.2 12C21.2 14.27 20.37 16.36 19.01 17.96L16.45 15.4C17.17 14.46 17.6 13.28 17.6 12C17.6 9.18 15.51 6.84 12.8 6.46ZM4.66 17.54 8.76 20.5 14.98 20.56 17.88 18.93 17.96 19.01C16.36 20.37 14.27 21.2 12 21.2C9 21.2 6.34 19.76 4.66 17.54ZM11.2 2.9 4.98 6.05C6.5 4.25 8.71 3.05 11.2 2.83V2.9ZM2.93 13.56 3.6 15.76C3.29 15.07 3.06 14.33 2.93 13.56ZM10.21 17.31 9.9 17.4 9.58 17.05C9.79 17.15 10 17.24 10.21 17.31Z" fill="url(#kg-chart-donut-frost)"/>
-      <path d="M2.8 12C2.8 9.73 3.62 7.66 4.98 6.05L11.2 2.9V6.46C8.49 6.84 6.4 9.18 6.4 12C6.4 14.23 7.7 16.15 9.58 17.05L9.9 17.4L10.21 17.31C10.77 17.5 11.38 17.6 12 17.6C13.28 17.6 14.46 17.17 15.4 16.45L17.88 18.93L14.98 20.56L8.76 20.5L4.66 17.54C4.24 16.99 3.89 16.4 3.6 15.76L2.93 13.56C2.84 13.05 2.8 12.53 2.8 12Z" fill="url(#kg-chart-donut-metal)"/>
+      <path d="M2.8 12C2.8 7.19 6.49 3.24 11.2 2.83V6.46C8.49 6.84 6.4 9.18 6.4 12C6.4 15.09 8.91 17.6 12 17.6C13.28 17.6 14.46 17.17 15.4 16.45L17.96 19.01C16.36 20.37 14.27 21.2 12 21.2C6.92 21.2 2.8 17.08 2.8 12Z" fill="url(#kg-chart-donut-metal)" stroke="url(#kg-chart-donut-bevel)" stroke-width=".20" stroke-linejoin="round"/>
+      <path d="M12.8 6.46V2.83C17.51 3.24 21.2 7.19 21.2 12C21.2 14.27 20.37 16.36 19.01 17.96L16.45 15.4C17.17 14.46 17.6 13.28 17.6 12C17.6 9.18 15.51 6.84 12.8 6.46Z" fill="url(#kg-chart-donut-frost)" stroke="url(#kg-chart-donut-bevel)" stroke-width=".20" stroke-linejoin="round"/>
     </g>
-    <g id="kg-chart-donut-art"><use href="#kg-chart-donut-rear"/></g>
+    <linearGradient id="kg-chart-donut-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-chart-donut-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.14" dy="0.47"/>
+      <feGaussianBlur stdDeviation="0.35"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-chart-donut-art"><g filter="url(#kg-chart-donut-cast)">
+    <use href="#kg-chart-donut-rear"/>
+  </g></g>
     <clipPath id="kg-chart-donut-glass"><use href="#kg-chart-donut-window"/></clipPath><filter id="kg-chart-donut-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-chart-donut-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-chart-donut-art"/>

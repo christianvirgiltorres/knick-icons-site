@@ -22,22 +22,17 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="kg-mail-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-mail-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-mail-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-mail-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    <linearGradient id="kg-mail-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
     <path id="kg-mail-window" d="M5.23 5.05h13.54a3.16 3.16 0 0 1 3.16 3.16v7.88a3.16 3.16 0 0 1 -3.16 3.16h-13.54a3.16 3.16 0 0 1 -3.16 -3.16v-7.88a3.16 3.16 0 0 1 3.16 -3.16Z" fill-rule="nonzero" clip-rule="nonzero"/>
     <clipPath id="kg-mail-inside">
@@ -53,18 +48,42 @@ SOFTWARE.</metadata>
     <g id="kg-mail-rear">
       <path d="M2.87 6.04q.61-1.03 2.07-1.03h14.12q1.46 0 2.07 1.03L12 13.58Z" fill="url(#kg-mail-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
     </g>
-    <g id="kg-mail-art"><g mask="url(#kg-mail-outside)">
-    <use href="#kg-mail-rear"/>
-  </g>
-  <g clip-path="url(#kg-mail-inside)">
-    <g filter="url(#kg-mail-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-mail-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-mail-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.19" dy="0.66"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-mail-art"><g filter="url(#kg-mail-cast)">
+    <g mask="url(#kg-mail-outside)">
       <use href="#kg-mail-rear"/>
     </g>
-    <use href="#kg-mail-window" fill="url(#kg-mail-frost)"/>
-    <use href="#kg-mail-window" fill="none" stroke="url(#kg-mail-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="m3.64 7.04 7.13 5.31q1.23.85 2.46 0l7.13-5.31" fill="none" stroke="#929297" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="m3.64 7.04 7.13 5.31q1.23.85 2.46 0l7.13-5.31" fill="none" stroke="url(#kg-mail-graphite)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g mask="url(#kg-mail-outside)">
+      <use href="#kg-mail-window" transform="translate(0.18 0.53)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-mail-inside)">
+      <g filter="url(#kg-mail-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-mail-rear"/>
+      </g>
+      <use href="#kg-mail-window" fill="url(#kg-mail-frost)"/>
+      <use href="#kg-mail-window" fill="none" stroke="url(#kg-mail-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+      <path d="M2.74 5.02h18.52l-.4 1.7-7.58 5.84q-1.28.94-2.56 0L3.1 6.86Z" fill="#f0f0f6" opacity=".41"/>
+      <path d="m3.12 17.78 5.69-5m12.06 5-5.27-4.85" fill="none" stroke="#757582" stroke-width=".27" opacity=".47"/>
+    </g>
+    <path d="m3.64 7.04 7.13 5.31q1.23.85 2.46 0l7.13-5.31" fill="none" stroke="#929297" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m3.64 7.04 7.13 5.31q1.23.85 2.46 0l7.13-5.31" fill="none" stroke="url(#kg-mail-graphite)" stroke-width=".76" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
     <filter id="kg-mail-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-mail-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-mail-art" filter="url(#kg-mail-halo)"/></mask><radialGradient id="kg-mail-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-mail-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-mail-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-mail-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-mail-shade)" opacity="0.9"/></g></g>

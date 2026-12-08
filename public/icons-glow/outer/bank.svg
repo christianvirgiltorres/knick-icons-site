@@ -23,16 +23,42 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}</style>
   <defs>
-    <linearGradient id="kg-bank-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-bank-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-bank-window" d="M2.55 8.05 11.4 2.92Q12 2.57 12.6 2.92L21.45 8.05Q21.94 8.41 21.89 8.67Q21.84 8.94 21.22 9.1H2.8Q2.16 8.94 2.11 8.66Q2.07 8.41 2.55 8.05ZM3.45 18.5H20.55Q21.4 18.5 21.4 19.35V20.15Q21.4 21 20.55 21H3.45Q2.6 21 2.6 20.15V19.35Q2.6 18.5 3.45 18.5ZM9.45 10.55H10.65Q11.05 10.55 11.05 10.95V16.95Q11.05 17.35 10.65 17.35H9.45Q9.05 17.35 9.05 16.95V10.95Q9.05 10.55 9.45 10.55ZM13.35 10.55H14.55Q14.95 10.55 14.95 10.95V16.95Q14.95 17.35 14.55 17.35H13.35Q12.95 17.35 12.95 16.95V10.95Q12.95 10.55 13.35 10.55ZM5.55 10.55H6.75Q7.15 10.55 7.15 10.95V16.95Q7.15 17.35 6.75 17.35H5.55Q5.15 17.35 5.15 16.95V10.95Q5.15 10.55 5.55 10.55ZM17.25 10.55H18.45Q18.85 10.55 18.85 10.95V16.95Q18.85 17.35 18.45 17.35H17.25Q16.85 17.35 16.85 16.95V10.95Q16.85 10.55 17.25 10.55ZM11.12 6.52C11.12 7.01 11.51 7.4 12 7.4C12.49 7.4 12.88 7.01 12.88 6.52C12.88 6.03 12.49 5.64 12 5.64C11.51 5.64 11.12 6.03 11.12 6.52Z"/>
     <g id="kg-bank-rear">
-      <path d="M2.55 8.05 11.4 2.92Q12 2.57 12.6 2.92L21.45 8.05Q21.94 8.41 21.89 8.67Q21.84 8.94 21.22 9.1H2.8Q2.16 8.94 2.11 8.66Q2.07 8.41 2.55 8.05ZM3.45 18.5H20.55Q21.4 18.5 21.4 19.35V20.15Q21.4 21 20.55 21H3.45Q2.6 21 2.6 20.15V19.35Q2.6 18.5 3.45 18.5ZM9.45 10.55H10.65Q11.05 10.55 11.05 10.95V16.95Q11.05 17.35 10.65 17.35H9.45Q9.05 17.35 9.05 16.95V10.95Q9.05 10.55 9.45 10.55ZM13.35 10.55H14.55Q14.95 10.55 14.95 10.95V16.95Q14.95 17.35 14.55 17.35H13.35Q12.95 17.35 12.95 16.95V10.95Q12.95 10.55 13.35 10.55ZM5.55 10.55H6.75Q7.15 10.55 7.15 10.95V16.95Q7.15 17.35 6.75 17.35H5.55Q5.15 17.35 5.15 16.95V10.95Q5.15 10.55 5.55 10.55ZM17.25 10.55H18.45Q18.85 10.55 18.85 10.95V16.95Q18.85 17.35 18.45 17.35H17.25Q16.85 17.35 16.85 16.95V10.95Q16.85 10.55 17.25 10.55ZM11.12 6.52C11.12 7.01 11.51 7.4 12 7.4C12.49 7.4 12.88 7.01 12.88 6.52C12.88 6.03 12.49 5.64 12 5.64C11.51 5.64 11.12 6.03 11.12 6.52Z" fill="url(#kg-bank-metal)"/>
+      <use href="#kg-bank-window" transform="translate(0.07 0.27)" fill="#55555f"/>
+      <path d="M2.55 8.05 11.4 2.92Q12 2.57 12.6 2.92L21.45 8.05Q21.94 8.41 21.89 8.67Q21.84 8.94 21.22 9.1H2.8Q2.16 8.94 2.11 8.66Q2.07 8.41 2.55 8.05ZM3.45 18.5H20.55Q21.4 18.5 21.4 19.35V20.15Q21.4 21 20.55 21H3.45Q2.6 21 2.6 20.15V19.35Q2.6 18.5 3.45 18.5ZM9.45 10.55H10.65Q11.05 10.55 11.05 10.95V16.95Q11.05 17.35 10.65 17.35H9.45Q9.05 17.35 9.05 16.95V10.95Q9.05 10.55 9.45 10.55ZM13.35 10.55H14.55Q14.95 10.55 14.95 10.95V16.95Q14.95 17.35 14.55 17.35H13.35Q12.95 17.35 12.95 16.95V10.95Q12.95 10.55 13.35 10.55ZM5.55 10.55H6.75Q7.15 10.55 7.15 10.95V16.95Q7.15 17.35 6.75 17.35H5.55Q5.15 17.35 5.15 16.95V10.95Q5.15 10.55 5.55 10.55ZM17.25 10.55H18.45Q18.85 10.55 18.85 10.95V16.95Q18.85 17.35 18.45 17.35H17.25Q16.85 17.35 16.85 16.95V10.95Q16.85 10.55 17.25 10.55ZM11.12 6.52C11.12 7.01 11.51 7.4 12 7.4C12.49 7.4 12.88 7.01 12.88 6.52C12.88 6.03 12.49 5.64 12 5.64C11.51 5.64 11.12 6.03 11.12 6.52Z" fill="url(#kg-bank-metal)" stroke="url(#kg-bank-bevel)" stroke-width="0.19" stroke-linejoin="round"/>
     </g>
-    <g id="kg-bank-art"><use href="#kg-bank-rear"/></g>
+    <linearGradient id="kg-bank-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-bank-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.11" dy="0.36"/>
+      <feGaussianBlur stdDeviation="0.26"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-bank-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-bank-window" fill="white"/>
+      <use href="#kg-bank-window" fill="black" transform="translate(0.13 0.2)"/>
+    </mask>
+    <g id="kg-bank-art"><g filter="url(#kg-bank-cast)">
+    <use href="#kg-bank-rear"/>
+    <use href="#kg-bank-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-bank-shoulder)"/>
+  </g></g>
     <filter id="kg-bank-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-bank-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-bank-art" filter="url(#kg-bank-halo)"/></mask><radialGradient id="kg-bank-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-bank-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-bank-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-bank-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-bank-shade)" opacity="0.6"/></g></g>

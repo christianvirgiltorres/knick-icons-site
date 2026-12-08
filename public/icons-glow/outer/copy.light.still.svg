@@ -22,16 +22,17 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="kg-copy-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-copy-graphite" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-copy-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-copy-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
     <linearGradient id="kg-copy-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
@@ -53,17 +54,39 @@ SOFTWARE.</metadata>
     <g id="kg-copy-rear">
       <path d="M6.05 2.5h7.2a3.4 3.4 0 0 1 3.4 3.4v8.05a3.4 3.4 0 0 1 -3.4 3.4h-7.2a3.4 3.4 0 0 1 -3.4 -3.4v-8.05a3.4 3.4 0 0 1 3.4 -3.4Z" fill="url(#kg-copy-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
     </g>
-    <g id="kg-copy-art"><g mask="url(#kg-copy-outside)">
-    <use href="#kg-copy-rear"/>
-  </g>
-  <g clip-path="url(#kg-copy-inside)">
-    <g filter="url(#kg-copy-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-copy-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-copy-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.21" dy="0.73"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-copy-art"><g filter="url(#kg-copy-cast)">
+    <g mask="url(#kg-copy-outside)">
       <use href="#kg-copy-rear"/>
     </g>
-    <use href="#kg-copy-window" fill="url(#kg-copy-frost)"/>
-    <use href="#kg-copy-window" fill="none" stroke="url(#kg-copy-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="M9.2 13.25v-2.02q0-2.3 2.45-2.3h4.75" fill="none" stroke="url(#kg-copy-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g mask="url(#kg-copy-outside)">
+      <use href="#kg-copy-window" transform="translate(0.2 0.59)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-copy-inside)">
+      <g filter="url(#kg-copy-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-copy-rear"/>
+      </g>
+      <use href="#kg-copy-window" fill="url(#kg-copy-frost)"/>
+      <use href="#kg-copy-window" fill="none" stroke="url(#kg-copy-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+    </g>
+    <path d="M9.2 13.25v-2.02q0-2.3 2.45-2.3h4.75" fill="none" stroke="url(#kg-copy-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
     <filter id="kg-copy-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-copy-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-copy-art" filter="url(#kg-copy-halo)"/></mask><radialGradient id="kg-copy-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-copy-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-copy-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#55555b" opacity="0.34"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-copy-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-copy-shade)" opacity="0.9"/></g></g>

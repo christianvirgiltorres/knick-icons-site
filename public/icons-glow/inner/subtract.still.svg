@@ -24,19 +24,38 @@ SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
     <path id="kg-subtract-window" d="M4 9.9h16q1.3 0 1.3 1.3v1.6q0 1.3-1.3 1.3H4q-1.3 0-1.3-1.3v-1.6Q2.7 9.9 4 9.9Z"/>
-    <linearGradient id="kg-subtract-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="kg-subtract-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="kg-subtract-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="kg-subtract-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
-    <g id="kg-subtract-art"><use id="kg-subtract-rear" href="#kg-subtract-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#kg-subtract-window" fill="url(#kg-subtract-face)" stroke="url(#kg-subtract-rim)" stroke-width=".34"/></g>
+    <filter id="kg-subtract-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.14" dy="0.48"/>
+      <feGaussianBlur stdDeviation="0.36"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-subtract-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-subtract-window" fill="white"/>
+      <use href="#kg-subtract-window" fill="black" transform="translate(0.16 0.26)"/>
+    </mask>
+    <g id="kg-subtract-art"><g filter="url(#kg-subtract-cast)">
+    <use id="kg-subtract-rear" href="#kg-subtract-window" transform="translate(0.1 0.42)" fill="#55555f"/>
+    <use href="#kg-subtract-window" fill="url(#kg-subtract-face)" stroke="url(#kg-subtract-bevel)" stroke-width="0.31" stroke-linejoin="round"/>
+    <use href="#kg-subtract-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-subtract-shoulder)"/>
+  </g></g>
     <clipPath id="kg-subtract-glass"><use href="#kg-subtract-window"/></clipPath><filter id="kg-subtract-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-subtract-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-subtract-art"/>

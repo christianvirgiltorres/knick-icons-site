@@ -23,24 +23,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-feather-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-feather-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
-    <linearGradient id="kg-feather-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-feather-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
-    </linearGradient>
-    <path id="kg-feather-window" d="M4.96 16.66C3.41 9.87 9.19 2.5 17.95 2.98q2.88.19 2.66 3.2-.16 2.34-2.18 5.23l-3.86.52 2.31 1.4q-4.07 5.24-9.77 4.86Z" fill-rule="nonzero" clip-rule="nonzero"/>
+    <path id="kg-feather-window" d="M5.16 17.38C3.72 12.25 7.48 5.22 13.64 3.19q4.26-1.39 7.17-1.01-.16 4.21-2.67 7.96l-3.66 1.72 2.71-.29q-1.22 1.76-2.63 3.05l-3.47 1.12 2.08.05q-2.96 2.85-6.82 2.69Z" fill-rule="nonzero" clip-rule="nonzero"/>
     <clipPath id="kg-feather-inside">
       <use href="#kg-feather-window"/>
     </clipPath>
@@ -52,21 +41,48 @@ SOFTWARE.</metadata>
       <feGaussianBlur stdDeviation="1.17"/>
     </filter>
     <g id="kg-feather-rear">
-      <path d="M3.31 21.2 16.65 6.71" fill="none" stroke="#929297" stroke-width="1.93" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M3.31 21.2 16.65 6.71" fill="none" stroke="url(#kg-feather-graphite)" stroke-width="1.72" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M3.43 21.48q1.1-1.98 3.07-4.41" fill="none" stroke="url(#kg-feather-satin)" stroke-width="1.18" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <g id="kg-feather-art"><g mask="url(#kg-feather-outside)">
-    <use href="#kg-feather-rear"/>
-  </g>
-  <g clip-path="url(#kg-feather-inside)">
-    <g filter="url(#kg-feather-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-feather-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-feather-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.19" dy="0.66"/>
+      <feGaussianBlur stdDeviation="0.49"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="kg-feather-satin" gradientUnits="userSpaceOnUse" x1="5" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#bcbcc5" stop-opacity="1"/>
+      <stop offset=".35" stop-color="#9999a4" stop-opacity="1"/>
+      <stop offset=".77" stop-color="#777783" stop-opacity="1"/>
+      <stop offset="1" stop-color="#686875" stop-opacity="1"/>
+    </linearGradient>
+    <g id="kg-feather-art"><g filter="url(#kg-feather-cast)">
+    <g mask="url(#kg-feather-outside)">
       <use href="#kg-feather-rear"/>
     </g>
-    <use href="#kg-feather-window" fill="url(#kg-feather-frost)"/>
-    <use href="#kg-feather-window" fill="none" stroke="url(#kg-feather-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="m7.63 16.37 6.99-7.58" fill="none" stroke="#929297" stroke-width="1.29" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="m7.63 16.37 6.99-7.58" fill="none" stroke="url(#kg-feather-graphite)" stroke-width="1.08" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g mask="url(#kg-feather-outside)">
+      <use href="#kg-feather-window" transform="translate(0.18 0.53)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-feather-inside)">
+      <g filter="url(#kg-feather-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-feather-rear"/>
+      </g>
+      <use href="#kg-feather-window" fill="url(#kg-feather-frost)"/>
+      <use href="#kg-feather-window" fill="none" stroke="url(#kg-feather-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+      <path d="M4.89 19.21Q10 11.97 18.56 4.07q-6.33 7.01-11.95 14.38Z" fill="#747581"/>
+      <path d="M6.18 15.23q.52-3.15 2.15-5.66" fill="none" stroke="#f2f2f7" stroke-width=".31" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g></g>
     <clipPath id="kg-feather-glass"><use href="#kg-feather-window"/></clipPath><filter id="kg-feather-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-feather-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-feather-art"/>

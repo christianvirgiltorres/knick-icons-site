@@ -22,16 +22,17 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-star-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="knick-star-graphite" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="knick-star-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="knick-star-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e4e4eb" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#c9c9d2" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#aaaab5" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#8f8f9a" stop-opacity="0.92"/>
     </linearGradient>
     <linearGradient id="knick-star-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
@@ -55,16 +56,39 @@ SOFTWARE.</metadata>
         <path d="M12.00,1.91 14.94,8.07 21.71,8.96 16.76,13.67 18.00,20.38 12.00,17.12 6.00,20.38 7.24,13.67 2.29,8.96 9.06,8.07Z" fill="url(#knick-star-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
       </g>
     </g>
+    <linearGradient id="knick-star-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="knick-star-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.17" dy="0.6"/>
+      <feGaussianBlur stdDeviation="0.46"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <g mask="url(#knick-star-outside)">
-    <use href="#knick-star-rear"/>
-  </g>
-  <g clip-path="url(#knick-star-inside)">
-    <g filter="url(#knick-star-diffuse)" transform="translate(.12 .36)">
+  <g filter="url(#knick-star-cast)">
+    <g mask="url(#knick-star-outside)">
       <use href="#knick-star-rear"/>
     </g>
-    <use href="#knick-star-window" fill="url(#knick-star-frost)"/>
-    <use href="#knick-star-window" fill="none" stroke="url(#knick-star-edge)" stroke-width="0.95"/>
+    <g mask="url(#knick-star-outside)">
+      <use href="#knick-star-window" transform="translate(0.16 0.48)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#knick-star-inside)">
+      <g filter="url(#knick-star-diffuse)" transform="translate(.12 .36)">
+        <use href="#knick-star-rear"/>
+      </g>
+      <use href="#knick-star-window" fill="url(#knick-star-frost)"/>
+      <use href="#knick-star-window" fill="none" stroke="url(#knick-star-bevel)" stroke-width="0.58" stroke-linejoin="round"/>
+      <path d="m12 1.91.02 10.36 2.92-4.2Zm.02 10.36 5.98 8.11-1.24-6.71Zm0 0L6 20.38l6-3.26Z" fill="#626270" opacity=".18"/>
+    </g>
+    <path d="m5.98 9.67 4.22-.65 1.87-3.72" fill="none" stroke="url(#knick-star-edge)" stroke-width="0.62" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <path d="m5.98 9.67 4.22-.65 1.87-3.72" fill="none" stroke="url(#knick-star-edge)" stroke-width="0.62" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

@@ -23,22 +23,49 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-layout-list-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#a9a9b4"/>
-      <stop offset=".5" stop-color="#777784"/>
-      <stop offset="1" stop-color="#4e4e58"/>
+    <linearGradient id="kg-layout-list-smoke" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#b5b5be"/>
+      <stop offset="0.27" stop-color="#898993"/>
+      <stop offset="0.66" stop-color="#64646f"/>
+      <stop offset="1" stop-color="#464650"/>
     </linearGradient>
-    <linearGradient id="kg-layout-list-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-layout-list-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-layout-list-window" d="M5.3 3.45H18.7Q21.3 3.45 21.3 6.05V17.95Q21.3 20.55 18.7 20.55H5.3Q2.7 20.55 2.7 17.95V6.05Q2.7 3.45 5.3 3.45ZM5.3 5.2Q4.45 5.2 4.45 6.05V17.95Q4.45 18.8 5.3 18.8H18.7Q19.55 18.8 19.55 17.95V6.05Q19.55 5.2 18.7 5.2Z"/>
     <g id="kg-layout-list-rear">
-      <path d="M5.3 3.45H18.7Q21.3 3.45 21.3 6.05V17.95Q21.3 20.55 18.7 20.55H5.3Q2.7 20.55 2.7 17.95V6.05Q2.7 3.45 5.3 3.45ZM5.3 5.2Q4.45 5.2 4.45 6.05V17.95Q4.45 18.8 5.3 18.8H18.7Q19.55 18.8 19.55 17.95V6.05Q19.55 5.2 18.7 5.2Z" fill="url(#kg-layout-list-smoke)"/>
-      <path d="M11 15.35H17.15Q17.7 15.35 17.7 15.9V16.4Q17.7 16.95 17.15 16.95H11Q10.45 16.95 10.45 16.4V15.9Q10.45 15.35 11 15.35ZM11 7.05H17.15Q17.7 7.05 17.7 7.6V8.1Q17.7 8.65 17.15 8.65H11Q10.45 8.65 10.45 8.1V7.6Q10.45 7.05 11 7.05ZM11 11.2H17.15Q17.7 11.2 17.7 11.75V12.25Q17.7 12.8 17.15 12.8H11Q10.45 12.8 10.45 12.25V11.75Q10.45 11.2 11 11.2ZM6.78 10.9H8.22Q8.75 10.9 8.75 11.43V12.57Q8.75 13.1 8.22 13.1H6.78Q6.25 13.1 6.25 12.57V11.43Q6.25 10.9 6.78 10.9ZM6.78 6.75H8.22Q8.75 6.75 8.75 7.28V8.42Q8.75 8.95 8.22 8.95H6.78Q6.25 8.95 6.25 8.42V7.28Q6.25 6.75 6.78 6.75ZM6.78 15.05H8.22Q8.75 15.05 8.75 15.58V16.72Q8.75 17.25 8.22 17.25H6.78Q6.25 17.25 6.25 16.72V15.58Q6.25 15.05 6.78 15.05Z" fill="url(#kg-layout-list-metal)"/>
+      <use href="#kg-layout-list-window" transform="translate(0.07 0.27)" fill="#55555f"/>
+      <path d="M5.3 3.45H18.7Q21.3 3.45 21.3 6.05V17.95Q21.3 20.55 18.7 20.55H5.3Q2.7 20.55 2.7 17.95V6.05Q2.7 3.45 5.3 3.45ZM5.3 5.2Q4.45 5.2 4.45 6.05V17.95Q4.45 18.8 5.3 18.8H18.7Q19.55 18.8 19.55 17.95V6.05Q19.55 5.2 18.7 5.2Z" fill="url(#kg-layout-list-smoke)" stroke="url(#kg-layout-list-bevel)" stroke-width="0.19" stroke-linejoin="round"/>
+      <path d="M11 15.35H17.15Q17.7 15.35 17.7 15.9V16.4Q17.7 16.95 17.15 16.95H11Q10.45 16.95 10.45 16.4V15.9Q10.45 15.35 11 15.35ZM11 7.05H17.15Q17.7 7.05 17.7 7.6V8.1Q17.7 8.65 17.15 8.65H11Q10.45 8.65 10.45 8.1V7.6Q10.45 7.05 11 7.05ZM11 11.2H17.15Q17.7 11.2 17.7 11.75V12.25Q17.7 12.8 17.15 12.8H11Q10.45 12.8 10.45 12.25V11.75Q10.45 11.2 11 11.2ZM6.78 10.9H8.22Q8.75 10.9 8.75 11.43V12.57Q8.75 13.1 8.22 13.1H6.78Q6.25 13.1 6.25 12.57V11.43Q6.25 10.9 6.78 10.9ZM6.78 6.75H8.22Q8.75 6.75 8.75 7.28V8.42Q8.75 8.95 8.22 8.95H6.78Q6.25 8.95 6.25 8.42V7.28Q6.25 6.75 6.78 6.75ZM6.78 15.05H8.22Q8.75 15.05 8.75 15.58V16.72Q8.75 17.25 8.22 17.25H6.78Q6.25 17.25 6.25 16.72V15.58Q6.25 15.05 6.78 15.05Z" fill="url(#kg-layout-list-metal)" stroke="url(#kg-layout-list-bevel)" stroke-width="0.17" stroke-linejoin="round"/>
     </g>
-    <g id="kg-layout-list-art"><use href="#kg-layout-list-rear"/></g>
+    <linearGradient id="kg-layout-list-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-layout-list-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.11" dy="0.36"/>
+      <feGaussianBlur stdDeviation="0.25"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.22"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-layout-list-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-layout-list-window" fill="white"/>
+      <use href="#kg-layout-list-window" fill="black" transform="translate(0.12 0.18)"/>
+    </mask>
+    <g id="kg-layout-list-art"><g filter="url(#kg-layout-list-cast)">
+    <use href="#kg-layout-list-rear"/>
+    <use href="#kg-layout-list-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-layout-list-shoulder)"/>
+  </g></g>
     <filter id="kg-layout-list-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-layout-list-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-layout-list-art" filter="url(#kg-layout-list-halo)"/></mask><radialGradient id="kg-layout-list-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-layout-list-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-layout-list-glass"><use href="#kg-layout-list-window"/></clipPath><filter id="kg-layout-list-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-layout-list-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>

@@ -24,19 +24,38 @@ SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.37}.kg-rim{opacity:.45}</style>
   <defs>
     <path id="kg-align-left-window" d="M3 3.55H21Q21.52 3.55 21.88 3.92Q22.25 4.28 22.25 4.8Q22.25 5.32 21.88 5.68Q21.52 6.05 21 6.05H3Q2.48 6.05 2.12 5.68Q1.75 5.32 1.75 4.8Q1.75 4.28 2.12 3.92Q2.48 3.55 3 3.55ZM3 13.15H21Q21.52 13.15 21.88 13.52Q22.25 13.88 22.25 14.4Q22.25 14.92 21.88 15.28Q21.52 15.65 21 15.65H3Q2.48 15.65 2.12 15.28Q1.75 14.92 1.75 14.4Q1.75 13.88 2.12 13.52Q2.48 13.15 3 13.15ZM3 8.35H15Q15.52 8.35 15.88 8.72Q16.25 9.08 16.25 9.6Q16.25 10.12 15.88 10.48Q15.52 10.85 15 10.85H3Q2.48 10.85 2.12 10.48Q1.75 10.12 1.75 9.6Q1.75 9.08 2.12 8.72Q2.48 8.35 3 8.35ZM3 17.95H15Q15.52 17.95 15.88 18.32Q16.25 18.68 16.25 19.2Q16.25 19.72 15.88 20.08Q15.52 20.45 15 20.45H3Q2.48 20.45 2.12 20.08Q1.75 19.72 1.75 19.2Q1.75 18.68 2.12 18.32Q2.48 17.95 3 17.95Z"/>
-    <linearGradient id="kg-align-left-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="kg-align-left-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="kg-align-left-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="kg-align-left-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
-    <g id="kg-align-left-art"><use id="kg-align-left-rear" href="#kg-align-left-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#kg-align-left-window" fill="url(#kg-align-left-face)" stroke="url(#kg-align-left-rim)" stroke-width=".34"/></g>
+    <filter id="kg-align-left-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.08" dy="0.28"/>
+      <feGaussianBlur stdDeviation="0.2"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.22"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-align-left-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-align-left-window" fill="white"/>
+      <use href="#kg-align-left-window" fill="black" transform="translate(0.13 0.2)"/>
+    </mask>
+    <g id="kg-align-left-art"><g filter="url(#kg-align-left-cast)">
+    <use id="kg-align-left-rear" href="#kg-align-left-window" transform="translate(0.06 0.35)" fill="#55555f"/>
+    <use href="#kg-align-left-window" fill="url(#kg-align-left-face)" stroke="url(#kg-align-left-bevel)" stroke-width="0.19" stroke-linejoin="round"/>
+    <use href="#kg-align-left-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-align-left-shoulder)"/>
+  </g></g>
     <clipPath id="kg-align-left-glass"><use href="#kg-align-left-window"/></clipPath><filter id="kg-align-left-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-align-left-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-align-left-art"/>

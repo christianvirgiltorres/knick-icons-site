@@ -23,48 +23,45 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-folder-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <path id="kg-folder-rear" d="M2.12 7.11q0-2.82 2.69-2.82h4.4l2.17 2.21h6.79q2.48 0 2.48 2.55v3.14l-1.72 6.36H4.7q-1.39 0-1.57-1.54l-1.01-7.39Z"/>
+    <path id="kg-folder-window" d="M4.58 9.4h15.85q1.54 0 1.27 1.55l-1.42 7.52q-.47 2.15-2.54 2.15H5.43q-2.12 0-2.47-2.15l-.8-6.55q-.32-2.52 2.42-2.52Z"/>
+    <linearGradient id="kg-folder-inner" x1="0" y1="0" x2=".12" y2=".7">
+      <stop stop-color="#96969d"/>
+      <stop offset=".28" stop-color="#686870"/>
+      <stop offset=".65" stop-color="#36363e"/>
+      <stop offset="1" stop-color="#292930"/>
     </linearGradient>
-    <linearGradient id="kg-folder-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-folder-paper" x1="0" y1="0" x2=".02" y2=".7">
+      <stop stop-color="#ceced3"/>
+      <stop offset=".53" stop-color="#aaaab2"/>
+      <stop offset="1" stop-color="#75757f"/>
     </linearGradient>
-    <linearGradient id="kg-folder-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    <linearGradient id="kg-folder-face" x1=".18" y1="0" x2=".72" y2="1">
+      <stop stop-color="#e1e1e5"/>
+      <stop offset=".23" stop-color="#cccdd2"/>
+      <stop offset=".65" stop-color="#adaeb6"/>
+      <stop offset=".91" stop-color="#9c9da6"/>
+      <stop offset="1" stop-color="#91929c"/>
     </linearGradient>
-    <path id="kg-folder-window" d="M4.58 9.4h15.85q1.54 0 1.27 1.55l-1.42 7.52q-.47 2.15-2.54 2.15H5.43q-2.12 0-2.47-2.15l-.8-6.55q-.32-2.52 2.42-2.52Z" fill-rule="nonzero" clip-rule="nonzero"/>
-    <clipPath id="kg-folder-inside">
-      <use href="#kg-folder-window"/>
-    </clipPath>
-    <mask id="kg-folder-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
-      <rect width="24" height="24" fill="white"/>
-      <use href="#kg-folder-window" fill="black"/>
-    </mask>
-    <filter id="kg-folder-diffuse" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1.17"/>
+    <linearGradient id="kg-folder-face-rim" x1=".22" y1="0" x2=".46" y2="1">
+      <stop stop-color="#fbfbfd"/>
+      <stop offset=".36" stop-color="#dadbe0"/>
+      <stop offset=".82" stop-color="#9b9ba5"/>
+      <stop offset="1" stop-color="#82838e"/>
+    </linearGradient>
+    <filter id="kg-folder-soft" filterUnits="userSpaceOnUse" x="0" y="2" width="24" height="21" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation=".48"/>
     </filter>
-    <g id="kg-folder-rear">
-      <path d="M2.12 7.11q0-2.82 2.69-2.82h4.4l2.17 2.21h6.79q2.48 0 2.48 2.55v8.79H2.12Z" fill="url(#kg-folder-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
-    </g>
-    <g id="kg-folder-art"><g mask="url(#kg-folder-outside)">
-    <use href="#kg-folder-rear"/>
+    <clipPath id="kg-folder-pocket"><use href="#kg-folder-rear"/></clipPath>
+    <g id="kg-folder-art"><use href="#kg-folder-window" fill="#191921" opacity=".25" transform="translate(.24 .82)" filter="url(#kg-folder-soft)"/>
+  <use href="#kg-folder-rear" fill="url(#kg-folder-inner)" stroke="#787881" stroke-width=".20" stroke-linejoin="round"/>
+  <path d="M2.4 6.83q.09-2.27 2.49-2.28h4.17l2.07 2.08" fill="none" stroke="#e4e4e9" stroke-opacity=".6" stroke-width=".26" stroke-linecap="round"/>
+  <g clip-path="url(#kg-folder-pocket)">
+    <path d="M3.14 9.8 3.4 8.65q.17-.78 1.08-.82l13.68-.53q1.02-.04 1.15.96l.28 2.48Z" fill="url(#kg-folder-paper)" stroke="#ececf0" stroke-width=".19"/>
+    <use href="#kg-folder-window" fill="#222229" opacity=".76" transform="translate(.13 -.24)" filter="url(#kg-folder-soft)"/>
   </g>
-  <g clip-path="url(#kg-folder-inside)">
-    <g filter="url(#kg-folder-diffuse)" transform="translate(.12 .36)">
-      <use href="#kg-folder-rear"/>
-    </g>
-    <use href="#kg-folder-window" fill="url(#kg-folder-frost)"/>
-    <use href="#kg-folder-window" fill="none" stroke="url(#kg-folder-edge)" stroke-width="0.95"/>
-    <path d="M4.72 10.5h10.96" fill="none" stroke="url(#kg-folder-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
-  </g></g>
+  <use href="#kg-folder-window" transform="translate(.04 .36)" fill="#70717c"/>
+  <use href="#kg-folder-window" fill="url(#kg-folder-face)" stroke="url(#kg-folder-face-rim)" stroke-width=".23"/></g>
     <clipPath id="kg-folder-glass"><use href="#kg-folder-window"/></clipPath><filter id="kg-folder-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-folder-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-folder-art"/>

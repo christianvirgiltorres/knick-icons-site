@@ -23,16 +23,17 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-edit-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-edit-graphite" x1="0" y1="0" x2="1" y2=".24">
+      <stop offset="0" stop-color="#55555f"/>
+      <stop offset="0.24" stop-color="#a4a4ac"/>
+      <stop offset="0.66" stop-color="#797982"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-edit-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
+    <linearGradient id="kg-edit-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
     <linearGradient id="kg-edit-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
@@ -55,17 +56,39 @@ SOFTWARE.</metadata>
       <path d="M13.82 5.3l2.04-2.04q1.67-1.68 3.39.03l1.44 1.44q1.56 1.6 0 3.2l-2.07 2.09Z" fill="url(#kg-edit-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
       <path d="m3 21.13 1.65-6.45 4.75 4.69Z" fill="url(#kg-edit-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
     </g>
-    <g id="kg-edit-art"><g mask="url(#kg-edit-outside)">
-    <use href="#kg-edit-rear"/>
-  </g>
-  <g clip-path="url(#kg-edit-inside)">
-    <g filter="url(#kg-edit-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-edit-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-edit-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.18" dy="0.62"/>
+      <feGaussianBlur stdDeviation="0.48"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-edit-art"><g filter="url(#kg-edit-cast)">
+    <g mask="url(#kg-edit-outside)">
       <use href="#kg-edit-rear"/>
     </g>
-    <use href="#kg-edit-window" fill="url(#kg-edit-frost)"/>
-    <use href="#kg-edit-window" fill="none" stroke="url(#kg-edit-edge)" stroke-width="0.95"/>
-  </g>
-  <path d="m6.76 14.38 7.73-7.72" fill="none" stroke="url(#kg-edit-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g mask="url(#kg-edit-outside)">
+      <use href="#kg-edit-window" transform="translate(0.17 0.5)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-edit-inside)">
+      <g filter="url(#kg-edit-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-edit-rear"/>
+      </g>
+      <use href="#kg-edit-window" fill="url(#kg-edit-frost)"/>
+      <use href="#kg-edit-window" fill="none" stroke="url(#kg-edit-bevel)" stroke-width="0.6" stroke-linejoin="round"/>
+    </g>
+    <path d="m6.76 14.38 7.73-7.72" fill="none" stroke="url(#kg-edit-edge)" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
     <clipPath id="kg-edit-glass"><use href="#kg-edit-window"/></clipPath><filter id="kg-edit-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-edit-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-edit-art"/>

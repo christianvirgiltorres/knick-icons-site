@@ -23,22 +23,49 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{opacity:0.30}.kg-rim{opacity:.45}</style>
   <defs>
-    <linearGradient id="kg-folder-tree-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#a9a9b4"/>
-      <stop offset=".5" stop-color="#777784"/>
-      <stop offset="1" stop-color="#4e4e58"/>
+    <linearGradient id="kg-folder-tree-smoke" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#b5b5be"/>
+      <stop offset="0.27" stop-color="#898993"/>
+      <stop offset="0.66" stop-color="#64646f"/>
+      <stop offset="1" stop-color="#464650"/>
     </linearGradient>
-    <linearGradient id="kg-folder-tree-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-folder-tree-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-folder-tree-window" d="M5.94 7.6V12.71H9.35Q9.7 12.71 9.94 12.96Q10.19 13.2 10.19 13.55Q10.19 13.9 9.94 14.14Q9.7 14.39 9.35 14.39H5.94V18.71H9.35Q9.7 18.71 9.94 18.96Q10.19 19.2 10.19 19.55Q10.19 19.9 9.94 20.14Q9.7 20.39 9.35 20.39H5.1Q4.75 20.39 4.51 20.14Q4.26 19.9 4.26 19.55V7.6Q4.26 7.25 4.51 7.01Q4.75 6.76 5.1 6.76Q5.45 6.76 5.69 7.01Q5.94 7.25 5.94 7.6Z"/>
     <g id="kg-folder-tree-rear">
-      <path d="M5.94 7.6V12.71H9.35Q9.7 12.71 9.94 12.96Q10.19 13.2 10.19 13.55Q10.19 13.9 9.94 14.14Q9.7 14.39 9.35 14.39H5.94V18.71H9.35Q9.7 18.71 9.94 18.96Q10.19 19.2 10.19 19.55Q10.19 19.9 9.94 20.14Q9.7 20.39 9.35 20.39H5.1Q4.75 20.39 4.51 20.14Q4.26 19.9 4.26 19.55V7.6Q4.26 7.25 4.51 7.01Q4.75 6.76 5.1 6.76Q5.45 6.76 5.69 7.01Q5.94 7.25 5.94 7.6Z" fill="url(#kg-folder-tree-smoke)"/>
-      <path d="M9.97 11.17H20.23Q21.1 11.17 21.1 12.04V14.35Q21.1 15.22 20.23 15.22H9.97Q9.1 15.22 9.1 14.35V12.04Q9.1 11.17 9.97 11.17ZM2.65 4.7Q2.65 3.9 3.45 3.9H6.35L7.65 5.15H10.65Q11.3 5.15 11.3 5.9V8.82Q11.3 9.47 10.55 9.47H3.38Q2.65 9.47 2.65 8.65ZM9.97 17.55H17.08Q17.95 17.55 17.95 18.42V20.73Q17.95 21.6 17.08 21.6H9.97Q9.1 21.6 9.1 20.73V18.42Q9.1 17.55 9.97 17.55Z" fill="url(#kg-folder-tree-metal)"/>
+      <use href="#kg-folder-tree-window" transform="translate(0.06 0.25)" fill="#55555f"/>
+      <path d="M5.94 7.6V12.71H9.35Q9.7 12.71 9.94 12.96Q10.19 13.2 10.19 13.55Q10.19 13.9 9.94 14.14Q9.7 14.39 9.35 14.39H5.94V18.71H9.35Q9.7 18.71 9.94 18.96Q10.19 19.2 10.19 19.55Q10.19 19.9 9.94 20.14Q9.7 20.39 9.35 20.39H5.1Q4.75 20.39 4.51 20.14Q4.26 19.9 4.26 19.55V7.6Q4.26 7.25 4.51 7.01Q4.75 6.76 5.1 6.76Q5.45 6.76 5.69 7.01Q5.94 7.25 5.94 7.6Z" fill="url(#kg-folder-tree-smoke)" stroke="url(#kg-folder-tree-bevel)" stroke-width="0.18" stroke-linejoin="round"/>
+      <path d="M9.97 11.17H20.23Q21.1 11.17 21.1 12.04V14.35Q21.1 15.22 20.23 15.22H9.97Q9.1 15.22 9.1 14.35V12.04Q9.1 11.17 9.97 11.17ZM2.65 4.7Q2.65 3.9 3.45 3.9H6.35L7.65 5.15H10.65Q11.3 5.15 11.3 5.9V8.82Q11.3 9.47 10.55 9.47H3.38Q2.65 9.47 2.65 8.65ZM9.97 17.55H17.08Q17.95 17.55 17.95 18.42V20.73Q17.95 21.6 17.08 21.6H9.97Q9.1 21.6 9.1 20.73V18.42Q9.1 17.55 9.97 17.55Z" fill="url(#kg-folder-tree-metal)" stroke="url(#kg-folder-tree-bevel)" stroke-width="0.27" stroke-linejoin="round"/>
     </g>
-    <g id="kg-folder-tree-art"><use href="#kg-folder-tree-rear"/></g>
+    <linearGradient id="kg-folder-tree-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-folder-tree-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.1" dy="0.34"/>
+      <feGaussianBlur stdDeviation="0.23"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.22"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-folder-tree-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-folder-tree-window" fill="white"/>
+      <use href="#kg-folder-tree-window" fill="black" transform="translate(0.11 0.17)"/>
+    </mask>
+    <g id="kg-folder-tree-art"><g filter="url(#kg-folder-tree-cast)">
+    <use href="#kg-folder-tree-rear"/>
+    <use href="#kg-folder-tree-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-folder-tree-shoulder)"/>
+  </g></g>
     <clipPath id="kg-folder-tree-glass"><use href="#kg-folder-tree-window"/></clipPath><filter id="kg-folder-tree-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-folder-tree-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-folder-tree-art"/>

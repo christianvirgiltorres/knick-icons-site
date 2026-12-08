@@ -23,22 +23,55 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.5;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.30}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-split-vertical-smoke" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#a9a9b4"/>
-      <stop offset=".5" stop-color="#777784"/>
-      <stop offset="1" stop-color="#4e4e58"/>
+    <linearGradient id="kg-split-vertical-smoke" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#b5b5be"/>
+      <stop offset="0.27" stop-color="#898993"/>
+      <stop offset="0.66" stop-color="#64646f"/>
+      <stop offset="1" stop-color="#464650"/>
     </linearGradient>
-    <linearGradient id="kg-split-vertical-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-split-vertical-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-split-vertical-window" d="M5.1 3.6H18.9Q21.55 3.6 21.55 6.25V17.75Q21.55 20.4 18.9 20.4H5.1Q2.45 20.4 2.45 17.75V6.25Q2.45 3.6 5.1 3.6ZM5.1 5.35Q4.2 5.35 4.2 6.25V17.75Q4.2 18.65 5.1 18.65H18.9Q19.8 18.65 19.8 17.75V6.25Q19.8 5.35 18.9 5.35Z"/>
     <g id="kg-split-vertical-rear">
-      <path d="M5.1 3.6H18.9Q21.55 3.6 21.55 6.25V17.75Q21.55 20.4 18.9 20.4H5.1Q2.45 20.4 2.45 17.75V6.25Q2.45 3.6 5.1 3.6ZM5.1 5.35Q4.2 5.35 4.2 6.25V17.75Q4.2 18.65 5.1 18.65H18.9Q19.8 18.65 19.8 17.75V6.25Q19.8 5.35 18.9 5.35Z" fill="url(#kg-split-vertical-smoke)"/>
-      <path d="M6.82 11.05H17.18Q18.13 11.05 18.13 12Q18.13 12.95 17.18 12.95H6.82Q5.87 12.95 5.87 12Q5.87 11.05 6.82 11.05Z" fill="url(#kg-split-vertical-metal)" transform="rotate(90 12 12)"/>
+      <use href="#kg-split-vertical-window" transform="translate(0.08 0.3)" fill="#55555f"/>
+      <path d="M5.1 3.6H18.9Q21.55 3.6 21.55 6.25V17.75Q21.55 20.4 18.9 20.4H5.1Q2.45 20.4 2.45 17.75V6.25Q2.45 3.6 5.1 3.6ZM5.1 5.35Q4.2 5.35 4.2 6.25V17.75Q4.2 18.65 5.1 18.65H18.9Q19.8 18.65 19.8 17.75V6.25Q19.8 5.35 18.9 5.35Z" fill="url(#kg-split-vertical-smoke)" stroke="url(#kg-split-vertical-bevel)" stroke-width="0.19" stroke-linejoin="round" filter="url(#kg-split-vertical-contact)"/>
+      <path d="M6.82 11.05H17.18Q18.13 11.05 18.13 12Q18.13 12.95 17.18 12.95H6.82Q5.87 12.95 5.87 12Q5.87 11.05 6.82 11.05Z" fill="url(#kg-split-vertical-metal)" transform="rotate(90 12 12)" stroke="url(#kg-split-vertical-bevel)" stroke-width="0.19" stroke-linejoin="round" filter="url(#kg-split-vertical-contact)"/>
     </g>
-    <g id="kg-split-vertical-art"><use href="#kg-split-vertical-rear"/></g>
+    <linearGradient id="kg-split-vertical-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-split-vertical-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.12" dy="0.41"/>
+      <feGaussianBlur stdDeviation="0.25"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="kg-split-vertical-contact" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.08" dy="0.53"/>
+      <feGaussianBlur stdDeviation="0.27"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.43"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-split-vertical-art"><g filter="url(#kg-split-vertical-cast)">
+    <use href="#kg-split-vertical-rear"/>
+  </g></g>
     <clipPath id="kg-split-vertical-glass"><use href="#kg-split-vertical-window"/></clipPath><filter id="kg-split-vertical-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#2c2c30"/><feComposite in2="c" operator="in"/></filter><filter id="kg-split-vertical-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#ffffff"/><feComposite in2="e" operator="in"/></filter>
   </defs>
   <use href="#kg-split-vertical-art"/>

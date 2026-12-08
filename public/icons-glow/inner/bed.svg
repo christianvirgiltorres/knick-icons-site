@@ -23,22 +23,17 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-bed-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="kg-bed-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="kg-bed-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
-    <linearGradient id="kg-bed-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
-      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
-      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#5e5e68" stop-opacity="0.18"/>
+    <linearGradient id="kg-bed-frost" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
     </linearGradient>
     <path id="kg-bed-window" d="M2.74 12.09h18.52v5.41H2.74Z" fill-rule="nonzero" clip-rule="nonzero"/>
     <clipPath id="kg-bed-inside">
@@ -57,15 +52,37 @@ SOFTWARE.</metadata>
       <path d="M5.9 8.5h1.96a1.55 1.55 0 0 1 1.55 1.55v0.78a1.55 1.55 0 0 1 -1.55 1.55h-1.96a1.55 1.55 0 0 1 -1.55 -1.55v-0.78a1.55 1.55 0 0 1 1.55 -1.55Z" fill="url(#kg-bed-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
       <path d="M10.24 9.76h7.26q3.68 0 3.68 4.1H10.24Z" fill="url(#kg-bed-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
     </g>
-    <g id="kg-bed-art"><g mask="url(#kg-bed-outside)">
-    <use href="#kg-bed-rear"/>
-  </g>
-  <g clip-path="url(#kg-bed-inside)">
-    <g filter="url(#kg-bed-diffuse)" transform="translate(.12 .36)">
+    <linearGradient id="kg-bed-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-bed-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.17" dy="0.58"/>
+      <feGaussianBlur stdDeviation="0.44"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <g id="kg-bed-art"><g filter="url(#kg-bed-cast)">
+    <g mask="url(#kg-bed-outside)">
       <use href="#kg-bed-rear"/>
     </g>
-    <use href="#kg-bed-window" fill="url(#kg-bed-frost)"/>
-    <use href="#kg-bed-window" fill="none" stroke="url(#kg-bed-edge)" stroke-width="0.95"/>
+    <g mask="url(#kg-bed-outside)">
+      <use href="#kg-bed-window" transform="translate(0.16 0.47)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#kg-bed-inside)">
+      <g filter="url(#kg-bed-diffuse)" transform="translate(.12 .36)">
+        <use href="#kg-bed-rear"/>
+      </g>
+      <use href="#kg-bed-window" fill="url(#kg-bed-frost)"/>
+      <use href="#kg-bed-window" fill="none" stroke="url(#kg-bed-bevel)" stroke-width="0.57" stroke-linejoin="round"/>
+    </g>
   </g></g>
     <clipPath id="kg-bed-glass"><use href="#kg-bed-window"/></clipPath><filter id="kg-bed-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-bed-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>

@@ -23,16 +23,42 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
   <defs>
-    <linearGradient id="kg-binary-metal" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="17" y2="21">
-      <stop offset="0" stop-color="#c4c4cb"/>
-      <stop offset=".5" stop-color="#8f8f9a"/>
-      <stop offset="1" stop-color="#585863"/>
+    <linearGradient id="kg-binary-metal" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#d4d4da"/>
+      <stop offset="0.27" stop-color="#aaaab4"/>
+      <stop offset="0.66" stop-color="#82828e"/>
+      <stop offset="1" stop-color="#555561"/>
     </linearGradient>
     <path id="kg-binary-window" d="M6.85 5.1Q10.45 5.1 10.45 8.7V15.3Q10.45 18.9 6.85 18.9Q3.25 18.9 3.25 15.3V8.7Q3.25 5.1 6.85 5.1ZM13.15 7.9 16.32 4.85Q16.62 4.57 17.02 4.58Q17.42 4.58 17.7 4.87Q17.98 5.16 17.98 5.55V17.48H19.7Q20.1 17.48 20.39 17.76Q20.67 18.05 20.67 18.45Q20.67 18.85 20.39 19.14Q20.1 19.42 19.7 19.43H14.25Q13.85 19.42 13.56 19.14Q13.27 18.85 13.27 18.45Q13.27 18.05 13.56 17.76Q13.85 17.48 14.25 17.48H16.02V7.84L14.51 9.3Q14.21 9.58 13.81 9.57Q13.41 9.57 13.13 9.28Q12.85 8.98 12.86 8.58Q12.86 8.18 13.15 7.9ZM6.85 6.95Q5.1 6.95 5.1 8.7V15.3Q5.1 17.05 6.85 17.05Q8.6 17.05 8.6 15.3V8.7Q8.6 6.95 6.85 6.95Z"/>
     <g id="kg-binary-rear">
-      <path d="M6.85 5.1Q10.45 5.1 10.45 8.7V15.3Q10.45 18.9 6.85 18.9Q3.25 18.9 3.25 15.3V8.7Q3.25 5.1 6.85 5.1ZM13.15 7.9 16.32 4.85Q16.62 4.57 17.02 4.58Q17.42 4.58 17.7 4.87Q17.98 5.16 17.98 5.55V17.48H19.7Q20.1 17.48 20.39 17.76Q20.67 18.05 20.67 18.45Q20.67 18.85 20.39 19.14Q20.1 19.42 19.7 19.43H14.25Q13.85 19.42 13.56 19.14Q13.27 18.85 13.27 18.45Q13.27 18.05 13.56 17.76Q13.85 17.48 14.25 17.48H16.02V7.84L14.51 9.3Q14.21 9.58 13.81 9.57Q13.41 9.57 13.13 9.28Q12.85 8.98 12.86 8.58Q12.86 8.18 13.15 7.9ZM6.85 6.95Q5.1 6.95 5.1 8.7V15.3Q5.1 17.05 6.85 17.05Q8.6 17.05 8.6 15.3V8.7Q8.6 6.95 6.85 6.95Z" fill="url(#kg-binary-metal)"/>
+      <use href="#kg-binary-window" transform="translate(0.05 0.19)" fill="#55555f"/>
+      <path d="M6.85 5.1Q10.45 5.1 10.45 8.7V15.3Q10.45 18.9 6.85 18.9Q3.25 18.9 3.25 15.3V8.7Q3.25 5.1 6.85 5.1ZM13.15 7.9 16.32 4.85Q16.62 4.57 17.02 4.58Q17.42 4.58 17.7 4.87Q17.98 5.16 17.98 5.55V17.48H19.7Q20.1 17.48 20.39 17.76Q20.67 18.05 20.67 18.45Q20.67 18.85 20.39 19.14Q20.1 19.42 19.7 19.43H14.25Q13.85 19.42 13.56 19.14Q13.27 18.85 13.27 18.45Q13.27 18.05 13.56 17.76Q13.85 17.48 14.25 17.48H16.02V7.84L14.51 9.3Q14.21 9.58 13.81 9.57Q13.41 9.57 13.13 9.28Q12.85 8.98 12.86 8.58Q12.86 8.18 13.15 7.9ZM6.85 6.95Q5.1 6.95 5.1 8.7V15.3Q5.1 17.05 6.85 17.05Q8.6 17.05 8.6 15.3V8.7Q8.6 6.95 6.85 6.95Z" fill="url(#kg-binary-metal)" stroke="url(#kg-binary-bevel)" stroke-width="0.13" stroke-linejoin="round"/>
     </g>
-    <g id="kg-binary-art"><use href="#kg-binary-rear"/></g>
+    <linearGradient id="kg-binary-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-binary-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.07" dy="0.25"/>
+      <feGaussianBlur stdDeviation="0.17"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.22"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-binary-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-binary-window" fill="white"/>
+      <use href="#kg-binary-window" fill="black" transform="translate(0.12 0.18)"/>
+    </mask>
+    <g id="kg-binary-art"><g filter="url(#kg-binary-cast)">
+    <use href="#kg-binary-rear"/>
+    <use href="#kg-binary-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-binary-shoulder)"/>
+  </g></g>
     <filter id="kg-binary-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-binary-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-binary-art" filter="url(#kg-binary-halo)"/></mask><radialGradient id="kg-binary-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-binary-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
     <clipPath id="kg-binary-glass"><use href="#kg-binary-window"/></clipPath><filter id="kg-binary-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-binary-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
   </defs>

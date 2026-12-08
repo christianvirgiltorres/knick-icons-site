@@ -23,19 +23,38 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <path id="kg-arrow-undo-window" d="M10.01 5.24 7.55 7.65H11.2Q20.85 7.65 21.65 18.49Q21.69 19.09 21.3 19.55Q20.91 20 20.31 20.05Q19.71 20.09 19.25 19.7Q18.8 19.31 18.75 18.71Q18.15 10.55 11.2 10.55H7.55L10.01 12.96Q10.44 13.38 10.45 13.99Q10.46 14.59 10.04 15.01Q9.62 15.44 9.01 15.45Q8.41 15.46 7.99 15.04L2.99 10.14Q2.97 10.13 2.96 10.11Q2.54 9.69 2.55 9.09Q2.56 8.48 2.99 8.06L7.99 3.16Q8.41 2.74 9.01 2.75Q9.62 2.76 10.04 3.19Q10.46 3.61 10.45 4.21Q10.44 4.82 10.01 5.24Z"/>
-    <linearGradient id="kg-arrow-undo-face" gradientUnits="userSpaceOnUse" x1="7" y1="4" x2="15" y2="21">
-      <stop stop-color="#b4b4bb"/>
-      <stop offset=".34" stop-color="#909097"/>
-      <stop offset=".66" stop-color="#74747c"/>
-      <stop offset="1" stop-color="#626269"/>
+    <linearGradient id="kg-arrow-undo-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
     </linearGradient>
-    <linearGradient id="kg-arrow-undo-rim" gradientUnits="userSpaceOnUse" x1="6" y1="5" x2="16" y2="20">
-      <stop stop-color="#f6f6f8" stop-opacity=".90"/>
-      <stop offset=".52" stop-color="#e6e6ea" stop-opacity=".46"/>
-      <stop offset="1" stop-color="#94949c" stop-opacity=".18"/>
+    <linearGradient id="kg-arrow-undo-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
     </linearGradient>
-    <g id="kg-arrow-undo-art"><use id="kg-arrow-undo-rear" href="#kg-arrow-undo-window" transform="translate(0 .65)" fill="#494950"/>
-  <use href="#kg-arrow-undo-window" fill="url(#kg-arrow-undo-face)" stroke="url(#kg-arrow-undo-rim)" stroke-width=".34"/></g>
+    <filter id="kg-arrow-undo-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.12" dy="0.42"/>
+      <feGaussianBlur stdDeviation="0.31"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-arrow-undo-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-arrow-undo-window" fill="white"/>
+      <use href="#kg-arrow-undo-window" fill="black" transform="translate(0.14 0.23)"/>
+    </mask>
+    <g id="kg-arrow-undo-art"><g filter="url(#kg-arrow-undo-cast)">
+    <use id="kg-arrow-undo-rear" href="#kg-arrow-undo-window" transform="translate(0.08 0.38)" fill="#55555f"/>
+    <use href="#kg-arrow-undo-window" fill="url(#kg-arrow-undo-face)" stroke="url(#kg-arrow-undo-bevel)" stroke-width="0.28" stroke-linejoin="round"/>
+    <use href="#kg-arrow-undo-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-arrow-undo-shoulder)"/>
+  </g></g>
     <filter id="kg-arrow-undo-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-arrow-undo-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-arrow-undo-art" filter="url(#kg-arrow-undo-halo)"/></mask><radialGradient id="kg-arrow-undo-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-arrow-undo-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
   </defs>
   <g mask="url(#kg-arrow-undo-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-arrow-undo-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-arrow-undo-shade)" opacity="0.6"/></g></g>

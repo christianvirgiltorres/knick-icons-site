@@ -22,17 +22,18 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
-    <linearGradient id="knick-balloon-graphite" gradientUnits="userSpaceOnUse" x1="9" y1="2" x2="13" y2="21">
-      <stop offset="0" stop-color="#85858a" stop-opacity="1"/>
-      <stop offset="0.38" stop-color="#626268" stop-opacity="1"/>
-      <stop offset="1" stop-color="#39393e" stop-opacity="1"/>
+    <linearGradient id="knick-balloon-graphite" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="16" y2="22">
+      <stop offset="0" stop-color="#a4a4ac"/>
+      <stop offset="0.27" stop-color="#797982"/>
+      <stop offset="0.66" stop-color="#55555f"/>
+      <stop offset="1" stop-color="#383841"/>
     </linearGradient>
-    <linearGradient id="knick-balloon-frost" gradientUnits="userSpaceOnUse" x1="8" y1="3" x2="13" y2="22">
-      <stop offset="0" stop-color="#eaeaec" stop-opacity="0.78"/>
-      <stop offset="0.32" stop-color="#e1e1e4" stop-opacity="0.74"/>
-      <stop offset="0.72" stop-color="#c9c9cd" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#a9a9af" stop-opacity="0.77"/>
-    </linearGradient>
+    <radialGradient id="knick-balloon-frost" cx=".31" cy=".22" r=".91">
+      <stop offset="0" stop-color="#e7e7ec" stop-opacity="0.94"/>
+      <stop offset="0.27" stop-color="#d2d2da" stop-opacity="0.88"/>
+      <stop offset="0.66" stop-color="#b6b7c0" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#9697a3" stop-opacity="0.92"/>
+    </radialGradient>
     <linearGradient id="knick-balloon-edge" gradientUnits="userSpaceOnUse" x1="8" y1="2" x2="15" y2="22">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
       <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.66"/>
@@ -56,16 +57,38 @@ SOFTWARE.</metadata>
       <path d="m12 16.35 1.68 2.67h-3.36Z" fill="url(#knick-balloon-graphite)" stroke="#85858c" stroke-opacity=".48" stroke-width=".22" stroke-linejoin="round"/>
       <circle cx="10.31" cy="7.59" r="3.4" fill="url(#knick-balloon-graphite)"/>
     </g>
+    <linearGradient id="knick-balloon-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="knick-balloon-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.17" dy="0.59"/>
+      <feGaussianBlur stdDeviation="0.56"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <g mask="url(#knick-balloon-outside)">
-    <use href="#knick-balloon-rear"/>
-  </g>
-  <g clip-path="url(#knick-balloon-inside)">
-    <g filter="url(#knick-balloon-diffuse)" transform="translate(.12 .36)">
+  <g filter="url(#knick-balloon-cast)">
+    <g mask="url(#knick-balloon-outside)">
       <use href="#knick-balloon-rear"/>
     </g>
-    <use href="#knick-balloon-window" fill="url(#knick-balloon-frost)"/>
-    <use href="#knick-balloon-window" fill="none" stroke="url(#knick-balloon-edge)" stroke-width="0.95"/>
+    <g mask="url(#knick-balloon-outside)">
+      <use href="#knick-balloon-window" transform="translate(0.16 0.48)" fill="#31313b" opacity=".37"/>
+    </g>
+    <g clip-path="url(#knick-balloon-inside)">
+      <g filter="url(#knick-balloon-diffuse)" transform="translate(.12 .36)">
+        <use href="#knick-balloon-rear"/>
+      </g>
+      <use href="#knick-balloon-window" fill="url(#knick-balloon-frost)"/>
+      <use href="#knick-balloon-window" fill="none" stroke="url(#knick-balloon-bevel)" stroke-width="0.62" stroke-linejoin="round"/>
+    </g>
+    <path d="M7.38 9.24Q7.31 6.43 9.81 5" fill="none" stroke="url(#knick-balloon-edge)" stroke-width="0.76" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <path d="M7.38 9.24Q7.31 6.43 9.81 5" fill="none" stroke="url(#knick-balloon-edge)" stroke-width="0.76" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
