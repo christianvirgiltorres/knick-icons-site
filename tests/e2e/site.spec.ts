@@ -62,6 +62,28 @@ test("search: ranks by name and keywords, and shows an empty state", async ({ pa
   await expect(page.getByTestId("result-count")).toHaveText(`${svgFiles.length} icons`);
 });
 
+test("family plates show actual-size controls and open the family in display order", async ({ page }) => {
+  await openPage(page);
+  const plates = page.getByRole("group", { name: "Featured icon families" });
+  const previous = plates.getByRole("button", { name: "Inspect Track Previous" });
+  await expect(previous.locator("img")).toHaveCSS("width", "24px");
+  await previous.click();
+  const sheet = page.getByTestId("icon-detail");
+  await expect(sheet.getByRole("heading", { name: "Track Previous" })).toBeVisible();
+  await sheet.getByRole("button", { name: "Next icon" }).click();
+  await expect(sheet.getByRole("heading", { name: "Play", exact: true })).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(previous).toBeFocused();
+  const tag = page.getByRole("combobox", { name: "Filter by tag" });
+  await tag.selectOption("media");
+  await expect(plates).toBeHidden();
+  await expect(page.getByTestId("icon-grid").locator('[data-icon="shuffle"]')).toBeVisible();
+  await tag.selectOption("");
+  await expect(plates).toBeVisible();
+  await page.getByTestId("icon-search").fill("rocket");
+  await expect(plates).toBeHidden();
+});
+
 test("detail sheet: copy SVG, copy React import, copy name, download", async ({ page }) => {
   await openPage(page);
   await page.getByTestId("icon-search").fill("rocket");
@@ -161,7 +183,7 @@ test("a11y basics: alt text, labels, names, contrast", async ({ page }) => {
     return {
       heroTail: ratio("#hero-title span"),
       eyebrowLight: ratio("#install .eyebrow"),
-      eyebrowStage: ratio("#icons .eyebrow"),
+      familyScale: ratio("#icons figcaption span:last-child"),
       count: ratio('[data-testid="result-count"]'),
       footer: ratio("footer p:last-child"),
     };

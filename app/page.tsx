@@ -15,10 +15,6 @@ export default function Home() {
         <Hero m={m} />
         <section id="icons" className="section on-stage" aria-labelledby="icons-title">
           <div className="container">
-            <p className="eyebrow">The collection</p>
-            <h2 id="icons-title" className="section-title">
-              {m.stats.iconCount} icons. <span className="tail">Search by name or use, then open one to copy or download it.</span>
-            </h2>
             <IconBrowser icons={m.icons} facets={m.facets} repo={m.source.repo} />
           </div>
         </section>

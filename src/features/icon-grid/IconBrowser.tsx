@@ -4,6 +4,7 @@ import type { Icon } from "@/lib/manifest/schema";
 import { searchIcons } from "@/lib/search";
 import { IconDetail } from "@/features/icon-detail/IconDetail";
 import { originalSrc, isLoadingShape } from "@/lib/loading-shapes";
+import { FamilyPlates } from "./FamilyPlates";
 import { GridGlow } from "./GridGlow";
 import styles from "./grid.module.css";
 
@@ -30,6 +31,7 @@ export function IconBrowser({ icons, facets, repo }: Props) {
   const [selected, setSelected] = useState<string | null>(null);
   const [hovered, setHovered] = useState<string | null>(null);
   const [focused, setFocused] = useState<string | null>(null);
+  const familyOrder = useRef<string[] | null>(null);
   const canHover = useRef(false);
   useEffect(() => {
     const mq = window.matchMedia("(hover: hover)");
@@ -71,6 +73,7 @@ export function IconBrowser({ icons, facets, repo }: Props) {
   }, []);
 
   const open = useCallback((name: string | null) => {
+    if (!name) familyOrder.current = null;
     setSelected(name);
     writeParams({ icon: name });
   }, []);
@@ -78,6 +81,11 @@ export function IconBrowser({ icons, facets, repo }: Props) {
   const step = useCallback(
     (dir: 1 | -1) => {
       if (!selected) return;
+      const family = familyOrder.current;
+      if (family?.includes(selected)) {
+        open(family[(family.indexOf(selected) + dir + family.length) % family.length]);
+        return;
+      }
       const list = results.length ? results : icons;
       const idx = list.findIndex((i) => i.name === selected);
       const next = list[(idx + dir + list.length) % list.length];
@@ -91,6 +99,7 @@ export function IconBrowser({ icons, facets, repo }: Props) {
   return (
     <div className={styles.browser}>
       <div className={styles.controls}>
+        <h2 id="icons-title" className={`section-title ${styles.title}`}>Icon library</h2>
         <label className={styles.search}>
           <span className="sr-only">Search icons</span>
           <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M8.5 3a5.5 5.5 0 1 0 3.4 9.83l3.63 3.64a.75.75 0 1 0 1.06-1.06l-3.64-3.63A5.5 5.5 0 0 0 8.5 3Zm-4 5.5a4 4 0 1 1 8 0 4 4 0 0 1-8 0Z" fill="currentColor" /></svg>
@@ -100,7 +109,7 @@ export function IconBrowser({ icons, facets, repo }: Props) {
             inputMode="search"
             autoComplete="off"
             spellCheck={false}
-            placeholder={`Search ${icons.length} icons by name or use`}
+            placeholder="Search icons"
             value={query}
             onChange={(e) => {
               setQuery(e.target.value);
@@ -110,16 +119,19 @@ export function IconBrowser({ icons, facets, repo }: Props) {
           />
           <kbd className={styles.kbd} aria-hidden="true">/</kbd>
         </label>
-        <div className={styles.facets} role="group" aria-label="Filter by tag">
-          <button type="button" aria-pressed={facet === null} onClick={() => setFacet(null)}>All</button>
-          {facets.map((f) => (
-            <button key={f.term} type="button" aria-pressed={facet === f.term} onClick={() => setFacet(facet === f.term ? null : f.term)}>
-              {f.term} <span aria-hidden="true">{f.count}</span>
-            </button>
-          ))}
-        </div>
+        <select className={styles.filter} aria-label="Filter by tag" value={facet ?? ""}
+          onChange={(event) => setFacet(event.target.value || null)}>
+          <option value="">All tags</option>
+          {facets.map(({ term, count }) => <option key={term} value={term}>{term} ({count})</option>)}
+        </select>
       </div>
 
+      {!query.trim() && !facet && (
+        <FamilyPlates byName={byName} onInspect={(name, family) => {
+          familyOrder.current = family;
+          open(name);
+        }} />
+      )}
       <p className={styles.count} aria-live="polite" data-testid="result-count">
         {results.length === icons.length ? `${icons.length} icons` : `${results.length} of ${icons.length} icons`}
       </p>

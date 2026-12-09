@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-repeat-title">
+  <title id="kg-repeat-title">Repeat (glow inner, dark surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <path id="kg-repeat-window" d="M15.65 2.65Q15.65 1.92 16.25 2.4L20.62 5.96Q21.2 6.45 20.62 6.94L16.25 10.51Q15.65 10.99 15.65 10.25V7.74H8.4Q5.1 7.74 5.1 11V12.2Q5.1 13.37 3.94 13.37Q2.77 13.37 2.77 12.2V11Q2.77 5.35 8.4 5.35H15.65ZM8.35 21.35Q8.35 22.08 7.75 21.6L3.38 18.04Q2.8 17.55 3.38 17.06L7.75 13.49Q8.35 13.01 8.35 13.75V16.26H15.6Q18.9 16.26 18.9 13V11.8Q18.9 10.63 20.06 10.63Q21.23 10.63 21.23 11.8V13Q21.23 18.65 15.6 18.65H8.35Z"/>
+    <linearGradient id="kg-repeat-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
+    </linearGradient>
+    <linearGradient id="kg-repeat-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-repeat-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.16" dy="0.54"/>
+      <feGaussianBlur stdDeviation="0.41"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-repeat-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-repeat-window" fill="white"/>
+      <use href="#kg-repeat-window" fill="black" transform="translate(0.17 0.29)"/>
+    </mask>
+    <g id="kg-repeat-art"><g filter="url(#kg-repeat-cast)">
+    <use id="kg-repeat-rear" href="#kg-repeat-window" transform="translate(0.11 0.45)" fill="#55555f"/>
+    <use href="#kg-repeat-window" fill="url(#kg-repeat-face)" stroke="url(#kg-repeat-bevel)" stroke-width="0.34" stroke-linejoin="round"/>
+    <use href="#kg-repeat-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-repeat-shoulder)"/>
+  </g></g>
+    <clipPath id="kg-repeat-glass"><use href="#kg-repeat-window"/></clipPath><filter id="kg-repeat-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-repeat-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <use href="#kg-repeat-art"/>
+  <g clip-path="url(#kg-repeat-glass)"><g class="kg-rim"><use href="#kg-repeat-window" filter="url(#kg-repeat-rim)"/></g><g class="kg-core"><use href="#kg-repeat-window" filter="url(#kg-repeat-core)"/></g></g>
+</svg>

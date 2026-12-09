@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 32 32" width="32" height="32" role="img" aria-labelledby="kg-microphone-off-title">
+  <title id="kg-microphone-off-title">Microphone Off (glow both, dark surface)</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-orbit,.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}</style>
+  <defs>
+    <path id="kg-microphone-off-window" d="M8.3 6A3.7 3.7 0 0 1 15.7 6V10.6A3.7 3.7 0 0 1 8.3 10.6ZM5.7 9.8Q6.7 9.8 6.7 10.85A5.3 5.3 0 0 0 17.3 10.85Q17.3 9.8 18.3 9.8Q19.35 9.8 19.35 10.85A7.4 7.4 0 0 1 13.1 18.1V19.8H15.5A.95.95 0 0 1 15.5 21.7H8.5A.95.95 0 0 1 8.5 19.8H10.9V18.1A7.4 7.4 0 0 1 4.65 10.85Q4.65 9.8 5.7 9.8Z"/>
+    <linearGradient id="kg-microphone-off-face" x1=".22" y1="0" x2=".70" y2="1">
+      <stop offset="0" stop-color="#c6c6ce"/>
+      <stop offset="0.27" stop-color="#a5a5af"/>
+      <stop offset="0.66" stop-color="#81818d"/>
+      <stop offset="1" stop-color="#60606b"/>
+    </linearGradient>
+    <linearGradient id="kg-microphone-off-bevel" x1=".15" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#fafafd" stop-opacity="0.93"/>
+      <stop offset="0.31" stop-color="#e5e5ec" stop-opacity="0.64"/>
+      <stop offset="0.7" stop-color="#898995" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#575763" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="kg-microphone-off-cast" filterUnits="userSpaceOnUse" x="-1" y="-1" width="26" height="26" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.16" dy="0.54"/>
+      <feGaussianBlur stdDeviation="0.41"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.29"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="kg-microphone-off-shoulder" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#kg-microphone-off-window" fill="white"/>
+      <use href="#kg-microphone-off-window" fill="black" transform="translate(0.17 0.29)"/>
+    </mask>
+    <mask id="kg-microphone-off-gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="white"/><path d="M3.9 3.9L20.2 20.2" stroke="black" stroke-width="4.1"/></mask>
+    <g id="kg-microphone-off-art"><g filter="url(#kg-microphone-off-cast)">
+    <g mask="url(#kg-microphone-off-gap)">
+    <use id="kg-microphone-off-rear" href="#kg-microphone-off-window" transform="translate(0.11 0.45)" fill="#55555f"/>
+    <use href="#kg-microphone-off-window" fill="url(#kg-microphone-off-face)" stroke="url(#kg-microphone-off-bevel)" stroke-width="0.34" stroke-linejoin="round"/>
+    <use href="#kg-microphone-off-window" fill="#f4f4f8" opacity=".56" mask="url(#kg-microphone-off-shoulder)"/>
+    <path d="M10.3 6.65H13.7M10.3 8.8H13.7" fill="none" stroke="#575763" stroke-width=".8" stroke-linecap="round"/>
+    </g>
+    <path d="M3.2 4.6Q2.5 3.8 3.3 3.1Q4.05 2.45 4.8 3.2L21 19.4Q21.75 20.18 20.96 20.96Q20.2 21.68 19.4 20.9Z" fill="url(#kg-microphone-off-face)" stroke="url(#kg-microphone-off-bevel)" stroke-width=".34"/>
+  </g></g>
+    <filter id="kg-microphone-off-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-microphone-off-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-microphone-off-art" filter="url(#kg-microphone-off-halo)"/></mask><radialGradient id="kg-microphone-off-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-microphone-off-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>
+    <clipPath id="kg-microphone-off-glass"><use href="#kg-microphone-off-window"/></clipPath><filter id="kg-microphone-off-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-microphone-off-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
+  </defs>
+  <g mask="url(#kg-microphone-off-halo-mask)"><rect x="-4" y="-4" width="32" height="32" fill="#a4a4aa" opacity="0.42"/><g class="kg-orbit"><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-microphone-off-glint)"/><rect x="-4" y="-4" width="32" height="32" fill="url(#kg-microphone-off-shade)" opacity="0.6"/></g></g>
+  <use href="#kg-microphone-off-art"/>
+  <g clip-path="url(#kg-microphone-off-glass)"><g class="kg-rim"><use href="#kg-microphone-off-window" filter="url(#kg-microphone-off-rim)"/></g><g class="kg-core"><use href="#kg-microphone-off-window" filter="url(#kg-microphone-off-core)"/></g></g>
+</svg>

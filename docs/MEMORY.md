@@ -14,6 +14,7 @@ Dates are Asia/Manila. Add a line here whenever you add an ADR or learn somethin
 | [0005](decisions/0005-surface-specific-files.md) | 2026-12-01 | accepted | Separate dark and light files with their own palettes; the caller picks the surface. |
 | [0006](decisions/0006-reduced-motion-stills.md) | 2026-12-01 | accepted | A still file per variant, swapped in with `<picture media>` because SVG `<img>` ignores reduced motion. |
 | [0007](decisions/0007-generator-as-lever.md) | 2026-12-01 | accepted | `generate.ts` + `kn sync/check` own all 1,944 glow files; never edit them by hand. |
+| [0008](decisions/0008-gallery-families.md) | 2026-12-09 | accepted | Captioned icon families precede the full catalog and yield to search or tag results. |
 
 ## What we know
 

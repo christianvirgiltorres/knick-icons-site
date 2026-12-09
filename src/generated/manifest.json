@@ -4,8 +4,8 @@
     "repo": "christianvirgiltorres/knick-icons",
     "url": "https://github.com/christianvirgiltorres/knick-icons",
     "galleryUrl": "https://christianvirgiltorres.github.io/knick-icons/",
-    "commit": "02497534415c289675d5afadd1e03658b16a789c",
-    "commitDate": "2026-12-08T23:58:42+08:00"
+    "commit": "92e0c9a6e400ac5689fd936eec4d5e1df8860af2",
+    "commitDate": "2026-12-09T19:00:09+08:00"
   },
   "package": {
     "name": "knick-icons",
@@ -19,7 +19,7 @@
     "version": "0.3.0",
     "tagged": false,
     "releaseUrl": null,
-    "date": "2026-12-08T23:58:42+08:00"
+    "date": "2026-12-09T19:00:09+08:00"
   },
   "icons": [
     {
@@ -7944,6 +7944,90 @@
       ]
     },
     {
+      "name": "microphone",
+      "component": "Microphone",
+      "title": "Microphone",
+      "keywords": [
+        "audio",
+        "media",
+        "microphone",
+        "mic",
+        "record",
+        "voice",
+        "input",
+        "unmute",
+        "podcast"
+      ],
+      "bytes": 3583,
+      "gradients": 2,
+      "sha256": "787048cca60993920bf96064beb6f9d5c0e291f94ddbd6d4c89d5d9124914d32",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5201,
+          "light": 5202,
+          "darkStill": 4978,
+          "lightStill": 4979
+        },
+        {
+          "variant": "inner",
+          "dark": 5063,
+          "light": 5063,
+          "darkStill": 4687,
+          "lightStill": 4688
+        },
+        {
+          "variant": "both",
+          "dark": 6562,
+          "light": 6562,
+          "darkStill": 6029,
+          "lightStill": 6030
+        }
+      ]
+    },
+    {
+      "name": "microphone-off",
+      "component": "MicrophoneOff",
+      "title": "Microphone Off",
+      "keywords": [
+        "audio",
+        "media",
+        "microphone",
+        "mic",
+        "muted",
+        "mute",
+        "voice",
+        "disabled",
+        "input"
+      ],
+      "bytes": 4140,
+      "gradients": 2,
+      "sha256": "6ab7195c8f702c241144ddf678cd5a5c658b2818d5b46e3eb2e36a1c309bdde6",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5790,
+          "light": 5791,
+          "darkStill": 5567,
+          "lightStill": 5568
+        },
+        {
+          "variant": "inner",
+          "dark": 5652,
+          "light": 5652,
+          "darkStill": 5276,
+          "lightStill": 5277
+        },
+        {
+          "variant": "both",
+          "dark": 7187,
+          "light": 7187,
+          "darkStill": 6654,
+          "lightStill": 6655
+        }
+      ]
+    },
+    {
       "name": "money",
       "component": "Money",
       "title": "Money",
@@ -9700,6 +9784,46 @@
       ]
     },
     {
+      "name": "repeat",
+      "component": "Repeat",
+      "title": "Repeat",
+      "keywords": [
+        "media",
+        "audio",
+        "player",
+        "loop",
+        "replay",
+        "playlist",
+        "repeat"
+      ],
+      "bytes": 3523,
+      "gradients": 2,
+      "sha256": "a81a2a86d6b6d8ed787b55dde20aa431e08249df296846a8f0906b972a9b6f18",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5097,
+          "light": 5098,
+          "darkStill": 4874,
+          "lightStill": 4875
+        },
+        {
+          "variant": "inner",
+          "dark": 4959,
+          "light": 4959,
+          "darkStill": 4583,
+          "lightStill": 4584
+        },
+        {
+          "variant": "both",
+          "dark": 6422,
+          "light": 6422,
+          "darkStill": 5889,
+          "lightStill": 5890
+        }
+      ]
+    },
+    {
       "name": "replay",
       "component": "Replay",
       "title": "Replay",
@@ -10784,6 +10908,46 @@
       ]
     },
     {
+      "name": "shuffle",
+      "component": "Shuffle",
+      "title": "Shuffle",
+      "keywords": [
+        "media",
+        "audio",
+        "player",
+        "random",
+        "mix",
+        "shuffle",
+        "playlist"
+      ],
+      "bytes": 3666,
+      "gradients": 2,
+      "sha256": "f89f888c5fb96705b34bf8f9c90a0b2c5b94fffc779aedc2ddc77cc40e162d03",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5251,
+          "light": 5252,
+          "darkStill": 5028,
+          "lightStill": 5029
+        },
+        {
+          "variant": "inner",
+          "dark": 5113,
+          "light": 5113,
+          "darkStill": 4737,
+          "lightStill": 4738
+        },
+        {
+          "variant": "both",
+          "dark": 6585,
+          "light": 6585,
+          "darkStill": 6052,
+          "lightStill": 6053
+        }
+      ]
+    },
+    {
       "name": "sidebar-left",
       "component": "SidebarLeft",
       "title": "Sidebar Left",
@@ -11740,6 +11904,88 @@
           "light": 7376,
           "darkStill": 6843,
           "lightStill": 6844
+        }
+      ]
+    },
+    {
+      "name": "track-next",
+      "component": "TrackNext",
+      "title": "Track Next",
+      "keywords": [
+        "media",
+        "audio",
+        "music",
+        "player",
+        "next",
+        "skip",
+        "forward",
+        "track"
+      ],
+      "bytes": 3392,
+      "gradients": 2,
+      "sha256": "f1ec467c366b4d787d40e5c140c29ee80967c2c0e7090a6616e508878473d58c",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5010,
+          "light": 5011,
+          "darkStill": 4787,
+          "lightStill": 4788
+        },
+        {
+          "variant": "inner",
+          "dark": 4872,
+          "light": 4872,
+          "darkStill": 4496,
+          "lightStill": 4497
+        },
+        {
+          "variant": "both",
+          "dark": 6371,
+          "light": 6371,
+          "darkStill": 5838,
+          "lightStill": 5839
+        }
+      ]
+    },
+    {
+      "name": "track-previous",
+      "component": "TrackPrevious",
+      "title": "Track Previous",
+      "keywords": [
+        "media",
+        "audio",
+        "music",
+        "player",
+        "previous",
+        "skip",
+        "back",
+        "track"
+      ],
+      "bytes": 3457,
+      "gradients": 2,
+      "sha256": "883e5af13062ab7fafdd932ae8c8546c8270e531c9bb80e37eefdb57dfd8579d",
+      "variants": [
+        {
+          "variant": "outer",
+          "dark": 5119,
+          "light": 5120,
+          "darkStill": 4896,
+          "lightStill": 4897
+        },
+        {
+          "variant": "inner",
+          "dark": 4981,
+          "light": 4981,
+          "darkStill": 4605,
+          "lightStill": 4606
+        },
+        {
+          "variant": "both",
+          "dark": 6516,
+          "light": 6516,
+          "darkStill": 5983,
+          "lightStill": 5984
         }
       ]
     },
@@ -12773,6 +13019,10 @@
   ],
   "facets": [
     {
+      "term": "media",
+      "count": 16
+    },
+    {
       "term": "text",
       "count": 16
     },
@@ -12781,15 +13031,15 @@
       "count": 14
     },
     {
+      "term": "audio",
+      "count": 11
+    },
+    {
       "term": "editor",
       "count": 10
     },
     {
       "term": "layout",
-      "count": 10
-    },
-    {
-      "term": "media",
       "count": 10
     },
     {
@@ -12815,14 +13065,18 @@
     {
       "term": "navigation",
       "count": 7
-    },
-    {
-      "term": "rich",
-      "count": 7
     }
   ],
   "releases": [],
   "history": [
+    {
+      "hash": "92e0c9a6e400ac5689fd936eec4d5e1df8860af2",
+      "short": "92e0c9a",
+      "date": "2026-12-09T19:00:09+08:00",
+      "subject": "Add six audio recording and playback icons",
+      "author": "christianvirgiltorres",
+      "url": "https://github.com/christianvirgiltorres/knick-icons/commit/92e0c9a6e400ac5689fd936eec4d5e1df8860af2"
+    },
     {
       "hash": "02497534415c289675d5afadd1e03658b16a789c",
       "short": "0249753",
@@ -12961,25 +13215,25 @@
     }
   ],
   "stats": {
-    "iconCount": 339,
-    "reactComponents": 339,
-    "keywordTerms": 954,
-    "totalBytes": 1558791,
-    "medianBytes": 4600,
-    "withTitle": 339,
-    "onGrid24": 339,
-    "withLicense": 339,
+    "iconCount": 345,
+    "reactComponents": 345,
+    "keywordTerms": 967,
+    "totalBytes": 1580552,
+    "medianBytes": 4597,
+    "withTitle": 345,
+    "onGrid24": 345,
+    "withLicense": 345,
     "unsafe": 0,
-    "commitCount": 17,
+    "commitCount": 18,
     "contributors": 2,
     "firstCommit": "2026-12-01T11:18:56+08:00",
     "glowVariants": 3,
-    "glowFiles": 4068,
-    "glowTotalBytes": 26027952,
+    "glowFiles": 4140,
+    "glowTotalBytes": 26421396,
     "glowMedianBytes": {
-      "outer": 6206,
-      "inner": 6068,
-      "both": 7549
+      "outer": 6179,
+      "inner": 6041,
+      "both": 7524
     }
   },
   "github": {
@@ -12988,5 +13242,5 @@
     "openIssues": 0,
     "fetchedAt": "2026-12-05T17:03:51.685Z"
   },
-  "generatedAt": "2026-12-08T15:58:58.130Z"
+  "generatedAt": "2026-12-09T11:00:15.303Z"
 }
