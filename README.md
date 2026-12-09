@@ -28,4 +28,6 @@ npm run verify           # lint, types, unit, drift check, build, Playwright
 Design notes: [DESIGN.md](DESIGN.md). Architecture: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 Decisions and what we've learned: [docs/MEMORY.md](docs/MEMORY.md), [docs/decisions](docs/decisions).
 
+Planned work: [Icon editor implementation handoff](docs/icon-editor-handoff.md).
+
 MIT © Christian Virgil Torres
