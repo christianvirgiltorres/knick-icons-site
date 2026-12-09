@@ -34,6 +34,16 @@ describe("generateGlow", () => {
   it("uses a graphite palette for light surfaces", () => {
     expect(generateGlow("search", icon("search"), "outer", { tone: "light" })).toContain('fill="#55555b"');
   });
+  it("tints visible outer layers and retains the neutral alpha mask on both surfaces", () => {
+    const render = (tone: "light" | "dark", outerColor: string) =>
+      generateGlow("camera", icon("camera"), "outer", { tone, outerColor, animate: false });
+    const dark = render("dark", "#307cff");
+    const light = render("light", "#307cff");
+    expect(dark).toContain('fill="#498cff"');
+    expect(light).toContain('fill="#2766d1"');
+    for (const result of [dark, light]) expect(result).toContain('<feFlood flood-color="#fff"/>');
+    expect(() => render("dark", "blue")).toThrow(RangeError);
+  });
   it("fails loudly without the standard Knick structure", () => {
     expect(() => generateGlow("x", '<svg viewBox="0 0 24 24"></svg>', "outer")).toThrow(GlowError);
   });

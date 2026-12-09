@@ -40,6 +40,8 @@ export class GlowError extends Error {
 
 export interface GlowOptions {
   tone?: GlowTone;
+  /** Six-digit sRGB tint for the outer light. Omit to use the shipped palette. */
+  outerColor?: string;
   /**
    * false emits a still frame. Needed because browsers don't apply prefers-reduced-motion inside
    * an SVG loaded as an <img>; the React wrapper swaps to the still file with <picture media>.
@@ -47,8 +49,21 @@ export interface GlowOptions {
   animate?: boolean;
 }
 
-export function generateGlow(name: string, source: string, variant: GlowVariant, { tone = "dark", animate = true }: GlowOptions = {}): string {
+export function generateGlow(name: string, source: string, variant: GlowVariant, { tone = "dark", animate = true, outerColor }: GlowOptions = {}): string {
   const c = PALETTE[tone];
+  if (outerColor !== undefined && !/^#[0-9a-f]{6}$/i.test(outerColor)) {
+    throw new RangeError("Outer glow color must be a six-digit hex color");
+  }
+  function mix(color: string, target: number, amount: number) {
+    return "#" + [1, 3, 5].map(i => {
+      const value = parseInt(color.slice(i, i + 2), 16);
+      return Math.round(value + (target - value) * amount).toString(16).padStart(2, "0");
+    }).join("");
+  }
+  const onDark = tone === "dark";
+  const halo = outerColor ? mix(outerColor, onDark ? 255 : 0, onDark ? .12 : .18) : c.halo;
+  const glint = outerColor ? mix(outerColor, onDark ? 255 : 0, onDark ? .58 : .42) : c.glint;
+  const shade = outerColor ? mix(outerColor, onDark ? 0 : 255, .42) : c.shade;
   const prefix = `knick-${name}-`;
   for (const part of ["window", "rear"]) {
     if (!source.includes(`id="${prefix}${part}"`)) {
@@ -94,8 +109,8 @@ export function generateGlow(name: string, source: string, variant: GlowVariant,
         `<feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter>` +
         `<mask id="${id("halo-mask")}" maskUnits="userSpaceOnUse" x="${min}" y="${min}" width="${GLOW_BOX}" height="${GLOW_BOX}"><use href="#${id("art")}" filter="url(#${id("halo")})"/></mask>` +
         // A bright spot and a dark spot on opposite sides, orbiting the centre: light gliding over glass.
-        `<radialGradient id="${id("glint")}" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="${c.glint}" stop-opacity="1"/><stop offset="1" stop-color="${c.glint}" stop-opacity="0"/></radialGradient>` +
-        `<radialGradient id="${id("shade")}" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="${c.shade}" stop-opacity="1"/><stop offset="1" stop-color="${c.shade}" stop-opacity="0"/></radialGradient>`,
+        `<radialGradient id="${id("glint")}" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="${glint}" stop-opacity="1"/><stop offset="1" stop-color="${glint}" stop-opacity="0"/></radialGradient>` +
+        `<radialGradient id="${id("shade")}" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="${shade}" stop-opacity="1"/><stop offset="1" stop-color="${shade}" stop-opacity="0"/></radialGradient>`,
     inner &&
       `<clipPath id="${id("glass")}"><use href="#${id("window")}"/></clipPath>` +
         `<filter id="${id("core")}" filterUnits="userSpaceOnUse" x="${min}" y="${min}" width="${GLOW_BOX}" height="${GLOW_BOX}" color-interpolation-filters="sRGB">` +
@@ -113,7 +128,7 @@ export function generateGlow(name: string, source: string, variant: GlowVariant,
   const layers = [
     outer &&
       `<g mask="url(#${id("halo-mask")})">` +
-        `<rect x="${min}" y="${min}" width="${GLOW_BOX}" height="${GLOW_BOX}" fill="${c.halo}" opacity="${c.haloOpacity}"/>` +
+        `<rect x="${min}" y="${min}" width="${GLOW_BOX}" height="${GLOW_BOX}" fill="${halo}" opacity="${c.haloOpacity}"/>` +
         `<g class="kg-orbit"><rect x="${min}" y="${min}" width="${GLOW_BOX}" height="${GLOW_BOX}" fill="url(#${id("glint")})"/>` +
         `<rect x="${min}" y="${min}" width="${GLOW_BOX}" height="${GLOW_BOX}" fill="url(#${id("shade")})" opacity="${c.shadeOpacity}"/></g></g>`,
     `<use href="#${id("art")}"/>`,
