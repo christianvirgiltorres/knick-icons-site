@@ -25,8 +25,8 @@ SOFTWARE.</metadata>
     <filter id="ember-chart-pie-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-chart-pie-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.68" transform="translate(30.781 43.82)" d="M 47.006 0 L 47.006 71.396 L 118.621 71.396 C 115.532 108.463 52.081 139.63 15.989 100.017 C -18.52 61.969 7.887 4.417 47.006 0 Z"/></g>
-    <g filter="url(#ember-chart-pie-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.68" transform="translate(113.826 24.704)" d="M 0 0 C 26.78 3.125 49.819 26.096 53.409 53.468 L 0 53.468 L 0 0 Z"/></g>
+    <g filter="url(#ember-chart-pie-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.884" transform="translate(30.781 43.82)" d="M 47.006 0 L 47.006 71.396 L 118.621 71.396 C 115.532 108.463 52.081 139.63 15.989 100.017 C -18.52 61.969 7.887 4.417 47.006 0 Z"/></g>
+    <g filter="url(#ember-chart-pie-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.884" transform="translate(113.826 24.704)" d="M 0 0 C 26.78 3.125 49.819 26.096 53.409 53.468 L 0 53.468 L 0 0 Z"/></g>
     <path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(33.781 39.82)" d="M 47.006 0 L 47.006 71.396 L 118.621 71.396 C 115.532 108.463 52.081 139.63 15.989 100.017 C -18.52 61.969 7.887 4.417 47.006 0 Z"/>
     <path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(110.826 27.704)" d="M 0 0 C 26.78 3.125 49.819 26.096 53.409 53.468 L 0 53.468 L 0 0 Z"/>
   </g>

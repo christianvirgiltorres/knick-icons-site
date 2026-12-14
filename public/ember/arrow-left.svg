@@ -27,9 +27,9 @@ SOFTWARE.</metadata>
     <filter id="ember-arrow-left-b7" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="7"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-arrow-left-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="18.564" stroke-linecap="round" stroke-linejoin="round" opacity="0.68" transform="translate(36.2 39)" d="M 57 0 L 0 57 L 57 114"/></g>
-    <g filter="url(#ember-arrow-left-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.68" transform="translate(46.793 86.815)" d="M 9.208 18.369 C -3.069 18.369 -3.069 0 9.208 0 C 40.776 0 77.91 3 115.207 3 C 123.484 3 123.484 15.369 115.207 15.369 C 77.91 15.369 40.776 18.369 9.208 18.369 Z"/></g>
-    <g filter="url(#ember-arrow-left-b7)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.68" transform="translate(145.573 84.573)" d="M 0 11.427 C 0 5.115 5.115 0 11.427 0 C 17.739 0 22.854 5.115 22.854 11.427 C 22.854 17.739 17.739 22.854 11.427 22.854 C 5.115 22.854 0 17.739 0 11.427 Z"/></g>
+    <g filter="url(#ember-arrow-left-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="18.564" stroke-linecap="round" stroke-linejoin="round" opacity="0.884" transform="translate(36.2 39)" d="M 57 0 L 0 57 L 57 114"/></g>
+    <g filter="url(#ember-arrow-left-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.884" transform="translate(46.793 86.815)" d="M 9.208 18.369 C -3.069 18.369 -3.069 0 9.208 0 C 40.776 0 77.91 3 115.207 3 C 123.484 3 123.484 15.369 115.207 15.369 C 77.91 15.369 40.776 18.369 9.208 18.369 Z"/></g>
+    <g filter="url(#ember-arrow-left-b7)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.884" transform="translate(145.573 84.573)" d="M 0 11.427 C 0 5.115 5.115 0 11.427 0 C 17.739 0 22.854 5.115 22.854 11.427 C 22.854 17.739 17.739 22.854 11.427 22.854 C 5.115 22.854 0 17.739 0 11.427 Z"/></g>
     <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="18.564" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(32 39)" d="M 57 0 L 0 57 L 57 114"/>
     <path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(39.793 86.815)" d="M 9.208 18.369 C -3.069 18.369 -3.069 0 9.208 0 C 40.776 0 77.91 3 115.207 3 C 123.484 3 123.484 15.369 115.207 15.369 C 77.91 15.369 40.776 18.369 9.208 18.369 Z"/>
   </g>

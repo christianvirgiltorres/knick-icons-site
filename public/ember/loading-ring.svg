@@ -25,7 +25,7 @@ SOFTWARE.</metadata>
     <filter id="ember-loading-ring-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-loading-ring-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="nonzero" opacity="0.76" transform="translate(26.844 29.568)" d="M 70.213 0 C 128.856 0 165.8 75.096 112.476 124.541 C 70.291 162.892 -8.928 130.451 0.757 58.778 C 3.652 37.551 17.352 20.233 26.425 15.697 C 30.441 13.401 32.878 18.136 29.387 21.627 C -17.311 69.363 24.182 132.273 74.5 125.985 C 137.677 119.667 131.542 21.865 70.213 21.865 C 52.479 21.865 52.479 0 70.213 0 Z"/></g>
+    <g filter="url(#ember-loading-ring-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="nonzero" opacity="0.988" transform="translate(26.844 29.568)" d="M 70.213 0 C 128.856 0 165.8 75.096 112.476 124.541 C 70.291 162.892 -8.928 130.451 0.757 58.778 C 3.652 37.551 17.352 20.233 26.425 15.697 C 30.441 13.401 32.878 18.136 29.387 21.627 C -17.311 69.363 24.182 132.273 74.5 125.985 C 137.677 119.667 131.542 21.865 70.213 21.865 C 52.479 21.865 52.479 0 70.213 0 Z"/></g>
     <path data-layer="ink" fill="#15100f" fill-rule="nonzero" opacity="1" transform="translate(26.844 24.568)" d="M 70.213 0 C 128.856 0 165.8 75.096 112.476 124.541 C 70.291 162.892 -8.928 130.451 0.757 58.778 C 3.652 37.551 17.352 20.233 26.425 15.697 C 30.441 13.401 32.878 18.136 29.387 21.627 C -17.311 69.363 24.182 132.273 74.5 125.985 C 137.677 119.667 131.542 21.865 70.213 21.865 C 52.479 21.865 52.479 0 70.213 0 Z"/>
   </g>
 </svg>

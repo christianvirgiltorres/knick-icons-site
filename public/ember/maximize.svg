@@ -25,10 +25,10 @@ SOFTWARE.</metadata>
     <filter id="ember-maximize-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-maximize-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.444" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" transform="translate(34 34)" d="M 0 39 L 0 12 C 0 4 4 0 12 0 L 39 0"/></g>
-    <g filter="url(#ember-maximize-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.444" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" transform="translate(119 34)" d="M 0 0 L 27 0 C 35 0 39 4 39 12 L 39 39"/></g>
-    <g filter="url(#ember-maximize-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.444" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" transform="translate(119 119)" d="M 39 0 L 39 27 C 39 35 35 39 27 39 L 0 39"/></g>
-    <g filter="url(#ember-maximize-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.444" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" transform="translate(34 119)" d="M 39 39 L 12 39 C 4 39 0 35 0 27 L 0 0"/></g>
+    <g filter="url(#ember-maximize-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.444" stroke-linecap="round" stroke-linejoin="round" opacity="0.78" transform="translate(34 34)" d="M 0 39 L 0 12 C 0 4 4 0 12 0 L 39 0"/></g>
+    <g filter="url(#ember-maximize-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.444" stroke-linecap="round" stroke-linejoin="round" opacity="0.78" transform="translate(119 34)" d="M 0 0 L 27 0 C 35 0 39 4 39 12 L 39 39"/></g>
+    <g filter="url(#ember-maximize-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.444" stroke-linecap="round" stroke-linejoin="round" opacity="0.78" transform="translate(119 119)" d="M 39 0 L 39 27 C 39 35 35 39 27 39 L 0 39"/></g>
+    <g filter="url(#ember-maximize-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.444" stroke-linecap="round" stroke-linejoin="round" opacity="0.78" transform="translate(34 119)" d="M 39 39 L 12 39 C 4 39 0 35 0 27 L 0 0"/></g>
     <path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="15.444" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(30 30)" d="M 0 39 L 0 12 C 0 4 4 0 12 0 L 39 0"/>
     <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="15.444" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(123 30)" d="M 0 0 L 27 0 C 35 0 39 4 39 12 L 39 39"/>
     <path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="15.444" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(123 123)" d="M 39 0 L 39 27 C 39 35 35 39 27 39 L 0 39"/>

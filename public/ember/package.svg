@@ -25,9 +25,9 @@ SOFTWARE.</metadata>
     <filter id="ember-package-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-package-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.6" transform="translate(44.622 27.412)" d="M 0 23.768 L 41.523 2.575 C 48.271 -0.858 54.485 -0.858 61.233 2.575 L 102.756 23.768 L 51.378 48.505 L 0 23.768 Z"/></g>
-    <g filter="url(#ember-package-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.6" transform="translate(26.461 82.523)" d="M 0 0 L 50.678 27.229 L 50.678 80.704 L 6.458 55.997 C 1.713 53.522 0 50.614 0 45.286 L 0 0 Z"/></g>
-    <g filter="url(#ember-package-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.6" transform="translate(114.861 82.523)" d="M 50.678 0 L 0 27.229 L 0 80.704 L 44.22 55.997 C 48.964 53.522 50.678 50.614 50.678 45.286 L 50.678 0 Z"/></g>
+    <g filter="url(#ember-package-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.78" transform="translate(44.622 27.412)" d="M 0 23.768 L 41.523 2.575 C 48.271 -0.858 54.485 -0.858 61.233 2.575 L 102.756 23.768 L 51.378 48.505 L 0 23.768 Z"/></g>
+    <g filter="url(#ember-package-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.78" transform="translate(26.461 82.523)" d="M 0 0 L 50.678 27.229 L 50.678 80.704 L 6.458 55.997 C 1.713 53.522 0 50.614 0 45.286 L 0 0 Z"/></g>
+    <g filter="url(#ember-package-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.78" transform="translate(114.861 82.523)" d="M 50.678 0 L 0 27.229 L 0 80.704 L 44.22 55.997 C 48.964 53.522 50.678 50.614 50.678 45.286 L 50.678 0 Z"/></g>
     <path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(44.622 32.412)" d="M 0 23.768 L 41.523 2.575 C 48.271 -0.858 54.485 -0.858 61.233 2.575 L 102.756 23.768 L 51.378 48.505 L 0 23.768 Z"/>
     <path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(29.461 79.523)" d="M 0 0 L 50.678 27.229 L 50.678 80.704 L 6.458 55.997 C 1.713 53.522 0 50.614 0 45.286 L 0 0 Z"/>
     <path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(111.861 79.523)" d="M 50.678 0 L 0 27.229 L 0 80.704 L 44.22 55.997 C 48.964 53.522 50.678 50.614 50.678 45.286 L 50.678 0 Z"/>

@@ -54,6 +54,13 @@ test("Ember · color, tone, sliders, copied SVG, file, entire ZIP and reset agre
   await expect(preview).toBeVisible();
   const initial = await read();
   expect(initial).toBe(readFileSync("public/ember/bar-chart.svg","utf8"));
+  const strength = editor.getByRole("slider", {name:"Bloom strength"});
+  await expect(strength).toHaveAttribute("max", "130");
+  await expect(strength).toHaveValue("130");
+  await strength.fill("100");
+  expect(await read()).not.toBe(initial);
+  await strength.fill("130");
+  expect(await read()).toBe(initial);
   await button("Adjust color").click();
   await expect(editor.getByRole("slider")).toHaveCount(0);
   await button("Adjust color").click();
@@ -98,6 +105,7 @@ test("Ember · color, tone, sliders, copied SVG, file, entire ZIP and reset agre
   await button("16 pixels").click();
   await expect(editor.getByRole("slider",{name:"Export size"})).toHaveValue("16");
   await button("Reset").click();
+  await expect(strength).toHaveValue("130");
   expect(await read()).toBe(initial);
   await editor.getByRole("slider", {name:"Bloom strength"}).fill("0");
   expect(await read()).not.toMatch(/filter|feGaussianBlur|data-layer="bloom"/);

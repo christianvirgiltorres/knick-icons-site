@@ -26,8 +26,8 @@ SOFTWARE.</metadata>
     <filter id="ember-cloud-b7" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="7"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-cloud-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.76" transform="translate(28.063 58.987)" d="M 29.267 83.577 C -1.836 83.577 -15.138 43.163 24.639 34.207 C 35.338 -14.695 97.549 -10.579 102.399 42.616 C 148.365 46.568 138.43 83.577 112.066 83.577 L 29.267 83.577 Z"/></g>
-    <g filter="url(#ember-cloud-b7)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.76" transform="translate(46.47 142.089)" d="M 6.29 11.822 C -2.097 11.822 -2.097 0 6.29 0 C 32.234 0 62.502 0 92.77 0 C 101.157 0 101.157 11.822 92.77 11.822 C 62.502 11.822 32.234 11.822 6.29 11.822 Z"/></g>
+    <g filter="url(#ember-cloud-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.988" transform="translate(28.063 58.987)" d="M 29.267 83.577 C -1.836 83.577 -15.138 43.163 24.639 34.207 C 35.338 -14.695 97.549 -10.579 102.399 42.616 C 148.365 46.568 138.43 83.577 112.066 83.577 L 29.267 83.577 Z"/></g>
+    <g filter="url(#ember-cloud-b7)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.988" transform="translate(46.47 142.089)" d="M 6.29 11.822 C -2.097 11.822 -2.097 0 6.29 0 C 32.234 0 62.502 0 92.77 0 C 101.157 0 101.157 11.822 92.77 11.822 C 62.502 11.822 32.234 11.822 6.29 11.822 Z"/></g>
     <path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(28.063 50.987)" d="M 29.267 83.577 C -1.836 83.577 -15.138 43.163 24.639 34.207 C 35.338 -14.695 97.549 -10.579 102.399 42.616 C 148.365 46.568 138.43 83.577 112.066 83.577 L 29.267 83.577 Z"/>
   </g>
 </svg>

@@ -25,8 +25,8 @@ SOFTWARE.</metadata>
     <filter id="ember-chart-line-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-chart-line-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="11.348" stroke-linecap="round" stroke-linejoin="round" opacity="0.68" transform="translate(27 37)" d="M 0 0 L 0 117 C 0 121 2 123 6 123 L 138 123"/></g>
-    <g filter="url(#ember-chart-line-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.464" stroke-linecap="round" stroke-linejoin="round" opacity="0.68" transform="translate(60 37)" d="M 0 69 L 34 31 L 62 52 L 104 0"/></g>
+    <g filter="url(#ember-chart-line-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="11.348" stroke-linecap="round" stroke-linejoin="round" opacity="0.884" transform="translate(27 37)" d="M 0 0 L 0 117 C 0 121 2 123 6 123 L 138 123"/></g>
+    <g filter="url(#ember-chart-line-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.464" stroke-linecap="round" stroke-linejoin="round" opacity="0.884" transform="translate(60 37)" d="M 0 69 L 34 31 L 62 52 L 104 0"/></g>
     <path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="11.348" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(29 34)" d="M 0 0 L 0 117 C 0 121 2 123 6 123 L 138 123"/>
     <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="13.464" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(57 41)" d="M 0 69 L 34 31 L 62 52 L 104 0"/>
   </g>

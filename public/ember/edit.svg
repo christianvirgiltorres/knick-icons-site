@@ -26,8 +26,8 @@ SOFTWARE.</metadata>
     <filter id="ember-edit-b2_25" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.25"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-edit-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.68" transform="translate(24.483 48.986)" d="M 17.01 66.507 L 83.517 0 L 118.53 35.014 L 52.023 101.52 C 49.557 103.987 45.133 106.472 39.222 108.244 L 2.448 117.19 C -1.01 117.881 -0.24 119.895 1.301 114.248 L 10.294 77.277 C 11.308 73.725 13.525 69.992 17.01 66.507 Z"/></g>
-    <g filter="url(#ember-edit-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.68" transform="translate(121.942 24.55)" d="M 0 6.356 C 7.564 -2.049 19.699 -3.487 33.011 10.459 C 47.043 24.491 45.827 37.159 38.112 44.468 L 0 6.356 Z"/></g>
+    <g filter="url(#ember-edit-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.884" transform="translate(24.483 48.986)" d="M 17.01 66.507 L 83.517 0 L 118.53 35.014 L 52.023 101.52 C 49.557 103.987 45.133 106.472 39.222 108.244 L 2.448 117.19 C -1.01 117.881 -0.24 119.895 1.301 114.248 L 10.294 77.277 C 11.308 73.725 13.525 69.992 17.01 66.507 Z"/></g>
+    <g filter="url(#ember-edit-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.884" transform="translate(121.942 24.55)" d="M 0 6.356 C 7.564 -2.049 19.699 -3.487 33.011 10.459 C 47.043 24.491 45.827 37.159 38.112 44.468 L 0 6.356 Z"/></g>
     <path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(28.483 44.986)" d="M 17.01 66.507 L 83.517 0 L 118.53 35.014 L 52.023 101.52 C 49.557 103.987 45.133 106.472 39.222 108.244 L 2.448 117.19 C -1.01 117.881 -0.24 119.895 1.301 114.248 L 10.294 77.277 C 11.308 73.725 13.525 69.992 17.01 66.507 Z"/>
     <path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(125.942 21.55)" d="M 0 6.356 C 7.564 -2.049 19.699 -3.487 33.011 10.459 C 47.043 24.491 45.827 37.159 38.112 44.468 L 0 6.356 Z"/>
   </g>

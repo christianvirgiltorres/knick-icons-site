@@ -3,7 +3,7 @@
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import type { Manifest } from "@/lib/manifest/schema";
-import { blooms, inks, customize, defaults, matches, svgUrl, type Settings } from "@/lib/ember";
+import { blooms, inks, customize, defaults, matches, maxBloom, svgUrl, type Settings } from "@/lib/ember";
 import { CopyButton } from "@/components/CopyButton";
 import s from "./ember.module.css";
 
@@ -163,7 +163,7 @@ export function EmberGallery({ icons, revision }: {icons: Icon[]; revision: stri
       </div>
       {settings.duo && !svg.includes('data-layer="secondary"') && <small>Single shape · one ink tone</small>}
       <Swatches label="Bloom" colors={blooms} value={settings.bloom} change={bloom => update({ bloom })} />
-      <Slider label="Bloom strength" value={settings.strength} change={strength => update({ strength })} />
+      <Slider label="Bloom strength" max={maxBloom} value={settings.strength} change={strength => update({ strength })} />
       <Slider label="Export size" min={16} max={192} unit=" px" value={settings.size} change={size => update({ size })} />
       <div className={s.row}>
         <div className={s.sizes}>{[16,24,32].map(size => <button key={size} aria-label={size + " pixels"}

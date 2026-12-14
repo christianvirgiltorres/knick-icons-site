@@ -25,8 +25,8 @@ SOFTWARE.</metadata>
     <filter id="ember-repeat-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-repeat-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.932" stroke-linecap="round" stroke-linejoin="round" opacity="0.5984" transform="translate(29.6 29.4)" d="M 0 61.6 C 0 36.5333 11.4667 24 34.4 24 L 130.4 24 M 130.4 24 L 106.4 0 M 130.4 24 L 106.4 48"/></g>
-    <g filter="url(#ember-repeat-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.932" stroke-linecap="round" stroke-linejoin="round" opacity="0.5984" transform="translate(32 107)" d="M 130.4 0 C 130.4 25.0667 118.9333 37.6 96 37.6 L 0 37.6 M 0 37.6 L 24 13.6 M 0 37.6 L 24 61.6"/></g>
+    <g filter="url(#ember-repeat-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.932" stroke-linecap="round" stroke-linejoin="round" opacity="0.77792" transform="translate(29.6 29.4)" d="M 0 61.6 C 0 36.5333 11.4667 24 34.4 24 L 130.4 24 M 130.4 24 L 106.4 0 M 130.4 24 L 106.4 48"/></g>
+    <g filter="url(#ember-repeat-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.932" stroke-linecap="round" stroke-linejoin="round" opacity="0.77792" transform="translate(32 107)" d="M 130.4 0 C 130.4 25.0667 118.9333 37.6 96 37.6 L 0 37.6 M 0 37.6 L 24 13.6 M 0 37.6 L 24 61.6"/></g>
     <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="13.932" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(29.6 26.4)" d="M 0 61.6 C 0 36.5333 11.4667 24 34.4 24 L 130.4 24 M 130.4 24 L 106.4 0 M 130.4 24 L 106.4 48"/>
     <path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="13.932" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(32 104)" d="M 130.4 0 C 130.4 25.0667 118.9333 37.6 96 37.6 L 0 37.6 M 0 37.6 L 24 13.6 M 0 37.6 L 24 61.6"/>
   </g>

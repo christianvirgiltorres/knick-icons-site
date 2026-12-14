@@ -25,7 +25,7 @@ SOFTWARE.</metadata>
     <filter id="ember-send-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-send-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.76" transform="translate(23.664 20.337)" d="M 4.568 55.795 L 135.096 2.985 C 147.144 -1.943 147.419 -1.733 142.976 11.039 L 91.088 140.76 C 88.895 145.146 89.918 146.29 85.535 138.62 L 65.771 90.625 L 121.497 25.348 L 48.469 73.584 L 4.759 61.231 C -1.567 58.972 -1.542 60.024 4.568 55.795 Z"/></g>
+    <g filter="url(#ember-send-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.988" transform="translate(23.664 20.337)" d="M 4.568 55.795 L 135.096 2.985 C 147.144 -1.943 147.419 -1.733 142.976 11.039 L 91.088 140.76 C 88.895 145.146 89.918 146.29 85.535 138.62 L 65.771 90.625 L 121.497 25.348 L 48.469 73.584 L 4.759 61.231 C -1.567 58.972 -1.542 60.024 4.568 55.795 Z"/></g>
     <path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(20.664 25.337)" d="M 4.568 55.795 L 135.096 2.985 C 147.144 -1.943 147.419 -1.733 142.976 11.039 L 91.088 140.76 C 88.895 145.146 89.918 146.29 85.535 138.62 L 65.771 90.625 L 121.497 25.348 L 48.469 73.584 L 4.759 61.231 C -1.567 58.972 -1.542 60.024 4.568 55.795 Z"/>
   </g>
 </svg>

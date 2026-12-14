@@ -25,8 +25,8 @@ SOFTWARE.</metadata>
     <filter id="ember-pause-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-pause-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.68" transform="translate(49.895 23.868)" d="M 0 12.132 C 0 -4.044 24.21 -4.044 24.21 12.132 C 24.21 43.735 22.21 80.862 22.21 118.132 C 22.21 131.649 2 131.649 2 118.132 C 2 80.862 0 43.735 0 12.132 Z"/></g>
-    <g filter="url(#ember-pause-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.68" transform="translate(117.905 39.88)" d="M 2 10.12 C 2 -3.373 22.19 -3.373 22.19 10.12 C 22.19 42.117 24.19 79.19 24.19 116.12 C 24.19 132.282 0 132.282 0 116.12 C 0 79.19 2 42.117 2 10.12 Z"/></g>
+    <g filter="url(#ember-pause-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.884" transform="translate(49.895 23.868)" d="M 0 12.132 C 0 -4.044 24.21 -4.044 24.21 12.132 C 24.21 43.735 22.21 80.862 22.21 118.132 C 22.21 131.649 2 131.649 2 118.132 C 2 80.862 0 43.735 0 12.132 Z"/></g>
+    <g filter="url(#ember-pause-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.884" transform="translate(117.905 39.88)" d="M 2 10.12 C 2 -3.373 22.19 -3.373 22.19 10.12 C 22.19 42.117 24.19 79.19 24.19 116.12 C 24.19 132.282 0 132.282 0 116.12 C 0 79.19 2 42.117 2 10.12 Z"/></g>
     <path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(49.895 30.868)" d="M 0 12.132 C 0 -4.044 24.21 -4.044 24.21 12.132 C 24.21 43.735 22.21 80.862 22.21 118.132 C 22.21 131.649 2 131.649 2 118.132 C 2 80.862 0 43.735 0 12.132 Z"/>
     <path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(117.905 32.88)" d="M 2 10.12 C 2 -3.373 22.19 -3.373 22.19 10.12 C 22.19 42.117 24.19 79.19 24.19 116.12 C 24.19 132.282 0 132.282 0 116.12 C 0 79.19 2 42.117 2 10.12 Z"/>
   </g>

@@ -26,8 +26,8 @@ SOFTWARE.</metadata>
     <filter id="ember-arrow-redo-b2_25" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.25"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-arrow-redo-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.68" transform="translate(25.286 68.011)" d="M 115.941 5.843 C 17.522 -16.999 -9.551 30.835 2.7 82.021 C 3.971 89.099 8.468 88.834 10.546 81.761 C 20.664 40.011 46.767 14.677 115.941 25.38 L 115.941 5.843 Z"/></g>
-    <g filter="url(#ember-arrow-redo-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="17.85" stroke-linecap="round" stroke-linejoin="round" opacity="0.68" transform="translate(111 34)" d="M 0 0 L 47 47 L 0 94"/></g>
+    <g filter="url(#ember-arrow-redo-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.884" transform="translate(25.286 68.011)" d="M 115.941 5.843 C 17.522 -16.999 -9.551 30.835 2.7 82.021 C 3.971 89.099 8.468 88.834 10.546 81.761 C 20.664 40.011 46.767 14.677 115.941 25.38 L 115.941 5.843 Z"/></g>
+    <g filter="url(#ember-arrow-redo-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="17.85" stroke-linecap="round" stroke-linejoin="round" opacity="0.884" transform="translate(111 34)" d="M 0 0 L 47 47 L 0 94"/></g>
     <path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(30.286 64.011)" d="M 115.941 5.843 C 17.522 -16.999 -9.551 30.835 2.7 82.021 C 3.971 89.099 8.468 88.834 10.546 81.761 C 20.664 40.011 46.767 14.677 115.941 25.38 L 115.941 5.843 Z"/>
     <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="17.85" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(114 34)" d="M 0 0 L 47 47 L 0 94"/>
   </g>

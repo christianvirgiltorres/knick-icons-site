@@ -25,9 +25,9 @@ SOFTWARE.</metadata>
     <filter id="ember-text-cursor-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-text-cursor-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.13" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" transform="translate(96 53)" d="M 0 0 L 0 94"/></g>
-    <g filter="url(#ember-text-cursor-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.404" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" transform="translate(57 29)" d="M 0 0 C 19.3333 0 32.3333 6.3333 39 19 C 45.6667 6.3333 58.6667 0 78 0"/></g>
-    <g filter="url(#ember-text-cursor-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.404" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" transform="translate(57 144)" d="M 78 19 C 58.6667 19 45.6667 12.6667 39 0 C 32.3333 12.6667 19.3333 19 0 19"/></g>
+    <g filter="url(#ember-text-cursor-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.13" stroke-linecap="round" stroke-linejoin="round" opacity="0.78" transform="translate(96 53)" d="M 0 0 L 0 94"/></g>
+    <g filter="url(#ember-text-cursor-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.404" stroke-linecap="round" stroke-linejoin="round" opacity="0.78" transform="translate(57 29)" d="M 0 0 C 19.3333 0 32.3333 6.3333 39 19 C 45.6667 6.3333 58.6667 0 78 0"/></g>
+    <g filter="url(#ember-text-cursor-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.404" stroke-linecap="round" stroke-linejoin="round" opacity="0.78" transform="translate(57 144)" d="M 78 19 C 58.6667 19 45.6667 12.6667 39 0 C 32.3333 12.6667 19.3333 19 0 19"/></g>
     <path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="15.13" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(96 49)" d="M 0 0 L 0 94"/>
     <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="13.404" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(57 33)" d="M 0 0 C 19.3333 0 32.3333 6.3333 39 19 C 45.6667 6.3333 58.6667 0 78 0"/>
     <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="13.404" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(57 140)" d="M 78 19 C 58.6667 19 45.6667 12.6667 39 0 C 32.3333 12.6667 19.3333 19 0 19"/>

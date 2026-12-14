@@ -7,7 +7,9 @@ export const blooms = {
   Lagoon: "#267a97", Iris: "#5954c2", Orchid: "#a54995",
 };
 
-export const defaults = { ink: inks.Carbon, bloom: blooms.Ember, strength: 100, lighten: 0, duo: false, size: 24 };
+// Source SVGs carry the full halo. Keep 100% at the original release intensity.
+export const maxBloom = 130;
+export const defaults = { ink: inks.Carbon, bloom: blooms.Ember, strength: maxBloom, lighten: 0, duo: false, size: 24 };
 export type Settings = typeof defaults;
 
 function mixWhite(color: string, amount: number) {
@@ -21,7 +23,7 @@ function mixWhite(color: string, amount: number) {
 export function customize(source: string, settings: Settings) {
   const { ink, bloom, strength, lighten, duo, size } = settings;
   if (![ink, bloom].every(color => /^#[0-9a-f]{6}$/i.test(color)) ||
-      ![strength, lighten, size].every(Number.isInteger) || strength < 0 || strength > 100 ||
+      ![strength, lighten, size].every(Number.isInteger) || strength < 0 || strength > maxBloom ||
       lighten < 0 || lighten > 75 || size < 16 || size > 192) throw Error("Invalid Ember settings");
   const primary = mixWhite(ink, lighten / 100);
   const secondary = duo ? mixWhite(primary, 0.46) : primary;
@@ -34,7 +36,7 @@ export function customize(source: string, settings: Settings) {
     .replace(/<path data-layer="(ink|secondary|bloom)"[^>]+>/g, (path, role) => {
       if (role === "bloom") {
         return path.replace("#9e4340", bloom).replace(/opacity="([\d.]+)"/, (_, alpha) =>
-          `opacity="${Number((Number(alpha) * strength / 100).toFixed(5))}"`);
+          `opacity="${Number((Number(alpha) * strength / maxBloom).toFixed(5))}"`);
       }
       return path.replace("#15100f", role === "ink" ? primary : secondary);
     });

@@ -8,6 +8,12 @@ const icons = manifestSchema.parse(manifest).ember;
 const files = JSON.parse(readFileSync("public/ember/catalog.json", "utf8"));
 
 describe("Ember", () => {
+  it("adds 30% more bloom headroom without changing ink opacity", () => {
+    expect(defaults.strength).toBe(130);
+    const sample = '<path data-layer="bloom" opacity="0.78"/><path data-layer="ink" opacity="1"/>';
+    expect(customize(sample, {...defaults, strength:100})).toBe(sample.replace("0.78", "0.6"));
+    expect(() => customize(sample, {...defaults, strength:131})).toThrow();
+  });
   it("ships one standalone original for every icon and preserves neutral bytes", () => {
     expect(Object.keys(files)).toEqual(icons.map(i => i.name));
     expect(icons.length).toBeGreaterThanOrEqual(300);
