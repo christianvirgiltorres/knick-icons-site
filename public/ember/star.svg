@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Star</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-star-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-star-b2_25" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.25"/></filter>
+    <filter id="ember-star-b1_632" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.632"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-star-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.92" transform="translate(78.501 21.139)" d="M 4.7 12.821 C 4.7 -4.274 30.298 -4.274 30.298 12.821 C 30.298 21.79 34.998 30.578 34.998 38.201 C 34.998 61.555 0 61.555 0 38.201 C 0 30.578 4.7 21.79 4.7 12.821 Z"/></g>
+    <g filter="url(#ember-star-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.61" transform="translate(78.333 42.273)" d="M 0 16.727 C 0 7.606 7.789 0 17.667 0 C 27.543 0 35.332 7.606 35.332 16.727 C 35.332 25.847 27.543 33.452 17.667 33.452 C 7.789 33.452 0 25.847 0 16.727 Z"/></g>
+    <g filter="url(#ember-star-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.92" transform="translate(115.165 65.431)" d="M 37.788 0.732 C 54.039 -4.55 61.955 19.787 45.692 25.071 C 37.165 27.85 30.268 35.028 23.012 37.385 C 0.801 44.604 -10.016 11.315 12.192 4.096 C 19.445 1.741 29.25 3.5 37.788 0.732 Z"/></g>
+    <g filter="url(#ember-star-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.61" transform="translate(116.265 68.389)" d="M 11.369 0.768 C 20.041 -2.047 29.68 3.01 32.736 12.397 C 35.784 21.794 30.962 31.551 22.282 34.374 C 13.611 37.188 3.972 32.134 0.916 22.735 C -2.133 13.348 2.698 3.582 11.369 0.768 Z"/></g>
+    <g filter="url(#ember-star-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.92" transform="translate(100.919 111.49)" d="M 43.049 30.773 C 53.104 44.609 32.388 59.65 22.345 45.827 C 17.075 38.565 8.104 34.222 3.62 28.051 C -10.101 9.16 18.209 -11.411 31.938 7.479 C 36.414 13.65 37.779 23.521 43.049 30.773 Z"/></g>
+    <g filter="url(#ember-star-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.61" transform="translate(101.582 112.495)" d="M 31.632 6.677 C 36.994 14.053 35.166 24.78 27.175 30.593 C 19.186 36.396 8.407 34.817 3.054 27.443 C -2.31 20.058 -0.48 9.331 7.509 3.528 C 15.502 -2.277 26.269 -0.706 31.632 6.677 Z"/></g>
+    <g filter="url(#ember-star-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.92" transform="translate(45.449 111.49)" d="M 23.359 45.827 C 13.316 59.65 -7.4 44.609 2.655 30.773 C 7.926 23.521 9.29 13.65 13.766 7.479 C 27.494 -11.411 55.805 9.16 42.084 28.051 C 37.599 34.221 28.629 38.565 23.359 45.827 Z"/></g>
+    <g filter="url(#ember-star-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.61" transform="translate(55.734 112.495)" d="M 31.632 27.443 C 26.279 34.817 15.5 36.396 7.511 30.593 C -0.481 24.78 -2.309 14.053 3.053 6.677 C 8.417 -0.706 19.185 -2.277 27.176 3.527 C 35.167 9.332 36.996 20.058 31.632 27.443 Z"/></g>
+    <g filter="url(#ember-star-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.92" transform="translate(22.225 65.431)" d="M 8.931 25.071 C -7.332 19.787 0.584 -4.55 16.835 0.732 C 25.373 3.5 35.178 1.741 42.43 4.096 C 64.639 11.315 53.822 44.604 31.612 37.385 C 24.355 35.028 17.458 27.85 8.931 25.071 Z"/></g>
+    <g filter="url(#ember-star-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.61" transform="translate(42.084 68.389)" d="M 11.37 34.374 C 2.69 31.551 -2.132 21.794 0.917 12.397 C 3.972 3.01 13.611 -2.047 22.283 0.768 C 30.955 3.582 35.785 13.348 32.737 22.735 C 29.68 32.133 20.042 37.188 11.37 34.374 Z"/></g>
+    <g filter="url(#ember-star-b1_632)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(80.994 19.975)" d="M 2.4 12.626 C 2.4 -4.209 27.612 -4.209 27.612 12.626 C 27.612 21.08 30.012 30.109 30.012 38.626 C 30.012 58.66 0 58.66 0 38.626 C 0 30.109 2.4 21.08 2.4 12.626 Z"/></g>
+    <g filter="url(#ember-star-b1_632)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(118.377 65.098)" d="M 35.932 0.722 C 51.945 -4.487 59.736 19.496 43.723 24.697 C 35.683 27.308 27.836 32.378 19.741 35.017 C 0.689 41.207 -8.594 12.663 10.46 6.473 C 18.565 3.842 27.898 3.335 35.932 0.722 Z"/></g>
+    <g filter="url(#ember-star-b1_632)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(103.946 114.646)" d="M 40.727 28.862 C 50.625 42.486 30.226 57.303 20.33 43.682 C 15.365 36.843 8.116 30.949 3.109 24.062 C -8.668 7.85 15.609 -9.791 27.387 6.422 C 32.396 13.313 35.763 22.022 40.727 28.862 Z"/></g>
+    <g filter="url(#ember-star-b1_632)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(44.781 114.646)" d="M 23.01 43.682 C 13.114 57.303 -7.286 42.486 2.614 28.862 C 7.577 22.022 10.944 13.313 15.952 6.422 C 27.73 -9.791 52.008 7.85 40.231 24.062 C 35.224 30.949 27.974 36.843 23.01 43.682 Z"/></g>
+    <g filter="url(#ember-star-b1_632)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(21.118 65.098)" d="M 8.794 24.697 C -7.219 19.496 0.572 -4.487 16.586 0.722 C 24.619 3.335 33.952 3.842 42.057 6.473 C 61.111 12.663 51.828 41.207 32.776 35.017 C 24.681 32.378 16.834 27.308 8.794 24.697 Z"/></g>
+  </g>
+</svg>

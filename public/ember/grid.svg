@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Grid</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-grid-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-grid-b2_138" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.138"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-grid-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(30.917 30.917)" d="M 12.448 0 L 30.718 0 C 40.043 0 43.166 3.123 43.166 12.448 L 43.166 30.718 C 43.166 40.043 40.043 43.166 30.718 43.166 L 12.448 43.166 C 3.123 43.166 0 40.043 0 30.718 L 0 12.448 C 0 3.123 3.123 0 12.448 0 Z"/></g>
+    <g filter="url(#ember-grid-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(30.917 117.917)" d="M 12.448 0 L 30.718 0 C 40.043 0 43.166 3.123 43.166 12.448 L 43.166 30.718 C 43.166 40.043 40.043 43.166 30.718 43.166 L 12.448 43.166 C 3.123 43.166 0 40.043 0 30.718 L 0 12.448 C 0 3.123 3.123 0 12.448 0 Z"/></g>
+    <g filter="url(#ember-grid-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(117.917 30.917)" d="M 12.448 0 L 30.718 0 C 40.043 0 43.166 3.123 43.166 12.448 L 43.166 30.718 C 43.166 40.043 40.043 43.166 30.718 43.166 L 12.448 43.166 C 3.123 43.166 0 40.043 0 30.718 L 0 12.448 C 0 3.123 3.123 0 12.448 0 Z"/></g>
+    <g filter="url(#ember-grid-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(117.917 117.917)" d="M 12.448 0 L 30.718 0 C 40.043 0 43.166 3.123 43.166 12.448 L 43.166 30.718 C 43.166 40.043 40.043 43.166 30.718 43.166 L 12.448 43.166 C 3.123 43.166 0 40.043 0 30.718 L 0 12.448 C 0 3.123 3.123 0 12.448 0 Z"/></g>
+    <g filter="url(#ember-grid-b2_138)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(34.917 34.917)" d="M 12.448 0 L 30.718 0 C 40.043 0 43.166 3.123 43.166 12.448 L 43.166 30.718 C 43.166 40.043 40.043 43.166 30.718 43.166 L 12.448 43.166 C 3.123 43.166 0 40.043 0 30.718 L 0 12.448 C 0 3.123 3.123 0 12.448 0 Z"/></g>
+    <g filter="url(#ember-grid-b2_138)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(34.917 113.917)" d="M 12.448 0 L 30.718 0 C 40.043 0 43.166 3.123 43.166 12.448 L 43.166 30.718 C 43.166 40.043 40.043 43.166 30.718 43.166 L 12.448 43.166 C 3.123 43.166 0 40.043 0 30.718 L 0 12.448 C 0 3.123 3.123 0 12.448 0 Z"/></g>
+    <g filter="url(#ember-grid-b2_138)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(113.917 34.917)" d="M 12.448 0 L 30.718 0 C 40.043 0 43.166 3.123 43.166 12.448 L 43.166 30.718 C 43.166 40.043 40.043 43.166 30.718 43.166 L 12.448 43.166 C 3.123 43.166 0 40.043 0 30.718 L 0 12.448 C 0 3.123 3.123 0 12.448 0 Z"/></g>
+    <g filter="url(#ember-grid-b2_138)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(113.917 113.917)" d="M 12.448 0 L 30.718 0 C 40.043 0 43.166 3.123 43.166 12.448 L 43.166 30.718 C 43.166 40.043 40.043 43.166 30.718 43.166 L 12.448 43.166 C 3.123 43.166 0 40.043 0 30.718 L 0 12.448 C 0 3.123 3.123 0 12.448 0 Z"/></g>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Cloud download</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-cloud-download-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-cloud-download-b1_698" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.698"/></filter>
+    <filter id="ember-cloud-download-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-cloud-download-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="nonzero" opacity="1" transform="translate(23.061 24.619)" d="M 18.732 84.666 C -5.649 75.726 -9.251 41.993 25.968 34.742 C 40.743 -15.491 107.107 -8.646 110.231 38.216 C 153.334 40.484 151.772 74.688 127.137 84.696 C 125.099 85.46 130.692 76.572 112.478 59.759 L 93.549 40.831 C 81.66 28.941 64.291 28.941 52.402 40.831 L 33.473 59.759 C 15.251 76.578 20.93 85.489 18.732 84.666 Z"/></g>
+    <g filter="url(#ember-cloud-download-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.617" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(64 136)" d="M 0 0 L 32 31 L 64 0"/></g>
+    <g filter="url(#ember-cloud-download-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(88.729 81.718)" d="M 0 7.282 C 0 -2.427 14.542 -2.427 14.542 7.282 C 14.542 27.682 14.542 51.482 14.542 75.282 C 14.542 84.991 0 84.991 0 75.282 C 0 51.482 0 27.682 0 7.282 Z"/></g>
+    <g filter="url(#ember-cloud-download-b1_698)"><path data-layer="secondary" fill="#15100f" fill-rule="nonzero" opacity="1" transform="translate(23.061 29.619)" d="M 18.732 84.666 C -5.649 75.726 -9.251 41.993 25.968 34.742 C 40.743 -15.491 107.107 -8.646 110.231 38.216 C 153.334 40.484 151.772 74.688 127.137 84.696 C 125.099 85.46 130.692 76.572 112.478 59.759 L 93.549 40.831 C 81.66 28.941 64.291 28.941 52.402 40.831 L 33.473 59.759 C 15.251 76.578 20.93 85.489 18.732 84.666 Z"/></g>
+    <g filter="url(#ember-cloud-download-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="13.617" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(64 133)" d="M 0 0 L 32 31 L 64 0"/></g>
+    <g filter="url(#ember-cloud-download-b1_258)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(88.729 85.718)" d="M 0 7.282 C 0 -2.427 14.542 -2.427 14.542 7.282 C 14.542 27.682 14.542 51.482 14.542 75.282 C 14.542 84.991 0 84.991 0 75.282 C 0 51.482 0 27.682 0 7.282 Z"/></g>
+  </g>
+</svg>

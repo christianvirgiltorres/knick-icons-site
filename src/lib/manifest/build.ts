@@ -10,6 +10,7 @@ export interface SourceSnapshot {
   packageJson: Record<string, unknown>;
   keywords: Record<string, unknown>;
   svgs: { name: string; source: string }[];
+  ember?: { name: string; family: string; source: string }[];
   reactComponents: number;
   commits: Omit<Commit, "url">[];
   releases: Release[];
@@ -57,6 +58,22 @@ export function buildSiteData(snap: SourceSnapshot): SiteData {
   const files = new Map<string, string>();
   const glow = new Map<string, GlowFile[]>();
   const issues: Issue[] = [];
+  if (snap.ember?.length) {
+    const artwork: Record<string, string> = {};
+    for (const { name, source } of snap.ember) {
+      const facts = inspectSvg(source);
+      if (!ICON_NAME.test(name) || facts.unsafe.length || !facts.hasLicense || !facts.title ||
+          facts.viewBox !== "0 0 24 24" || !source.includes('data-layer="ink"') ||
+          !source.includes('data-layer="bloom"') || /<(?!\/?(?:svg|title|metadata|defs|filter|feGaussianBlur|g|path)\b)/i.test(source) ||
+          /(?:href\s*=|url\((?!#)|\sstyle\s*=)/i.test(source)) {
+        issues.push({where: `ember/${name}.svg`, problem: "Invalid layered SVG", fix: "Check paints, metadata and local filters"});
+        continue;
+      }
+      files.set(`ember/${name}.svg`, source);
+      artwork[name] = source;
+    }
+    files.set("ember/catalog.json", JSON.stringify(artwork));
+  }
   for (const { name, source } of snap.svgs) {
     files.set(`icons/${name}.svg`, source);
     const still = source.replace(/  <style data-knick-motion="">[\s\S]*?<\/style>\n/, "");
@@ -162,6 +179,7 @@ export function buildManifest(snap: SourceSnapshot, glow: Map<string, GlowFile[]
       date: currentRelease?.date ?? head.date,
     },
     icons: icons.map(({ _facts, ...icon }) => (void _facts, icon)),
+    ember: (snap.ember ?? []).map(({name, family, source}) => ({name, family, title: inspectSvg(source).title ?? name})),
     facets,
     releases: snap.releases,
     history,

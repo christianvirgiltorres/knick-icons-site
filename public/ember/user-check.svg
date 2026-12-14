@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>User check</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-user-check-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-user-check-b1_35" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.35"/></filter>
+    <filter id="ember-user-check-b1_698" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.698"/></filter>
+    <filter id="ember-user-check-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-user-check-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(43.894 47.894)" d="M 0 27.106 C 0 12.136 12.136 0 27.106 0 C 42.075 0 54.211 12.136 54.211 27.106 C 54.211 42.075 42.075 54.211 27.106 54.211 C 12.136 54.211 0 42.075 0 27.106 Z"/></g>
+    <g filter="url(#ember-user-check-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(24.498 118.348)" d="M 0 31.762 C 1.694 -10.587 91.308 -10.587 93.002 31.762 C 93.002 38.783 90.927 41.154 82.502 41.154 L 10.502 41.154 C 2.075 41.154 0 38.783 0 31.762 Z"/></g>
+    <g filter="url(#ember-user-check-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.464" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(115 51)" d="M 0 18 L 18 36 L 50 0"/></g>
+    <g filter="url(#ember-user-check-b1_35)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(46.518 46.518)" d="M 0 24.482 C 0 10.965 10.965 0 24.482 0 C 38 0 48.965 10.965 48.965 24.482 C 48.965 38 38 48.965 24.482 48.965 C 10.965 48.965 0 38 0 24.482 Z"/></g>
+    <g filter="url(#ember-user-check-b1_698)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(24.498 113.348)" d="M 0 31.762 C 1.694 -10.587 91.308 -10.587 93.002 31.762 C 93.002 38.783 90.927 41.154 82.502 41.154 L 10.502 41.154 C 2.075 41.154 0 38.783 0 31.762 Z"/></g>
+    <g filter="url(#ember-user-check-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="13.464" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(115 47)" d="M 0 18 L 18 36 L 50 0"/></g>
+  </g>
+</svg>

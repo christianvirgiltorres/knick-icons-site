@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Wallet</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-wallet-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-wallet-b2_25" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.25"/></filter>
+    <filter id="ember-wallet-b1_61" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.61"/></filter>
+    <filter id="ember-wallet-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-wallet-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(31.666 29.423)" d="M 0 27.835 L 88.026 0.776 C 95.384 -1.49 99.672 1.04 102.09 10.111 L 105.495 26.28 L 0 27.835 Z"/></g>
+    <g filter="url(#ember-wallet-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="12.018" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(28 72.04)" d="M 126.4 17.2 C 126.4 5.7333 121.3867 0 111.36 0 L 15.36 0 C 5.12 0 0 5.5733 0 16.72 L 0 76.4 C 0 87.2267 5.4133 92.64 16.24 92.64 L 112.08 92.64 C 121.6267 92.64 126.4 87.3867 126.4 76.88"/></g>
+    <g filter="url(#ember-wallet-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(107.392 100.272)" d="M 15.328 0 L 46.928 0 C 57.309 0 62.255 4.946 62.255 15.328 L 62.255 23.168 C 62.255 33.549 57.309 38.495 46.928 38.495 L 15.328 38.495 C 4.946 38.495 0 33.549 0 23.168 L 0 15.328 C 0 4.946 4.946 0 15.328 0 Z M 12.495 19.248 C 12.495 14.237 16.557 10.175 21.568 10.175 C 26.578 10.175 30.64 14.237 30.64 19.248 C 30.64 24.258 26.578 28.32 21.568 28.32 C 16.557 28.32 12.495 24.258 12.495 19.248 Z"/></g>
+    <g filter="url(#ember-wallet-b1_61)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(31.666 25.423)" d="M 0 27.835 L 88.026 0.776 C 95.384 -1.49 99.672 1.04 102.09 10.111 L 105.495 26.28 L 0 27.835 Z"/></g>
+    <g filter="url(#ember-wallet-b1_258)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="12.018" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(28 69.04)" d="M 126.4 17.2 C 126.4 5.7333 121.3867 0 111.36 0 L 15.36 0 C 5.12 0 0 5.5733 0 16.72 L 0 76.4 C 0 87.2267 5.4133 92.64 16.24 92.64 L 112.08 92.64 C 121.6267 92.64 126.4 87.3867 126.4 76.88"/></g>
+    <g filter="url(#ember-wallet-b1_61)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(107.392 96.272)" d="M 15.328 0 L 46.928 0 C 57.309 0 62.255 4.946 62.255 15.328 L 62.255 23.168 C 62.255 33.549 57.309 38.495 46.928 38.495 L 15.328 38.495 C 4.946 38.495 0 33.549 0 23.168 L 0 15.328 C 0 4.946 4.946 0 15.328 0 Z M 12.495 19.248 C 12.495 14.237 16.557 10.175 21.568 10.175 C 26.578 10.175 30.64 14.237 30.64 19.248 C 30.64 24.258 26.578 28.32 21.568 28.32 C 16.557 28.32 12.495 24.258 12.495 19.248 Z"/></g>
+  </g>
+</svg>

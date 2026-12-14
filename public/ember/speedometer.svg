@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Speedometer</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-speedometer-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-speedometer-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
+    <filter id="ember-speedometer-b1_61" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.61"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-speedometer-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.277" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(23.9858 43.8)" d="M 11.2142 103.2 C -18.3858 55.2 13.6142 0 72.0142 0 C 130.4142 0 162.4142 55.2 132.8142 103.2"/></g>
+    <g filter="url(#ember-speedometer-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(73.204 108.004)" d="M 0 18.796 C 0 8.415 8.415 0 18.796 0 C 29.177 0 37.592 8.415 37.592 18.796 C 37.592 29.177 29.177 37.592 18.796 37.592 C 8.415 37.592 0 29.177 0 18.796 Z"/></g>
+    <g filter="url(#ember-speedometer-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(84.826 68.519)" d="M 18.44 56.994 C 9.225 67.419 -6.408 53.599 2.807 43.175 C 14.591 29.844 33.177 16.729 46.333 1.845 C 50.921 -3.346 58.703 3.532 54.113 8.723 C 40.958 23.606 30.224 43.662 18.44 56.994 Z"/></g>
+    <g filter="url(#ember-speedometer-b1_258)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="15.277" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(23.9858 40.8)" d="M 11.2142 103.2 C -18.3858 55.2 13.6142 0 72.0142 0 C 130.4142 0 162.4142 55.2 132.8142 103.2"/></g>
+    <g filter="url(#ember-speedometer-b1_61)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(73.204 104.004)" d="M 0 18.796 C 0 8.415 8.415 0 18.796 0 C 29.177 0 37.592 8.415 37.592 18.796 C 37.592 29.177 29.177 37.592 18.796 37.592 C 8.415 37.592 0 29.177 0 18.796 Z"/></g>
+    <g filter="url(#ember-speedometer-b1_61)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(82.177 71.516)" d="M 18.44 56.994 C 9.225 67.419 -6.408 53.599 2.807 43.175 C 14.591 29.844 33.177 16.729 46.333 1.845 C 50.921 -3.346 58.703 3.532 54.113 8.723 C 40.958 23.606 30.224 43.662 18.44 56.994 Z"/></g>
+  </g>
+</svg>

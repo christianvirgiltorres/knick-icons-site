@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Flash</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-flash-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-flash-b1_918" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.918"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-flash-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(31.067 25.319)" d="M 73.965 7.879 C 86.862 -3.336 86.845 -3.865 82.659 14.676 L 71.341 61.079 L 116.94 61.079 C 123.178 61.079 123.941 60.153 117.557 68.857 L 45.829 144.571 C 35.649 154.215 36.59 155.637 40.232 138.643 L 52.486 86.284 L 5.94 86.284 C -1.62 86.284 -1.723 87.189 4.255 79.58 L 73.965 7.879 Z"/></g>
+    <g filter="url(#ember-flash-b1_918)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(34.067 20.319)" d="M 73.965 7.879 C 86.862 -3.336 86.845 -3.865 82.659 14.676 L 71.341 61.079 L 116.94 61.079 C 123.178 61.079 123.941 60.153 117.557 68.857 L 45.829 144.571 C 35.649 154.215 36.59 155.637 40.232 138.643 L 52.486 86.284 L 5.94 86.284 C -1.62 86.284 -1.723 87.189 4.255 79.58 L 73.965 7.879 Z"/></g>
+  </g>
+</svg>

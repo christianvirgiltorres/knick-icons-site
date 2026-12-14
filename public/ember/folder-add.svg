@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Folder add</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-folder-add-b2_25" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.25"/></filter>
+    <filter id="ember-folder-add-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-folder-add-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
+    <filter id="ember-folder-add-b1_61" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.61"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-folder-add-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="11.882" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(26.4 47)" d="M 0 20 C 0 6.6667 6.1333 0 18.4 0 L 46.4 0 L 65.2 20 L 122.4 20 C 133.6 20 139.2 25.6 139.2 36.8 L 139.2 88.8 C 139.2 100 133.6 105.6 122.4 105.6 L 16.8 105.6 C 5.6 105.6 0 100 0 88.8 L 0 20 Z"/></g>
+    <g filter="url(#ember-folder-add-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(27.907 48.547)" d="M 0 17.853 C 0 5.746 5.497 0 16.893 0 L 44.514 0 L 65.025 21.942 L 0 21.787 L 0 17.853 Z"/></g>
+    <g filter="url(#ember-folder-add-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.658" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(73.6 85.56)" d="M 0 22.08 L 44.8 22.08 M 22.4 0 L 22.4 44.16"/></g>
+    <g filter="url(#ember-folder-add-b1_258)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="11.882" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(26.4 44)" d="M 0 20 C 0 6.6667 6.1333 0 18.4 0 L 46.4 0 L 65.2 20 L 122.4 20 C 133.6 20 139.2 25.6 139.2 36.8 L 139.2 88.8 C 139.2 100 133.6 105.6 122.4 105.6 L 16.8 105.6 C 5.6 105.6 0 100 0 88.8 L 0 20 Z"/></g>
+    <g filter="url(#ember-folder-add-b1_61)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(27.907 44.547)" d="M 0 17.853 C 0 5.746 5.497 0 16.893 0 L 44.514 0 L 65.025 21.942 L 0 21.787 L 0 17.853 Z"/></g>
+    <g filter="url(#ember-folder-add-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="13.658" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(73.6 82.56)" d="M 0 22.08 L 44.8 22.08 M 22.4 0 L 22.4 44.16"/></g>
+  </g>
+</svg>

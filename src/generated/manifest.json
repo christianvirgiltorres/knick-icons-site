@@ -4,8 +4,8 @@
     "repo": "christianvirgiltorres/knick-icons",
     "url": "https://github.com/christianvirgiltorres/knick-icons",
     "galleryUrl": "https://christianvirgiltorres.github.io/knick-icons/",
-    "commit": "92e0c9a6e400ac5689fd936eec4d5e1df8860af2",
-    "commitDate": "2026-12-09T19:00:09+08:00"
+    "commit": "e458df2c145d909a8a5b71eb9daa73cb95328806",
+    "commitDate": "2026-12-15T02:59:34+08:00"
   },
   "package": {
     "name": "knick-icons",
@@ -19,7 +19,7 @@
     "version": "0.3.0",
     "tagged": false,
     "releaseUrl": null,
-    "date": "2026-12-09T19:00:09+08:00"
+    "date": "2026-12-15T02:59:34+08:00"
   },
   "icons": [
     {
@@ -13017,6 +13017,1508 @@
       ]
     }
   ],
+  "ember": [
+    {
+      "name": "bar-chart",
+      "title": "Bar chart",
+      "family": "First edition"
+    },
+    {
+      "name": "search",
+      "title": "Search",
+      "family": "First edition"
+    },
+    {
+      "name": "star",
+      "title": "Star",
+      "family": "First edition"
+    },
+    {
+      "name": "heart",
+      "title": "Heart",
+      "family": "First edition"
+    },
+    {
+      "name": "dismiss",
+      "title": "Dismiss",
+      "family": "First edition"
+    },
+    {
+      "name": "wi-fi",
+      "title": "Wi-Fi",
+      "family": "First edition"
+    },
+    {
+      "name": "fan",
+      "title": "Fan",
+      "family": "First edition"
+    },
+    {
+      "name": "bell",
+      "title": "Bell",
+      "family": "First edition"
+    },
+    {
+      "name": "loading-spokes",
+      "title": "Loading spokes",
+      "family": "First edition"
+    },
+    {
+      "name": "play",
+      "title": "Play",
+      "family": "First edition"
+    },
+    {
+      "name": "home",
+      "title": "Home",
+      "family": "Essentials"
+    },
+    {
+      "name": "add",
+      "title": "Add",
+      "family": "Essentials"
+    },
+    {
+      "name": "checkmark",
+      "title": "Checkmark",
+      "family": "Essentials"
+    },
+    {
+      "name": "menu",
+      "title": "Menu",
+      "family": "Essentials"
+    },
+    {
+      "name": "more",
+      "title": "More",
+      "family": "Essentials"
+    },
+    {
+      "name": "bookmark",
+      "title": "Bookmark",
+      "family": "Essentials"
+    },
+    {
+      "name": "edit",
+      "title": "Edit",
+      "family": "Essentials"
+    },
+    {
+      "name": "delete",
+      "title": "Delete",
+      "family": "Essentials"
+    },
+    {
+      "name": "share",
+      "title": "Share",
+      "family": "Essentials"
+    },
+    {
+      "name": "settings",
+      "title": "Settings",
+      "family": "Essentials"
+    },
+    {
+      "name": "arrow-left",
+      "title": "Arrow left",
+      "family": "Navigation"
+    },
+    {
+      "name": "arrow-right",
+      "title": "Arrow right",
+      "family": "Navigation"
+    },
+    {
+      "name": "arrow-up",
+      "title": "Arrow up",
+      "family": "Navigation"
+    },
+    {
+      "name": "arrow-down",
+      "title": "Arrow down",
+      "family": "Navigation"
+    },
+    {
+      "name": "arrow-undo",
+      "title": "Arrow undo",
+      "family": "Navigation"
+    },
+    {
+      "name": "arrow-redo",
+      "title": "Arrow redo",
+      "family": "Navigation"
+    },
+    {
+      "name": "chevron-down",
+      "title": "Chevron down",
+      "family": "Navigation"
+    },
+    {
+      "name": "arrow-sync",
+      "title": "Arrow sync",
+      "family": "Navigation"
+    },
+    {
+      "name": "download",
+      "title": "Download",
+      "family": "Navigation"
+    },
+    {
+      "name": "upload",
+      "title": "Upload",
+      "family": "Navigation"
+    },
+    {
+      "name": "pause",
+      "title": "Pause",
+      "family": "Sound & video"
+    },
+    {
+      "name": "record",
+      "title": "Record",
+      "family": "Sound & video"
+    },
+    {
+      "name": "fast-forward",
+      "title": "Fast forward",
+      "family": "Sound & video"
+    },
+    {
+      "name": "rewind",
+      "title": "Rewind",
+      "family": "Sound & video"
+    },
+    {
+      "name": "next-track",
+      "title": "Next track",
+      "family": "Sound & video"
+    },
+    {
+      "name": "volume",
+      "title": "Volume",
+      "family": "Sound & video"
+    },
+    {
+      "name": "headphones",
+      "title": "Headphones",
+      "family": "Sound & video"
+    },
+    {
+      "name": "microphone",
+      "title": "Microphone",
+      "family": "Sound & video"
+    },
+    {
+      "name": "music-notes",
+      "title": "Music notes",
+      "family": "Sound & video"
+    },
+    {
+      "name": "camera",
+      "title": "Camera",
+      "family": "Sound & video"
+    },
+    {
+      "name": "person",
+      "title": "Person",
+      "family": "Conversation"
+    },
+    {
+      "name": "people",
+      "title": "People",
+      "family": "Conversation"
+    },
+    {
+      "name": "user-add",
+      "title": "User add",
+      "family": "Conversation"
+    },
+    {
+      "name": "contact-card",
+      "title": "Contact card",
+      "family": "Conversation"
+    },
+    {
+      "name": "mail",
+      "title": "Mail",
+      "family": "Conversation"
+    },
+    {
+      "name": "mail-open",
+      "title": "Mail open",
+      "family": "Conversation"
+    },
+    {
+      "name": "send",
+      "title": "Send",
+      "family": "Conversation"
+    },
+    {
+      "name": "message-dots",
+      "title": "Message dots",
+      "family": "Conversation"
+    },
+    {
+      "name": "phone",
+      "title": "Phone",
+      "family": "Conversation"
+    },
+    {
+      "name": "smile",
+      "title": "Smile",
+      "family": "Conversation"
+    },
+    {
+      "name": "folder",
+      "title": "Folder",
+      "family": "Workspace"
+    },
+    {
+      "name": "folder-open",
+      "title": "Folder open",
+      "family": "Workspace"
+    },
+    {
+      "name": "file-text",
+      "title": "File text",
+      "family": "Workspace"
+    },
+    {
+      "name": "book-open",
+      "title": "Book open",
+      "family": "Workspace"
+    },
+    {
+      "name": "calendar",
+      "title": "Calendar",
+      "family": "Workspace"
+    },
+    {
+      "name": "clock",
+      "title": "Clock",
+      "family": "Workspace"
+    },
+    {
+      "name": "clipboard",
+      "title": "Clipboard",
+      "family": "Workspace"
+    },
+    {
+      "name": "copy",
+      "title": "Copy",
+      "family": "Workspace"
+    },
+    {
+      "name": "archive",
+      "title": "Archive",
+      "family": "Workspace"
+    },
+    {
+      "name": "briefcase",
+      "title": "Briefcase",
+      "family": "Workspace"
+    },
+    {
+      "name": "lock",
+      "title": "Lock",
+      "family": "Privacy & status"
+    },
+    {
+      "name": "unlock",
+      "title": "Unlock",
+      "family": "Privacy & status"
+    },
+    {
+      "name": "key",
+      "title": "Key",
+      "family": "Privacy & status"
+    },
+    {
+      "name": "shield-check",
+      "title": "Shield check",
+      "family": "Privacy & status"
+    },
+    {
+      "name": "eye",
+      "title": "Eye",
+      "family": "Privacy & status"
+    },
+    {
+      "name": "fingerprint",
+      "title": "Fingerprint",
+      "family": "Privacy & status"
+    },
+    {
+      "name": "power",
+      "title": "Power",
+      "family": "Privacy & status"
+    },
+    {
+      "name": "info-circle",
+      "title": "Info circle",
+      "family": "Privacy & status"
+    },
+    {
+      "name": "warning",
+      "title": "Warning",
+      "family": "Privacy & status"
+    },
+    {
+      "name": "success-circle",
+      "title": "Success circle",
+      "family": "Privacy & status"
+    },
+    {
+      "name": "grid",
+      "title": "Grid",
+      "family": "Tools & layout"
+    },
+    {
+      "name": "rows",
+      "title": "Rows",
+      "family": "Tools & layout"
+    },
+    {
+      "name": "columns",
+      "title": "Columns",
+      "family": "Tools & layout"
+    },
+    {
+      "name": "sliders",
+      "title": "Sliders",
+      "family": "Tools & layout"
+    },
+    {
+      "name": "filter",
+      "title": "Filter",
+      "family": "Tools & layout"
+    },
+    {
+      "name": "command",
+      "title": "Command",
+      "family": "Tools & layout"
+    },
+    {
+      "name": "terminal",
+      "title": "Terminal",
+      "family": "Tools & layout"
+    },
+    {
+      "name": "code",
+      "title": "Code",
+      "family": "Tools & layout"
+    },
+    {
+      "name": "mouse-pointer",
+      "title": "Mouse pointer",
+      "family": "Tools & layout"
+    },
+    {
+      "name": "maximize",
+      "title": "Maximize",
+      "family": "Tools & layout"
+    },
+    {
+      "name": "leaf",
+      "title": "Leaf",
+      "family": "Life & weather"
+    },
+    {
+      "name": "drop",
+      "title": "Drop",
+      "family": "Life & weather"
+    },
+    {
+      "name": "moon",
+      "title": "Moon",
+      "family": "Life & weather"
+    },
+    {
+      "name": "cloud",
+      "title": "Cloud",
+      "family": "Life & weather"
+    },
+    {
+      "name": "umbrella",
+      "title": "Umbrella",
+      "family": "Life & weather"
+    },
+    {
+      "name": "flash",
+      "title": "Flash",
+      "family": "Life & weather"
+    },
+    {
+      "name": "campfire",
+      "title": "Campfire",
+      "family": "Life & weather"
+    },
+    {
+      "name": "ice-cream",
+      "title": "Ice cream",
+      "family": "Life & weather"
+    },
+    {
+      "name": "gift",
+      "title": "Gift",
+      "family": "Life & weather"
+    },
+    {
+      "name": "balloon",
+      "title": "Balloon",
+      "family": "Life & weather"
+    },
+    {
+      "name": "pin",
+      "title": "Pin",
+      "family": "Travel & places"
+    },
+    {
+      "name": "building",
+      "title": "Building",
+      "family": "Travel & places"
+    },
+    {
+      "name": "airplane",
+      "title": "Airplane",
+      "family": "Travel & places"
+    },
+    {
+      "name": "sailboat",
+      "title": "Sailboat",
+      "family": "Travel & places"
+    },
+    {
+      "name": "map",
+      "title": "Map",
+      "family": "Travel & places"
+    },
+    {
+      "name": "route",
+      "title": "Route",
+      "family": "Travel & places"
+    },
+    {
+      "name": "rocket",
+      "title": "Rocket",
+      "family": "Travel & places"
+    },
+    {
+      "name": "anchor",
+      "title": "Anchor",
+      "family": "Travel & places"
+    },
+    {
+      "name": "earth",
+      "title": "Earth",
+      "family": "Travel & places"
+    },
+    {
+      "name": "parachute",
+      "title": "Parachute",
+      "family": "Travel & places"
+    },
+    {
+      "name": "chevron-left",
+      "title": "Chevron left",
+      "family": "App actions"
+    },
+    {
+      "name": "chevron-right",
+      "title": "Chevron right",
+      "family": "App actions"
+    },
+    {
+      "name": "chevron-up",
+      "title": "Chevron up",
+      "family": "App actions"
+    },
+    {
+      "name": "subtract",
+      "title": "Subtract",
+      "family": "App actions"
+    },
+    {
+      "name": "refresh",
+      "title": "Refresh",
+      "family": "App actions"
+    },
+    {
+      "name": "link",
+      "title": "Link",
+      "family": "App actions"
+    },
+    {
+      "name": "external-link",
+      "title": "External link",
+      "family": "App actions"
+    },
+    {
+      "name": "zoom-in",
+      "title": "Zoom in",
+      "family": "App actions"
+    },
+    {
+      "name": "zoom-out",
+      "title": "Zoom out",
+      "family": "App actions"
+    },
+    {
+      "name": "minimize",
+      "title": "Minimize",
+      "family": "App actions"
+    },
+    {
+      "name": "checkbox",
+      "title": "Checkbox",
+      "family": "Forms & inputs"
+    },
+    {
+      "name": "checkbox-checked",
+      "title": "Checkbox checked",
+      "family": "Forms & inputs"
+    },
+    {
+      "name": "radio-empty",
+      "title": "Radio empty",
+      "family": "Forms & inputs"
+    },
+    {
+      "name": "radio-selected",
+      "title": "Radio selected",
+      "family": "Forms & inputs"
+    },
+    {
+      "name": "toggle-off",
+      "title": "Toggle off",
+      "family": "Forms & inputs"
+    },
+    {
+      "name": "toggle-on",
+      "title": "Toggle on",
+      "family": "Forms & inputs"
+    },
+    {
+      "name": "grip-vertical",
+      "title": "Grip vertical",
+      "family": "Forms & inputs"
+    },
+    {
+      "name": "sort",
+      "title": "Sort",
+      "family": "Forms & inputs"
+    },
+    {
+      "name": "more-vertical",
+      "title": "More vertical",
+      "family": "Forms & inputs"
+    },
+    {
+      "name": "help",
+      "title": "Help",
+      "family": "Forms & inputs"
+    },
+    {
+      "name": "dashboard",
+      "title": "Dashboard",
+      "family": "Views & layout"
+    },
+    {
+      "name": "list-view",
+      "title": "List view",
+      "family": "Views & layout"
+    },
+    {
+      "name": "table",
+      "title": "Table",
+      "family": "Views & layout"
+    },
+    {
+      "name": "left-sidebar",
+      "title": "Left sidebar",
+      "family": "Views & layout"
+    },
+    {
+      "name": "bottom-panel",
+      "title": "Bottom panel",
+      "family": "Views & layout"
+    },
+    {
+      "name": "split-view",
+      "title": "Split view",
+      "family": "Views & layout"
+    },
+    {
+      "name": "browser",
+      "title": "Browser",
+      "family": "Views & layout"
+    },
+    {
+      "name": "windows",
+      "title": "Windows",
+      "family": "Views & layout"
+    },
+    {
+      "name": "monitor",
+      "title": "Monitor",
+      "family": "Views & layout"
+    },
+    {
+      "name": "laptop",
+      "title": "Laptop",
+      "family": "Views & layout"
+    },
+    {
+      "name": "bold",
+      "title": "Bold",
+      "family": "Text editing"
+    },
+    {
+      "name": "italic",
+      "title": "Italic",
+      "family": "Text editing"
+    },
+    {
+      "name": "underline",
+      "title": "Underline",
+      "family": "Text editing"
+    },
+    {
+      "name": "strikethrough",
+      "title": "Strikethrough",
+      "family": "Text editing"
+    },
+    {
+      "name": "align-left",
+      "title": "Align left",
+      "family": "Text editing"
+    },
+    {
+      "name": "align-center",
+      "title": "Align center",
+      "family": "Text editing"
+    },
+    {
+      "name": "align-right",
+      "title": "Align right",
+      "family": "Text editing"
+    },
+    {
+      "name": "bulleted-list",
+      "title": "Bulleted list",
+      "family": "Text editing"
+    },
+    {
+      "name": "numbered-list",
+      "title": "Numbered list",
+      "family": "Text editing"
+    },
+    {
+      "name": "blockquote",
+      "title": "Blockquote",
+      "family": "Text editing"
+    },
+    {
+      "name": "file",
+      "title": "File",
+      "family": "Files & media"
+    },
+    {
+      "name": "file-add",
+      "title": "File add",
+      "family": "Files & media"
+    },
+    {
+      "name": "file-check",
+      "title": "File check",
+      "family": "Files & media"
+    },
+    {
+      "name": "file-search",
+      "title": "File search",
+      "family": "Files & media"
+    },
+    {
+      "name": "folder-add",
+      "title": "Folder add",
+      "family": "Files & media"
+    },
+    {
+      "name": "save",
+      "title": "Save",
+      "family": "Files & media"
+    },
+    {
+      "name": "paperclip",
+      "title": "Paperclip",
+      "family": "Files & media"
+    },
+    {
+      "name": "image",
+      "title": "Image",
+      "family": "Files & media"
+    },
+    {
+      "name": "file-video",
+      "title": "File video",
+      "family": "Files & media"
+    },
+    {
+      "name": "inbox",
+      "title": "Inbox",
+      "family": "Files & media"
+    },
+    {
+      "name": "sign-in",
+      "title": "Sign in",
+      "family": "Account & alerts"
+    },
+    {
+      "name": "sign-out",
+      "title": "Sign out",
+      "family": "Account & alerts"
+    },
+    {
+      "name": "eye-off",
+      "title": "Eye off",
+      "family": "Account & alerts"
+    },
+    {
+      "name": "user-check",
+      "title": "User check",
+      "family": "Account & alerts"
+    },
+    {
+      "name": "user-remove",
+      "title": "User remove",
+      "family": "Account & alerts"
+    },
+    {
+      "name": "avatar",
+      "title": "Avatar",
+      "family": "Account & alerts"
+    },
+    {
+      "name": "bell-off",
+      "title": "Bell off",
+      "family": "Account & alerts"
+    },
+    {
+      "name": "notification-dot",
+      "title": "Notification dot",
+      "family": "Account & alerts"
+    },
+    {
+      "name": "error",
+      "title": "Error",
+      "family": "Account & alerts"
+    },
+    {
+      "name": "loading-ring",
+      "title": "Loading ring",
+      "family": "Account & alerts"
+    },
+    {
+      "name": "braces",
+      "title": "Braces",
+      "family": "Code editor"
+    },
+    {
+      "name": "brackets",
+      "title": "Brackets",
+      "family": "Code editor"
+    },
+    {
+      "name": "code-block",
+      "title": "Code block",
+      "family": "Code editor"
+    },
+    {
+      "name": "file-code",
+      "title": "File code",
+      "family": "Code editor"
+    },
+    {
+      "name": "json-file",
+      "title": "JSON file",
+      "family": "Code editor"
+    },
+    {
+      "name": "hash",
+      "title": "Hash",
+      "family": "Code editor"
+    },
+    {
+      "name": "bug",
+      "title": "Bug",
+      "family": "Code editor"
+    },
+    {
+      "name": "keyboard",
+      "title": "Keyboard",
+      "family": "Code editor"
+    },
+    {
+      "name": "text-cursor",
+      "title": "Text cursor",
+      "family": "Code editor"
+    },
+    {
+      "name": "variable",
+      "title": "Variable",
+      "family": "Code editor"
+    },
+    {
+      "name": "git-branch",
+      "title": "Git branch",
+      "family": "Source control"
+    },
+    {
+      "name": "git-commit",
+      "title": "Git commit",
+      "family": "Source control"
+    },
+    {
+      "name": "git-merge",
+      "title": "Git merge",
+      "family": "Source control"
+    },
+    {
+      "name": "git-fork",
+      "title": "Git fork",
+      "family": "Source control"
+    },
+    {
+      "name": "pull-request",
+      "title": "Pull request",
+      "family": "Source control"
+    },
+    {
+      "name": "diff",
+      "title": "Diff",
+      "family": "Source control"
+    },
+    {
+      "name": "package",
+      "title": "Package",
+      "family": "Source control"
+    },
+    {
+      "name": "tag",
+      "title": "Tag",
+      "family": "Source control"
+    },
+    {
+      "name": "history",
+      "title": "History",
+      "family": "Source control"
+    },
+    {
+      "name": "test-tube",
+      "title": "Test tube",
+      "family": "Source control"
+    },
+    {
+      "name": "database",
+      "title": "Database",
+      "family": "Infrastructure"
+    },
+    {
+      "name": "server",
+      "title": "Server",
+      "family": "Infrastructure"
+    },
+    {
+      "name": "hard-drive",
+      "title": "Hard drive",
+      "family": "Infrastructure"
+    },
+    {
+      "name": "cloud-upload",
+      "title": "Cloud upload",
+      "family": "Infrastructure"
+    },
+    {
+      "name": "cloud-download",
+      "title": "Cloud download",
+      "family": "Infrastructure"
+    },
+    {
+      "name": "globe",
+      "title": "Globe",
+      "family": "Infrastructure"
+    },
+    {
+      "name": "network",
+      "title": "Network",
+      "family": "Infrastructure"
+    },
+    {
+      "name": "cpu-chip",
+      "title": "CPU chip",
+      "family": "Infrastructure"
+    },
+    {
+      "name": "container",
+      "title": "Container",
+      "family": "Infrastructure"
+    },
+    {
+      "name": "deployment",
+      "title": "Deployment",
+      "family": "Infrastructure"
+    },
+    {
+      "name": "activity",
+      "title": "Activity",
+      "family": "Data & checkout"
+    },
+    {
+      "name": "chart-line",
+      "title": "Chart line",
+      "family": "Data & checkout"
+    },
+    {
+      "name": "chart-pie",
+      "title": "Chart pie",
+      "family": "Data & checkout"
+    },
+    {
+      "name": "trend-up",
+      "title": "Trend up",
+      "family": "Data & checkout"
+    },
+    {
+      "name": "trend-down",
+      "title": "Trend down",
+      "family": "Data & checkout"
+    },
+    {
+      "name": "cart",
+      "title": "Cart",
+      "family": "Data & checkout"
+    },
+    {
+      "name": "shopping-bag",
+      "title": "Shopping bag",
+      "family": "Data & checkout"
+    },
+    {
+      "name": "credit-card",
+      "title": "Credit card",
+      "family": "Data & checkout"
+    },
+    {
+      "name": "wallet",
+      "title": "Wallet",
+      "family": "Data & checkout"
+    },
+    {
+      "name": "receipt",
+      "title": "Receipt",
+      "family": "Data & checkout"
+    },
+    {
+      "name": "first-page",
+      "title": "First page",
+      "family": "Panels & paging"
+    },
+    {
+      "name": "last-page",
+      "title": "Last page",
+      "family": "Panels & paging"
+    },
+    {
+      "name": "breadcrumb",
+      "title": "Breadcrumb",
+      "family": "Panels & paging"
+    },
+    {
+      "name": "accordion",
+      "title": "Accordion",
+      "family": "Panels & paging"
+    },
+    {
+      "name": "carousel",
+      "title": "Carousel",
+      "family": "Panels & paging"
+    },
+    {
+      "name": "right-sidebar",
+      "title": "Right sidebar",
+      "family": "Panels & paging"
+    },
+    {
+      "name": "top-panel",
+      "title": "Top panel",
+      "family": "Panels & paging"
+    },
+    {
+      "name": "vertical-split",
+      "title": "Vertical split",
+      "family": "Panels & paging"
+    },
+    {
+      "name": "horizontal-grip",
+      "title": "Horizontal grip",
+      "family": "Panels & paging"
+    },
+    {
+      "name": "resize-corner",
+      "title": "Resize corner",
+      "family": "Panels & paging"
+    },
+    {
+      "name": "paste",
+      "title": "Paste",
+      "family": "Editor tools"
+    },
+    {
+      "name": "cut",
+      "title": "Cut",
+      "family": "Editor tools"
+    },
+    {
+      "name": "eraser",
+      "title": "Eraser",
+      "family": "Editor tools"
+    },
+    {
+      "name": "heading",
+      "title": "Heading",
+      "family": "Editor tools"
+    },
+    {
+      "name": "paragraph",
+      "title": "Paragraph",
+      "family": "Editor tools"
+    },
+    {
+      "name": "justify",
+      "title": "Justify",
+      "family": "Editor tools"
+    },
+    {
+      "name": "increase-indent",
+      "title": "Increase indent",
+      "family": "Editor tools"
+    },
+    {
+      "name": "decrease-indent",
+      "title": "Decrease indent",
+      "family": "Editor tools"
+    },
+    {
+      "name": "wrap-text",
+      "title": "Wrap text",
+      "family": "Editor tools"
+    },
+    {
+      "name": "markdown",
+      "title": "Markdown",
+      "family": "Editor tools"
+    },
+    {
+      "name": "pointer-click",
+      "title": "Pointer click",
+      "family": "Canvas & design"
+    },
+    {
+      "name": "move-cursor",
+      "title": "Move cursor",
+      "family": "Canvas & design"
+    },
+    {
+      "name": "drag",
+      "title": "Drag",
+      "family": "Canvas & design"
+    },
+    {
+      "name": "select",
+      "title": "Select",
+      "family": "Canvas & design"
+    },
+    {
+      "name": "hand",
+      "title": "Hand",
+      "family": "Canvas & design"
+    },
+    {
+      "name": "focus",
+      "title": "Focus",
+      "family": "Canvas & design"
+    },
+    {
+      "name": "palette",
+      "title": "Palette",
+      "family": "Canvas & design"
+    },
+    {
+      "name": "component",
+      "title": "Component",
+      "family": "Canvas & design"
+    },
+    {
+      "name": "puzzle-piece",
+      "title": "Puzzle piece",
+      "family": "Canvas & design"
+    },
+    {
+      "name": "printer",
+      "title": "Printer",
+      "family": "Canvas & design"
+    },
+    {
+      "name": "file-download",
+      "title": "File download",
+      "family": "File management"
+    },
+    {
+      "name": "file-upload",
+      "title": "File upload",
+      "family": "File management"
+    },
+    {
+      "name": "file-lock",
+      "title": "File lock",
+      "family": "File management"
+    },
+    {
+      "name": "file-image",
+      "title": "File image",
+      "family": "File management"
+    },
+    {
+      "name": "pdf-file",
+      "title": "PDF file",
+      "family": "File management"
+    },
+    {
+      "name": "folder-tree",
+      "title": "Folder tree",
+      "family": "File management"
+    },
+    {
+      "name": "folder-check",
+      "title": "Folder check",
+      "family": "File management"
+    },
+    {
+      "name": "folder-lock",
+      "title": "Folder lock",
+      "family": "File management"
+    },
+    {
+      "name": "inbox-download",
+      "title": "Inbox download",
+      "family": "File management"
+    },
+    {
+      "name": "inbox-upload",
+      "title": "Inbox upload",
+      "family": "File management"
+    },
+    {
+      "name": "message",
+      "title": "Message",
+      "family": "Chat & mail"
+    },
+    {
+      "name": "square-message",
+      "title": "Square message",
+      "family": "Chat & mail"
+    },
+    {
+      "name": "messages",
+      "title": "Messages",
+      "family": "Chat & mail"
+    },
+    {
+      "name": "at-sign",
+      "title": "At sign",
+      "family": "Chat & mail"
+    },
+    {
+      "name": "mail-plus",
+      "title": "Mail plus",
+      "family": "Chat & mail"
+    },
+    {
+      "name": "mail-check",
+      "title": "Mail check",
+      "family": "Chat & mail"
+    },
+    {
+      "name": "megaphone",
+      "title": "Megaphone",
+      "family": "Chat & mail"
+    },
+    {
+      "name": "rss",
+      "title": "RSS",
+      "family": "Chat & mail"
+    },
+    {
+      "name": "bot",
+      "title": "Bot",
+      "family": "Chat & mail"
+    },
+    {
+      "name": "headset",
+      "title": "Headset",
+      "family": "Chat & mail"
+    },
+    {
+      "name": "previous-track",
+      "title": "Previous track",
+      "family": "Media controls"
+    },
+    {
+      "name": "play-circle",
+      "title": "Play circle",
+      "family": "Media controls"
+    },
+    {
+      "name": "stop-circle",
+      "title": "Stop circle",
+      "family": "Media controls"
+    },
+    {
+      "name": "volume-off",
+      "title": "Volume off",
+      "family": "Media controls"
+    },
+    {
+      "name": "microphone-off",
+      "title": "Microphone off",
+      "family": "Media controls"
+    },
+    {
+      "name": "repeat",
+      "title": "Repeat",
+      "family": "Media controls"
+    },
+    {
+      "name": "shuffle",
+      "title": "Shuffle",
+      "family": "Media controls"
+    },
+    {
+      "name": "replay",
+      "title": "Replay",
+      "family": "Media controls"
+    },
+    {
+      "name": "queue",
+      "title": "Queue",
+      "family": "Media controls"
+    },
+    {
+      "name": "timer",
+      "title": "Timer",
+      "family": "Media controls"
+    },
+    {
+      "name": "shield",
+      "title": "Shield",
+      "family": "Access & status"
+    },
+    {
+      "name": "shield-alert",
+      "title": "Shield alert",
+      "family": "Access & status"
+    },
+    {
+      "name": "shield-lock",
+      "title": "Shield lock",
+      "family": "Access & status"
+    },
+    {
+      "name": "shield-off",
+      "title": "Shield off",
+      "family": "Access & status"
+    },
+    {
+      "name": "passkey",
+      "title": "Passkey",
+      "family": "Access & status"
+    },
+    {
+      "name": "user-lock",
+      "title": "User lock",
+      "family": "Access & status"
+    },
+    {
+      "name": "wi-fi-off",
+      "title": "Wi-Fi off",
+      "family": "Access & status"
+    },
+    {
+      "name": "loading-dots",
+      "title": "Loading dots",
+      "family": "Access & status"
+    },
+    {
+      "name": "loading-pulse",
+      "title": "Loading pulse",
+      "family": "Access & status"
+    },
+    {
+      "name": "hourglass",
+      "title": "Hourglass",
+      "family": "Access & status"
+    },
+    {
+      "name": "inline-code",
+      "title": "Inline code",
+      "family": "Code & builds"
+    },
+    {
+      "name": "function",
+      "title": "Function",
+      "family": "Code & builds"
+    },
+    {
+      "name": "lambda",
+      "title": "Lambda",
+      "family": "Code & builds"
+    },
+    {
+      "name": "regex",
+      "title": "Regex",
+      "family": "Code & builds"
+    },
+    {
+      "name": "binary",
+      "title": "Binary",
+      "family": "Code & builds"
+    },
+    {
+      "name": "console-log",
+      "title": "Console log",
+      "family": "Code & builds"
+    },
+    {
+      "name": "breakpoint",
+      "title": "Breakpoint",
+      "family": "Code & builds"
+    },
+    {
+      "name": "api",
+      "title": "API",
+      "family": "Code & builds"
+    },
+    {
+      "name": "webhook",
+      "title": "Webhook",
+      "family": "Code & builds"
+    },
+    {
+      "name": "pipeline",
+      "title": "Pipeline",
+      "family": "Code & builds"
+    },
+    {
+      "name": "server-stack",
+      "title": "Server stack",
+      "family": "Systems & storage"
+    },
+    {
+      "name": "database-check",
+      "title": "Database check",
+      "family": "Systems & storage"
+    },
+    {
+      "name": "database-lock",
+      "title": "Database lock",
+      "family": "Systems & storage"
+    },
+    {
+      "name": "ethernet",
+      "title": "Ethernet",
+      "family": "Systems & storage"
+    },
+    {
+      "name": "usb",
+      "title": "USB",
+      "family": "Systems & storage"
+    },
+    {
+      "name": "memory",
+      "title": "Memory",
+      "family": "Systems & storage"
+    },
+    {
+      "name": "circuit-board",
+      "title": "Circuit board",
+      "family": "Systems & storage"
+    },
+    {
+      "name": "open-package",
+      "title": "Open package",
+      "family": "Systems & storage"
+    },
+    {
+      "name": "package-check",
+      "title": "Package check",
+      "family": "Systems & storage"
+    },
+    {
+      "name": "sitemap",
+      "title": "Sitemap",
+      "family": "Systems & storage"
+    },
+    {
+      "name": "area-chart",
+      "title": "Area chart",
+      "family": "Metrics & billing"
+    },
+    {
+      "name": "donut-chart",
+      "title": "Donut chart",
+      "family": "Metrics & billing"
+    },
+    {
+      "name": "scatter-chart",
+      "title": "Scatter chart",
+      "family": "Metrics & billing"
+    },
+    {
+      "name": "speedometer",
+      "title": "Speedometer",
+      "family": "Metrics & billing"
+    },
+    {
+      "name": "calculator",
+      "title": "Calculator",
+      "family": "Metrics & billing"
+    },
+    {
+      "name": "percent",
+      "title": "Percent",
+      "family": "Metrics & billing"
+    },
+    {
+      "name": "bank",
+      "title": "Bank",
+      "family": "Metrics & billing"
+    },
+    {
+      "name": "coins",
+      "title": "Coins",
+      "family": "Metrics & billing"
+    },
+    {
+      "name": "barcode",
+      "title": "Barcode",
+      "family": "Metrics & billing"
+    },
+    {
+      "name": "qr-code",
+      "title": "QR code",
+      "family": "Metrics & billing"
+    }
+  ],
   "facets": [
     {
       "term": "media",
@@ -13069,6 +14571,14 @@
   ],
   "releases": [],
   "history": [
+    {
+      "hash": "e458df2c145d909a8a5b71eb9daa73cb95328806",
+      "short": "e458df2",
+      "date": "2026-12-15T02:59:34+08:00",
+      "subject": "Add 300 standalone Ember SVGs with adjustable ink and bloom layers",
+      "author": "christianvirgiltorres",
+      "url": "https://github.com/christianvirgiltorres/knick-icons/commit/e458df2c145d909a8a5b71eb9daa73cb95328806"
+    },
     {
       "hash": "92e0c9a6e400ac5689fd936eec4d5e1df8860af2",
       "short": "92e0c9a",
@@ -13224,7 +14734,7 @@
     "onGrid24": 345,
     "withLicense": 345,
     "unsafe": 0,
-    "commitCount": 18,
+    "commitCount": 19,
     "contributors": 2,
     "firstCommit": "2026-12-01T11:18:56+08:00",
     "glowVariants": 3,
@@ -13242,5 +14752,5 @@
     "openIssues": 0,
     "fetchedAt": "2026-12-05T17:03:51.685Z"
   },
-  "generatedAt": "2026-12-09T11:00:15.303Z"
+  "generatedAt": "2026-12-14T18:59:35.234Z"
 }

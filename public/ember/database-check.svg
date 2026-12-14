@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Database check</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-database-check-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-database-check-b1_61" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.61"/></filter>
+    <filter id="ember-database-check-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-database-check-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(24.88 30.144)" d="M 0 16.096 C 0 10.457 20.967 0 54.64 0 C 88.313 0 109.28 10.457 109.28 16.096 C 109.28 21.734 88.313 32.192 54.64 32.192 C 20.967 32.192 0 21.734 0 16.096 Z"/></g>
+    <g filter="url(#ember-database-check-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(24.237 70.559)" d="M 0 0.154 C 29.405 11.916 74.117 12.092 109.926 0 L 109.926 11.604 C 85.412 11.604 68.326 21.244 68.326 35.664 C 22.881 37.179 0 29.754 0 16.641 L 0 0.154 Z M 0 44.29 C 11.316 49.418 41.041 53.567 63.926 51.823 L 63.926 78.015 C 21.552 78.266 0 70.603 0 58.241 L 0 44.29 Z"/></g>
+    <g filter="url(#ember-database-check-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.254" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(106.4 116.6)" d="M 0 22.4 L 21.6 44.4 L 61.6 0"/></g>
+    <g filter="url(#ember-database-check-b1_61)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(24.88 26.144)" d="M 0 16.096 C 0 10.457 20.967 0 54.64 0 C 88.313 0 109.28 10.457 109.28 16.096 C 109.28 21.734 88.313 32.192 54.64 32.192 C 20.967 32.192 0 21.734 0 16.096 Z"/></g>
+    <g filter="url(#ember-database-check-b1_61)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(24.237 66.559)" d="M 0 0.154 C 29.405 11.916 74.117 12.092 109.926 0 L 109.926 11.604 C 85.412 11.604 68.326 21.244 68.326 35.664 C 22.881 37.179 0 29.754 0 16.641 L 0 0.154 Z M 0 44.29 C 11.316 49.418 41.041 53.567 63.926 51.823 L 63.926 78.015 C 21.552 78.266 0 70.603 0 58.241 L 0 44.29 Z"/></g>
+    <g filter="url(#ember-database-check-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="15.254" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(106.4 113.6)" d="M 0 22.4 L 21.6 44.4 L 61.6 0"/></g>
+  </g>
+</svg>

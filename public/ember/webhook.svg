@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Webhook</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-webhook-b2_25" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.25"/></filter>
+    <filter id="ember-webhook-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
+    <filter id="ember-webhook-b1_082" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.082"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-webhook-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="11.764" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(67.52 24.28)" d="M 14.5508 53.3213 C 10.1541 50.8559 6.4904 47.2677 3.934 42.9232 C 1.3777 38.5787 0.0202 33.6335 0.0002 28.5928 C -0.0197 23.552 1.2986 18.5962 3.8204 14.2316 C 6.3423 9.867 9.9775 6.2499 14.3546 3.7498 C 18.7317 1.2497 23.694 -0.0439 28.7346 0.0011 C 33.7752 0.0462 38.7135 1.4283 43.0453 4.0063 C 47.377 6.5842 50.9469 10.2657 53.3903 14.6747 C 55.8338 19.0837 57.0633 24.0623 56.9532 29.1019"/></g>
+    <g filter="url(#ember-webhook-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="12.25" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(97.4879 52.365)" d="M 0 0 L 26.32 46.08"/></g>
+    <g filter="url(#ember-webhook-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(86.229 43.989)" d="M 0 9.771 C 0 4.375 4.375 0 9.771 0 C 15.168 0 19.543 4.375 19.543 9.771 C 19.543 15.168 15.168 19.543 9.771 19.543 C 4.375 19.543 0 15.168 0 9.771 Z"/></g>
+    <g filter="url(#ember-webhook-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="11.764" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(126.538 104.28)" d="M 0 4.0641 C 4.3215 1.469 9.2543 0.0674 14.2947 0.0024 C 19.3351 -0.0626 24.3024 1.2113 28.6894 3.6941 C 33.0764 6.1768 36.7258 9.7795 39.265 14.1341 C 41.8041 18.4887 43.142 23.4392 43.142 28.48 C 43.142 33.5208 41.8041 38.4713 39.265 42.8259 C 36.7258 47.1805 33.0764 50.7832 28.6894 53.2659 C 24.3024 55.7487 19.3351 57.0226 14.2947 56.9576 C 9.2543 56.8926 4.3215 55.491 0 52.8959"/></g>
+    <g filter="url(#ember-webhook-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="12.25" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(81.48 129.76)" d="M 56.72 0 L 0 0"/></g>
+    <g filter="url(#ember-webhook-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(131.429 123.988)" d="M 0 9.771 C 0 4.375 4.375 0 9.771 0 C 15.168 0 19.543 4.375 19.543 9.771 C 19.543 15.168 15.168 19.543 9.771 19.543 C 4.375 19.543 0 15.168 0 9.771 Z"/></g>
+    <g filter="url(#ember-webhook-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="11.764" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(22.32 107.74)" d="M 56.9589 24.7677 C 57.0035 29.8083 55.7095 34.7705 53.2091 39.1474 C 50.7086 43.5243 47.0912 47.1592 42.7264 49.6807 C 38.3616 52.2022 33.4057 53.5201 28.3649 53.4997 C 23.3241 53.4794 18.3791 52.1215 14.0348 49.5648 C 9.6905 47.008 6.1026 43.3441 3.6376 38.9471 C 1.1726 34.5501 -0.0813 29.5777 0.0041 24.5376 C 0.0895 19.4975 1.511 14.5704 4.1236 10.2594 C 6.7361 5.9484 10.446 2.4081 14.8744 0"/></g>
+    <g filter="url(#ember-webhook-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="12.25" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(52.3216 78.3745)" d="M 0 48.8 L 28.72 0"/></g>
+    <g filter="url(#ember-webhook-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(41.029 123.988)" d="M 0 9.771 C 0 4.375 4.375 0 9.771 0 C 15.168 0 19.543 4.375 19.543 9.771 C 19.543 15.168 15.168 19.543 9.771 19.543 C 4.375 19.543 0 15.168 0 9.771 Z"/></g>
+    <g filter="url(#ember-webhook-b1_258)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="11.764" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(67.52 21.28)" d="M 14.5508 53.3213 C 10.1541 50.8559 6.4904 47.2677 3.934 42.9232 C 1.3777 38.5787 0.0202 33.6335 0.0002 28.5928 C -0.0197 23.552 1.2986 18.5962 3.8204 14.2316 C 6.3423 9.867 9.9775 6.2499 14.3546 3.7498 C 18.7317 1.2497 23.694 -0.0439 28.7346 0.0011 C 33.7752 0.0462 38.7135 1.4283 43.0453 4.0063 C 47.377 6.5842 50.9469 10.2657 53.3903 14.6747 C 55.8338 19.0837 57.0633 24.0623 56.9532 29.1019"/></g>
+    <g filter="url(#ember-webhook-b1_258)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="12.25" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(96 49.76)" d="M 0 0 L 26.32 46.08"/></g>
+    <g filter="url(#ember-webhook-b1_082)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(86.229 39.989)" d="M 0 9.771 C 0 4.375 4.375 0 9.771 0 C 15.168 0 19.543 4.375 19.543 9.771 C 19.543 15.168 15.168 19.543 9.771 19.543 C 4.375 19.543 0 15.168 0 9.771 Z"/></g>
+    <g filter="url(#ember-webhook-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="11.764" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(126.538 101.28)" d="M 0 4.0641 C 4.3215 1.469 9.2543 0.0674 14.2947 0.0024 C 19.3351 -0.0626 24.3024 1.2113 28.6894 3.6941 C 33.0764 6.1768 36.7258 9.7795 39.265 14.1341 C 41.8041 18.4887 43.142 23.4392 43.142 28.48 C 43.142 33.5208 41.8041 38.4713 39.265 42.8259 C 36.7258 47.1805 33.0764 50.7832 28.6894 53.2659 C 24.3024 55.7487 19.3351 57.0226 14.2947 56.9576 C 9.2543 56.8926 4.3215 55.491 0 52.8959"/></g>
+    <g filter="url(#ember-webhook-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="12.25" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(84.48 129.76)" d="M 56.72 0 L 0 0"/></g>
+    <g filter="url(#ember-webhook-b1_082)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(131.429 119.988)" d="M 0 9.771 C 0 4.375 4.375 0 9.771 0 C 15.168 0 19.543 4.375 19.543 9.771 C 19.543 15.168 15.168 19.543 9.771 19.543 C 4.375 19.543 0 15.168 0 9.771 Z"/></g>
+    <g filter="url(#ember-webhook-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="11.764" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(22.32 104.74)" d="M 56.9589 24.7677 C 57.0035 29.8083 55.7095 34.7705 53.2091 39.1474 C 50.7086 43.5243 47.0912 47.1592 42.7264 49.6807 C 38.3616 52.2022 33.4057 53.5201 28.3649 53.4997 C 23.3241 53.4794 18.3791 52.1215 14.0348 49.5648 C 9.6905 47.008 6.1026 43.3441 3.6376 38.9471 C 1.1726 34.5501 -0.0813 29.5777 0.0041 24.5376 C 0.0895 19.4975 1.511 14.5704 4.1236 10.2594 C 6.7361 5.9484 10.446 2.4081 14.8744 0"/></g>
+    <g filter="url(#ember-webhook-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="12.25" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(50.8 80.96)" d="M 0 48.8 L 28.72 0"/></g>
+    <g filter="url(#ember-webhook-b1_082)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(41.029 119.988)" d="M 0 9.771 C 0 4.375 4.375 0 9.771 0 C 15.168 0 19.543 4.375 19.543 9.771 C 19.543 15.168 15.168 19.543 9.771 19.543 C 4.375 19.543 0 15.168 0 9.771 Z"/></g>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Campfire</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-campfire-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-campfire-b2_138" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.138"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-campfire-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(39.271 16.555)" d="M 10.256 120.211 C -1.888 106.245 -3.556 85.355 6.869 56.685 C 10.248 48.799 9.083 49.133 11.614 55.714 C 16.336 66.732 20.815 72.073 32.457 76.438 C 29.992 40.717 63.481 36.793 54.02 3.679 C 53.176 -0.962 51.839 -1.025 58.19 2.439 C 83.548 14.794 94.742 31.693 92.262 66.413 C 103.868 58.676 108.114 54.906 110.918 45.557 C 112.313 42.071 110.393 40.341 113.582 48.631 C 144.342 132.259 54.796 169.49 10.256 120.211 Z M 38.285 122.767 C 21.039 102.071 48.742 83.774 52.54 72.38 C 55.61 63.17 63.057 65.557 66.57 72.581 C 81.618 90.451 94.925 114.52 72.415 126.368 C 60.761 133.652 48.869 132.595 38.285 122.767 Z"/></g>
+    <g filter="url(#ember-campfire-b2_138)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(39.271 22.555)" d="M 10.256 120.211 C -1.888 106.245 -3.556 85.355 6.869 56.685 C 10.248 48.799 9.083 49.133 11.614 55.714 C 16.336 66.732 20.815 72.073 32.457 76.438 C 29.992 40.717 63.481 36.793 54.02 3.679 C 53.176 -0.962 51.839 -1.025 58.19 2.439 C 83.548 14.794 94.742 31.693 92.262 66.413 C 103.868 58.676 108.114 54.906 110.918 45.557 C 112.313 42.071 110.393 40.341 113.582 48.631 C 144.342 132.259 54.796 169.49 10.256 120.211 Z M 38.285 122.767 C 21.039 102.071 48.742 83.774 52.54 72.38 C 55.61 63.17 63.057 65.557 66.57 72.581 C 81.618 90.451 94.925 114.52 72.415 126.368 C 60.761 133.652 48.869 132.595 38.285 122.767 Z"/></g>
+  </g>
+</svg>

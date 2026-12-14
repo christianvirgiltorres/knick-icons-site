@@ -72,6 +72,9 @@ export const manifestSchema = z.object({
     date: z.string().datetime({ offset: true }),
   }),
   icons: z.array(iconSchema).min(1),
+  ember: z.array(z.object({
+    name: z.string().regex(ICON_NAME), title: z.string().min(1), family: z.string().min(1),
+  })).default([]),
   facets: z.array(z.object({ term: z.string(), count: z.number().int().positive() })),
   releases: z.array(releaseSchema),
   history: z.array(commitSchema).min(1),

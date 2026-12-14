@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Drop</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-drop-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-drop-b2_358" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.358"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-drop-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(46.345 31.229)" d="M 45.147 6.668 C 50.899 -2.223 52.412 -2.223 58.163 6.668 C 76.636 35.403 103.31 66.932 103.31 90.771 C 103.31 152.531 0 152.531 0 90.771 C 0 66.932 26.674 35.403 45.147 6.668 Z M 9.4 90.749 C 6.057 74.031 30.365 69.824 33.866 85.579 C 36.101 95.077 41.389 100.335 50.791 102.547 C 66.978 105.785 64.055 129.782 47.011 128.078 C 25.984 125.074 13.046 111.894 9.4 90.749 Z"/></g>
+    <g filter="url(#ember-drop-b2_358)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(44.345 25.229)" d="M 45.147 6.668 C 50.899 -2.223 52.412 -2.223 58.163 6.668 C 76.636 35.403 103.31 66.932 103.31 90.771 C 103.31 152.531 0 152.531 0 90.771 C 0 66.932 26.674 35.403 45.147 6.668 Z M 9.4 90.749 C 6.057 74.031 30.365 69.824 33.866 85.579 C 36.101 95.077 41.389 100.335 50.791 102.547 C 66.978 105.785 64.055 129.782 47.011 128.078 C 25.984 125.074 13.046 111.894 9.4 90.749 Z"/></g>
+  </g>
+</svg>

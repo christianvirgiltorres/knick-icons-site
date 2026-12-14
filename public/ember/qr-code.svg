@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>QR code</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-qr-code-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-qr-code-b1_61" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.61"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-qr-code-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(25.95 29.95)" d="M 9.73 0 L 49.81 0 C 56.491 0 59.54 3.049 59.54 9.73 L 59.54 49.81 C 59.54 56.491 56.491 59.54 49.81 59.54 L 9.73 59.54 C 3.049 59.54 0 56.491 0 49.81 L 0 9.73 C 0 3.049 3.049 0 9.73 0 Z M 16.85 12.42 L 42.69 12.42 C 45.449 12.42 47.12 14.091 47.12 16.85 L 47.12 42.69 C 47.12 45.449 45.449 47.12 42.69 47.12 L 16.85 47.12 C 14.091 47.12 12.42 45.449 12.42 42.69 L 12.42 16.85 C 12.42 14.091 14.091 12.42 16.85 12.42 Z"/></g>
+    <g filter="url(#ember-qr-code-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(106.51 29.95)" d="M 9.73 0 L 49.81 0 C 56.491 0 59.54 3.049 59.54 9.73 L 59.54 49.81 C 59.54 56.491 56.491 59.54 49.81 59.54 L 9.73 59.54 C 3.049 59.54 0 56.491 0 49.81 L 0 9.73 C 0 3.049 3.049 0 9.73 0 Z M 16.85 12.42 L 42.69 12.42 C 45.449 12.42 47.12 14.091 47.12 16.85 L 47.12 42.69 C 47.12 45.449 45.449 47.12 42.69 47.12 L 16.85 47.12 C 14.091 47.12 12.42 45.449 12.42 42.69 L 12.42 16.85 C 12.42 14.091 14.091 12.42 16.85 12.42 Z"/></g>
+    <g filter="url(#ember-qr-code-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(25.95 110.51)" d="M 9.73 0 L 49.81 0 C 56.491 0 59.54 3.049 59.54 9.73 L 59.54 49.81 C 59.54 56.491 56.491 59.54 49.81 59.54 L 9.73 59.54 C 3.049 59.54 0 56.491 0 49.81 L 0 9.73 C 0 3.049 3.049 0 9.73 0 Z M 16.85 12.42 L 42.69 12.42 C 45.449 12.42 47.12 14.091 47.12 16.85 L 47.12 42.69 C 47.12 45.449 45.449 47.12 42.69 47.12 L 16.85 47.12 C 14.091 47.12 12.42 45.449 12.42 42.69 L 12.42 16.85 C 12.42 14.091 14.091 12.42 16.85 12.42 Z"/></g>
+    <g filter="url(#ember-qr-code-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(106.529 110.529)" d="M 0 0 L 31.341 0 L 31.341 28.64 L 59.821 28.64 L 59.821 59.821 L 38.48 59.821 L 38.48 45.661 L 14.16 45.661 L 14.16 21.101 L 0 21.101 L 0 0 Z M 0.751 46.64 L 12.671 46.64 C 13.306 46.64 13.421 46.755 13.421 47.391 L 13.421 59.071 C 13.421 59.706 13.306 59.821 12.671 59.821 L 0.751 59.821 C 0.115 59.821 0 59.706 0 59.071 L 0 47.391 C 0 46.755 0.115 46.64 0.751 46.64 Z M 47.071 0 L 58.911 0 C 59.653 0 59.821 0.168 59.821 0.911 L 59.821 12.751 C 59.821 13.493 59.653 13.661 58.911 13.661 L 47.071 13.661 C 46.328 13.661 46.16 13.493 46.16 12.751 L 46.16 0.911 C 46.16 0.168 46.328 0 47.071 0 Z"/></g>
+    <g filter="url(#ember-qr-code-b1_61)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(25.95 25.95)" d="M 9.73 0 L 49.81 0 C 56.491 0 59.54 3.049 59.54 9.73 L 59.54 49.81 C 59.54 56.491 56.491 59.54 49.81 59.54 L 9.73 59.54 C 3.049 59.54 0 56.491 0 49.81 L 0 9.73 C 0 3.049 3.049 0 9.73 0 Z M 16.85 12.42 L 42.69 12.42 C 45.449 12.42 47.12 14.091 47.12 16.85 L 47.12 42.69 C 47.12 45.449 45.449 47.12 42.69 47.12 L 16.85 47.12 C 14.091 47.12 12.42 45.449 12.42 42.69 L 12.42 16.85 C 12.42 14.091 14.091 12.42 16.85 12.42 Z"/></g>
+    <g filter="url(#ember-qr-code-b1_61)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(106.51 25.95)" d="M 9.73 0 L 49.81 0 C 56.491 0 59.54 3.049 59.54 9.73 L 59.54 49.81 C 59.54 56.491 56.491 59.54 49.81 59.54 L 9.73 59.54 C 3.049 59.54 0 56.491 0 49.81 L 0 9.73 C 0 3.049 3.049 0 9.73 0 Z M 16.85 12.42 L 42.69 12.42 C 45.449 12.42 47.12 14.091 47.12 16.85 L 47.12 42.69 C 47.12 45.449 45.449 47.12 42.69 47.12 L 16.85 47.12 C 14.091 47.12 12.42 45.449 12.42 42.69 L 12.42 16.85 C 12.42 14.091 14.091 12.42 16.85 12.42 Z"/></g>
+    <g filter="url(#ember-qr-code-b1_61)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(25.95 106.51)" d="M 9.73 0 L 49.81 0 C 56.491 0 59.54 3.049 59.54 9.73 L 59.54 49.81 C 59.54 56.491 56.491 59.54 49.81 59.54 L 9.73 59.54 C 3.049 59.54 0 56.491 0 49.81 L 0 9.73 C 0 3.049 3.049 0 9.73 0 Z M 16.85 12.42 L 42.69 12.42 C 45.449 12.42 47.12 14.091 47.12 16.85 L 47.12 42.69 C 47.12 45.449 45.449 47.12 42.69 47.12 L 16.85 47.12 C 14.091 47.12 12.42 45.449 12.42 42.69 L 12.42 16.85 C 12.42 14.091 14.091 12.42 16.85 12.42 Z"/></g>
+    <g filter="url(#ember-qr-code-b1_61)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(106.529 106.529)" d="M 0 0 L 31.341 0 L 31.341 28.64 L 59.821 28.64 L 59.821 59.821 L 38.48 59.821 L 38.48 45.661 L 14.16 45.661 L 14.16 21.101 L 0 21.101 L 0 0 Z M 0.751 46.64 L 12.671 46.64 C 13.306 46.64 13.421 46.755 13.421 47.391 L 13.421 59.071 C 13.421 59.706 13.306 59.821 12.671 59.821 L 0.751 59.821 C 0.115 59.821 0 59.706 0 59.071 L 0 47.391 C 0 46.755 0.115 46.64 0.751 46.64 Z M 47.071 0 L 58.911 0 C 59.653 0 59.821 0.168 59.821 0.911 L 59.821 12.751 C 59.821 13.493 59.653 13.661 58.911 13.661 L 47.071 13.661 C 46.328 13.661 46.16 13.493 46.16 12.751 L 46.16 0.911 C 46.16 0.168 46.328 0 47.071 0 Z"/></g>
+  </g>
+</svg>

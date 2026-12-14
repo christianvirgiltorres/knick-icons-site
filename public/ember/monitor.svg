@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Monitor</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-monitor-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-monitor-b2_138" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.138"/></filter>
+    <filter id="ember-monitor-b0_675" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="0.675"/></filter>
+    <filter id="ember-monitor-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-monitor-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(20.927 28.927)" d="M 15.073 0 L 135.073 0 C 146.125 0 150.146 4.022 150.146 15.073 L 150.146 81.073 C 150.146 92.125 146.125 96.146 135.073 96.146 L 15.073 96.146 C 4.022 96.146 0 92.125 0 81.073 L 0 15.073 C 0 4.022 4.022 0 15.073 0 Z M 20.923 11.846 L 129.223 11.846 C 135.063 11.846 138.3 15.083 138.3 20.923 L 138.3 71.923 C 138.3 77.763 135.063 81 129.223 81 L 20.923 81 C 15.083 81 11.846 77.763 11.846 71.923 L 11.846 20.923 C 11.846 15.083 15.083 11.846 20.923 11.846 Z"/></g>
+    <g filter="url(#ember-monitor-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(52.944 153.957)" d="M 7.056 14.086 C -2.352 14.086 -2.352 0 7.056 0 C 28.656 0 53.856 0 79.056 0 C 88.464 0 88.464 14.086 79.056 14.086 C 53.856 14.086 28.656 14.086 7.056 14.086 Z"/></g>
+    <g filter="url(#ember-monitor-b2_138)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(20.927 34.927)" d="M 15.073 0 L 135.073 0 C 146.125 0 150.146 4.022 150.146 15.073 L 150.146 81.073 C 150.146 92.125 146.125 96.146 135.073 96.146 L 15.073 96.146 C 4.022 96.146 0 92.125 0 81.073 L 0 15.073 C 0 4.022 4.022 0 15.073 0 Z M 20.923 11.846 L 129.223 11.846 C 135.063 11.846 138.3 15.083 138.3 20.923 L 138.3 71.923 C 138.3 77.763 135.063 81 129.223 81 L 20.923 81 C 15.083 81 11.846 77.763 11.846 71.923 L 11.846 20.923 C 11.846 15.083 15.083 11.846 20.923 11.846 Z"/></g>
+    <g filter="url(#ember-monitor-b0_675)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(84.83 117.823)" d="M 2 9.177 C 2 -3.059 20.339 -3.059 20.339 9.177 C 20.339 16.986 22.339 25.696 22.339 34.177 C 22.339 49.082 0 49.082 0 34.177 C 0 25.696 2 16.986 2 9.177 Z"/></g>
+    <g filter="url(#ember-monitor-b1_258)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(52.944 149.957)" d="M 7.056 14.086 C -2.352 14.086 -2.352 0 7.056 0 C 28.656 0 53.856 0 79.056 0 C 88.464 0 88.464 14.086 79.056 14.086 C 53.856 14.086 28.656 14.086 7.056 14.086 Z"/></g>
+  </g>
+</svg>

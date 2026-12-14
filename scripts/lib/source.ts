@@ -81,6 +81,17 @@ async function npmPublished(name: string): Promise<boolean> {
 export async function readSource(dir: string, opts: { offline: boolean; previous: Manifest | null }): Promise<SourceSnapshot> {
   assertSource(dir);
   const iconDir = join(dir, "icons");
+  const emberDir = join(dir, "ember");
+  const index = JSON.parse(readFileSync(join(emberDir, "index.json"), "utf8"));
+  const entries = readdirSync(emberDir).filter(name => name.endsWith(".svg"));
+  const sources = new Map(entries.map(file => [file.slice(0, -4), readFileSync(join(emberDir, file), "utf8")]));
+  const ember = index.map(({ name, family }: { name: string; family: string }) => {
+    const source = sources.get(name);
+    if (!source) throw new SourceError(`Missing or duplicate Ember icon: ${name}`, "check ember/index.json");
+    sources.delete(name);
+    return { name, family, source };
+  });
+  if (sources.size || !ember.length) throw new SourceError("Ember inventory mismatch", "check ember/index.json");
   const svgs = readdirSync(iconDir)
     .filter((f) => f.endsWith(".svg"))
     .map((f) => ({ name: f.slice(0, -4), source: readFileSync(join(iconDir, f), "utf8") }));
@@ -121,6 +132,7 @@ export async function readSource(dir: string, opts: { offline: boolean; previous
     packageJson,
     keywords,
     svgs,
+    ember,
     reactComponents,
     commits,
     releases,

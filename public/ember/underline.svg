@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Underline</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-underline-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-underline-b2_25" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.25"/></filter>
+    <filter id="ember-underline-b1_698" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.698"/></filter>
+    <filter id="ember-underline-b1_038" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.038"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-underline-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="16.524" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(51 39)" d="M 0 0 L 0 54 C 0 110 90 110 90 54 L 90 0"/></g>
+    <g filter="url(#ember-underline-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(33.733 156.752)" d="M 6.266 12.496 C -2.089 12.496 -2.089 0 6.266 0 C 39.866 0 79.066 0 118.267 0 C 126.621 0 126.621 12.496 118.267 12.496 C 79.066 12.496 39.866 12.496 6.266 12.496 Z"/></g>
+    <g filter="url(#ember-underline-b1_698)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="16.524" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(51 34)" d="M 0 0 L 0 54 C 0 110 90 110 90 54 L 90 0"/></g>
+    <g filter="url(#ember-underline-b1_038)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(33.733 153.752)" d="M 6.266 12.496 C -2.089 12.496 -2.089 0 6.266 0 C 39.866 0 79.066 0 118.267 0 C 126.621 0 126.621 12.496 118.267 12.496 C 79.066 12.496 39.866 12.496 6.266 12.496 Z"/></g>
+  </g>
+</svg>

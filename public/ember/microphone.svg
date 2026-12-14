@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Microphone</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-microphone-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-microphone-b2_138" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.138"/></filter>
+    <filter id="ember-microphone-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
+    <filter id="ember-microphone-b0_675" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="0.675"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-microphone-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(73.08 20.08)" d="M 22.92 0 C 39.231 0 45.839 6.608 45.839 22.92 L 45.839 54.92 C 45.839 71.232 39.232 77.839 22.92 77.839 C 6.608 77.839 0 71.231 0 54.92 L 0 22.92 C 0 6.608 6.608 0 22.92 0 Z"/></g>
+    <g filter="url(#ember-microphone-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="12.558" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(41 82)" d="M 0 0 C 0 72 110 72 110 0"/></g>
+    <g filter="url(#ember-microphone-b2_138)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(73.08 25.08)" d="M 22.92 0 C 39.231 0 45.839 6.608 45.839 22.92 L 45.839 54.92 C 45.839 71.232 39.232 77.839 22.92 77.839 C 6.608 77.839 0 71.231 0 54.92 L 0 22.92 C 0 6.608 6.608 0 22.92 0 Z"/></g>
+    <g filter="url(#ember-microphone-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="12.558" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(41 78)" d="M 0 0 C 0 72 110 72 110 0"/></g>
+    <g filter="url(#ember-microphone-b0_675)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(87.104 127.599)" d="M 1.5 7.401 C 1.5 -2.467 16.293 -2.467 16.293 7.401 C 16.293 15.631 17.793 25.064 17.793 34.401 C 17.793 46.269 0 46.269 0 34.401 C 0 25.064 1.5 15.631 1.5 7.401 Z"/></g>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Inbox</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-inbox-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-inbox-b1_918" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.918"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-inbox-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(24.668 45.668)" d="M 0 68.245 L 23.672 10.05 C 26.309 3.195 31.038 0 40.332 0 L 102.332 0 C 111.626 0 116.355 3.195 118.991 10.049 L 142.663 68.245 L 142.663 98.332 C 142.663 109.336 138.352 113.663 126.332 113.663 L 16.332 113.663 C 4.312 113.663 0 109.336 0 98.332 L 0 68.245 Z M 12.317 63 L 34.225 10.663 L 108.438 10.663 L 130.346 63 L 99.332 63 C 96.856 63 95.207 63.96 93.775 67.779 C 87.597 90.021 55.067 90.021 48.889 67.779 C 47.457 63.96 45.808 63 43.332 63 L 12.317 63 Z"/></g>
+    <g filter="url(#ember-inbox-b1_918)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(24.668 40.668)" d="M 0 68.245 L 23.672 10.05 C 26.309 3.195 31.038 0 40.332 0 L 102.332 0 C 111.626 0 116.355 3.195 118.991 10.049 L 142.663 68.245 L 142.663 98.332 C 142.663 109.336 138.352 113.663 126.332 113.663 L 16.332 113.663 C 4.312 113.663 0 109.336 0 98.332 L 0 68.245 Z M 12.317 63 L 34.225 10.663 L 108.438 10.663 L 130.346 63 L 99.332 63 C 96.856 63 95.207 63.96 93.775 67.779 C 87.597 90.021 55.067 90.021 48.889 67.779 C 47.457 63.96 45.808 63 43.332 63 L 12.317 63 Z"/></g>
+  </g>
+</svg>

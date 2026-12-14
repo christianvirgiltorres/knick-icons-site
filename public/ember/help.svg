@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Help</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-help-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-help-b2_25" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.25"/></filter>
+    <filter id="ember-help-b1_61" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.61"/></filter>
+    <filter id="ember-help-b1_082" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.082"/></filter>
+    <filter id="ember-help-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-help-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(23.931 27.931)" d="M 0 72.069 C 0 32.267 32.267 0 72.069 0 C 111.87 0 144.138 32.267 144.138 72.069 C 144.138 111.87 111.87 144.138 72.069 144.138 C 32.267 144.138 0 111.87 0 72.069 Z M 12.139 72.069 C 12.139 38.97 38.97 12.139 72.069 12.139 C 105.167 12.139 132 38.97 132 72.069 C 132 105.167 105.167 132 72.069 132 C 38.97 132 12.139 105.167 12.139 72.069 Z"/></g>
+    <g filter="url(#ember-help-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(87.554 127.554)" d="M 0 8.446 C 0 3.781 3.781 0 8.446 0 C 13.11 0 16.893 3.781 16.893 8.446 C 16.893 13.11 13.11 16.893 8.446 16.893 C 3.781 16.893 0 13.11 0 8.446 Z"/></g>
+    <g filter="url(#ember-help-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.798" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(74.88 59.4712)" d="M 0 19.2088 C 0.64 -8.0712 47.52 -5.2712 42.72 21.1288 C 39.92 34.4088 21.12 35.5288 21.12 48.1688"/></g>
+    <g filter="url(#ember-help-b1_61)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(23.931 23.931)" d="M 0 72.069 C 0 32.267 32.267 0 72.069 0 C 111.87 0 144.138 32.267 144.138 72.069 C 144.138 111.87 111.87 144.138 72.069 144.138 C 32.267 144.138 0 111.87 0 72.069 Z M 12.139 72.069 C 12.139 38.97 38.97 12.139 72.069 12.139 C 105.167 12.139 132 38.97 132 72.069 C 132 105.167 105.167 132 72.069 132 C 38.97 132 12.139 105.167 12.139 72.069 Z"/></g>
+    <g filter="url(#ember-help-b1_082)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(87.554 123.554)" d="M 0 8.446 C 0 3.781 3.781 0 8.446 0 C 13.11 0 16.893 3.781 16.893 8.446 C 16.893 13.11 13.11 16.893 8.446 16.893 C 3.781 16.893 0 13.11 0 8.446 Z"/></g>
+    <g filter="url(#ember-help-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="13.798" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(74.88 56.4712)" d="M 0 19.2088 C 0.64 -8.0712 47.52 -5.2712 42.72 21.1288 C 39.92 34.4088 21.12 35.5288 21.12 48.1688"/></g>
+  </g>
+</svg>

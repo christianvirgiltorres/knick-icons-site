@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>History</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-history-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-history-b1_478" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.478"/></filter>
+    <filter id="ember-history-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-history-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(36 33.9404)" d="M 0 86.0596 C 14 139.0596 80 150.0596 116 103.0596 C 157 49.0596 97 -22.9404 37 7.0596 C 19.6667 13.7263 7.3333 24.7263 0 40.0596"/></g>
+    <g filter="url(#ember-history-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="14.11" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(26 35)" d="M 0 0 L 0 42 L 41 42"/></g>
+    <g filter="url(#ember-history-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="12.415" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(97 72)" d="M 0 0 L 0 29 L 23 43"/></g>
+    <g filter="url(#ember-history-b1_478)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="13.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(34 29.9404)" d="M 0 86.0596 C 14 139.0596 80 150.0596 116 103.0596 C 157 49.0596 97 -22.9404 37 7.0596 C 19.6667 13.7263 7.3333 24.7263 0 40.0596"/></g>
+    <g filter="url(#ember-history-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="14.11" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(29 32)" d="M 0 0 L 0 42 L 41 42"/></g>
+    <g filter="url(#ember-history-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="12.415" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(97 69)" d="M 0 0 L 0 29 L 23 43"/></g>
+  </g>
+</svg>

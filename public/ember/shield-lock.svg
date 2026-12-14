@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Shield lock</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-shield-lock-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-shield-lock-b1_61" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.61"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-shield-lock-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(34.04 28.451)" d="M 0 36.589 C 0 27.615 3.567 23.17 12.753 21.485 C 28.065 18.002 41.873 11.78 54.31 2.816 C 59.716 -0.939 64.204 -0.939 69.61 2.816 C 82.047 11.78 95.855 18.002 111.167 21.485 C 120.353 23.17 123.92 27.615 123.92 36.589 C 123.92 88.3 101.854 119.692 69.934 138.068 C 64.314 141.409 59.606 141.409 53.986 138.068 C 22.066 119.692 0 88.3 0 36.589 Z M 30.4 71.549 C 30.4 65.87 33.881 62.389 36.8 62.389 L 36.8 55.549 C 36.8 18.847 87.12 18.847 87.12 55.549 L 87.12 62.389 C 90.039 62.389 93.52 65.87 93.52 71.549 L 93.52 93.949 C 93.52 100.895 89.706 104.709 82.76 104.709 L 41.16 104.709 C 34.214 104.709 30.4 100.895 30.4 93.949 L 30.4 71.549 Z M 53.52 62.389 L 70.4 62.389 L 70.4 53.949 C 70.4 41.453 53.52 41.453 53.52 53.949 L 53.52 62.389 Z"/></g>
+    <g filter="url(#ember-shield-lock-b1_61)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(34.04 24.451)" d="M 0 36.589 C 0 27.615 3.567 23.17 12.753 21.485 C 28.065 18.002 41.873 11.78 54.31 2.816 C 59.716 -0.939 64.204 -0.939 69.61 2.816 C 82.047 11.78 95.855 18.002 111.167 21.485 C 120.353 23.17 123.92 27.615 123.92 36.589 C 123.92 88.3 101.854 119.692 69.934 138.068 C 64.314 141.409 59.606 141.409 53.986 138.068 C 22.066 119.692 0 88.3 0 36.589 Z M 30.4 71.549 C 30.4 65.87 33.881 62.389 36.8 62.389 L 36.8 55.549 C 36.8 18.847 87.12 18.847 87.12 55.549 L 87.12 62.389 C 90.039 62.389 93.52 65.87 93.52 71.549 L 93.52 93.949 C 93.52 100.895 89.706 104.709 82.76 104.709 L 41.16 104.709 C 34.214 104.709 30.4 100.895 30.4 93.949 L 30.4 71.549 Z M 53.52 62.389 L 70.4 62.389 L 70.4 53.949 C 70.4 41.453 53.52 41.453 53.52 53.949 L 53.52 62.389 Z"/></g>
+  </g>
+</svg>

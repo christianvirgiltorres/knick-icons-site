@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Laptop</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-laptop-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-laptop-b1_698" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.698"/></filter>
+    <filter id="ember-laptop-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-laptop-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(34.671 35.671)" d="M 14.329 0 L 108.329 0 C 118.422 0 122.66 4.238 122.66 14.329 L 122.66 74.329 C 122.66 84.422 118.422 88.66 108.329 88.66 L 14.329 88.66 C 4.238 88.66 0 84.422 0 74.329 L 0 14.329 C 0 4.238 4.238 0 14.329 0 Z M 19.329 11.66 L 103.329 11.66 C 107.959 11.66 111 14.701 111 19.329 L 111 69.329 C 111 73.959 107.959 77 103.329 77 L 19.329 77 C 14.701 77 11.66 73.959 11.66 69.329 L 11.66 19.329 C 11.66 14.701 14.701 11.66 19.329 11.66 Z"/></g>
+    <g filter="url(#ember-laptop-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(19.065 147.442)" d="M 2.936 0 L 53.283 0 C 55.042 4.399 60.485 10 66.936 10 L 86.936 10 C 93.388 10 98.83 4.399 100.589 0 L 150.936 0 C 158.215 0 151.422 18.116 136.936 18.116 L 16.936 18.116 C 2.451 18.116 -4.343 0 2.936 0 Z"/></g>
+    <g filter="url(#ember-laptop-b1_698)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(34.671 39.671)" d="M 14.329 0 L 108.329 0 C 118.422 0 122.66 4.238 122.66 14.329 L 122.66 74.329 C 122.66 84.422 118.422 88.66 108.329 88.66 L 14.329 88.66 C 4.238 88.66 0 84.422 0 74.329 L 0 14.329 C 0 4.238 4.238 0 14.329 0 Z M 19.329 11.66 L 103.329 11.66 C 107.959 11.66 111 14.701 111 19.329 L 111 69.329 C 111 73.959 107.959 77 103.329 77 L 19.329 77 C 14.701 77 11.66 73.959 11.66 69.329 L 11.66 19.329 C 11.66 14.701 14.701 11.66 19.329 11.66 Z"/></g>
+    <g filter="url(#ember-laptop-b1_258)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(19.065 143.442)" d="M 2.936 0 L 53.283 0 C 55.042 4.399 60.485 10 66.936 10 L 86.936 10 C 93.388 10 98.83 4.399 100.589 0 L 150.936 0 C 158.215 0 151.422 18.116 136.936 18.116 L 16.936 18.116 C 2.451 18.116 -4.343 0 2.936 0 Z"/></g>
+  </g>
+</svg>

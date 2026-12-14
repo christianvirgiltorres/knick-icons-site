@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Record</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-record-b7" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="7"/></filter>
+    <filter id="ember-record-b2_25" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.25"/></filter>
+    <filter id="ember-record-b3_238" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="3.238"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-record-b7)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.75" transform="translate(46.974 53.934)" d="M 0 51.026 C 0 22.84 22.84 0 51.026 0 C 79.212 0 102.052 22.84 102.052 51.026 C 102.052 79.212 79.212 102.052 51.026 102.052 C 22.84 102.052 0 79.212 0 51.026 Z"/></g>
+    <g filter="url(#ember-record-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.75" transform="translate(46.654 52.614)" d="M 0 49.346 C 0 22.093 22.093 0 49.346 0 C 76.599 0 98.692 22.093 98.692 49.346 C 98.692 76.599 76.599 98.692 49.346 98.692 C 22.093 98.692 0 76.599 0 49.346 Z"/></g>
+    <g filter="url(#ember-record-b3_238)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(49.014 46.974)" d="M 0 45.986 C 0 20.589 20.589 0 45.986 0 C 71.383 0 91.972 20.589 91.972 45.986 C 91.972 71.383 71.383 91.972 45.986 91.972 C 20.589 91.972 0 71.383 0 45.986 Z"/></g>
+  </g>
+</svg>

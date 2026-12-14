@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Globe</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-globe-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-globe-b1_61" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.61"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-globe-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(24.52 28.52)" d="M 0 71.48 C 0 32.041 32.041 0 71.48 0 C 110.919 0 142.96 32.041 142.96 71.48 C 142.96 110.919 110.919 142.96 71.48 142.96 C 32.041 142.96 0 110.919 0 71.48 Z M 12.341 58.685 C 14.796 33.136 36.772 12.21 67.546 10.938 L 56.792 29.861 L 67.147 38.078 L 60.656 55.996 L 43.8 58.084 L 41.57 67.733 L 68.539 78.036 L 70.98 97.293 L 50.132 129.257 C 34.241 123.297 28.919 115.462 27.264 100.411 L 35.326 84.513 L 12.341 58.685 Z M 85.402 12.422 C 115.977 22.471 129.637 37.798 132.026 59.003 L 113.9 55.174 L 90.256 56.292 L 80.486 39.436 L 85.402 12.422 Z M 89.675 70.857 L 132.601 73.237 C 133.07 98.741 120.991 116.569 94.967 129.352 L 98.53 103.038 L 84.49 91.306 L 89.675 70.857 Z"/></g>
+    <g filter="url(#ember-globe-b1_61)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(24.52 24.52)" d="M 0 71.48 C 0 32.041 32.041 0 71.48 0 C 110.919 0 142.96 32.041 142.96 71.48 C 142.96 110.919 110.919 142.96 71.48 142.96 C 32.041 142.96 0 110.919 0 71.48 Z M 12.341 58.685 C 14.796 33.136 36.772 12.21 67.546 10.938 L 56.792 29.861 L 67.147 38.078 L 60.656 55.996 L 43.8 58.084 L 41.57 67.733 L 68.539 78.036 L 70.98 97.293 L 50.132 129.257 C 34.241 123.297 28.919 115.462 27.264 100.411 L 35.326 84.513 L 12.341 58.685 Z M 85.402 12.422 C 115.977 22.471 129.637 37.798 132.026 59.003 L 113.9 55.174 L 90.256 56.292 L 80.486 39.436 L 85.402 12.422 Z M 89.675 70.857 L 132.601 73.237 C 133.07 98.741 120.991 116.569 94.967 129.352 L 98.53 103.038 L 84.49 91.306 L 89.675 70.857 Z"/></g>
+  </g>
+</svg>

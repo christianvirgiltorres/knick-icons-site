@@ -19,6 +19,10 @@ export function Hero({ m }: { m: Manifest }) {
         </h1>
         <div className={styles.actions}>
           <a className="btn btn-primary" href="#icons">Browse {m.stats.iconCount} icons</a>
+          <a className="btn" href="/ember">
+            <img src="/ember/star.svg" width="22" height="22" alt="" />
+            Ember · {m.ember.length}
+          </a>
           <a className="btn" href="#install">Install</a>
         </div>
         <p className={styles.meta}>

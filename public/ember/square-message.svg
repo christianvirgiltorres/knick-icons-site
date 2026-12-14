@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Square message</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-square-message-b2_25" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.25"/></filter>
+    <filter id="ember-square-message-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-square-message-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
+    <filter id="ember-square-message-b1_61" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.61"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-square-message-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="11.712" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(27.6 43)" d="M 26.4 96 C 5.2 92.8 0 83.6 0 64 L 0 32 C 0 10.6667 11.0667 0 33.2 0 L 103.6 0 C 125.7333 0 136.8 10.6667 136.8 32 L 136.8 64 C 136.8 85.3333 125.7333 96 103.6 96 L 64.4 96 L 21.2 120.4 L 26.4 96 Z"/></g>
+    <g filter="url(#ember-square-message-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(59.158 67.56)" d="M 6.922 13.84 C -2.307 13.84 -2.307 0 6.922 0 C 27.251 0 52.354 1.414 74.762 1.414 C 82.105 1.414 82.105 12.426 74.762 12.426 C 52.354 12.426 27.251 13.84 6.922 13.84 Z"/></g>
+    <g filter="url(#ember-square-message-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(59.158 96.44)" d="M 6.922 13.84 C -2.307 13.84 -2.307 0 6.922 0 C 20.616 0 37.551 1.414 52.682 1.414 C 60.025 1.414 60.025 12.426 52.682 12.426 C 37.551 12.426 20.616 13.84 6.922 13.84 Z"/></g>
+    <g filter="url(#ember-square-message-b1_258)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="11.712" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(27.6 40)" d="M 26.4 96 C 5.2 92.8 0 83.6 0 64 L 0 32 C 0 10.6667 11.0667 0 33.2 0 L 103.6 0 C 125.7333 0 136.8 10.6667 136.8 32 L 136.8 64 C 136.8 85.3333 125.7333 96 103.6 96 L 64.4 96 L 21.2 120.4 L 26.4 96 Z"/></g>
+    <g filter="url(#ember-square-message-b1_61)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(55.158 67.56)" d="M 6.922 13.84 C -2.307 13.84 -2.307 0 6.922 0 C 27.251 0 52.354 1.414 74.762 1.414 C 82.105 1.414 82.105 12.426 74.762 12.426 C 52.354 12.426 27.251 13.84 6.922 13.84 Z"/></g>
+    <g filter="url(#ember-square-message-b1_61)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(55.158 96.44)" d="M 6.922 13.84 C -2.307 13.84 -2.307 0 6.922 0 C 20.616 0 37.551 1.414 52.682 1.414 C 60.025 1.414 60.025 12.426 52.682 12.426 C 37.551 12.426 20.616 13.84 6.922 13.84 Z"/></g>
+  </g>
+</svg>

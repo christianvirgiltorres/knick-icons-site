@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Rocket</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-rocket-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-rocket-b1_918" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.918"/></filter>
+    <filter id="ember-rocket-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-rocket-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(57.58 22.786)" d="M 0 65.978 C 10.744 35.357 43.024 10.08 94.339 0.986 C 107.928 -1.846 110.87 0.998 108.62 14.498 C 102.179 62.807 76.845 96.269 43.568 110.453 L 0 65.978 Z M 40.566 47.218 C 40.566 35.148 50.35 25.364 62.42 25.364 C 74.49 25.364 84.274 35.148 84.274 47.218 C 84.274 59.288 74.49 69.072 62.42 69.072 C 50.35 69.072 40.566 59.288 40.566 47.218 Z"/></g>
+    <g filter="url(#ember-rocket-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(15.413 72.037)" d="M 32.089 0 C 19.686 0.517 6.375 14.184 0 35.626 L 18.882 31.13 L 32.089 0 Z"/></g>
+    <g filter="url(#ember-rocket-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(85.34 143.545)" d="M 35.62 0 C 35.101 13.007 21.411 26.673 0 33.038 L 4.499 14.146 L 35.62 0 Z"/></g>
+    <g filter="url(#ember-rocket-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(23.553 126.442)" d="M 11.045 39.956 C 5.185 46.086 -3.989 37.306 1.871 31.177 C 8.911 23.816 12.221 11.668 19.53 4.027 C 30.919 -7.873 48.774 9.195 37.385 21.105 C 30.076 28.747 18.086 32.595 11.045 39.956 Z"/></g>
+    <g filter="url(#ember-rocket-b1_918)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(54.58 26.786)" d="M 0 65.978 C 10.744 35.357 43.024 10.08 94.339 0.986 C 107.928 -1.846 110.87 0.998 108.62 14.498 C 102.179 62.807 76.845 96.269 43.568 110.453 L 0 65.978 Z M 40.566 47.218 C 40.566 35.148 50.35 25.364 62.42 25.364 C 74.49 25.364 84.274 35.148 84.274 47.218 C 84.274 59.288 74.49 69.072 62.42 69.072 C 50.35 69.072 40.566 59.288 40.566 47.218 Z"/></g>
+    <g filter="url(#ember-rocket-b1_258)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(17.413 69.037)" d="M 32.089 0 C 19.686 0.517 6.375 14.184 0 35.626 L 18.882 31.13 L 32.089 0 Z"/></g>
+    <g filter="url(#ember-rocket-b1_258)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(88.34 141.545)" d="M 35.62 0 C 35.101 13.007 21.411 26.673 0 33.038 L 4.499 14.146 L 35.62 0 Z"/></g>
+    <g filter="url(#ember-rocket-b1_918)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(29.553 120.442)" d="M 11.045 39.956 C 5.185 46.086 -3.989 37.306 1.871 31.177 C 8.911 23.816 12.221 11.668 19.53 4.027 C 30.919 -7.873 48.774 9.195 37.385 21.105 C 30.076 28.747 18.086 32.595 11.045 39.956 Z"/></g>
+  </g>
+</svg>

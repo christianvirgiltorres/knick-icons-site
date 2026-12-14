@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Hash</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-hash-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-hash-b1_478" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.478"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-hash-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(49.579 28.571)" d="M 24.145 6.074 C 25.974 -3.663 40.555 -0.935 38.727 8.801 C 31.527 47.202 23.127 92.002 14.727 136.801 C 12.899 146.538 -1.683 143.81 0.145 134.073 C 8.545 89.273 16.945 44.473 24.145 6.074 Z"/></g>
+    <g filter="url(#ember-hash-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(101.579 28.571)" d="M 24.145 6.074 C 25.974 -3.663 40.555 -0.935 38.727 8.801 C 31.527 47.202 23.127 92.002 14.727 136.801 C 12.899 146.538 -1.683 143.81 0.145 134.073 C 8.545 89.273 16.945 44.473 24.145 6.074 Z"/></g>
+    <g filter="url(#ember-hash-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(28.346 64.365)" d="M 6.654 13.269 C -2.218 13.269 -2.218 0 6.654 0 C 45.654 0 91.154 0 136.654 0 C 145.527 0 145.527 13.269 136.654 13.269 C 91.154 13.269 45.654 13.269 6.654 13.269 Z"/></g>
+    <g filter="url(#ember-hash-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(28.346 114.365)" d="M 6.654 13.269 C -2.218 13.269 -2.218 0 6.654 0 C 45.654 0 91.154 0 136.654 0 C 145.527 0 145.527 13.269 136.654 13.269 C 91.154 13.269 45.654 13.269 6.654 13.269 Z"/></g>
+    <g filter="url(#ember-hash-b1_478)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(50.579 24.571)" d="M 24.145 6.074 C 25.974 -3.663 40.555 -0.935 38.727 8.801 C 31.527 47.202 23.127 92.002 14.727 136.801 C 12.899 146.538 -1.683 143.81 0.145 134.073 C 8.545 89.273 16.945 44.473 24.145 6.074 Z"/></g>
+    <g filter="url(#ember-hash-b1_478)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(102.579 24.571)" d="M 24.145 6.074 C 25.974 -3.663 40.555 -0.935 38.727 8.801 C 31.527 47.202 23.127 92.002 14.727 136.801 C 12.899 146.538 -1.683 143.81 0.145 134.073 C 8.545 89.273 16.945 44.473 24.145 6.074 Z"/></g>
+    <g filter="url(#ember-hash-b1_478)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(24.346 64.365)" d="M 6.654 13.269 C -2.218 13.269 -2.218 0 6.654 0 C 45.654 0 91.154 0 136.654 0 C 145.527 0 145.527 13.269 136.654 13.269 C 91.154 13.269 45.654 13.269 6.654 13.269 Z"/></g>
+    <g filter="url(#ember-hash-b1_478)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(24.346 114.365)" d="M 6.654 13.269 C -2.218 13.269 -2.218 0 6.654 0 C 45.654 0 91.154 0 136.654 0 C 145.527 0 145.527 13.269 136.654 13.269 C 91.154 13.269 45.654 13.269 6.654 13.269 Z"/></g>
+  </g>
+</svg>

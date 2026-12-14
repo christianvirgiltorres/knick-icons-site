@@ -16,6 +16,7 @@ Dates are Asia/Manila. Add a line here whenever you add an ADR or learn somethin
 | [0007](decisions/0007-generator-as-lever.md) | 2026-12-01 | accepted | `generate.ts` + `kn sync/check` own all 1,944 glow files; never edit them by hand. |
 | [0008](decisions/0008-gallery-families.md) | 2026-12-09 | accepted | Captioned icon families precede the full catalog and yield to search or tag results. |
 | [0009](decisions/0009-pilot-materials.md) | 2026-12-09 | proposed | Three pilot material mappings with actual-size comparisons and a lateral depth adjustment for Microphone. |
+| [0010](decisions/0010-ember.md) | 2026-12-15 | accepted | Ember has a dedicated gallery and a shared SVG renderer for previews, copy, downloads and ZIP exports. |
 
 ## What we know
 

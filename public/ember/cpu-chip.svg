@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>CPU chip</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-cpu-chip-b2_25" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.25"/></filter>
+    <filter id="ember-cpu-chip-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-cpu-chip-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
+    <filter id="ember-cpu-chip-b1_61" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.61"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-cpu-chip-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="10.997" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(25.76 28.76)" d="M 35.44 0 L 35.44 20 M 35.44 120.48 L 35.44 140.48 M 0 35.44 L 20 35.44 M 120.48 35.44 L 140.48 35.44"/></g>
+    <g filter="url(#ember-cpu-chip-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="10.997" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(25.76 28.76)" d="M 70.24 0 L 70.24 20 M 70.24 120.48 L 70.24 140.48 M 0 70.24 L 20 70.24 M 120.48 70.24 L 140.48 70.24"/></g>
+    <g filter="url(#ember-cpu-chip-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="10.997" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(25.76 28.76)" d="M 105.04 0 L 105.04 20 M 105.04 120.48 L 105.04 140.48 M 0 105.04 L 20 105.04 M 120.48 105.04 L 140.48 105.04"/></g>
+    <g filter="url(#ember-cpu-chip-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(42.875 46.875)" d="M 17.765 0 L 88.485 0 C 100.641 0 106.249 5.609 106.249 17.765 L 106.249 88.485 C 106.249 100.641 100.641 106.249 88.485 106.249 L 17.765 106.249 C 5.609 106.249 0 100.641 0 88.485 L 0 17.765 C 0 5.609 5.609 0 17.765 0 Z M 21.685 15.289 L 84.565 15.289 C 88.515 15.289 90.96 17.734 90.96 21.685 L 90.96 84.565 C 90.96 88.515 88.515 90.96 84.565 90.96 L 21.685 90.96 C 17.734 90.96 15.289 88.515 15.289 84.565 L 15.289 21.685 C 15.289 17.734 17.734 15.289 21.685 15.289 Z"/></g>
+    <g filter="url(#ember-cpu-chip-b1_258)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="10.997" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(25.76 25.76)" d="M 35.44 0 L 35.44 20 M 35.44 120.48 L 35.44 140.48 M 0 35.44 L 20 35.44 M 120.48 35.44 L 140.48 35.44"/></g>
+    <g filter="url(#ember-cpu-chip-b1_258)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="10.997" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(25.76 25.76)" d="M 70.24 0 L 70.24 20 M 70.24 120.48 L 70.24 140.48 M 0 70.24 L 20 70.24 M 120.48 70.24 L 140.48 70.24"/></g>
+    <g filter="url(#ember-cpu-chip-b1_258)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="10.997" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(25.76 25.76)" d="M 105.04 0 L 105.04 20 M 105.04 120.48 L 105.04 140.48 M 0 105.04 L 20 105.04 M 120.48 105.04 L 140.48 105.04"/></g>
+    <g filter="url(#ember-cpu-chip-b1_61)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(42.875 42.875)" d="M 17.765 0 L 88.485 0 C 100.641 0 106.249 5.609 106.249 17.765 L 106.249 88.485 C 106.249 100.641 100.641 106.249 88.485 106.249 L 17.765 106.249 C 5.609 106.249 0 100.641 0 88.485 L 0 17.765 C 0 5.609 5.609 0 17.765 0 Z M 21.685 15.289 L 84.565 15.289 C 88.515 15.289 90.96 17.734 90.96 21.685 L 90.96 84.565 C 90.96 88.515 88.515 90.96 84.565 90.96 L 21.685 90.96 C 17.734 90.96 15.289 88.515 15.289 84.565 L 15.289 21.685 C 15.289 17.734 17.734 15.289 21.685 15.289 Z"/></g>
+  </g>
+</svg>

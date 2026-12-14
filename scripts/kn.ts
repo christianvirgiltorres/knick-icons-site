@@ -17,7 +17,7 @@ const MANIFEST = "src/generated/manifest.json";
 const PUBLIC_ICONS = "public/icons";
 const PUBLIC_GLOW = "public/icons-glow";
 /** Folders kn owns completely: everything in them is generated. */
-const GENERATED_DIRS = [PUBLIC_ICONS, PUBLIC_GLOW];
+const GENERATED_DIRS = [PUBLIC_ICONS, PUBLIC_GLOW, "public/ember"];
 
 const HELP: Record<string, string> = {
   main: `kn - data pipeline and verification lever for the Knick icons site

@@ -2,6 +2,7 @@ import styles from "./nav.module.css";
 
 const LINKS = [
   { href: "#icons", label: "Icons" },
+  { href: "/ember", label: "Ember" },
   { href: "#install", label: "Install" },
   { href: "#releases", label: "Releases" },
   { href: "#milestones", label: "Milestones" },

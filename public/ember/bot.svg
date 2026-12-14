@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Bot</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-bot-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-bot-b2_25" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.25"/></filter>
+    <filter id="ember-bot-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
+    <filter id="ember-bot-b1_082" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.082"/></filter>
+    <filter id="ember-bot-b1_61" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.61"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-bot-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="14.143" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(26.64 41.48)" d="M 69.36 0 L 69.36 30.88 M 0 59.92 L 0 79.92 M 138.72 59.92 L 138.72 79.92"/></g>
+    <g filter="url(#ember-bot-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(83.155 27.395)" d="M 0 12.845 C 0 5.751 5.751 0 12.845 0 C 19.939 0 25.69 5.751 25.69 12.845 C 25.69 19.939 19.939 25.69 12.845 25.69 C 5.751 25.69 0 19.939 0 12.845 Z"/></g>
+    <g filter="url(#ember-bot-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(40.24 69.76)" d="M 25.12 0 L 86.4 0 C 103.602 0 111.52 7.918 111.52 25.12 L 111.52 60.96 C 111.52 78.162 103.602 86.08 86.4 86.08 L 25.12 86.08 C 7.918 86.08 0 78.162 0 60.96 L 0 25.12 C 0 7.918 7.918 0 25.12 0 Z M 33.44 20.88 C 42.905 20.88 48.32 26.295 48.32 35.76 L 48.32 50 C 48.32 59.465 42.905 64.88 33.44 64.88 C 23.975 64.88 18.56 59.465 18.56 50 L 18.56 35.76 C 18.56 26.295 23.975 20.88 33.44 20.88 Z M 78.08 20.88 C 87.545 20.88 92.96 26.295 92.96 35.76 L 92.96 50 C 92.96 59.465 87.545 64.88 78.08 64.88 C 68.615 64.88 63.2 59.465 63.2 50 L 63.2 35.76 C 63.2 26.295 68.615 20.88 78.08 20.88 Z"/></g>
+    <g filter="url(#ember-bot-b1_258)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="14.143" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(26.64 38.48)" d="M 69.36 0 L 69.36 30.88 M 0 59.92 L 0 79.92 M 138.72 59.92 L 138.72 79.92"/></g>
+    <g filter="url(#ember-bot-b1_082)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(83.155 23.395)" d="M 0 12.845 C 0 5.751 5.751 0 12.845 0 C 19.939 0 25.69 5.751 25.69 12.845 C 25.69 19.939 19.939 25.69 12.845 25.69 C 5.751 25.69 0 19.939 0 12.845 Z"/></g>
+    <g filter="url(#ember-bot-b1_61)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(40.24 65.76)" d="M 25.12 0 L 86.4 0 C 103.602 0 111.52 7.918 111.52 25.12 L 111.52 60.96 C 111.52 78.162 103.602 86.08 86.4 86.08 L 25.12 86.08 C 7.918 86.08 0 78.162 0 60.96 L 0 25.12 C 0 7.918 7.918 0 25.12 0 Z M 33.44 20.88 C 42.905 20.88 48.32 26.295 48.32 35.76 L 48.32 50 C 48.32 59.465 42.905 64.88 33.44 64.88 C 23.975 64.88 18.56 59.465 18.56 50 L 18.56 35.76 C 18.56 26.295 23.975 20.88 33.44 20.88 Z M 78.08 20.88 C 87.545 20.88 92.96 26.295 92.96 35.76 L 92.96 50 C 92.96 59.465 87.545 64.88 78.08 64.88 C 68.615 64.88 63.2 59.465 63.2 50 L 63.2 35.76 C 63.2 26.295 68.615 20.88 78.08 20.88 Z"/></g>
+  </g>
+</svg>

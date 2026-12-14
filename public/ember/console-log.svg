@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Console log</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-console-log-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-console-log-b2_25" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.25"/></filter>
+    <filter id="ember-console-log-b1_61" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.61"/></filter>
+    <filter id="ember-console-log-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
+    <filter id="ember-console-log-b1_082" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.082"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-console-log-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(21.958 39.318)" d="M 21.482 0 L 126.602 0 C 141.166 0 148.084 6.918 148.084 21.482 L 148.084 99.882 C 148.084 114.446 141.166 121.364 126.602 121.364 L 21.482 121.364 C 6.918 121.364 0 114.446 0 99.882 L 0 21.482 C 0 6.918 6.918 0 21.482 0 Z M 21.482 11.204 L 126.602 11.204 C 133.211 11.204 136.88 14.873 136.88 21.482 L 136.88 99.882 C 136.88 106.491 133.211 110.16 126.602 110.16 L 21.482 110.16 C 14.873 110.16 11.204 106.491 11.204 99.882 L 11.204 21.482 C 11.204 14.873 14.873 11.204 21.482 11.204 Z"/></g>
+    <g filter="url(#ember-console-log-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.905" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(57.84 79.08)" d="M 0 0 L 19.92 19.92 L 0 39.84"/></g>
+    <g filter="url(#ember-console-log-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(101.399 74.04)" d="M 6.761 13.52 C -2.254 13.52 -2.254 0 6.761 0 C 16.195 0 27.891 1.383 38.361 1.383 C 45.533 1.383 45.533 12.137 38.361 12.137 C 27.891 12.137 16.195 13.52 6.761 13.52 Z"/></g>
+    <g filter="url(#ember-console-log-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(101.399 104.44)" d="M 6.761 13.52 C -2.254 13.52 -2.254 0 6.761 0 C 12.93 0 20.633 1.383 27.561 1.383 C 34.733 1.383 34.733 12.137 27.561 12.137 C 20.633 12.137 12.93 13.52 6.761 13.52 Z"/></g>
+    <g filter="url(#ember-console-log-b1_61)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(21.958 35.318)" d="M 21.482 0 L 126.602 0 C 141.166 0 148.084 6.918 148.084 21.482 L 148.084 99.882 C 148.084 114.446 141.166 121.364 126.602 121.364 L 21.482 121.364 C 6.918 121.364 0 114.446 0 99.882 L 0 21.482 C 0 6.918 6.918 0 21.482 0 Z M 21.482 11.204 L 126.602 11.204 C 133.211 11.204 136.88 14.873 136.88 21.482 L 136.88 99.882 C 136.88 106.491 133.211 110.16 126.602 110.16 L 21.482 110.16 C 14.873 110.16 11.204 106.491 11.204 99.882 L 11.204 21.482 C 11.204 14.873 14.873 11.204 21.482 11.204 Z"/></g>
+    <g filter="url(#ember-console-log-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="13.905" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(57.84 76.08)" d="M 0 0 L 19.92 19.92 L 0 39.84"/></g>
+    <g filter="url(#ember-console-log-b1_61)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(97.399 74.04)" d="M 6.761 13.52 C -2.254 13.52 -2.254 0 6.761 0 C 16.195 0 27.891 1.383 38.361 1.383 C 45.533 1.383 45.533 12.137 38.361 12.137 C 27.891 12.137 16.195 13.52 6.761 13.52 Z"/></g>
+    <g filter="url(#ember-console-log-b1_082)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(97.399 104.44)" d="M 6.761 13.52 C -2.254 13.52 -2.254 0 6.761 0 C 12.93 0 20.633 1.383 27.561 1.383 C 34.733 1.383 34.733 12.137 27.561 12.137 C 20.633 12.137 12.93 13.52 6.761 13.52 Z"/></g>
+  </g>
+</svg>

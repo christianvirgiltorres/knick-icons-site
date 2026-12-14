@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Increase indent</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-increase-indent-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-increase-indent-b1_61" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.61"/></filter>
+    <filter id="ember-increase-indent-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-increase-indent-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(24.714 28.723)" d="M 7.286 14.555 C -2.429 14.555 -2.429 0 7.286 0 C 48.041 0 98.365 1.71 143.286 1.71 C 150.721 1.71 150.721 12.844 143.286 12.844 C 98.365 12.844 48.041 14.555 7.286 14.555 Z"/></g>
+    <g filter="url(#ember-increase-indent-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(84.628 68.636)" d="M 7.372 14.728 C -2.457 14.728 -2.457 0 7.372 0 C 30.096 0 58.223 1.71 83.372 1.71 C 90.923 1.71 90.923 13.018 83.372 13.018 C 58.223 13.018 30.096 14.728 7.372 14.728 Z"/></g>
+    <g filter="url(#ember-increase-indent-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(84.628 108.636)" d="M 7.372 14.728 C -2.457 14.728 -2.457 0 7.372 0 C 30.096 0 58.223 1.71 83.372 1.71 C 90.923 1.71 90.923 13.018 83.372 13.018 C 58.223 13.018 30.096 14.728 7.372 14.728 Z"/></g>
+    <g filter="url(#ember-increase-indent-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(24.714 148.723)" d="M 7.286 14.555 C -2.429 14.555 -2.429 0 7.286 0 C 48.041 0 98.365 1.71 143.286 1.71 C 150.721 1.71 150.721 12.844 143.286 12.844 C 98.365 12.844 48.041 14.555 7.286 14.555 Z"/></g>
+    <g filter="url(#ember-increase-indent-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="14.792" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(32 75)" d="M 0 0 L 24 24 L 0 48"/></g>
+    <g filter="url(#ember-increase-indent-b1_61)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(20.714 28.723)" d="M 7.286 14.555 C -2.429 14.555 -2.429 0 7.286 0 C 48.041 0 98.365 1.71 143.286 1.71 C 150.721 1.71 150.721 12.844 143.286 12.844 C 98.365 12.844 48.041 14.555 7.286 14.555 Z"/></g>
+    <g filter="url(#ember-increase-indent-b1_61)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(80.628 68.636)" d="M 7.372 14.728 C -2.457 14.728 -2.457 0 7.372 0 C 30.096 0 58.223 1.71 83.372 1.71 C 90.923 1.71 90.923 13.018 83.372 13.018 C 58.223 13.018 30.096 14.728 7.372 14.728 Z"/></g>
+    <g filter="url(#ember-increase-indent-b1_61)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(80.628 108.636)" d="M 7.372 14.728 C -2.457 14.728 -2.457 0 7.372 0 C 30.096 0 58.223 1.71 83.372 1.71 C 90.923 1.71 90.923 13.018 83.372 13.018 C 58.223 13.018 30.096 14.728 7.372 14.728 Z"/></g>
+    <g filter="url(#ember-increase-indent-b1_61)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(20.714 148.723)" d="M 7.286 14.555 C -2.429 14.555 -2.429 0 7.286 0 C 48.041 0 98.365 1.71 143.286 1.71 C 150.721 1.71 150.721 12.844 143.286 12.844 C 98.365 12.844 48.041 14.555 7.286 14.555 Z"/></g>
+    <g filter="url(#ember-increase-indent-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="14.792" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(32 72)" d="M 0 0 L 24 24 L 0 48"/></g>
+  </g>
+</svg>

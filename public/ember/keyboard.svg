@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Keyboard</title>
+  <metadata>MIT License
+
+Copyright (c) 2026 Knick contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</metadata>
+  <defs>
+    <filter id="ember-keyboard-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="ember-keyboard-b2_25" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.25"/></filter>
+    <filter id="ember-keyboard-b1_61" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.61"/></filter>
+    <filter id="ember-keyboard-b1_082" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.082"/></filter>
+  </defs>
+  <g transform="scale(0.125)">
+    <g filter="url(#ember-keyboard-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(17.425 44.545)" d="M 22.255 0 L 134.895 0 C 149.76 0 157.15 7.39 157.15 22.255 L 157.15 88.655 C 157.15 103.52 149.76 110.91 134.895 110.91 L 22.255 110.91 C 7.39 110.91 0 103.52 0 88.655 L 0 22.255 C 0 7.39 7.39 0 22.255 0 Z M 22.255 14.11 L 134.895 14.11 C 140.297 14.11 143.04 16.854 143.04 22.255 L 143.04 88.655 C 143.04 94.057 140.297 96.8 134.895 96.8 L 22.255 96.8 C 16.854 96.8 14.11 94.057 14.11 88.655 L 14.11 22.255 C 14.11 16.854 16.854 14.11 22.255 14.11 Z"/></g>
+    <g filter="url(#ember-keyboard-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(44.725 75.925)" d="M 0 8.475 C 0 3.794 3.794 0 8.475 0 C 13.155 0 16.949 3.794 16.949 8.475 C 16.949 13.155 13.155 16.949 8.475 16.949 C 3.794 16.949 0 13.155 0 8.475 Z"/></g>
+    <g filter="url(#ember-keyboard-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(73.285 75.925)" d="M 0 8.475 C 0 3.794 3.794 0 8.475 0 C 13.155 0 16.949 3.794 16.949 8.475 C 16.949 13.155 13.155 16.949 8.475 16.949 C 3.794 16.949 0 13.155 0 8.475 Z"/></g>
+    <g filter="url(#ember-keyboard-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(101.765 75.925)" d="M 0 8.475 C 0 3.794 3.794 0 8.475 0 C 13.155 0 16.949 3.794 16.949 8.475 C 16.949 13.155 13.155 16.949 8.475 16.949 C 3.794 16.949 0 13.155 0 8.475 Z"/></g>
+    <g filter="url(#ember-keyboard-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(130.325 75.925)" d="M 0 8.475 C 0 3.794 3.794 0 8.475 0 C 13.155 0 16.949 3.794 16.949 8.475 C 16.949 13.155 13.155 16.949 8.475 16.949 C 3.794 16.949 0 13.155 0 8.475 Z"/></g>
+    <g filter="url(#ember-keyboard-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(59.426 105.91)" d="M 7.534 15.061 C -2.511 15.061 -2.511 0 7.534 0 C 27.34 0 51.791 0.76 73.614 0.76 C 82.645 0.76 82.645 14.301 73.614 14.301 C 51.791 14.301 27.34 15.061 7.534 15.061 Z"/></g>
+    <g filter="url(#ember-keyboard-b1_61)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(17.425 40.545)" d="M 22.255 0 L 134.895 0 C 149.76 0 157.15 7.39 157.15 22.255 L 157.15 88.655 C 157.15 103.52 149.76 110.91 134.895 110.91 L 22.255 110.91 C 7.39 110.91 0 103.52 0 88.655 L 0 22.255 C 0 7.39 7.39 0 22.255 0 Z M 22.255 14.11 L 134.895 14.11 C 140.297 14.11 143.04 16.854 143.04 22.255 L 143.04 88.655 C 143.04 94.057 140.297 96.8 134.895 96.8 L 22.255 96.8 C 16.854 96.8 14.11 94.057 14.11 88.655 L 14.11 22.255 C 14.11 16.854 16.854 14.11 22.255 14.11 Z"/></g>
+    <g filter="url(#ember-keyboard-b1_082)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(44.725 71.925)" d="M 0 8.475 C 0 3.794 3.794 0 8.475 0 C 13.155 0 16.949 3.794 16.949 8.475 C 16.949 13.155 13.155 16.949 8.475 16.949 C 3.794 16.949 0 13.155 0 8.475 Z"/></g>
+    <g filter="url(#ember-keyboard-b1_082)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(73.285 71.925)" d="M 0 8.475 C 0 3.794 3.794 0 8.475 0 C 13.155 0 16.949 3.794 16.949 8.475 C 16.949 13.155 13.155 16.949 8.475 16.949 C 3.794 16.949 0 13.155 0 8.475 Z"/></g>
+    <g filter="url(#ember-keyboard-b1_082)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(101.765 71.925)" d="M 0 8.475 C 0 3.794 3.794 0 8.475 0 C 13.155 0 16.949 3.794 16.949 8.475 C 16.949 13.155 13.155 16.949 8.475 16.949 C 3.794 16.949 0 13.155 0 8.475 Z"/></g>
+    <g filter="url(#ember-keyboard-b1_082)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(130.325 71.925)" d="M 0 8.475 C 0 3.794 3.794 0 8.475 0 C 13.155 0 16.949 3.794 16.949 8.475 C 16.949 13.155 13.155 16.949 8.475 16.949 C 3.794 16.949 0 13.155 0 8.475 Z"/></g>
+    <g filter="url(#ember-keyboard-b1_61)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(55.426 105.91)" d="M 7.534 15.061 C -2.511 15.061 -2.511 0 7.534 0 C 27.34 0 51.791 0.76 73.614 0.76 C 82.645 0.76 82.645 14.301 73.614 14.301 C 51.791 14.301 27.34 15.061 7.534 15.061 Z"/></g>
+  </g>
+</svg>
