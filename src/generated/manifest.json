@@ -4,8 +4,8 @@
     "repo": "christianvirgiltorres/knick-icons",
     "url": "https://github.com/christianvirgiltorres/knick-icons",
     "galleryUrl": "https://christianvirgiltorres.github.io/knick-icons/",
-    "commit": "e458df2c145d909a8a5b71eb9daa73cb95328806",
-    "commitDate": "2026-12-15T02:59:34+08:00"
+    "commit": "4ddfd2059f0355661cce6b74bc4444bf9f873642",
+    "commitDate": "2026-12-15T03:08:57+08:00"
   },
   "package": {
     "name": "knick-icons",
@@ -19,7 +19,7 @@
     "version": "0.3.0",
     "tagged": false,
     "releaseUrl": null,
-    "date": "2026-12-15T02:59:34+08:00"
+    "date": "2026-12-15T03:08:57+08:00"
   },
   "icons": [
     {
@@ -14572,6 +14572,14 @@
   "releases": [],
   "history": [
     {
+      "hash": "4ddfd2059f0355661cce6b74bc4444bf9f873642",
+      "short": "4ddfd20",
+      "date": "2026-12-15T03:08:57+08:00",
+      "subject": "Keep both Ember ink layers sharp and restrict blur to the colored edge",
+      "author": "christianvirgiltorres",
+      "url": "https://github.com/christianvirgiltorres/knick-icons/commit/4ddfd2059f0355661cce6b74bc4444bf9f873642"
+    },
+    {
       "hash": "e458df2c145d909a8a5b71eb9daa73cb95328806",
       "short": "e458df2",
       "date": "2026-12-15T02:59:34+08:00",
@@ -14734,7 +14742,7 @@
     "onGrid24": 345,
     "withLicense": 345,
     "unsafe": 0,
-    "commitCount": 19,
+    "commitCount": 20,
     "contributors": 2,
     "firstCommit": "2026-12-01T11:18:56+08:00",
     "glowVariants": 3,
@@ -14752,5 +14760,5 @@
     "openIssues": 0,
     "fetchedAt": "2026-12-05T17:03:51.685Z"
   },
-  "generatedAt": "2026-12-14T18:59:35.234Z"
+  "generatedAt": "2026-12-14T19:08:57.871Z"
 }

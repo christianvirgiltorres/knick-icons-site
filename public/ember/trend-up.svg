@@ -23,13 +23,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <filter id="ember-trend-up-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
-    <filter id="ember-trend-up-b1_478" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.478"/></filter>
-    <filter id="ember-trend-up-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-trend-up-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="14.816" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(25 52)" d="M 0 80 L 46 34 L 77 63 L 138 0"/></g>
-    <g filter="url(#ember-trend-up-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.708" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(123 56)" d="M 0 0 L 44 0 L 44 44"/></g>
-    <g filter="url(#ember-trend-up-b1_478)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="14.816" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(25 56)" d="M 0 80 L 46 34 L 77 63 L 138 0"/></g>
-    <g filter="url(#ember-trend-up-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="15.708" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(119 56)" d="M 0 0 L 44 0 L 44 44"/></g>
+    <g filter="url(#ember-trend-up-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="14.816" stroke-linecap="round" stroke-linejoin="round" opacity="0.68" transform="translate(25 52)" d="M 0 80 L 46 34 L 77 63 L 138 0"/></g>
+    <g filter="url(#ember-trend-up-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.708" stroke-linecap="round" stroke-linejoin="round" opacity="0.68" transform="translate(123 56)" d="M 0 0 L 44 0 L 44 44"/></g>
+    <path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="14.816" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(25 56)" d="M 0 80 L 46 34 L 77 63 L 138 0"/>
+    <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="15.708" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(119 56)" d="M 0 0 L 44 0 L 44 44"/>
   </g>
 </svg>

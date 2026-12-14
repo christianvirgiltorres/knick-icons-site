@@ -23,15 +23,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <filter id="ember-database-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
-    <filter id="ember-database-b1_918" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.918"/></filter>
-    <filter id="ember-database-b1_478" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.478"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-database-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(36.496 24.796)" d="M 0 16.444 C 0 10.769 22.854 0 59.504 0 C 96.154 0 119.008 10.769 119.008 16.444 C 119.008 22.119 96.154 32.888 59.504 32.888 C 22.854 32.888 0 22.119 0 16.444 Z"/></g>
-    <g filter="url(#ember-database-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(37.822 86.509)" d="M 0 0 C 14.96 8.916 101.396 8.916 116.355 0 L 116.272 13.027 C 116.272 35.391 0.083 35.391 0.083 13.026 L 0 0 Z"/></g>
-    <g filter="url(#ember-database-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(37.889 133.202)" d="M 0 0 C 14.854 9.279 101.368 9.279 116.221 0 L 116.107 13.641 C 116.107 37.142 0.114 37.142 0.114 13.641 L 0 0 Z"/></g>
-    <g filter="url(#ember-database-b1_918)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(36.496 29.796)" d="M 0 16.444 C 0 10.769 22.854 0 59.504 0 C 96.154 0 119.008 10.769 119.008 16.444 C 119.008 22.119 96.154 32.888 59.504 32.888 C 22.854 32.888 0 22.119 0 16.444 Z"/></g>
-    <g filter="url(#ember-database-b1_478)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(37.822 82.509)" d="M 0 0 C 14.96 8.916 101.396 8.916 116.355 0 L 116.272 13.027 C 116.272 35.391 0.083 35.391 0.083 13.026 L 0 0 Z"/></g>
-    <g filter="url(#ember-database-b1_478)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(37.889 129.202)" d="M 0 0 C 14.854 9.279 101.368 9.279 116.221 0 L 116.107 13.641 C 116.107 37.142 0.114 37.142 0.114 13.641 L 0 0 Z"/></g>
+    <g filter="url(#ember-database-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.6" transform="translate(36.496 24.796)" d="M 0 16.444 C 0 10.769 22.854 0 59.504 0 C 96.154 0 119.008 10.769 119.008 16.444 C 119.008 22.119 96.154 32.888 59.504 32.888 C 22.854 32.888 0 22.119 0 16.444 Z"/></g>
+    <g filter="url(#ember-database-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.6" transform="translate(37.822 86.509)" d="M 0 0 C 14.96 8.916 101.396 8.916 116.355 0 L 116.272 13.027 C 116.272 35.391 0.083 35.391 0.083 13.026 L 0 0 Z"/></g>
+    <g filter="url(#ember-database-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.6" transform="translate(37.889 133.202)" d="M 0 0 C 14.854 9.279 101.368 9.279 116.221 0 L 116.107 13.641 C 116.107 37.142 0.114 37.142 0.114 13.641 L 0 0 Z"/></g>
+    <path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(36.496 29.796)" d="M 0 16.444 C 0 10.769 22.854 0 59.504 0 C 96.154 0 119.008 10.769 119.008 16.444 C 119.008 22.119 96.154 32.888 59.504 32.888 C 22.854 32.888 0 22.119 0 16.444 Z"/>
+    <path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(37.822 82.509)" d="M 0 0 C 14.96 8.916 101.396 8.916 116.355 0 L 116.272 13.027 C 116.272 35.391 0.083 35.391 0.083 13.026 L 0 0 Z"/>
+    <path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(37.889 129.202)" d="M 0 0 C 14.854 9.279 101.368 9.279 116.221 0 L 116.107 13.641 C 116.107 37.142 0.114 37.142 0.114 13.641 L 0 0 Z"/>
   </g>
 </svg>

@@ -23,13 +23,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <filter id="ember-last-page-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
-    <filter id="ember-last-page-b1_61" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.61"/></filter>
-    <filter id="ember-last-page-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-last-page-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(143.549 31.539)" d="M 0 8.461 C 0 -2.82 16.903 -2.82 16.903 8.461 C 16.903 44.395 14.927 88.801 14.927 128.461 C 14.927 137.109 1.976 137.109 1.976 128.461 C 1.976 88.801 0 44.395 0 8.461 Z"/></g>
-    <g filter="url(#ember-last-page-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="18.816" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(51 40)" d="M 0 0 L 56 56 L 0 112"/></g>
-    <g filter="url(#ember-last-page-b1_61)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(143.549 27.539)" d="M 0 8.461 C 0 -2.82 16.903 -2.82 16.903 8.461 C 16.903 44.395 14.927 88.801 14.927 128.461 C 14.927 137.109 1.976 137.109 1.976 128.461 C 1.976 88.801 0 44.395 0 8.461 Z"/></g>
-    <g filter="url(#ember-last-page-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="18.816" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(48 40)" d="M 0 0 L 56 56 L 0 112"/></g>
+    <g filter="url(#ember-last-page-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.5984" transform="translate(143.549 31.539)" d="M 0 8.461 C 0 -2.82 16.903 -2.82 16.903 8.461 C 16.903 44.395 14.927 88.801 14.927 128.461 C 14.927 137.109 1.976 137.109 1.976 128.461 C 1.976 88.801 0 44.395 0 8.461 Z"/></g>
+    <g filter="url(#ember-last-page-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="18.816" stroke-linecap="round" stroke-linejoin="round" opacity="0.5984" transform="translate(51 40)" d="M 0 0 L 56 56 L 0 112"/></g>
+    <path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(143.549 27.539)" d="M 0 8.461 C 0 -2.82 16.903 -2.82 16.903 8.461 C 16.903 44.395 14.927 88.801 14.927 128.461 C 14.927 137.109 1.976 137.109 1.976 128.461 C 1.976 88.801 0 44.395 0 8.461 Z"/>
+    <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="18.816" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(48 40)" d="M 0 0 L 56 56 L 0 112"/>
   </g>
 </svg>

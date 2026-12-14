@@ -24,11 +24,10 @@ SOFTWARE.</metadata>
   <defs>
     <filter id="ember-heart-b2_25" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.25"/></filter>
     <filter id="ember-heart-b7" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="7"/></filter>
-    <filter id="ember-heart-b3_018" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="3.018"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-heart-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.86" transform="translate(32.529 42.044)" d="M 63.471 28.479 C 28.21 -24.413 -5.79 5.923 0.832 41.974 C 5.005 66.175 37.857 90.063 56.374 106.523 C 61.995 111.441 63.947 111.655 70.865 106.275 C 90.808 90.32 126.186 59.304 126.981 36.228 C 126.981 3.161 94.812 -18.533 63.471 28.479 Z"/></g>
-    <g filter="url(#ember-heart-b7)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.86" transform="translate(45.407 96.496)" d="M 0 0 C 10.33 6.684 25.824 28.318 50.613 30.3 C 76.291 28.246 95.062 9.347 103.519 0.24 C 95.456 20.03 57.979 58.073 50.613 58.073 C 41.684 58.073 8.384 22.105 0 0 Z"/></g>
-    <g filter="url(#ember-heart-b3_018)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(36.694 45.982)" d="M 59.057 31.074 C 37.074 -14.264 8.148 -1.554 1.744 16.379 C -7.877 42.034 24.075 70.604 54.244 91.41 C 59.855 95.418 58.804 95.384 64.303 91.456 C 94.124 69.861 124.111 42.706 117.681 17.791 C 112.746 -0.1 83.472 -15.044 59.057 31.074 Z"/></g>
+    <g filter="url(#ember-heart-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.6536" transform="translate(32.529 42.044)" d="M 63.471 28.479 C 28.21 -24.413 -5.79 5.923 0.832 41.974 C 5.005 66.175 37.857 90.063 56.374 106.523 C 61.995 111.441 63.947 111.655 70.865 106.275 C 90.808 90.32 126.186 59.304 126.981 36.228 C 126.981 3.161 94.812 -18.533 63.471 28.479 Z"/></g>
+    <g filter="url(#ember-heart-b7)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.6536" transform="translate(45.407 96.496)" d="M 0 0 C 10.33 6.684 25.824 28.318 50.613 30.3 C 76.291 28.246 95.062 9.347 103.519 0.24 C 95.456 20.03 57.979 58.073 50.613 58.073 C 41.684 58.073 8.384 22.105 0 0 Z"/></g>
+    <path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(36.694 45.982)" d="M 59.057 31.074 C 37.074 -14.264 8.148 -1.554 1.744 16.379 C -7.877 42.034 24.075 70.604 54.244 91.41 C 59.855 95.418 58.804 95.384 64.303 91.456 C 94.124 69.861 124.111 42.706 117.681 17.791 C 112.746 -0.1 83.472 -15.044 59.057 31.074 Z"/>
   </g>
 </svg>

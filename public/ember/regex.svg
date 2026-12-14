@@ -23,13 +23,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <filter id="ember-regex-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
-    <filter id="ember-regex-b1_61" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.61"/></filter>
-    <filter id="ember-regex-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-regex-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(25.057 134.657)" d="M 0 18.143 C 0 8.123 8.123 0 18.143 0 C 28.164 0 36.287 8.123 36.287 18.143 C 36.287 28.164 28.164 36.287 18.143 36.287 C 8.123 36.287 0 28.164 0 18.143 Z"/></g>
-    <g filter="url(#ember-regex-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.811" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(69.6 31)" d="M 45.6 0 L 45.6 104.8 M 0 26.4 L 91.2 78.4 M 0 78.4 L 91.2 26.4"/></g>
-    <g filter="url(#ember-regex-b1_61)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(25.057 130.657)" d="M 0 18.143 C 0 8.123 8.123 0 18.143 0 C 28.164 0 36.287 8.123 36.287 18.143 C 36.287 28.164 28.164 36.287 18.143 36.287 C 8.123 36.287 0 28.164 0 18.143 Z"/></g>
-    <g filter="url(#ember-regex-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="15.811" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(69.6 28)" d="M 45.6 0 L 45.6 104.8 M 0 26.4 L 91.2 78.4 M 0 78.4 L 91.2 26.4"/></g>
+    <g filter="url(#ember-regex-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.5984" transform="translate(25.057 134.657)" d="M 0 18.143 C 0 8.123 8.123 0 18.143 0 C 28.164 0 36.287 8.123 36.287 18.143 C 36.287 28.164 28.164 36.287 18.143 36.287 C 8.123 36.287 0 28.164 0 18.143 Z"/></g>
+    <g filter="url(#ember-regex-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.811" stroke-linecap="round" stroke-linejoin="round" opacity="0.5984" transform="translate(69.6 31)" d="M 45.6 0 L 45.6 104.8 M 0 26.4 L 91.2 78.4 M 0 78.4 L 91.2 26.4"/></g>
+    <path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(25.057 130.657)" d="M 0 18.143 C 0 8.123 8.123 0 18.143 0 C 28.164 0 36.287 8.123 36.287 18.143 C 36.287 28.164 28.164 36.287 18.143 36.287 C 8.123 36.287 0 28.164 0 18.143 Z"/>
+    <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="15.811" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(69.6 28)" d="M 45.6 0 L 45.6 104.8 M 0 26.4 L 91.2 78.4 M 0 78.4 L 91.2 26.4"/>
   </g>
 </svg>

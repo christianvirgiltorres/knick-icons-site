@@ -23,10 +23,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <filter id="ember-pin-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
-    <filter id="ember-pin-b2_138" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.138"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-pin-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(40.164 31.855)" d="M 0 57.145 C 0 -19.048 111.671 -19.048 111.671 57.145 C 111.671 85.846 76.254 124.414 61.429 137.263 C 57.02 141.182 54.651 141.182 50.242 137.263 C 35.418 124.414 0 85.846 0 57.145 Z M 24.671 55.145 C 24.671 37.933 38.624 23.98 55.836 23.98 C 73.047 23.98 87 37.933 87 55.145 C 87 72.356 73.047 86.309 55.836 86.309 C 38.624 86.309 24.671 72.356 24.671 55.145 Z"/></g>
-    <g filter="url(#ember-pin-b2_138)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(40.164 25.855)" d="M 0 57.145 C 0 -19.048 111.671 -19.048 111.671 57.145 C 111.671 85.846 76.254 124.414 61.429 137.263 C 57.02 141.182 54.651 141.182 50.242 137.263 C 35.418 124.414 0 85.846 0 57.145 Z M 24.671 55.145 C 24.671 37.933 38.624 23.98 55.836 23.98 C 73.047 23.98 87 37.933 87 55.145 C 87 72.356 73.047 86.309 55.836 86.309 C 38.624 86.309 24.671 72.356 24.671 55.145 Z"/></g>
+    <g filter="url(#ember-pin-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.76" transform="translate(40.164 31.855)" d="M 0 57.145 C 0 -19.048 111.671 -19.048 111.671 57.145 C 111.671 85.846 76.254 124.414 61.429 137.263 C 57.02 141.182 54.651 141.182 50.242 137.263 C 35.418 124.414 0 85.846 0 57.145 Z M 24.671 55.145 C 24.671 37.933 38.624 23.98 55.836 23.98 C 73.047 23.98 87 37.933 87 55.145 C 87 72.356 73.047 86.309 55.836 86.309 C 38.624 86.309 24.671 72.356 24.671 55.145 Z"/></g>
+    <path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(40.164 25.855)" d="M 0 57.145 C 0 -19.048 111.671 -19.048 111.671 57.145 C 111.671 85.846 76.254 124.414 61.429 137.263 C 57.02 141.182 54.651 141.182 50.242 137.263 C 35.418 124.414 0 85.846 0 57.145 Z M 24.671 55.145 C 24.671 37.933 38.624 23.98 55.836 23.98 C 73.047 23.98 87 37.933 87 55.145 C 87 72.356 73.047 86.309 55.836 86.309 C 38.624 86.309 24.671 72.356 24.671 55.145 Z"/>
   </g>
 </svg>

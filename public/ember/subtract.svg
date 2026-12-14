@@ -24,11 +24,10 @@ SOFTWARE.</metadata>
   <defs>
     <filter id="ember-subtract-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
     <filter id="ember-subtract-b7" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="7"/></filter>
-    <filter id="ember-subtract-b2_138" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.138"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-subtract-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(33.494 84.509)" d="M 11.506 22.981 C -3.835 22.981 -3.835 0 11.506 0 C 46.715 0 88.043 3 129.506 3 C 140.858 3 140.858 19.981 129.506 19.981 C 88.043 19.981 46.715 22.981 11.506 22.981 Z"/></g>
-    <g filter="url(#ember-subtract-b7)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(140.114 83.114)" d="M 0 12.886 C 0 5.771 5.771 0 12.886 0 C 20.001 0 25.772 5.771 25.772 12.886 C 25.772 20.001 20.001 25.772 12.886 25.772 C 5.771 25.772 0 20.001 0 12.886 Z"/></g>
-    <g filter="url(#ember-subtract-b2_138)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(25.494 84.509)" d="M 11.506 22.981 C -3.835 22.981 -3.835 0 11.506 0 C 46.715 0 88.043 3 129.506 3 C 140.858 3 140.858 19.981 129.506 19.981 C 88.043 19.981 46.715 22.981 11.506 22.981 Z"/></g>
+    <g filter="url(#ember-subtract-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.76" transform="translate(33.494 84.509)" d="M 11.506 22.981 C -3.835 22.981 -3.835 0 11.506 0 C 46.715 0 88.043 3 129.506 3 C 140.858 3 140.858 19.981 129.506 19.981 C 88.043 19.981 46.715 22.981 11.506 22.981 Z"/></g>
+    <g filter="url(#ember-subtract-b7)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.76" transform="translate(140.114 83.114)" d="M 0 12.886 C 0 5.771 5.771 0 12.886 0 C 20.001 0 25.772 5.771 25.772 12.886 C 25.772 20.001 20.001 25.772 12.886 25.772 C 5.771 25.772 0 20.001 0 12.886 Z"/></g>
+    <path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(25.494 84.509)" d="M 11.506 22.981 C -3.835 22.981 -3.835 0 11.506 0 C 46.715 0 88.043 3 129.506 3 C 140.858 3 140.858 19.981 129.506 19.981 C 88.043 19.981 46.715 22.981 11.506 22.981 Z"/>
   </g>
 </svg>

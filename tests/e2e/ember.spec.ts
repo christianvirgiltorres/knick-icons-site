@@ -15,6 +15,11 @@ test("Ember · browse, search, select and decode every icon", async ({page}) => 
     for (const el of nodes as HTMLImageElement[]) {
       el.loading = "eager";
       try { await el.decode(); } catch { bad.push(el.parentElement?.title ?? "?"); }
+      const doc = new DOMParser().parseFromString(decodeURIComponent(el.src.split(",")[1]), "image/svg+xml");
+      const ink = [...doc.querySelectorAll('[data-layer="ink"], [data-layer="secondary"]')];
+      if (!ink.length || ink.some(path => path.closest("[filter]")) || doc.querySelector("image, parsererror")) {
+        bad.push(el.parentElement?.title + " has filtered or missing ink");
+      }
     }
     return bad;
   });
@@ -94,4 +99,7 @@ test("Ember · color, tone, sliders, copied SVG, file, entire ZIP and reset agre
   await expect(editor.getByRole("slider",{name:"Export size"})).toHaveValue("16");
   await button("Reset").click();
   expect(await read()).toBe(initial);
+  await editor.getByRole("slider", {name:"Bloom strength"}).fill("0");
+  expect(await read()).not.toMatch(/filter|feGaussianBlur|data-layer="bloom"/);
+  expect(await read()).toContain('data-layer="ink"');
 });

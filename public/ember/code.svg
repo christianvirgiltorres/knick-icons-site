@@ -23,15 +23,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <filter id="ember-code-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
-    <filter id="ember-code-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
-    <filter id="ember-code-b1_698" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.698"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-code-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.404" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(19 60)" d="M 36 0 L 0 37 L 36 74"/></g>
-    <g filter="url(#ember-code-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.404" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(137 60)" d="M 0 0 L 36 37 L 0 74"/></g>
-    <g filter="url(#ember-code-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(71.945 36.956)" d="M 29.249 5.369 C 31.481 -3.722 45.1 -0.373 42.867 8.72 C 34.459 42.955 25.63 83.09 15.837 122.96 C 13.286 133.341 -2.274 129.522 0.279 119.129 C 10.071 79.259 20.84 39.604 29.249 5.369 Z"/></g>
-    <g filter="url(#ember-code-b1_258)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="13.404" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(22 59)" d="M 36 0 L 0 37 L 36 74"/></g>
-    <g filter="url(#ember-code-b1_258)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="13.404" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(134 59)" d="M 0 0 L 36 37 L 0 74"/></g>
-    <g filter="url(#ember-code-b1_698)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(73.945 31.956)" d="M 29.249 5.369 C 31.481 -3.722 45.1 -0.373 42.867 8.72 C 34.459 42.955 25.63 83.09 15.837 122.96 C 13.286 133.341 -2.274 129.522 0.279 119.129 C 10.071 79.259 20.84 39.604 29.249 5.369 Z"/></g>
+    <g filter="url(#ember-code-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.404" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" transform="translate(19 60)" d="M 36 0 L 0 37 L 36 74"/></g>
+    <g filter="url(#ember-code-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.404" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" transform="translate(137 60)" d="M 0 0 L 36 37 L 0 74"/></g>
+    <g filter="url(#ember-code-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.6" transform="translate(71.945 36.956)" d="M 29.249 5.369 C 31.481 -3.722 45.1 -0.373 42.867 8.72 C 34.459 42.955 25.63 83.09 15.837 122.96 C 13.286 133.341 -2.274 129.522 0.279 119.129 C 10.071 79.259 20.84 39.604 29.249 5.369 Z"/></g>
+    <path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="13.404" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(22 59)" d="M 36 0 L 0 37 L 36 74"/>
+    <path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="13.404" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(134 59)" d="M 0 0 L 36 37 L 0 74"/>
+    <path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(73.945 31.956)" d="M 29.249 5.369 C 31.481 -3.722 45.1 -0.373 42.867 8.72 C 34.459 42.955 25.63 83.09 15.837 122.96 C 13.286 133.341 -2.274 129.522 0.279 119.129 C 10.071 79.259 20.84 39.604 29.249 5.369 Z"/>
   </g>
 </svg>

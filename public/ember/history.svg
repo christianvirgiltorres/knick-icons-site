@@ -23,15 +23,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <filter id="ember-history-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
-    <filter id="ember-history-b1_478" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.478"/></filter>
-    <filter id="ember-history-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-history-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(36 33.9404)" d="M 0 86.0596 C 14 139.0596 80 150.0596 116 103.0596 C 157 49.0596 97 -22.9404 37 7.0596 C 19.6667 13.7263 7.3333 24.7263 0 40.0596"/></g>
-    <g filter="url(#ember-history-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="14.11" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(26 35)" d="M 0 0 L 0 42 L 41 42"/></g>
-    <g filter="url(#ember-history-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="12.415" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(97 72)" d="M 0 0 L 0 29 L 23 43"/></g>
-    <g filter="url(#ember-history-b1_478)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="13.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(34 29.9404)" d="M 0 86.0596 C 14 139.0596 80 150.0596 116 103.0596 C 157 49.0596 97 -22.9404 37 7.0596 C 19.6667 13.7263 7.3333 24.7263 0 40.0596"/></g>
-    <g filter="url(#ember-history-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="14.11" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(29 32)" d="M 0 0 L 0 42 L 41 42"/></g>
-    <g filter="url(#ember-history-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="12.415" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(97 69)" d="M 0 0 L 0 29 L 23 43"/></g>
+    <g filter="url(#ember-history-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" transform="translate(36 33.9404)" d="M 0 86.0596 C 14 139.0596 80 150.0596 116 103.0596 C 157 49.0596 97 -22.9404 37 7.0596 C 19.6667 13.7263 7.3333 24.7263 0 40.0596"/></g>
+    <g filter="url(#ember-history-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="14.11" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" transform="translate(26 35)" d="M 0 0 L 0 42 L 41 42"/></g>
+    <g filter="url(#ember-history-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="12.415" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" transform="translate(97 72)" d="M 0 0 L 0 29 L 23 43"/></g>
+    <path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="13.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(34 29.9404)" d="M 0 86.0596 C 14 139.0596 80 150.0596 116 103.0596 C 157 49.0596 97 -22.9404 37 7.0596 C 19.6667 13.7263 7.3333 24.7263 0 40.0596"/>
+    <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="14.11" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(29 32)" d="M 0 0 L 0 42 L 41 42"/>
+    <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="12.415" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(97 69)" d="M 0 0 L 0 29 L 23 43"/>
   </g>
 </svg>

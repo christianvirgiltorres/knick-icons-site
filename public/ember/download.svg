@@ -24,15 +24,13 @@ SOFTWARE.</metadata>
   <defs>
     <filter id="ember-download-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
     <filter id="ember-download-b2_25" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.25"/></filter>
-    <filter id="ember-download-b1_918" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.918"/></filter>
-    <filter id="ember-download-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-download-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(86.451 20.428)" d="M 4 5.572 C 4 -1.857 15.097 -1.857 15.097 5.572 C 15.097 28.758 19.097 55.306 19.097 81.572 C 19.097 94.33 0 94.33 0 81.572 C 0 55.306 4 28.758 4 5.572 Z"/></g>
-    <g filter="url(#ember-download-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="16.422" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(54 70)" d="M 0 0 L 42 42 L 84 0"/></g>
-    <g filter="url(#ember-download-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="12.274" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(31.9615 135)" d="M 0.0385 0 C -0.6282 18 7.3718 27 24.0385 27 L 104.0385 27 C 120.7051 27 128.7051 18 128.0385 0"/></g>
-    <g filter="url(#ember-download-b1_918)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(86.451 26.428)" d="M 4 5.572 C 4 -1.857 15.097 -1.857 15.097 5.572 C 15.097 28.758 19.097 55.306 19.097 81.572 C 19.097 94.33 0 94.33 0 81.572 C 0 55.306 4 28.758 4 5.572 Z"/></g>
-    <g filter="url(#ember-download-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="16.422" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(54 74)" d="M 0 0 L 42 42 L 84 0"/></g>
-    <g filter="url(#ember-download-b1_258)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="12.274" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(31.9615 131)" d="M 0.0385 0 C -0.6282 18 7.3718 27 24.0385 27 L 104.0385 27 C 120.7051 27 128.7051 18 128.0385 0"/></g>
+    <g filter="url(#ember-download-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.6" transform="translate(86.451 20.428)" d="M 4 5.572 C 4 -1.857 15.097 -1.857 15.097 5.572 C 15.097 28.758 19.097 55.306 19.097 81.572 C 19.097 94.33 0 94.33 0 81.572 C 0 55.306 4 28.758 4 5.572 Z"/></g>
+    <g filter="url(#ember-download-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="16.422" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" transform="translate(54 70)" d="M 0 0 L 42 42 L 84 0"/></g>
+    <g filter="url(#ember-download-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="12.274" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" transform="translate(31.9615 135)" d="M 0.0385 0 C -0.6282 18 7.3718 27 24.0385 27 L 104.0385 27 C 120.7051 27 128.7051 18 128.0385 0"/></g>
+    <path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(86.451 26.428)" d="M 4 5.572 C 4 -1.857 15.097 -1.857 15.097 5.572 C 15.097 28.758 19.097 55.306 19.097 81.572 C 19.097 94.33 0 94.33 0 81.572 C 0 55.306 4 28.758 4 5.572 Z"/>
+    <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="16.422" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(54 74)" d="M 0 0 L 42 42 L 84 0"/>
+    <path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="12.274" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(31.9615 131)" d="M 0.0385 0 C -0.6282 18 7.3718 27 24.0385 27 L 104.0385 27 C 120.7051 27 128.7051 18 128.0385 0"/>
   </g>
 </svg>

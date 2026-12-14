@@ -24,15 +24,13 @@ SOFTWARE.</metadata>
   <defs>
     <filter id="ember-rss-b2_25" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.25"/></filter>
     <filter id="ember-rss-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
-    <filter id="ember-rss-b1_082" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.082"/></filter>
-    <filter id="ember-rss-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-rss-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(27.941 135.141)" d="M 0 16.059 C 0 7.19 7.19 0 16.059 0 C 24.928 0 32.118 7.19 32.118 16.059 C 32.118 24.928 24.928 32.118 16.059 32.118 C 7.19 32.118 0 24.928 0 16.059 Z"/></g>
-    <g filter="url(#ember-rss-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="17.187" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(36 91)" d="M 0 0 C 40 2.1333 61.6 24.5333 64.8 67.2"/></g>
-    <g filter="url(#ember-rss-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.51" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(36 38.2)" d="M 0 0 C 65.6 0.8 120 54.4 120.8 120"/></g>
-    <g filter="url(#ember-rss-b1_082)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(27.941 131.141)" d="M 0 16.059 C 0 7.19 7.19 0 16.059 0 C 24.928 0 32.118 7.19 32.118 16.059 C 32.118 24.928 24.928 32.118 16.059 32.118 C 7.19 32.118 0 24.928 0 16.059 Z"/></g>
-    <g filter="url(#ember-rss-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="17.187" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(36 88)" d="M 0 0 C 40 2.1333 61.6 24.5333 64.8 67.2"/></g>
-    <g filter="url(#ember-rss-b1_258)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="15.51" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(36 35.2)" d="M 0 0 C 65.6 0.8 120 54.4 120.8 120"/></g>
+    <g filter="url(#ember-rss-b2_25)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.528" transform="translate(27.941 135.141)" d="M 0 16.059 C 0 7.19 7.19 0 16.059 0 C 24.928 0 32.118 7.19 32.118 16.059 C 32.118 24.928 24.928 32.118 16.059 32.118 C 7.19 32.118 0 24.928 0 16.059 Z"/></g>
+    <g filter="url(#ember-rss-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="17.187" stroke-linecap="round" stroke-linejoin="round" opacity="0.528" transform="translate(36 91)" d="M 0 0 C 40 2.1333 61.6 24.5333 64.8 67.2"/></g>
+    <g filter="url(#ember-rss-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.51" stroke-linecap="round" stroke-linejoin="round" opacity="0.528" transform="translate(36 38.2)" d="M 0 0 C 65.6 0.8 120 54.4 120.8 120"/></g>
+    <path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(27.941 131.141)" d="M 0 16.059 C 0 7.19 7.19 0 16.059 0 C 24.928 0 32.118 7.19 32.118 16.059 C 32.118 24.928 24.928 32.118 16.059 32.118 C 7.19 32.118 0 24.928 0 16.059 Z"/>
+    <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="17.187" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(36 88)" d="M 0 0 C 40 2.1333 61.6 24.5333 64.8 67.2"/>
+    <path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="15.51" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(36 35.2)" d="M 0 0 C 65.6 0.8 120 54.4 120.8 120"/>
   </g>
 </svg>

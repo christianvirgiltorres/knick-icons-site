@@ -24,11 +24,10 @@ SOFTWARE.</metadata>
   <defs>
     <filter id="ember-chevron-right-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
     <filter id="ember-chevron-right-b7" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="7"/></filter>
-    <filter id="ember-chevron-right-b1_918" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.918"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-chevron-right-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="19.89" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(77 35)" d="M 0 122 L 57 61 L 0 0"/></g>
-    <g filter="url(#ember-chevron-right-b7)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(116.976 80.976)" d="M 15.024 30.049 C 6.727 30.049 0 23.321 0 15.024 C 0 6.727 6.727 0 15.024 0 C 23.321 0 30.049 6.727 30.049 15.024 C 30.049 23.321 23.321 30.049 15.024 30.049 Z"/></g>
-    <g filter="url(#ember-chevron-right-b1_918)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="19.89" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(70 35)" d="M 0 122 L 57 61 L 0 0"/></g>
+    <g filter="url(#ember-chevron-right-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="19.89" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" transform="translate(77 35)" d="M 0 122 L 57 61 L 0 0"/></g>
+    <g filter="url(#ember-chevron-right-b7)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.76" transform="translate(116.976 80.976)" d="M 15.024 30.049 C 6.727 30.049 0 23.321 0 15.024 C 0 6.727 6.727 0 15.024 0 C 23.321 0 30.049 6.727 30.049 15.024 C 30.049 23.321 23.321 30.049 15.024 30.049 Z"/></g>
+    <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="19.89" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(70 35)" d="M 0 122 L 57 61 L 0 0"/>
   </g>
 </svg>

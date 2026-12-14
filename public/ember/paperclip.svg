@@ -23,10 +23,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <filter id="ember-paperclip-b2_25" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.25"/></filter>
-    <filter id="ember-paperclip-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-paperclip-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="11.819" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(31.1062 25.9105)" d="M 118.8638 75.1995 L 80.2938 121.1695 C 41.7338 167.1295 -27.2162 109.2795 11.3538 63.3195 L 55.0638 11.2195 C 80.7738 -19.4205 126.7338 19.1495 101.0238 49.7895 L 59.2438 99.5795 C 46.3838 114.9095 23.4038 95.6195 36.2638 80.2995 L 75.4738 33.5695"/></g>
-    <g filter="url(#ember-paperclip-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="11.819" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(34.1062 22.9105)" d="M 118.8638 75.1995 L 80.2938 121.1695 C 41.7338 167.1295 -27.2162 109.2795 11.3538 63.3195 L 55.0638 11.2195 C 80.7738 -19.4205 126.7338 19.1495 101.0238 49.7895 L 59.2438 99.5795 C 46.3838 114.9095 23.4038 95.6195 36.2638 80.2995 L 75.4738 33.5695"/></g>
+    <g filter="url(#ember-paperclip-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="11.819" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" transform="translate(31.1062 25.9105)" d="M 118.8638 75.1995 L 80.2938 121.1695 C 41.7338 167.1295 -27.2162 109.2795 11.3538 63.3195 L 55.0638 11.2195 C 80.7738 -19.4205 126.7338 19.1495 101.0238 49.7895 L 59.2438 99.5795 C 46.3838 114.9095 23.4038 95.6195 36.2638 80.2995 L 75.4738 33.5695"/></g>
+    <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="11.819" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(34.1062 22.9105)" d="M 118.8638 75.1995 L 80.2938 121.1695 C 41.7338 167.1295 -27.2162 109.2795 11.3538 63.3195 L 55.0638 11.2195 C 80.7738 -19.4205 126.7338 19.1495 101.0238 49.7895 L 59.2438 99.5795 C 46.3838 114.9095 23.4038 95.6195 36.2638 80.2995 L 75.4738 33.5695"/>
   </g>
 </svg>

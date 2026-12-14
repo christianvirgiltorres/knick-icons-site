@@ -24,17 +24,15 @@ SOFTWARE.</metadata>
   <defs>
     <filter id="ember-hourglass-b2_25" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.25"/></filter>
     <filter id="ember-hourglass-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
-    <filter id="ember-hourglass-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
-    <filter id="ember-hourglass-b1_61" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.61"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-hourglass-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="12.267" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(48 35)" d="M 0 0 C 0 23.04 12.16 44.3733 36.48 64 C 12.16 83.6267 0 104.96 0 128 M 96 0 C 96 23.04 83.84 44.3733 59.52 64 C 83.84 83.6267 96 104.96 96 128"/></g>
-    <g filter="url(#ember-hourglass-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.507" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(44.6 28.08)" d="M 0 0 L 108.8 0"/></g>
-    <g filter="url(#ember-hourglass-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.507" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(44.6 163.92)" d="M 0 0 L 108.8 0"/></g>
-    <g filter="url(#ember-hourglass-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.88" transform="translate(73.539 58.906)" d="M 0 100.893 L 22.461 79.379 L 44.921 100.893 L 0 100.893 Z M 0.566 0 L 22.461 18.509 L 44.355 0 L 0.566 0 Z"/></g>
-    <g filter="url(#ember-hourglass-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="12.267" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(48 32)" d="M 0 0 C 0 23.04 12.16 44.3733 36.48 64 C 12.16 83.6267 0 104.96 0 128 M 96 0 C 96 23.04 83.84 44.3733 59.52 64 C 83.84 83.6267 96 104.96 96 128"/></g>
-    <g filter="url(#ember-hourglass-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="13.507" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(41.6 28.08)" d="M 0 0 L 108.8 0"/></g>
-    <g filter="url(#ember-hourglass-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="13.507" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(41.6 163.92)" d="M 0 0 L 108.8 0"/></g>
-    <g filter="url(#ember-hourglass-b1_61)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(73.539 54.906)" d="M 0 100.893 L 22.461 79.379 L 44.921 100.893 L 0 100.893 Z M 0.566 0 L 22.461 18.509 L 44.355 0 L 0.566 0 Z"/></g>
+    <g filter="url(#ember-hourglass-b2_25)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="12.267" stroke-linecap="round" stroke-linejoin="round" opacity="0.528" transform="translate(48 35)" d="M 0 0 C 0 23.04 12.16 44.3733 36.48 64 C 12.16 83.6267 0 104.96 0 128 M 96 0 C 96 23.04 83.84 44.3733 59.52 64 C 83.84 83.6267 96 104.96 96 128"/></g>
+    <g filter="url(#ember-hourglass-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.507" stroke-linecap="round" stroke-linejoin="round" opacity="0.528" transform="translate(44.6 28.08)" d="M 0 0 L 108.8 0"/></g>
+    <g filter="url(#ember-hourglass-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="13.507" stroke-linecap="round" stroke-linejoin="round" opacity="0.528" transform="translate(44.6 163.92)" d="M 0 0 L 108.8 0"/></g>
+    <g filter="url(#ember-hourglass-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.528" transform="translate(73.539 58.906)" d="M 0 100.893 L 22.461 79.379 L 44.921 100.893 L 0 100.893 Z M 0.566 0 L 22.461 18.509 L 44.355 0 L 0.566 0 Z"/></g>
+    <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="12.267" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(48 32)" d="M 0 0 C 0 23.04 12.16 44.3733 36.48 64 C 12.16 83.6267 0 104.96 0 128 M 96 0 C 96 23.04 83.84 44.3733 59.52 64 C 83.84 83.6267 96 104.96 96 128"/>
+    <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="13.507" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(41.6 28.08)" d="M 0 0 L 108.8 0"/>
+    <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="13.507" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(41.6 163.92)" d="M 0 0 L 108.8 0"/>
+    <path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(73.539 54.906)" d="M 0 100.893 L 22.461 79.379 L 44.921 100.893 L 0 100.893 Z M 0.566 0 L 22.461 18.509 L 44.355 0 L 0.566 0 Z"/>
   </g>
 </svg>

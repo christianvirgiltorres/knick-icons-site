@@ -14,11 +14,14 @@ describe("Ember", () => {
     for (const {name} of icons) {
       const svg = readFileSync("public/ember/" + name + ".svg", "utf8");
       expect(customize(files[name], defaults)).toBe(svg);
-      const adjusted = customize(svg, {...defaults, duo:true, ink:"#ab1200", bloom:"#655432", strength:0, size:64});
+      const adjusted = customize(svg, {...defaults, duo:true, ink:"#ab1200", bloom:"#655432", strength:40, size:64});
       expect(adjusted).toContain('width="64" height="64"');
       expect(adjusted).not.toMatch(/#15100f|#9e4340/);
-      expect(adjusted.match(/data-layer="bloom"[^>]+/g)?.every(p => p.includes('opacity="0"'))).toBe(true);
+      expect(adjusted).toContain("#655432");
       expect(adjusted.match(/ d="[^"]+"/g)).toEqual(svg.match(/ d="[^"]+"/g));
+      const plain = customize(svg, {...defaults, strength:0});
+      expect(plain).not.toMatch(/filter|feGaussianBlur|data-layer="bloom"|<defs>/);
+      expect(plain.match(/<path [^>]+>/g)).toEqual(svg.match(/<path data-layer="(?:ink|secondary)"[^>]+>/g));
     }
   });
   it("rejects unsafe colors and sizes and searches by intent", () => {

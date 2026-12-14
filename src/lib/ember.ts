@@ -25,7 +25,12 @@ export function customize(source: string, settings: Settings) {
       lighten < 0 || lighten > 75 || size < 16 || size > 192) throw Error("Invalid Ember settings");
   const primary = mixWhite(ink, lighten / 100);
   const secondary = duo ? mixWhite(primary, 0.46) : primary;
-  return source.replace('width="24" height="24"', `width="${size}" height="${size}"`)
+  // Ember's definitions and filtered groups are reserved for the colored halo.
+  // Remove them completely for editors that rasterize any SVG with filters.
+  const artwork = strength === 0 ? source
+    .replace(/\s*<defs>[\s\S]*?<\/defs>/, "")
+    .replace(/\s*<g filter="[^"]+">\s*<path data-layer="bloom"[^>]+\/>\s*<\/g>/g, "") : source;
+  return artwork.replace('width="24" height="24"', `width="${size}" height="${size}"`)
     .replace(/<path data-layer="(ink|secondary|bloom)"[^>]+>/g, (path, role) => {
       if (role === "bloom") {
         return path.replace("#9e4340", bloom).replace(/opacity="([\d.]+)"/, (_, alpha) =>

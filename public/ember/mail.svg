@@ -23,13 +23,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <filter id="ember-mail-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
-    <filter id="ember-mail-b1_918" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.918"/></filter>
-    <filter id="ember-mail-b1_698" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.698"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-mail-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(25.2 77.88)" d="M 0 0 L 14.08 9.12 L 14.08 51.12 C 14.08 58.08 16.56 60.08 23.28 60.08 L 118.32 60.08 C 125.04 60.08 127.52 58.08 127.52 51.12 L 127.52 9.12 L 141.6 0 L 141.6 54.8 C 141.6 68.32 134.96 74.32 121.36 74.32 L 20.24 74.32 C 6.64 74.32 0 68.32 0 54.8 Z"/></g>
-    <g filter="url(#ember-mail-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(27.04 49.6)" d="M 0 14 C 2.16 4.48 9.04 0 20.48 0 L 117.44 0 C 128.88 0 135.76 4.48 137.92 14 L 78.32 52.88 C 72.48 56.8 65.44 56.8 59.6 52.88 Z"/></g>
-    <g filter="url(#ember-mail-b1_918)"><path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(25.2 72.88)" d="M 0 0 L 14.08 9.12 L 14.08 51.12 C 14.08 58.08 16.56 60.08 23.28 60.08 L 118.32 60.08 C 125.04 60.08 127.52 58.08 127.52 51.12 L 127.52 9.12 L 141.6 0 L 141.6 54.8 C 141.6 68.32 134.96 74.32 121.36 74.32 L 20.24 74.32 C 6.64 74.32 0 68.32 0 54.8 Z"/></g>
-    <g filter="url(#ember-mail-b1_698)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(27.04 45.6)" d="M 0 14 C 2.16 4.48 9.04 0 20.48 0 L 117.44 0 C 128.88 0 135.76 4.48 137.92 14 L 78.32 52.88 C 72.48 56.8 65.44 56.8 59.6 52.88 Z"/></g>
+    <g filter="url(#ember-mail-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.68" transform="translate(25.2 77.88)" d="M 0 0 L 14.08 9.12 L 14.08 51.12 C 14.08 58.08 16.56 60.08 23.28 60.08 L 118.32 60.08 C 125.04 60.08 127.52 58.08 127.52 51.12 L 127.52 9.12 L 141.6 0 L 141.6 54.8 C 141.6 68.32 134.96 74.32 121.36 74.32 L 20.24 74.32 C 6.64 74.32 0 68.32 0 54.8 Z"/></g>
+    <g filter="url(#ember-mail-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.68" transform="translate(27.04 49.6)" d="M 0 14 C 2.16 4.48 9.04 0 20.48 0 L 117.44 0 C 128.88 0 135.76 4.48 137.92 14 L 78.32 52.88 C 72.48 56.8 65.44 56.8 59.6 52.88 Z"/></g>
+    <path data-layer="secondary" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(25.2 72.88)" d="M 0 0 L 14.08 9.12 L 14.08 51.12 C 14.08 58.08 16.56 60.08 23.28 60.08 L 118.32 60.08 C 125.04 60.08 127.52 58.08 127.52 51.12 L 127.52 9.12 L 141.6 0 L 141.6 54.8 C 141.6 68.32 134.96 74.32 121.36 74.32 L 20.24 74.32 C 6.64 74.32 0 68.32 0 54.8 Z"/>
+    <path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(27.04 45.6)" d="M 0 14 C 2.16 4.48 9.04 0 20.48 0 L 117.44 0 C 128.88 0 135.76 4.48 137.92 14 L 78.32 52.88 C 72.48 56.8 65.44 56.8 59.6 52.88 Z"/>
   </g>
 </svg>

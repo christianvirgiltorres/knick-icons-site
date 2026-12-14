@@ -23,10 +23,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <filter id="ember-mouse-pointer-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
-    <filter id="ember-mouse-pointer-b1_918" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.918"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-mouse-pointer-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(34.62 25.95)" d="M 2.153 9.749 C -0.946 -2.648 -2.519 -2.143 10.513 5.223 L 116.486 63.208 C 126.184 68.823 126.215 66.883 115.822 70.347 L 69.53 80.356 L 102.793 119.779 C 105.121 122.773 105.667 124.553 99.644 129.481 C 94.38 133.787 92.245 133.549 87.988 128.347 L 56.279 88.417 L 29.783 123.344 C 25.216 128.672 26.605 131.214 24.191 117.938 L 2.153 9.749 Z"/></g>
-    <g filter="url(#ember-mouse-pointer-b1_918)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(38.62 29.95)" d="M 2.153 9.749 C -0.946 -2.648 -2.519 -2.143 10.513 5.223 L 116.486 63.208 C 126.184 68.823 126.215 66.883 115.822 70.347 L 69.53 80.356 L 102.793 119.779 C 105.121 122.773 105.667 124.553 99.644 129.481 C 94.38 133.787 92.245 133.549 87.988 128.347 L 56.279 88.417 L 29.783 123.344 C 25.216 128.672 26.605 131.214 24.191 117.938 L 2.153 9.749 Z"/></g>
+    <g filter="url(#ember-mouse-pointer-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.76" transform="translate(34.62 25.95)" d="M 2.153 9.749 C -0.946 -2.648 -2.519 -2.143 10.513 5.223 L 116.486 63.208 C 126.184 68.823 126.215 66.883 115.822 70.347 L 69.53 80.356 L 102.793 119.779 C 105.121 122.773 105.667 124.553 99.644 129.481 C 94.38 133.787 92.245 133.549 87.988 128.347 L 56.279 88.417 L 29.783 123.344 C 25.216 128.672 26.605 131.214 24.191 117.938 L 2.153 9.749 Z"/></g>
+    <path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(38.62 29.95)" d="M 2.153 9.749 C -0.946 -2.648 -2.519 -2.143 10.513 5.223 L 116.486 63.208 C 126.184 68.823 126.215 66.883 115.822 70.347 L 69.53 80.356 L 102.793 119.779 C 105.121 122.773 105.667 124.553 99.644 129.481 C 94.38 133.787 92.245 133.549 87.988 128.347 L 56.279 88.417 L 29.783 123.344 C 25.216 128.672 26.605 131.214 24.191 117.938 L 2.153 9.749 Z"/>
   </g>
 </svg>

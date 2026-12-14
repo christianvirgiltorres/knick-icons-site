@@ -23,12 +23,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <filter id="ember-inline-code-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
-    <filter id="ember-inline-code-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-inline-code-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.936" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(30.4 57.4)" d="M 41.6 0 L 0 41.6 L 41.6 83.2"/></g>
-    <g filter="url(#ember-inline-code-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.936" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" transform="translate(120 57.4)" d="M 0 0 L 41.6 41.6 L 0 83.2"/></g>
-    <g filter="url(#ember-inline-code-b1_258)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="15.936" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(30.4 54.4)" d="M 41.6 0 L 0 41.6 L 41.6 83.2"/></g>
-    <g filter="url(#ember-inline-code-b1_258)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="15.936" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(120 54.4)" d="M 0 0 L 41.6 41.6 L 0 83.2"/></g>
+    <g filter="url(#ember-inline-code-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.936" stroke-linecap="round" stroke-linejoin="round" opacity="0.5984" transform="translate(30.4 57.4)" d="M 41.6 0 L 0 41.6 L 41.6 83.2"/></g>
+    <g filter="url(#ember-inline-code-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.936" stroke-linecap="round" stroke-linejoin="round" opacity="0.5984" transform="translate(120 57.4)" d="M 0 0 L 41.6 41.6 L 0 83.2"/></g>
+    <path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="15.936" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(30.4 54.4)" d="M 41.6 0 L 0 41.6 L 41.6 83.2"/>
+    <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="15.936" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(120 54.4)" d="M 0 0 L 41.6 41.6 L 0 83.2"/>
   </g>
 </svg>

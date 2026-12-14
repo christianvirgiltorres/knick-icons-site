@@ -23,13 +23,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <filter id="ember-strikethrough-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
-    <filter id="ember-strikethrough-b1_478" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.478"/></filter>
-    <filter id="ember-strikethrough-b1_258" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.258"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-strikethrough-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="14.637" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(52 37.9257)" d="M 83 16.0743 C 52 -12.9257 0 0.0743 5 33.0743 C 10 69.0743 93 51.0743 86 96.0743 C 81 128.0743 26 133.0743 0 107.0743"/></g>
-    <g filter="url(#ember-strikethrough-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="1" transform="translate(26.627 88.645)" d="M 6.373 12.711 C -2.124 12.711 -2.124 0 6.373 0 C 47.173 0 94.773 0 142.373 0 C 150.871 0 150.871 12.711 142.373 12.711 C 94.773 12.711 47.173 12.711 6.373 12.711 Z"/></g>
-    <g filter="url(#ember-strikethrough-b1_478)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="14.637" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(51 32.9257)" d="M 83 16.0743 C 52 -12.9257 0 0.0743 5 33.0743 C 10 69.0743 93 51.0743 86 96.0743 C 81 128.0743 26 133.0743 0 107.0743"/></g>
-    <g filter="url(#ember-strikethrough-b1_258)"><path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(21.627 88.645)" d="M 6.373 12.711 C -2.124 12.711 -2.124 0 6.373 0 C 47.173 0 94.773 0 142.373 0 C 150.871 0 150.871 12.711 142.373 12.711 C 94.773 12.711 47.173 12.711 6.373 12.711 Z"/></g>
+    <g filter="url(#ember-strikethrough-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="14.637" stroke-linecap="round" stroke-linejoin="round" opacity="0.68" transform="translate(52 37.9257)" d="M 83 16.0743 C 52 -12.9257 0 0.0743 5 33.0743 C 10 69.0743 93 51.0743 86 96.0743 C 81 128.0743 26 133.0743 0 107.0743"/></g>
+    <g filter="url(#ember-strikethrough-b4)"><path data-layer="bloom" fill="#9e4340" fill-rule="evenodd" opacity="0.68" transform="translate(26.627 88.645)" d="M 6.373 12.711 C -2.124 12.711 -2.124 0 6.373 0 C 47.173 0 94.773 0 142.373 0 C 150.871 0 150.871 12.711 142.373 12.711 C 94.773 12.711 47.173 12.711 6.373 12.711 Z"/></g>
+    <path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="14.637" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(51 32.9257)" d="M 83 16.0743 C 52 -12.9257 0 0.0743 5 33.0743 C 10 69.0743 93 51.0743 86 96.0743 C 81 128.0743 26 133.0743 0 107.0743"/>
+    <path data-layer="ink" fill="#15100f" fill-rule="evenodd" opacity="1" transform="translate(21.627 88.645)" d="M 6.373 12.711 C -2.124 12.711 -2.124 0 6.373 0 C 47.173 0 94.773 0 142.373 0 C 150.871 0 150.871 12.711 142.373 12.711 C 94.773 12.711 47.173 12.711 6.373 12.711 Z"/>
   </g>
 </svg>

@@ -23,12 +23,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <defs>
     <filter id="ember-braces-b4" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
-    <filter id="ember-braces-b1_698" filterUnits="userSpaceOnUse" x="-32" y="-32" width="256" height="256" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.698"/></filter>
   </defs>
   <g transform="scale(0.125)">
-    <g filter="url(#ember-braces-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.521" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(22 30.988)" d="M 45 0.012 C 4 -0.988 42 61.012 0 65.012 C 42 69.012 4 131.012 45 130.012"/></g>
-    <g filter="url(#ember-braces-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.521" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(125 30.988)" d="M 0 0.012 C 41 -0.988 3 61.012 45 65.012 C 3 69.012 41 131.012 0 130.012"/></g>
-    <g filter="url(#ember-braces-b1_698)"><path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="15.521" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(27 30.988)" d="M 45 0.012 C 4 -0.988 42 61.012 0 65.012 C 42 69.012 4 131.012 45 130.012"/></g>
-    <g filter="url(#ember-braces-b1_698)"><path data-layer="ink" fill="none" stroke="#15100f" stroke-width="15.521" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(120 30.988)" d="M 0 0.012 C 41 -0.988 3 61.012 45 65.012 C 3 69.012 41 131.012 0 130.012"/></g>
+    <g filter="url(#ember-braces-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.521" stroke-linecap="round" stroke-linejoin="round" opacity="0.68" transform="translate(22 30.988)" d="M 45 0.012 C 4 -0.988 42 61.012 0 65.012 C 42 69.012 4 131.012 45 130.012"/></g>
+    <g filter="url(#ember-braces-b4)"><path data-layer="bloom" fill="none" stroke="#9e4340" stroke-width="15.521" stroke-linecap="round" stroke-linejoin="round" opacity="0.68" transform="translate(125 30.988)" d="M 0 0.012 C 41 -0.988 3 61.012 45 65.012 C 3 69.012 41 131.012 0 130.012"/></g>
+    <path data-layer="secondary" fill="none" stroke="#15100f" stroke-width="15.521" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(27 30.988)" d="M 45 0.012 C 4 -0.988 42 61.012 0 65.012 C 42 69.012 4 131.012 45 130.012"/>
+    <path data-layer="ink" fill="none" stroke="#15100f" stroke-width="15.521" stroke-linecap="round" stroke-linejoin="round" opacity="1" transform="translate(120 30.988)" d="M 0 0.012 C 41 -0.988 3 61.012 45 65.012 C 3 69.012 41 131.012 0 130.012"/>
   </g>
 </svg>
