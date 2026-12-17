@@ -1,0 +1,18 @@
+.examples { margin: 16px 0; border-radius: var(--r-card); background: var(--panel); padding: 10px; }
+.choices, .stage { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; }
+.choices { gap: 2px; font-size: 13px; color: var(--muted); }
+.choices button { min-height: 36px; padding: 0 10px; }
+.examples button { border-radius: var(--r-pill); transition: transform var(--t-fast) var(--ease-out); }
+.examples button:active { transform: scale(.96); }
+.examples button[aria-pressed=true] { background: var(--ground); color: var(--text); }
+.stage { min-height: 102px; gap: 6px; font-size: 15px; }
+.stage div { margin: 0 18px 0 6px; }
+.stage small { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; }
+.stage button { width: 44px; height: 44px; display: grid; place-items: center; }
+@media (max-width: 540px), (min-width: 800px) and (max-width: 920px) {
+  .choices button { width: 32%; padding: 0; }
+  .stage { gap: 2px; font-size: 14px; }
+  .stage div { margin-right: 4px; }
+  .stage > img { width: 28px; }
+}
+@media (hover: hover) { .examples button:hover { background: var(--ground); } }

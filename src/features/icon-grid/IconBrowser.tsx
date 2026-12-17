@@ -4,16 +4,21 @@ import type { Icon } from "@/lib/manifest/schema";
 import { groupGlass } from "@/lib/glass";
 import { GalleryHeader } from "@/features/gallery/GalleryHeader";
 import { IconDetail } from "@/features/icon-detail/IconDetail";
-import type { IconVariant, Surface } from "@/components/GlowIcon";
+import { CollectionIntro } from "../gallery/CollectionIntro";
+import { variantSrc, type IconVariant, type Surface } from "@/components/GlowIcon";
 import { originalSrc, isLoadingShape } from "@/lib/loading-shapes";
 import { GridGlow } from "./GridGlow";
 import s from "../gallery/gallery.module.css";
 import styles from "./grid.module.css";
 
+const glassNames: Record<string, string> = { "previous-track": "track-previous", "next-track": "track-next", moon: "weather-moon" };
+
 interface Props {
   icons: Icon[];
   facets: { term: string; count: number }[];
   repo: string;
+  version: string;
+  license: string;
 }
 
 function writeParams(next: Record<string, string | null>) {
@@ -25,8 +30,10 @@ function writeParams(next: Record<string, string | null>) {
   window.history.replaceState(null, "", url);
 }
 
-export function IconBrowser({ icons, facets, repo }: Props) {
+export function IconBrowser({ icons, facets, repo, version, license }: Props) {
   const [query, setQuery] = useState("");
+  const [family, setFamily] = useState("");
+  const families = useMemo(() => groupGlass(icons, "", null), [icons]);
   const [facet, setFacet] = useState<string | null>(null);
   const [selected, setSelected] = useState<string | null>(null);
   const [hovered, setHovered] = useState<string | null>(null);
@@ -34,7 +41,7 @@ export function IconBrowser({ icons, facets, repo }: Props) {
   const [variant, setVariant] = useState<IconVariant>("original");
   const [surface, setSurface] = useState<Surface>("dark");
   const input = useRef<HTMLInputElement>(null);
-  const groups = useMemo(() => groupGlass(icons, query, facet), [icons, query, facet]);
+  const groups = useMemo(() => groupGlass(families.get(family) ?? icons, query, facet), [icons, families, family, query, facet]);
   const results = useMemo(() => [...groups.values()].flat(), [groups]);
   const active = icons.find(icon => icon.name === selected) ?? results[0] ?? icons[0];
   const glowing = hovered ?? focused;
@@ -43,12 +50,14 @@ export function IconBrowser({ icons, facets, repo }: Props) {
     const params = new URLSearchParams(location.search);
     const icon = params.get("icon");
     const tag = params.get("tag");
+    const category = params.get("family");
     queueMicrotask(() => {
+      if (category && families.has(category)) setFamily(category);
       setQuery(params.get("q") ?? "");
       if (facets.some(f => f.term === tag)) setFacet(tag);
       if (icons.some(i => i.name === icon)) setSelected(icon);
     });
-  }, [icons, facets]);
+  }, [icons, facets, families]);
 
   const open = useCallback((name: string | null) => {
     setSelected(name);
@@ -75,23 +84,30 @@ export function IconBrowser({ icons, facets, repo }: Props) {
     return () => window.removeEventListener("keydown", onKey);
   }, [selected, step]);
 
-  function filter(q: string, tag: string | null) {
+  function filter(q: string, tag: string | null, category = family) {
+    setFamily(category);
     setQuery(q);
     setFacet(tag);
     setSelected(null);
-    writeParams({ q, tag, icon: null });
+    writeParams({ q, tag, family: category, icon: null });
   }
 
   return <div className={`${s.page} ${s.glass} on-stage`}>
-    <GalleryHeader collection="Glass" count={icons.length} archive={`/glass/download/${variant}-${variant === "original" ? "dark" : surface}.zip`} />
+    <GalleryHeader collection="Glass" repo={`https://github.com/${repo}`} version={version} count={icons.length} archive={`/glass/download/${variant}-${variant === "original" ? "dark" : surface}.zip`} />
     <main className={`container ${s.layout}`}>
       <div>
-        <h1>Glass <span aria-live="polite" data-testid="result-count">
-          {results.length === icons.length ? `${icons.length} icons` : `${results.length} of ${icons.length} icons`}
-        </span></h1>
+        <CollectionIntro collection="Glass" license={license}
+          count={results.length === icons.length ? `${icons.length} icons` : `${results.length} of ${icons.length} icons`}
+          src={name => variantSrc(glassNames[name] ?? name, variant, surface, true)}
+          select={name => { filter("", null, ""); open(name); }} />
         <div className={s.search}>
           <input type="search" ref={input} placeholder="Icons or families" aria-label="Search Glass"
             autoComplete="off" spellCheck={false} value={query} onChange={e => filter(e.target.value, facet)} data-testid="icon-search" />
+          <select className={s.category} aria-label="Filter by family" value={family}
+            onChange={e => filter("", null, e.target.value)}>
+            <option value="">All families</option>
+            {[...families.keys()].map(label => <option key={label}>{label}</option>)}
+          </select>
           <select className={styles.filter} aria-label="Filter by tag" value={facet ?? ""}
             onChange={e => filter(query, e.target.value || null)}>
             <option value="">All tags</option>
@@ -121,7 +137,7 @@ export function IconBrowser({ icons, facets, repo }: Props) {
             <p className={styles.emptyHint}>
               Missing one? <a href={`https://github.com/${repo}/issues/new?title=${encodeURIComponent(`Icon request: ${query}`)}`} target="_blank" rel="noreferrer">Request it on GitHub</a>
             </p>
-            <button type="button" className="btn" onClick={() => filter("", null)}>Clear search</button>
+            <button type="button" className="btn" onClick={() => filter("", null, "")}>Clear search</button>
           </div>}
         </div>
       </div>

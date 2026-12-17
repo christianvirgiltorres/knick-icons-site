@@ -29,7 +29,7 @@ export function Toolbar() {
       <div className="container">
         <p className="eyebrow">Install</p>
         <h2 id="install-title" className="section-title">
-          Two ways in. <span className="tail">A React component per icon, or the plain SVG file. Glow variants on top.</span>
+          Using Glass. <span className="tail">A React component per icon, or the plain SVG file. Glow variants on top.</span>
         </h2>
         <div className={styles.cols}>
           <article className={styles.card}>
@@ -53,7 +53,7 @@ export function Toolbar() {
           <article className={styles.card}>
             <h3 className={styles.h3}>SVG</h3>
             <p className={styles.p}>
-              Open any icon above and choose <strong>Download SVG</strong>, or copy files from{" "}
+              Open any icon in the <a href="/glass">Glass gallery</a> and choose <strong>Download SVG</strong>, or copy files from{" "}
               <a href={`${m.source.url}/tree/main/icons`} target="_blank" rel="noreferrer">icons/</a>. Every file embeds the MIT notice.
             </p>
             <div className={styles.cmd}>

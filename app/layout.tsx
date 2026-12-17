@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
-import manifest from "@/generated/manifest.json";
+import { manifest } from "@/lib/data";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
@@ -10,10 +10,10 @@ const description = `Customize the ink, bloom and size of ${manifest.ember.lengt
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://knick-icons.vercel.app"),
-  title: "Bloom — Knick icons",
+  title: "Knick — Bloom and Glass icons",
   description,
-  openGraph: { title: "Bloom — Knick icons", description, type: "website" },
-  twitter: { card: "summary", title: "Bloom — Knick icons", description, creator: "@mindofvirgil" },
+  openGraph: { title: "Knick — Bloom and Glass icons", description, type: "website" },
+  twitter: { card: "summary", title: "Knick — Bloom and Glass icons", description, creator: "@mindofvirgil" },
   icons: { icon: "/ember/star.svg" },
 };
 

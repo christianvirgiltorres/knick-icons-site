@@ -90,7 +90,8 @@ so their left edges line up at every breakpoint (asserted by the e2e suite).
 
 ## Collections
 
-- Bloom at `/` uses the warm paper and ink from the original Ember editor. Glass at `/glass` keeps the dark stage, with subdued charcoal panels and a light primary action.
+- Home at `/` pairs Bloom with live palette swatches and interface examples. The smaller Glass preview keeps its dark stage. Search and export controls live in each gallery.
+- Bloom at `/bloom` uses the warm paper and ink from the original Ember editor. Glass at `/glass` keeps the dark stage, with subdued charcoal panels and a light primary action.
 - Both galleries use the same sticky collection bar, mono family headings, square cells, five or ten columns and a 336px inspector. Under 800px the inspector becomes a native bottom sheet.
 - The Glass guide at `/about` retains the white navigation, two-tone hero, actual-size examples, installation instructions, milestones and releases.
 

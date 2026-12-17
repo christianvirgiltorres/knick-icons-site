@@ -7,7 +7,7 @@ import { Releases } from "@/features/releases/Releases";
 import { Milestones } from "@/features/milestones/Milestones";
 import { Footer } from "@/features/footer/Footer";
 
-export const metadata = { title: "About Glass — Knick icons" };
+export const metadata = { title: "About Knick — Bloom and Glass" };
 
 export default function About() {
   return (

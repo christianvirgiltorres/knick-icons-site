@@ -18,6 +18,8 @@ Dates are Asia/Manila. Add a line here whenever you add an ADR or learn somethin
 | [0009](decisions/0009-pilot-materials.md) | 2026-12-09 | proposed | Three pilot material mappings with actual-size comparisons and a lateral depth adjustment for Microphone. |
 | [0010](decisions/0010-ember.md) | 2026-12-15 | accepted | Ember has a dedicated gallery and a shared SVG renderer for previews, copy, downloads and ZIP exports. |
 | [0011](decisions/0011-collections.md) | 2026-12-17 | accepted | Bloom opens at `/`. Glass uses the same family layout at `/glass`, with the guide at `/about`. |
+| [0012](decisions/0012-bloom-guidance.md) | 2026-12-17 | accepted | Collection guides, grouped Bloom families, local palettes and shareable SVG and React styles. |
+| [0013](decisions/0013-knick-home.md) | 2026-12-17 | accepted | Knick opens at `/` with a Bloom preview. Full galleries live at `/bloom` and `/glass`. |
 
 ## What we know
 

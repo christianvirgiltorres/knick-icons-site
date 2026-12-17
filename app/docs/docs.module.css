@@ -1,0 +1,21 @@
+.page { background: #eeedeb; color: #15100f; }
+.guide { padding-block: 64px 96px; font-size: 16px; line-height: 1.55; }
+.guide h1 { margin: 6px 0 12px; font-size: var(--type-display); font-weight: 500; letter-spacing: -.045em; line-height: 1.1; }
+.guide h2 { font-size: 24px; letter-spacing: -.025em; font-weight: 500; }
+.guide p { max-width: 66ch; color: #554e4c; text-wrap: pretty; margin: 8px 0 16px; }
+.guide strong { font-weight: 600; color: #15100f; }
+.guide section { padding-bottom: 16px; scroll-margin-top: 30px; }
+.guide details { border-block-start: 1px solid var(--line); }
+.guide summary { cursor: pointer; padding-block: 20px; }
+.guide code { font-size: .88em; }
+.guide details > a { display: inline-block; margin-bottom: 20px; }
+.actions { display: flex; gap: 10px; margin: 24px 0 44px; }
+.actions a { padding-inline: 18px; font-size: 14px; }
+.sample { position: relative; padding: 18px 16px; background: #faf9f8; border-radius: var(--r-media); margin-bottom: 18px; }
+.sample pre { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; font-size: 13px; padding-right: 78px; }
+.sample button { position: absolute; top: 10px; right: 10px; font-size: 13px; height: 36px; padding-inline: 14px; }
+@media (max-width: 580px) {
+  .guide { padding-block: 36px 64px; }
+  .sample pre { padding: 0; }
+  .sample button { position: static; margin-top: 8px; }
+}

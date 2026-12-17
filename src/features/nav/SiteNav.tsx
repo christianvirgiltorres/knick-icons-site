@@ -2,11 +2,12 @@ import Link from "next/link";
 import styles from "./nav.module.css";
 
 const LINKS = [
-  { href: "/", label: "Bloom" },
+  { href: "/bloom", label: "Bloom" },
   { href: "/glass", label: "Glass" },
-  { href: "#install", label: "Install" },
-  { href: "#releases", label: "Releases" },
-  { href: "#milestones", label: "Milestones" },
+  { href: "/docs", label: "Bloom docs" },
+  { href: "/about#install", label: "Glass docs" },
+  { href: "/about#releases", label: "Releases" },
+  { href: "/about#milestones", label: "Milestones" },
 ];
 
 export function SiteNav({ repoUrl, version }: { repoUrl: string; version: string }) {
@@ -14,7 +15,7 @@ export function SiteNav({ repoUrl, version }: { repoUrl: string; version: string
     <header className={styles.bar}>
       <nav className={`container ${styles.inner}`} aria-label="Primary">
         <Link href="/" className={styles.brand} aria-label="Knick home">
-          <img src="/icons/diamond.svg" alt="" width={22} height={22} />
+          <img src="/ember/star.svg" alt="" width={22} height={22} />
           <span>knick.</span>
           <span className={styles.version}>v{version}</span>
         </Link>

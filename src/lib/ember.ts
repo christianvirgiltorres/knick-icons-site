@@ -51,11 +51,25 @@ const aliases: Record<string, string> = {
   people: "users team", "loading-ring": "spinner progress", "loading-spokes": "spinner",
   "wi-fi": "wifi", "wi-fi-off": "wifi offline", edit: "pencil", delete: "trash bin",
   settings: "gear cog preferences", "sign-out": "logout", "sign-in": "login", send: "paper plane",
-  heart: "favorite love", "mouse-pointer": "cursor", mail: "email envelope", "more": "ellipsis dots",
-  checkmark: "tick confirm done", search: "magnifier find", "pull-request": "git pr",
+  "mouse-pointer": "cursor", mail: "email envelope", "more": "ellipsis dots",
+  checkmark: "tick confirm done", search: "magnifier magnifying glass find lookup", "pull-request": "git pr",
   "arrow-sync": "reload refresh", "bell": "notification", "pin": "location marker",
+  play: "playback music audio start", pause: "playback music audio stop", camera: "photo photograph",
+  "menu": "hamburger navigation", "star": "favourite favorite rating", "heart": "favorite favourite love like",
+  "previous-track": "back song audio", "next-track": "skip forward song audio",
+  "folder-open": "directory files", "music-notes": "song audio", "volume": "speaker sound on",
+  calendar: "schedule dates", "bar-chart": "graph metrics analytics", "moon": "night dark mode",
+  "message-dots": "typing conversation", "sliders": "settings adjustments", "external-link": "open new tab",
 };
-export function matches(icon: { name: string; family: string }, query: string) {
-  const haystack = [icon.name, icon.family, aliases[icon.name] ?? ""].join(" ").toLowerCase();
-  return query.toLowerCase().split(/[\s-]+/).every(term => haystack.includes(term));
+
+export function bloomKeywords(icon: {name: string; family: string; keywords?: string[]; originalFamily?: string}) {
+  const related = /code|infrastructure|source control/i.test(icon.family) ? "developer programming" : "";
+  const tags = [...(icon.keywords ?? []), ...(aliases[icon.name] ?? "").split(" "), ...related.split(" ")];
+  if (icon.originalFamily && icon.family !== icon.originalFamily) tags.push(icon.originalFamily.toLowerCase());
+  return [...new Set(tags.filter(Boolean))];
+}
+
+export function matches(icon: Parameters<typeof bloomKeywords>[0], query: string) {
+  const haystack = [icon.name, icon.family, ...bloomKeywords(icon)].join(" ").toLowerCase();
+  return query.toLowerCase().split(/[\s_-]+/).every(term => haystack.includes(term));
 }

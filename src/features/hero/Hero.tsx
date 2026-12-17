@@ -3,41 +3,33 @@ import type { Manifest } from "@/lib/manifest/schema";
 import { formatPeerRange } from "@/lib/format";
 import styles from "./hero.module.css";
 
-/** Icons shown on the hero stage, picked for silhouette variety. Missing names are skipped. */
-const SHOWCASE = ["diamond", "rocket", "camera", "headphones", "lightbulb", "palette", "trophy", "earth", "shield-check", "music-note-2", "key", "umbrella"];
-
 export function Hero({ m }: { m: Manifest }) {
-  const names = new Set(m.icons.map((i) => i.name));
-  const showcase = SHOWCASE.filter((n) => names.has(n));
   return (
-    <section id="top" className={styles.hero} aria-labelledby="hero-title">
+    <section id="top" className={styles.hero} aria-label="About Knick">
       <div className="container">
-        <h1 id="hero-title" className={styles.title}>
-          Glass icons, drawn by hand.{" "}
-          <span className={styles.tail}>
-            {m.stats.iconCount} graphite-and-frost SVGs on a 24&nbsp;×&nbsp;24 grid, each with a React component.
-          </span>
-        </h1>
-        <div className={styles.actions}>
-          <a className="btn btn-primary" href="/glass">Browse {m.stats.iconCount} icons</a>
-          <Link className="btn" href="/">
-            <img src="/ember/star.svg" width="22" height="22" alt="" />
-            Bloom · {m.ember.length}
-          </Link>
-          <a className="btn" href="#install">Install</a>
+        <h1 className={styles.title}>About Knick</h1>
+        <p className={styles.story}>Christian Virgil Torres created Knick, two collections of icons drawn on a 24 × 24 grid. Look at the same shapes in each set to see how light changes them.</p>
+        <div className={styles.pair}>
+          {["Bloom", "Glass"].map(collection => {
+            const bloom = collection === "Bloom";
+            return <Link key={collection} href={bloom ? "/bloom" : "/glass"} className={bloom ? styles.bloom : "on-stage"}>
+              <strong>{collection} ↗</strong>
+              <div>{["star", "heart", "headphones", "camera"].map(name =>
+                <img key={name} alt="" width="52" height="52" src={`/${bloom ? "ember" : "icons"}/${name}.svg`} />)}</div>
+            </Link>;
+          })}
         </div>
+        <p className={styles.story}>Bloom keeps the ink sharp and softens only the color at the edge. The {m.ember.length} drawings share one palette, so a single change carries through the whole set.</p>
+        <div className={styles.actions}>
+          <Link className="btn btn-primary" href="/docs">Using Bloom</Link>
+          <a className="btn" href="#install">Using Glass</a>
+          <a className="btn" href="#milestones">Milestones</a>
+          <a className="btn" href="#releases">Releases</a>
+        </div>
+        <h2 id="hero-title" className="section-title">Glass <span className="tail">{m.stats.iconCount} graphite-and-frost SVGs, each with a React component.</span></h2>
         <p className={styles.meta}>
           v{m.package.version} · {m.package.license} license · {m.package.npmPublished ? "on npm" : "not on npm yet"} · React {formatPeerRange(m.package.reactPeer)}
         </p>
-        <div className={`${styles.stage} on-stage`} aria-hidden="true">
-          <ul className={styles.strip}>
-            {showcase.map((n, i) => (
-              <li key={n} style={{ "--i": i } as React.CSSProperties}>
-                <img src={`/icons/${n}.svg`} alt="" width={64} height={64} />
-              </li>
-            ))}
-          </ul>
-        </div>
       </div>
     </section>
   );

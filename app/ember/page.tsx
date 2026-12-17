@@ -1,2 +1,1 @@
-export { default } from "../page";
-export const metadata = { alternates: { canonical: "/" } };
+export { default, metadata } from "../bloom/page";

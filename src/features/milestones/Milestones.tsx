@@ -9,8 +9,9 @@ export function Milestones({ m }: { m: Manifest }) {
       <div className="container">
         <p className="eyebrow">Milestones</p>
         <h2 id="milestones-title" className="section-title">
-          Measured, not claimed. <span className="tail">Every number below is computed from the library when the site syncs.</span>
+          Knick in numbers <span className="tail"> · {m.ember.length} Bloom and {m.icons.length} Glass icons</span>
         </h2>
+        <p className={styles.npm}>Bloom includes standalone SVGs with adjustable ink and glow. The figures below cover the Glass package and shared repository.</p>
         <ul className={styles.grid} data-testid="milestones">
           {items.map((it) => (
             <li key={it.label} className={styles.card}>

@@ -2,11 +2,14 @@
 
 The public site for **[Knick](https://github.com/christianvirgiltorres/knick-icons)**.
 
-- Bloom opens at `/` with adjustable ink, bloom and SVG size. Existing `/ember` links still work.
+- Knick opens at `/` with a Bloom palette preview, interactive examples and a link to Glass.
+- Bloom at `/bloom` has adjustable ink, halo and SVG size. Existing `/ember` and homepage icon links still work.
 - Glass at `/glass` groups the library by family. Search by icon, keyword or family, filter by tag, and copy an SVG or React import.
 - Download one icon or the entire collection with the selected settings.
 - Glass offers outer, inner and combined glow for light and dark surfaces. Compare them in the [glow lab](/app/lab/glow/page.tsx).
-- The Glass guide at `/about` includes installation, examples, milestones and release history.
+- Both galleries have family filters and interactive interface examples. Bloom lets you save palettes locally and share links with the current style.
+- Bloom guidance at `/docs` covers standalone SVGs and copying a customized React component. The package’s named React imports are for Glass.
+- `/about` compares the two sets and includes the Glass installation guide, milestones and release history.
 
 ## How the data works
 

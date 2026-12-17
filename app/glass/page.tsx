@@ -9,7 +9,7 @@ export const viewport = { themeColor: "#000000" };
 
 export default function Glass() {
   return <>
-    <IconBrowser icons={manifest.icons} facets={manifest.facets} repo={manifest.source.repo} />
-    <Footer m={manifest} />
+    <IconBrowser version={manifest.package.version} license={manifest.package.license} icons={manifest.icons} facets={manifest.facets} repo={manifest.source.repo} />
+    <Footer m={manifest} collection="Glass" />
   </>;
 }

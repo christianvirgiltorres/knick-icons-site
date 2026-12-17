@@ -10,7 +10,7 @@
   display: inline-flex; align-items: center; gap: var(--s-2); text-decoration: none;
   font-size: 19px; font-weight: 600; letter-spacing: -0.02em; line-height: 1; min-height: 44px;
 }
-.brand img { background: var(--ink); border-radius: 7px; padding: 3px; width: 26px; height: 26px; }
+.brand img { background: #eeedeb; border-radius: 7px; padding: 3px; width: 26px; height: 26px; }
 .version { font-size: var(--type-caption); font-weight: 500; color: var(--ink-2); letter-spacing: 0; padding-top: 2px; }
 .links { display: none; list-style: none; margin: 0 0 0 auto; padding: 0; gap: var(--s-1); }
 .links a {
@@ -24,7 +24,7 @@
   background: var(--ink); color: var(--paper); text-decoration: none; font-size: 15px; font-weight: 600;
   transition: opacity var(--t-fast) var(--ease-out);
 }
-@media (min-width: 760px) {
+@media (min-width: 960px) {
   .links { display: flex; }
   .github { margin-left: var(--s-2); }
 }
