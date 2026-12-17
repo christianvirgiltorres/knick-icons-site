@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Manifest } from "@/lib/manifest/schema";
 import { formatPeerRange } from "@/lib/format";
 import styles from "./hero.module.css";
@@ -18,11 +19,11 @@ export function Hero({ m }: { m: Manifest }) {
           </span>
         </h1>
         <div className={styles.actions}>
-          <a className="btn btn-primary" href="#icons">Browse {m.stats.iconCount} icons</a>
-          <a className="btn" href="/ember">
+          <a className="btn btn-primary" href="/glass">Browse {m.stats.iconCount} icons</a>
+          <Link className="btn" href="/">
             <img src="/ember/star.svg" width="22" height="22" alt="" />
-            Ember · {m.ember.length}
-          </a>
+            Bloom · {m.ember.length}
+          </Link>
           <a className="btn" href="#install">Install</a>
         </div>
         <p className={styles.meta}>

@@ -8,9 +8,12 @@ export function Footer({ m }: { m: Manifest }) {
       <div className={`container ${styles.inner}`}>
         <div className={styles.brand}>
           <p className={styles.word}>knick.</p>
-          <p className={styles.small}>Glass icons for React and the web. {m.package.license} licensed.</p>
+          <p className={styles.small}>Bloom and Glass icons. {m.package.license} licensed.</p>
         </div>
         <nav aria-label="Footer" className={styles.links}>
+          <a href="/about">About Glass</a>
+          <a href="/about#install">Install</a>
+          <a href="/about#releases">Releases</a>
           <a href={m.source.url} target="_blank" rel="noreferrer">Library on GitHub</a>
           <a href="https://github.com/christianvirgiltorres/knick-icons-site" target="_blank" rel="noreferrer">This site&apos;s source</a>
           <a href={`${m.source.url}/blob/main/LICENSE`} target="_blank" rel="noreferrer">{m.package.license} License</a>

@@ -1,11 +1,12 @@
 import { expect, test, type Page } from "@playwright/test";
 import { readdirSync, readFileSync } from "node:fs";
+import { strFromU8, unzipSync } from "fflate";
 import { statePairs } from "../../src/features/icon-detail/state-pairs";
 import manifest from "../../src/generated/manifest.json";
 
 const svgFiles = readdirSync("public/icons").filter((f) => f.endsWith(".svg"));
 
-async function openPage(page: Page, path = "/") {
+async function openPage(page: Page, path = "/glass") {
   const errors: string[] = [];
   page.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); });
   page.on("pageerror", (e) => errors.push(e.message));
@@ -21,7 +22,9 @@ test("data: manifest icon count equals SVG files, and the UI shows it", async ({
   expect(manifest.stats.iconCount).toBe(svgFiles.length);
   const errors = await openPage(page);
   await expect(page.getByTestId("result-count")).toHaveText(`${svgFiles.length} icons`);
-  await expect(page.getByTestId("icon-grid").locator("li")).toHaveCount(svgFiles.length);
+  await expect(page.getByTestId("icon-grid").locator("[data-icon]")).toHaveCount(svgFiles.length);
+  await expect(page.locator("h1")).toContainText("Glass");
+  await openPage(page, "/about");
   await expect(page.locator("#hero-title")).toContainText(`${svgFiles.length} graphite-and-frost`);
   await expect(page.getByTestId("current-release")).toContainText(`v${manifest.package.version}`);
   const pkg = manifest.package.version;
@@ -49,8 +52,9 @@ test("search: ranks by name and keywords, and shows an empty state", async ({ pa
   await openPage(page);
   const box = page.getByTestId("icon-search");
   await box.fill("spacecraft");
-  await expect(page.getByTestId("icon-grid").locator("li").first()).toContainText("rocket");
+  await expect(page.getByTestId("icon-grid").locator("[data-icon]").first()).toHaveAttribute("data-icon", "rocket");
   await box.fill("arrow");
+  await expect(page.locator("[data-icon]").first()).toHaveAttribute("data-icon", "arrow-clockwise");
   const names = await page.getByTestId("icon-grid").locator("[data-icon]").evaluateAll((els) => els.map((e) => e.getAttribute("data-icon")));
   expect(names.length).toBeGreaterThan(3);
   const namedArrows = manifest.icons.filter((icon) => icon.name.split("-").includes("arrow"));
@@ -63,25 +67,45 @@ test("search: ranks by name and keywords, and shows an empty state", async ({ pa
 });
 
 test("family plates show actual-size controls and open the family in display order", async ({ page }) => {
-  await openPage(page);
+  await openPage(page, "/about");
   const plates = page.getByRole("group", { name: "Featured icon families" });
-  const previous = plates.getByRole("button", { name: "Inspect Track Previous" });
+  const previous = plates.getByRole("link", { name: "Inspect Track Previous" });
   await expect(previous.locator("img")).toHaveCSS("width", "24px");
   await previous.click();
   const sheet = page.getByTestId("icon-detail");
   await expect(sheet.getByRole("heading", { name: "Track Previous" })).toBeVisible();
   await sheet.getByRole("button", { name: "Next icon" }).click();
   await expect(sheet.getByRole("heading", { name: "Play", exact: true })).toBeVisible();
-  await page.keyboard.press("Escape");
-  await expect(previous).toBeFocused();
+});
+
+test("Glass families, tag filtering and navigation follow the visible order", async ({ page }) => {
+  await openPage(page);
+  await expect(page.locator("#icons h2").first()).toHaveText("Essentials");
   const tag = page.getByRole("combobox", { name: "Filter by tag" });
   await tag.selectOption("media");
-  await expect(plates).toBeHidden();
-  await expect(page.getByTestId("icon-grid").locator('[data-icon="shuffle"]')).toBeVisible();
+  await expect(page.locator('[data-icon="shuffle"]')).toBeVisible();
+  await expect(page.locator('[data-icon="diamond"]')).toHaveCount(0);
   await tag.selectOption("");
-  await expect(plates).toBeVisible();
-  await page.getByTestId("icon-search").fill("rocket");
-  await expect(plates).toBeHidden();
+  await page.getByTestId("icon-search").fill("source control");
+  await expect(page.locator("#icons h2").first()).toHaveText("Source control & builds");
+  await page.locator('[data-icon="git-branch"]').click();
+  await page.getByRole("button", { name: "Next icon" }).click();
+  await expect(page).toHaveURL(/icon=git-commit/);
+});
+
+test("Glass ZIP matches the selected variant and surface across the full set", async ({page}) => {
+  await openPage(page, "/glass?icon=heart");
+  const detail = page.getByTestId("icon-detail");
+  await detail.getByRole("button", { name: "Outer" }).click();
+  await detail.getByRole("button", { name: "Light", exact: true }).click();
+  if (page.viewportSize()!.width < 800) await detail.getByRole("button", { name: "Close details" }).click();
+  const download = page.waitForEvent("download");
+  await page.getByRole("link", { name: /Download all/ }).click();
+  const files = unzipSync(readFileSync(await (await download).path()));
+  expect(Object.keys(files)).toHaveLength(svgFiles.length);
+  for (const {name} of manifest.icons) {
+    expect(strFromU8(files[name + "-outer-light.svg"])).toBe(readFileSync("public/icons-glow/outer/" + name + ".light.svg", "utf8"));
+  }
 });
 
 test("detail sheet: copy SVG, copy React import, copy name, download", async ({ page }) => {
@@ -108,9 +132,14 @@ test("detail sheet: copy SVG, copy React import, copy name, download", async ({ 
   const path = await download.path();
   expect(readFileSync(path!, "utf8")).toBe(readFileSync("public/icons/rocket.svg", "utf8"));
 
-  await page.keyboard.press("Escape");
-  await expect(sheet).toBeHidden();
-  expect(page.url()).not.toContain("icon=");
+  if (page.viewportSize()!.width < 800) {
+    await page.keyboard.press("Escape");
+    await expect(sheet).toBeHidden();
+    await expect(page).not.toHaveURL(/icon=/);
+  } else {
+    await page.locator('[data-icon="rocket"]').focus();
+    await expect(sheet).toBeVisible();
+  }
 });
 
 test("detail sheet: deep link opens it and arrows step through icons", async ({ page }) => {
@@ -119,12 +148,21 @@ test("detail sheet: deep link opens it and arrows step through icons", async ({ 
   await expect(sheet.getByRole("heading", { name: "Rocket" })).toBeVisible();
   await sheet.getByRole("button", { name: "Next icon" }).click();
   await expect(sheet.getByRole("heading", { name: "Rocket" })).toBeHidden();
-  await sheet.getByRole("button", { name: "Close details" }).click();
-  await expect(sheet).toBeHidden();
+  if (page.viewportSize()!.width < 800) {
+    await sheet.getByRole("button", { name: "Close details" }).click();
+    await expect(sheet).toBeHidden();
+  } else {
+    await page.keyboard.press("ArrowLeft");
+    await expect(sheet.getByRole("heading", { name: "Rocket" })).toBeVisible();
+  }
 });
 
 test("layout: no horizontal scroll and the sticky nav stays aligned", async ({ page }) => {
   await openPage(page);
+  await page.locator('[data-icon="loading"]').scrollIntoViewIfNeeded();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  expect(await page.locator("header nav").first().evaluate(n => n.getBoundingClientRect().top)).toBe(0);
+  await openPage(page, "/about");
   for (const id of ["icons", "install", "milestones", "releases"]) {
     await scrollTo(page, id);
     const { sw, vw, navTop } = await page.evaluate(() => ({
@@ -181,15 +219,12 @@ test("a11y basics: alt text, labels, names, contrast", async ({ page }) => {
       return (l1 + 0.05) / (l2 + 0.05);
     };
     return {
-      heroTail: ratio("#hero-title span"),
-      eyebrowLight: ratio("#install .eyebrow"),
-      familyScale: ratio("#icons figcaption span:last-child"),
+      family: ratio("#icons h2"),
       count: ratio('[data-testid="result-count"]'),
       footer: ratio("footer p:last-child"),
     };
   });
-  expect(ratios.heroTail).toBeGreaterThanOrEqual(3);
-  for (const [k, v] of Object.entries(ratios)) if (k !== "heroTail") expect(v, k).toBeGreaterThanOrEqual(4.5);
+  for (const [k, v] of Object.entries(ratios)) expect(v, k).toBeGreaterThanOrEqual(4.5);
 });
 
 test("keyboard: '/' focuses search, Enter on a cell opens it", async ({ page, isMobile }) => {

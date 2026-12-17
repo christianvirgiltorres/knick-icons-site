@@ -1,8 +1,9 @@
+import Link from "next/link";
 import styles from "./nav.module.css";
 
 const LINKS = [
-  { href: "#icons", label: "Icons" },
-  { href: "/ember", label: "Ember" },
+  { href: "/", label: "Bloom" },
+  { href: "/glass", label: "Glass" },
   { href: "#install", label: "Install" },
   { href: "#releases", label: "Releases" },
   { href: "#milestones", label: "Milestones" },
@@ -12,11 +13,11 @@ export function SiteNav({ repoUrl, version }: { repoUrl: string; version: string
   return (
     <header className={styles.bar}>
       <nav className={`container ${styles.inner}`} aria-label="Primary">
-        <a href="#top" className={styles.brand} aria-label="Knick, back to top">
+        <Link href="/" className={styles.brand} aria-label="Knick home">
           <img src="/icons/diamond.svg" alt="" width={22} height={22} />
           <span>knick.</span>
           <span className={styles.version}>v{version}</span>
-        </a>
+        </Link>
         <ul className={styles.links}>
           {LINKS.map((l) => (
             <li key={l.href}><a href={l.href}>{l.label}</a></li>

@@ -1,11 +1,13 @@
 "use client";
-import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { Icon } from "@/lib/manifest/schema";
-import { searchIcons } from "@/lib/search";
+import { groupGlass } from "@/lib/glass";
+import { GalleryHeader } from "@/features/gallery/GalleryHeader";
 import { IconDetail } from "@/features/icon-detail/IconDetail";
+import type { IconVariant, Surface } from "@/components/GlowIcon";
 import { originalSrc, isLoadingShape } from "@/lib/loading-shapes";
-import { FamilyPlates } from "./FamilyPlates";
 import { GridGlow } from "./GridGlow";
+import s from "../gallery/gallery.module.css";
 import styles from "./grid.module.css";
 
 interface Props {
@@ -13,8 +15,6 @@ interface Props {
   facets: { term: string; count: number }[];
   repo: string;
 }
-
-const readParam = (k: string) => (typeof window === "undefined" ? null : new URLSearchParams(window.location.search).get(k));
 
 function writeParams(next: Record<string, string | null>) {
   const url = new URL(window.location.href);
@@ -31,147 +31,102 @@ export function IconBrowser({ icons, facets, repo }: Props) {
   const [selected, setSelected] = useState<string | null>(null);
   const [hovered, setHovered] = useState<string | null>(null);
   const [focused, setFocused] = useState<string | null>(null);
-  const familyOrder = useRef<string[] | null>(null);
-  const canHover = useRef(false);
-  useEffect(() => {
-    const mq = window.matchMedia("(hover: hover)");
-    canHover.current = mq.matches;
-    const on = () => { canHover.current = mq.matches; };
-    mq.addEventListener("change", on);
-    return () => mq.removeEventListener("change", on);
-  }, []);
-  // At most one grid icon glows: the hovered one, else the focused one (docs/decisions/0004).
-  // While the detail panel is open it covers the grid, so the grid glows nothing and the panel carries the motion.
-  const glowing = selected ? null : hovered ?? focused;
+  const [variant, setVariant] = useState<IconVariant>("original");
+  const [surface, setSurface] = useState<Surface>("dark");
   const input = useRef<HTMLInputElement>(null);
-  const deferred = useDeferredValue(query);
-  const results = useMemo(() => searchIcons(icons, deferred, facet), [icons, deferred, facet]);
-  const byName = useMemo(() => new Map(icons.map((i) => [i.name, i])), [icons]);
-
-  // Restore state from the URL once on mount so links like ?icon=rocket are shareable.
-  // The page is prerendered without a URL, so this runs after hydration (deferred one tick).
-  useEffect(() => {
-    const id = setTimeout(() => {
-      const q = readParam("q");
-      const icon = readParam("icon");
-      if (q) setQuery(q);
-      if (icon && byName.has(icon)) setSelected(icon);
-    }, 0);
-    return () => clearTimeout(id);
-  }, [byName]);
+  const groups = useMemo(() => groupGlass(icons, query, facet), [icons, query, facet]);
+  const results = useMemo(() => [...groups.values()].flat(), [groups]);
+  const active = icons.find(icon => icon.name === selected) ?? results[0] ?? icons[0];
+  const glowing = hovered ?? focused;
 
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      const t = e.target as HTMLElement;
-      if (e.key === "/" && !/INPUT|TEXTAREA/.test(t.tagName) && !t.isContentEditable) {
-        e.preventDefault();
-        input.current?.focus();
-      }
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, []);
+    const params = new URLSearchParams(location.search);
+    const icon = params.get("icon");
+    const tag = params.get("tag");
+    queueMicrotask(() => {
+      setQuery(params.get("q") ?? "");
+      if (facets.some(f => f.term === tag)) setFacet(tag);
+      if (icons.some(i => i.name === icon)) setSelected(icon);
+    });
+  }, [icons, facets]);
 
   const open = useCallback((name: string | null) => {
-    if (!name) familyOrder.current = null;
     setSelected(name);
     writeParams({ icon: name });
   }, []);
 
-  const step = useCallback(
-    (dir: 1 | -1) => {
-      if (!selected) return;
-      const family = familyOrder.current;
-      if (family?.includes(selected)) {
-        open(family[(family.indexOf(selected) + dir + family.length) % family.length]);
-        return;
+  const step = useCallback((dir: 1 | -1) => {
+    const list = results.includes(active) ? results : icons;
+    open(list[(list.indexOf(active) + dir + list.length) % list.length].name);
+  }, [active, results, icons, open]);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement;
+      if (/INPUT|TEXTAREA|SELECT/.test(target.tagName) || target.isContentEditable || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === "/" && !document.querySelector("dialog[open]")) {
+        e.preventDefault();
+        input.current?.focus();
       }
-      const list = results.length ? results : icons;
-      const idx = list.findIndex((i) => i.name === selected);
-      const next = list[(idx + dir + list.length) % list.length];
-      if (next) open(next.name);
-    },
-    [selected, results, icons, open],
-  );
+      if (selected && e.key === "ArrowRight") step(1);
+      if (selected && e.key === "ArrowLeft") step(-1);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [selected, step]);
 
-  const current = selected ? byName.get(selected) ?? null : null;
+  function filter(q: string, tag: string | null) {
+    setQuery(q);
+    setFacet(tag);
+    setSelected(null);
+    writeParams({ q, tag, icon: null });
+  }
 
-  return (
-    <div className={styles.browser}>
-      <div className={styles.controls}>
-        <h2 id="icons-title" className={`section-title ${styles.title}`}>Icon library</h2>
-        <label className={styles.search}>
-          <span className="sr-only">Search icons</span>
-          <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M8.5 3a5.5 5.5 0 1 0 3.4 9.83l3.63 3.64a.75.75 0 1 0 1.06-1.06l-3.64-3.63A5.5 5.5 0 0 0 8.5 3Zm-4 5.5a4 4 0 1 1 8 0 4 4 0 0 1-8 0Z" fill="currentColor" /></svg>
-          <input
-            ref={input}
-            type="search"
-            inputMode="search"
-            autoComplete="off"
-            spellCheck={false}
-            placeholder="Search icons"
-            value={query}
-            onChange={(e) => {
-              setQuery(e.target.value);
-              writeParams({ q: e.target.value || null });
-            }}
-            data-testid="icon-search"
-          />
-          <kbd className={styles.kbd} aria-hidden="true">/</kbd>
-        </label>
-        <select className={styles.filter} aria-label="Filter by tag" value={facet ?? ""}
-          onChange={(event) => setFacet(event.target.value || null)}>
-          <option value="">All tags</option>
-          {facets.map(({ term, count }) => <option key={term} value={term}>{term} ({count})</option>)}
-        </select>
-      </div>
-
-      {!query.trim() && !facet && (
-        <FamilyPlates byName={byName} onInspect={(name, family) => {
-          familyOrder.current = family;
-          open(name);
-        }} />
-      )}
-      <p className={styles.count} aria-live="polite" data-testid="result-count">
-        {results.length === icons.length ? `${icons.length} icons` : `${results.length} of ${icons.length} icons`}
-      </p>
-
-      {results.length > 0 ? (
-        <ul className={styles.grid} data-testid="icon-grid">
-          {results.map((icon) => (
-            <li key={icon.name}>
-              <button
-                type="button"
-                className={styles.cell}
+  return <div className={`${s.page} ${s.glass} on-stage`}>
+    <GalleryHeader collection="Glass" count={icons.length} archive={`/glass/download/${variant}-${variant === "original" ? "dark" : surface}.zip`} />
+    <main className={`container ${s.layout}`}>
+      <div>
+        <h1>Glass <span aria-live="polite" data-testid="result-count">
+          {results.length === icons.length ? `${icons.length} icons` : `${results.length} of ${icons.length} icons`}
+        </span></h1>
+        <div className={s.search}>
+          <input type="search" ref={input} placeholder="Icons or families" aria-label="Search Glass"
+            autoComplete="off" spellCheck={false} value={query} onChange={e => filter(e.target.value, facet)} data-testid="icon-search" />
+          <select className={styles.filter} aria-label="Filter by tag" value={facet ?? ""}
+            onChange={e => filter(query, e.target.value || null)}>
+            <option value="">All tags</option>
+            {facets.map(({ term, count }) => <option key={term} value={term}>{term} ({count})</option>)}
+          </select>
+        </div>
+        <div id="icons" data-testid="icon-grid">
+          {Array.from(groups, ([family, items]) => <section className={s.group} key={family}>
+            <h2>{family}</h2>
+            <div className={s.grid}>{items.map(icon => (
+              <button key={icon.name} type="button" className={styles.cell} title={icon.title}
+                aria-label={icon.title} data-icon={icon.name} aria-pressed={icon === active}
                 onClick={() => open(icon.name)}
-                onPointerEnter={(e) => { if (e.pointerType === "mouse" && canHover.current) setHovered(icon.name); }}
-                onPointerLeave={() => setHovered((h) => (h === icon.name ? null : h))}
-                onFocus={() => setFocused(icon.name)}
-                onBlur={() => setFocused((f) => (f === icon.name ? null : f))}
-                aria-label={`${icon.title} icon, open details`}
-                data-icon={icon.name}
-              >
+                onPointerEnter={e => { if (e.pointerType === "mouse" && matchMedia("(hover: hover)").matches) setHovered(icon.name); }}
+                onPointerLeave={() => setHovered(h => h === icon.name ? null : h)}
+                onFocus={e => { if (e.currentTarget.matches(":focus-visible")) setFocused(icon.name); }}
+                onBlur={() => setFocused(f => f === icon.name ? null : f)}>
                 <span className={styles.art} data-moving={isLoadingShape(icon.name) || undefined}>
                   <img className={styles.original} src={originalSrc(icon.name, true)} alt="" width={40} height={40} loading="lazy" decoding="async" />
                   {glowing === icon.name && <GridGlow name={icon.name} />}
                 </span>
-                <span className={styles.name}>{icon.name}</span>
               </button>
-            </li>
-          ))}
-        </ul>
-      ) : (
-        <div className={styles.empty}>
-          <p>No icon matches “{query}”{facet ? ` in ${facet}` : ""}.</p>
-          <p className={styles.emptyHint}>
-            Missing one?{" "}
-            <a href={`https://github.com/${repo}/issues/new?title=${encodeURIComponent(`Icon request: ${query}`)}`} target="_blank" rel="noreferrer">Request it on GitHub</a>
-          </p>
-          <button type="button" className="btn" onClick={() => { setQuery(""); setFacet(null); writeParams({ q: null }); }}>Clear search</button>
+            ))}</div>
+          </section>)}
+          {!results.length && <div className={styles.empty}>
+            <p>No icon matches “{query}”{facet ? ` in ${facet}` : ""}.</p>
+            <p className={styles.emptyHint}>
+              Missing one? <a href={`https://github.com/${repo}/issues/new?title=${encodeURIComponent(`Icon request: ${query}`)}`} target="_blank" rel="noreferrer">Request it on GitHub</a>
+            </p>
+            <button type="button" className="btn" onClick={() => filter("", null)}>Clear search</button>
+          </div>}
         </div>
-      )}
-
-      <IconDetail icon={current} repo={repo} onSelect={open} onClose={() => open(null)} onStep={step} />
-    </div>
-  );
+      </div>
+      <IconDetail icon={active} repo={repo} selected={!!selected} onSelect={open} onClose={() => open(null)}
+        onStep={step} variant={variant} setVariant={setVariant} backdrop={surface} setBackdrop={setSurface} />
+    </main>
+  </div>;
 }

@@ -88,13 +88,11 @@ so their left edges line up at every breakpoint (asserted by the e2e suite).
    only enabled under `no-preference`.
 6. Press feedback is `scale(0.94–0.97)` on `:active`.
 
-## Components
+## Collections
 
-- **Sticky nav**: translucent white with backdrop blur, 1px hairline. Links collapse below 760px; the GitHub pill stays.
-- **Buttons**: `.btn` (4% grey pill), `.btn-primary` (ink pill). On the stage they invert.
-- **Icon cell**: square, 12px radius, 5% white; icon lifts 2px and scales 1.08 on hover (hover devices only).
-- **Detail sheet**: native `<dialog>` (focus trap, Esc), portalled to `<body>`. Bottom sheet under 720px,
-  centred card above. Arrow keys step through results.
+- Bloom at `/` uses the warm paper and ink from the original Ember editor. Glass at `/glass` keeps the dark stage, with subdued charcoal panels and a light primary action.
+- Both galleries use the same sticky collection bar, mono family headings, square cells, five or ten columns and a 336px inspector. Under 800px the inspector becomes a native bottom sheet.
+- The Glass guide at `/about` retains the white navigation, two-tone hero, actual-size examples, installation instructions, milestones and releases.
 
 ## Glow motion (ADRs 0004–0006)
 

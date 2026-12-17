@@ -1,11 +1,11 @@
 "use client";
 
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
-import Link from "next/link";
+import { GalleryHeader } from "../gallery/GalleryHeader";
 import type { Manifest } from "@/lib/manifest/schema";
 import { blooms, inks, customize, defaults, matches, maxBloom, svgUrl, type Settings } from "@/lib/ember";
 import { CopyButton } from "@/components/CopyButton";
-import s from "./ember.module.css";
+import s from "../gallery/gallery.module.css";
 
 type Icon = Manifest["ember"][number];
 type Artwork = Record<string, string>;
@@ -61,8 +61,6 @@ export function EmberGallery({ icons, revision }: {icons: Icon[]; revision: stri
   const [selected, setSelected] = useState(icons[0].name);
   const [settings, setSettings] = useState(defaults);
   const [expanded, setExpanded] = useState(true);
-  const [busy, setBusy] = useState(false);
-  const [zipFailed, setZipFailed] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
   // Keep the editor live during drags. Avoid decoding hundreds of images for
   // every input event, especially on mobile where the grid is behind a sheet.
@@ -90,10 +88,14 @@ export function EmberGallery({ icons, revision }: {icons: Icon[]; revision: stri
   }, [icons, revision]);
 
   useEffect(() => {
+    if (["#install", "#milestones", "#releases"].includes(location.hash)) {
+      location.replace("/about" + location.hash);
+      return;
+    }
     const media = window.matchMedia("(max-width: 799px)");
     const resize = () => { if (!media.matches) dialog.current?.close(); };
     media.addEventListener("change", resize);
-    const name = new URLSearchParams(location.search).get("icon");
+    const name = new URLSearchParams(location.search).get(location.pathname === "/" ? "bloom" : "icon");
     if (name && icons.some(icon => icon.name === name)) {
       queueMicrotask(() => setSelected(name));
       if (media.matches) dialog.current?.showModal();
@@ -104,7 +106,7 @@ export function EmberGallery({ icons, revision }: {icons: Icon[]; revision: stri
   const select = useCallback((name: string) => {
     setSelected(name);
     const loc = new URL(location.href);
-    loc.searchParams.set("icon", name);
+    loc.searchParams.set(loc.pathname === "/" ? "bloom" : "icon", name);
     history.replaceState(null, "", loc);
     if (window.matchMedia("(max-width: 799px)").matches && !dialog.current?.open) dialog.current?.showModal();
   }, []);
@@ -113,24 +115,6 @@ export function EmberGallery({ icons, revision }: {icons: Icon[]; revision: stri
     if (!results.length) return;
     const index = results.indexOf(active);
     select(results[(index + direction + results.length) % results.length].name);
-  }
-
-  async function downloadSet() {
-    if (!art) return;
-    setBusy(true);
-    setZipFailed(false);
-    try {
-      const { strToU8, zipSync } = await import("fflate");
-      const files = Object.fromEntries(icons.map(({ name }) =>
-        [name + ".svg", strToU8(customize(art[name], settings))]));
-      const bytes = zipSync(files, { level: 3 });
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(new Blob([new Uint8Array(bytes)], { type: "application/zip" }));
-      a.download = "knick-ember.zip";
-      a.click();
-      setTimeout(() => URL.revokeObjectURL(a.href), 30000);
-    } catch { setZipFailed(true); }
-    finally { setBusy(false); }
   }
 
   const editor = <>
@@ -175,23 +159,18 @@ export function EmberGallery({ icons, revision }: {icons: Icon[]; revision: stri
   </>;
 
   return <div className={s.page}>
-    <header className={s.top}><nav className="container" aria-label="Knick collections">
-      <Link href="/" aria-label="Knick home">knick.</Link><span>/</span><Link href="/#icons">Glass</Link>
-      <span aria-current="page">Ember</span>
-      <button className="btn btn-primary" disabled={!art || busy} onClick={downloadSet}>
-        {busy ? "Preparing…" : `Download all · ${icons.length}`}</button>
-    </nav></header>
+    <GalleryHeader collection="Bloom" count={icons.length} files={art ? () =>
+      Object.fromEntries(icons.map(({ name }) => [name + ".svg", customize(art[name], settings)])) : null} />
     <main className={`container ${s.layout}`}>
       <div>
-        <h1>Ember <span>{icons.length} icons</span></h1>
+        <h1>Bloom <span>{icons.length} icons</span></h1>
         <div className={s.search}>
-          <input type="search" placeholder="Search icons or families" aria-label="Search Ember" value={query}
+          <input type="search" placeholder="Search icons or families" aria-label="Search Bloom" value={query}
             onChange={e => setQuery(e.target.value)} />
           <button className={s.mobile} disabled={!art} onClick={() => { setExpanded(true); select(active.name); }}>Adjust color</button>
         </div>
-        {zipFailed && <p role="alert">Couldn’t prepare the ZIP. Please try again.</p>}
         <div id="icons">
-          {failed ? <p role="alert">Couldn’t load Ember. <a href="/ember">Reload</a></p> :
+          {failed ? <p role="alert">Couldn’t load Bloom. <button onClick={() => location.reload()}>Reload</button></p> :
             !art ? <p role="status">Loading icons…</p> :
             !results.length ? <p>No matches. <button onClick={() => setQuery("")}>Clear search</button></p> :
             <Grid icons={results} art={art} settings={delayed} selected={active.name} select={select} />}

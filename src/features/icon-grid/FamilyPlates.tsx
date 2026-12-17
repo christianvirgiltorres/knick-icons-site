@@ -14,10 +14,9 @@ const specimenLabels: Record<string, string> = {
 
 interface Props {
   byName: ReadonlyMap<string, Icon>;
-  onInspect: (name: string, family: string[]) => void;
 }
 
-export function FamilyPlates({ byName, onInspect }: Props) {
+export function FamilyPlates({ byName }: Props) {
   return (
     <div className={styles.plates} role="group" aria-label="Featured icon families">
       {families.map(({ title, size, lead, names }) => {
@@ -28,12 +27,11 @@ export function FamilyPlates({ byName, onInspect }: Props) {
           const icon = byName.get(name);
           if (!icon) return null;
           return (
-            <button key={name} type="button" className={styles.specimen}
-              title={icon.title} aria-label={`Inspect ${icon.title}`}
-              onClick={() => onInspect(name, members)}>
+            <a key={name} href={`/glass?icon=${name}`} className={styles.specimen}
+              title={icon.title} aria-label={`Inspect ${icon.title}`}>
               <img src={`/icons/${name}.svg`} alt="" width={pixels} height={pixels} />
               {specimenLabels[name] && <span className={styles.label}>{specimenLabels[name]}</span>}
-            </button>
+            </a>
           );
         }
 

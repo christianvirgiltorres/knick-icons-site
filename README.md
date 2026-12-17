@@ -1,14 +1,12 @@
 # knick-icons-site
 
-The public site for **[Knick](https://github.com/christianvirgiltorres/knick-icons)**, a set of original glass
-icons for React and the web. Live at **https://knick-icons.vercel.app**.
+The public site for **[Knick](https://github.com/christianvirgiltorres/knick-icons)**.
 
-- Searchable grid of every icon, with a detail sheet to copy the SVG, download it, or copy the React import.
-- Three generated glow variants per icon (outer, inner, both) for dark and light surfaces, with still frames for
-  reduced motion: 1,944 files in `public/icons-glow/`. Compare them in the [glow lab](https://knick-icons.vercel.app/lab/glow).
-- Install and usage for React and plain SVG.
-- Releases and changelog read from the library's git history and GitHub releases.
-- Milestones computed from the library, each with its source.
+- Bloom opens at `/` with adjustable ink, bloom and SVG size. Existing `/ember` links still work.
+- Glass at `/glass` groups the library by family. Search by icon, keyword or family, filter by tag, and copy an SVG or React import.
+- Download one icon or the entire collection with the selected settings.
+- Glass offers outer, inner and combined glow for light and dark surfaces. Compare them in the [glow lab](/app/lab/glow/page.tsx).
+- The Glass guide at `/about` includes installation, examples, milestones and release history.
 
 ## How the data works
 

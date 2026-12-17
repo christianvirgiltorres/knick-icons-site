@@ -7,7 +7,8 @@ test("Ember · browse, search, select and decode every icon", async ({page}) => 
   const errors: string[] = [];
   page.on("pageerror", error => errors.push(error.message));
   await page.goto("/");
-  await page.locator("main a[href='/ember']").click();
+  await expect(page.getByRole("heading", {level: 1})).toContainText("Bloom");
+  await expect(page.getByRole("navigation", {name: "Knick collections"}).locator("[aria-current=page]")).toHaveText("Bloom");
   const icons = page.locator("#icons button img");
   await expect(icons).toHaveCount(manifest.ember.length);
   const broken = await icons.evaluateAll(async nodes => {
@@ -31,11 +32,11 @@ test("Ember · browse, search, select and decode every icon", async ({page}) => 
   await search.fill("source control");
   await expect(icons).toHaveCount(10);
   await page.locator("#icons").getByRole("button",{name:"Git branch"}).click();
-  await expect(page).toHaveURL(/icon=git-branch/);
+  await expect(page).toHaveURL(/bloom=git-branch/);
   await page.getByRole("button",{name:"Next icon"}).click();
-  await expect(page).toHaveURL(/icon=git-commit/);
+  await expect(page).toHaveURL(/bloom=git-commit/);
   await page.getByRole("button",{name:"Previous icon"}).click();
-  await expect(page).toHaveURL(/icon=git-branch/);
+  await expect(page).toHaveURL(/bloom=git-branch/);
   if ((page.viewportSize()?.width ?? 0) < 800) {
     await page.getByRole("button",{name:"Done"}).click();
     await page.getByRole("button",{name:"Adjust color"}).click();
@@ -110,4 +111,16 @@ test("Ember · color, tone, sliders, copied SVG, file, entire ZIP and reset agre
   await editor.getByRole("slider", {name:"Bloom strength"}).fill("0");
   expect(await read()).not.toMatch(/filter|feGaussianBlur|data-layer="bloom"/);
   expect(await read()).toContain('data-layer="ink"');
+});
+
+
+test("Bloom and Glass switch from the collection bar and preserve deep links", async ({page}) => {
+  await page.goto("/?bloom=git-branch");
+  await expect(page.getByRole("img", { name: "Git branch" })).toBeVisible();
+  if (page.viewportSize()!.width < 800) await page.getByRole("button", {name: "Done"}).click();
+  await page.getByRole("link", { name: "Glass", exact: true }).click();
+  await expect(page.getByRole("heading", {level: 1})).toContainText("Glass");
+  await expect(page.getByRole("navigation", {name: "Knick collections"}).locator("[aria-current=page]")).toHaveText("Glass");
+  await page.getByRole("link", { name: "Bloom", exact: true }).click();
+  await expect(page.getByRole("heading", {level: 1})).toContainText("Bloom");
 });

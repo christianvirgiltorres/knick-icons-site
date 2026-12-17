@@ -6,18 +6,18 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono-face", display: "swap", weight: ["400", "500"] });
 
-const description = `${manifest.stats.iconCount} original glass icons on a 24 × 24 grid, as SVG and React components. MIT licensed.`;
+const description = `Customize the ink, bloom and size of ${manifest.ember.length} Bloom SVG icons or explore ${manifest.icons.length} Glass icons.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://knick-icons.vercel.app"),
-  title: "Knick — glass icons for React and the web",
+  title: "Bloom — Knick icons",
   description,
-  openGraph: { title: "Knick icons", description, type: "website" },
-  twitter: { card: "summary", title: "Knick icons", description, creator: "@mindofvirgil" },
-  icons: { icon: "/icons/diamond.svg" },
+  openGraph: { title: "Bloom — Knick icons", description, type: "website" },
+  twitter: { card: "summary", title: "Bloom — Knick icons", description, creator: "@mindofvirgil" },
+  icons: { icon: "/ember/star.svg" },
 };
 
-export const viewport: Viewport = { themeColor: "#ffffff", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#eeedeb", width: "device-width", initialScale: 1 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (

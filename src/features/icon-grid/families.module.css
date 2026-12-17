@@ -19,6 +19,7 @@
 .family:nth-child(2) .stage { background: var(--paper); }
 .row { display: flex; justify-content: center; }
 .specimen {
+  text-decoration: none;
   display: grid;
   place-items: center;
   align-content: center;
